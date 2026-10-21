@@ -1,0 +1,504 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Marvel Cinematic Universe Fanon Wiki</sitename>
+    <dbname>marvelcinematicuniversefanon</dbname>
+    <base>https://marvel-cinematic-universe-fanon.fandom.com/wiki/Marvel_Cinematic_Universe_Fanon_Wiki</base>
+    <generator>MediaWiki 1.43.9</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Marvel Cinematic Universe Fanon Wiki</namespace>
+      <namespace key="5" case="first-letter">Marvel Cinematic Universe Fanon Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Salem's Seven (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>39541</id>
+    <revision>
+      <id>144418</id>
+      <parentid>143144</parentid>
+      <timestamp>2026-07-25T00:38:27Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>144418</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5237" sha1="h0ppq6abc67e0915lprmrgi4v5xmf69" xml:space="preserve">{{DISPLAYTITLE:Salem Seven}}
+{{Property|The One Who Theorizes}}
+{{Organization
+|name = Salem Seven
+|image = Salem's Seven.jpg
+|founder = [[Vertigo (Prime Reality)|Vertigo]]
+|leaders = [[Vertigo (Prime Reality)|Vertigo]]
+|members = [[Diarus (Prime Reality)|Diarus]]&lt;br&gt;Arethis&lt;br&gt;Karina&lt;br&gt;Gazele&lt;br&gt;Laurus&lt;br&gt;Alias
+|movie=''[[Scarlet Witch: Down the Road (The One Who Theorizes)|Scarlet Witch: Down the Road]]''&lt;br&gt;''[[Avengers: The Kang Dynasty (The One Who Theorizes)|Avengers: The Kang Dynasty]]''&lt;br&gt;''[[Avengers: Secret Wars - Part I (The One Who Theorizes)|Avengers: Secret Wars - Part I]]''&lt;br&gt;''[[Avengers: Secret Wars - Part II (The One Who Theorizes)|Avengers: Secret Wars - Part II]]''
+|tv series=''[[Agatha All Along (TV series) (The One Who Theorizes)|Agatha All Along]]''
+|status = Active
+}}
+The '''Salem Seven''' is a coven formed by the daughters of the [[Salemites (The One Who Theorizes)|Salemites]], [[Evanora Harkness (Prime Reality)|Evanora Harkness]]' coven. After [[Agatha Harkness (Prime Reality)|Agatha Harkness]] massacred her mother's coven, a witch gathered with the other daughters of the dead witches and formed the Salem Seven, a coven of witches dedicated to revenge against Harkness by any means possible, she became known as [[Vertigo (Prime Reality)|Vertigo]].
+
+Each one of the Salem Seven sought to perfect their [[Magic (The One Who Theorizes)#Witchcraft|Witchcraft]] as much as possible, eventually learning to manipulate and transform themselves into animals. 
+
+Vertigo and her coven pursued Agatha Harkness over the centuries, having several confrontations but always being defeated. With each defeat, the Salem Seven became more and more determined. At one point, Vertigo encountered with [[Green Witch (Prime Reality)|Rio Vidal]], Harkness's ex-girlfriend, convincing Vidal to ally herself with them.
+
+At one point, the Salem Seven encounter [[Nicholas Scratch (Prime Reality)|Nicholas Scratch]], Agatha Harkness's son, who has been resurrected as a heavy damaged corpse whose soul can barely connect. They help him heal and form an alliance, where they devise a plan whereby if they are in danger of losing in a confrontation with Harkness, Scratch will use his violet warlock abilities to absorb their magic and use it to exact revenge on Harkness for them.
+
+In late 2026, Vidal informed them of Harkness's current whereabouts and that after her confrontation with the [[Scarlet Witch (Prime Reality)|Scarlet Witch]], she was without any powers. Vertigo and her coven went to Westview and arrived at Harkness' house, and discovered that Harkness intended to undergo the Trials on the [[The Witches' Road (The One Who Theorizes)|Witches' Road]] to regain her powers, with this, they attack [[Wiccan (Prime Reality)|Billy Kaplan]] and later manage to enter through the portal opened by the [[Coven of Chaos (The One Who Theorizes)|Coven of Chaos]] to summon a replacement for Sharon Davis.
+
+Due to having entered through an already opened portal, Vertigo and her coven were not subjected to the Trials, they could invade and sabotage the Trials of the witches of Harkness' coven, Vidal secretly helped them while pretending to be on Harkness' side, but the Road also considered them as "intruders", and constantly tried to sabotage them and prevent them from interfering with the Trials. As the Trials progressed, the Salem Seven were ambushed by [[Lilia Calderu (Prime Reality)|Lilia Calderu]] on her Trial, who tried to sacrifice herself by reversing gravity and then reversing it so that they all fell on daggers, however, a disguised Nicholas Scratch intervenes, dodging all of them from the daggers, and along with Gazele, Arethis and Alias, pretend to fight until they attack him with magic, and he uses his powers to absorb their energy, power, and life force, revealing his disguise at that moment his disguise, with only Vertigo, [[Diarus (Prime Reality)|Diarus]], Laurus and Karina remaining alive.
+
+Later, at Nicholas Scratch's Trial, Laurus and Karina attack him, and he uses his absorption powers again. Vertigo and Diarus are the last surviving members, carrying out the final battle against Agatha Harkness, and finally, Diarus loses her life and Vertigo becomes the last survivor, she has her magic absorbed but her life spared by Harkness. Over the next few years, Vertigo would continue her quest for revenge against Harkness, until finally, thanks to [[Scarlet Witch (Reality 955)|Lore]], Vertigo reunited with her sisters in the [[The Witches' Road (The One Who Theorizes)#Witches' Underworld|Witches' Underworld]], where they were resurrected and found a new purpose in being Lore's enforcers.
+
+==Members==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;"
+! scope="col" |Name
+! scope="col" |Position
+! scope="col" |Status
+|-
+|[[Vertigo (Prime Reality)|Vertigo]]
+|Founder, Leader &amp; High Priestess
+|Deceased
+|-
+|[[Diarus (Prime Reality)|Diarus]]
+|Member &amp; Second-In-Command
+|Deceased
+|-
+|Arethis
+|Member
+|Deceased
+|-
+|Karina
+|Member
+|Deceased
+|-
+|Gazele
+|Member
+|Deceased
+|-
+|Laurus
+|Member
+|Deceased
+|-
+|Alias
+|Member
+|Deceased
+|}
+
+[[Category:Organizations]]
+[[Category:Salem Seven]]
+[[Category:Organizations by The One Who Theorizes]]</text>
+      <sha1>h0ppq6abc67e0915lprmrgi4v5xmf69</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Coven of Chaos (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>39905</id>
+    <revision>
+      <id>143145</id>
+      <parentid>125685</parentid>
+      <timestamp>2026-07-05T02:04:59Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <comment>Adding categories</comment>
+      <origin>143145</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="6470" sha1="6hwtsw9qy26pgfb7h7833nkoprysb8v" xml:space="preserve">{{DISPLAYTITLE:Coven of Chaos}}
+{{Property|The One Who Theorizes}}
+{{Organization
+|name = Coven of Chaos
+|image = CovenOfChaos.png
+|founder = [[Agatha Harkness (Prime Reality)|Agatha Harkness]]
+|leaders = [[Agatha Harkness (Prime Reality)|Agatha Harkness]]&lt;br&gt;[[Scarlet Witch (Prime Reality)|Wanda Maximoff]]
+|members = [[Wiccan (Prime Reality)|Billy Kaplan]]&lt;br&gt;[[Lilia Calderu (Prime Reality)|Lilia Calderu]]&lt;br&gt;[[Jennifer Kale (Prime Reality)|Jennifer Kale]]&lt;br&gt;[[Alice Wu-Gulliver (Prime Reality)|Alice Wu-Gulliver]]&lt;br&gt;[[Green Witch (Prime Reality)|Rio Vidal]]&lt;br&gt;[[Natalia Harkness-Vidal (Prime Reality)|Natalia Harkness-Vidal]]&lt;br&gt;[[Scarlet Witch (Prime Reality)|Wanda Maximoff]]
+|formermembers = [[Nicholas Scratch (Prime Reality)|Nicholas Scratch]]&lt;br&gt;Sharon Davis †
+|tv series=''[[Agatha All Along (TV series) (The One Who Theorizes)|Agatha All Along]]''
+|status = Disbanded
+}}
+The '''Coven of Chaos''' is a group of witches gathered and led by [[Agatha Harkness (Prime Reality)|Agatha Harkness]] with the goal of walking the [[The Witches' Road (The One Who Theorizes)|Witches' Road]] and undergoing the [[The Witches' Road (The One Who Theorizes)#Trials|Trials]].
+
+The members were chosen through [[Magic (The One Who Theorizes)#Divination|divination]] by [[Lilia Calderu (Prime Reality)|Lilia Calderu]]. Upon entering the Witches' Road, there was first [[Jennifer Kale (Prime Reality)|Jennifer Kale]]'s Trial, the [[Magic (The One Who Theorizes)#Alchemy|Potion Witch]], where the Coven of Chaos was tricked into drinking poisoned wine and Kale was given 30 minutes to prepare an antidote, which was almost unsuccessful, but eventually Kale succeeded and passed her Trial.
+
+As they walked the Witches' Road and passed the Trial, Sharon Davis passed away, and upon performing a summoning spell for a replacement, she was replaced by a disguised [[Nicholas Scratch (Prime Reality)|Nicholas Scratch]], who would undergo the Trial that was originally hers.
+
+Next was [[Alice Wu-Gulliver (Prime Reality)|Alice Wu-Gulliver]]'s Trial, the [[Magic (The One Who Theorizes)#Protective Magic|Protection Witch]], where before the Trial, [[Natalia Harkness-Vidal (Prime Reality)|Natalia Harkness-Vidal]] invaded the Trial using the "door opened by the summoning spell" and joined the Coven of Chaos. The Trial begins, the Wu Family Curse is released upon the Coven, and Wu-Gulliver has 30 minutes to keep everyone safe from the curse, which she successfully does, invoking her [[Lorna Wu (Prime Reality)|mother]]'s protection spell in her version of the Ballad of the Witches' Road and ends up completely undoing the curse, passing her Trial.
+
+The Coven of Chaos was intercepted by the [[Salem's Seven (The One Who Theorizes)|Salem's Seven]] on the Witches' Road, where they narrowly escaped them. They then arrived at the Agatha Harkness's Trial, the Coven's High Priestess, where she had 30 minutes to commune with the spirits of dead witches in peace, which was almost unsuccessful; she was possessed by [[Scarlet Witch (Reality 955)|Lore]], an evil variant of the [[Scarlet Witch (Prime Reality)|Scarlet Witch]] banished to the Road, and then tormented by the spirit of [[Evanora Harkness (Prime Reality)|Evanora Harkness]] conjured by Lore. Harkness managed to pass her Trial, at the cost of nearly killing Wu-Gulliver and being attacked by Scratch. After that they go to Lilia Calderu's Trial.
+
+Knowing the trial is hers, Lilia places the cards in their proper order, saving them all, she finds out that [[Green Witch (Prime Reality)|Rio Vidal]] is [[Death (The One Who Theorizes)|Death]], to which Rio corrects her that she has no connection with Death, revealing that Death likes to fool others by taking the form of known ones. Prompting everyone to flee through the exit, Lilia chooses to stay behind as the [[Salem's Seven (The One Who Theorizes)|Salem's Seven]] approach. She flips one of the cards, causing the entire room to flip and impaling the Seven and herself on the swords, which turns out to be just Scratch's manipulation, and the spell only affected her and the Seven's deaths were just an illusion, the rest of the Coven returns and confronts them, which Scratch ends up stealing the magic and killing three of the Seven, where the hypnotic spell he cast to preserve his identity fell off, the Coven accuses Scratch of betrayal and he argues with his sister and mothers and exposes his anger and resentment, and also berates Natalia for having forgiven and reconciled with them. After this, they leave for the next Trial, and after Alice begs, Rio returns to the Tower and resurrects Lilia, who joins the group, and then Natalia finds and destroys Billy's sigil, revealing his identity to everyone, and they discuss Scratch's betrayal and how they will proceed.
+
+'''''Placeholder'''''&lt;ref&gt;Developed as the series will come out, creative block sucks&lt;/ref&gt;
+
+==Members==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;"
+! scope="col" |Name
+! scope="col" |Position
+! scope="col" |Specialty
+! scope="col" |Status
+|-
+|[[Agatha Harkness (Prime Reality)|Agatha Harkness]]
+|Founder, Leader &amp; High Priestess
+|[[Magic (The One Who Theorizes)#Witchcraft|Witchcraft]] &amp; [[Magic (The One Who Theorizes)#Dark Magic|Dark Magic]]
+|Alive
+|-
+|[[Scarlet Witch (Prime Reality)|Wanda Maximoff]]
+|Member, Leader
+|[[Magic (The One Who Theorizes)#Chaos Magic|Chaos Magic]]
+|Alive
+|-
+|[[Wiccan (Prime Reality)|Billy Kaplan]]
+|Member
+|[[Magic (The One Who Theorizes)#Chaos Magic|Chaos Magic]] &amp; [[Magic (The One Who Theorizes)#Witchcraft|Witchcraft]]
+|Alive
+|-
+|[[Lilia Calderu (Prime Reality)|Lilia Calderu]]
+|Member
+|[[Magic (The One Who Theorizes)#Divination|Divination]]
+|Alive
+|-
+|[[Jennifer Kale (Prime Reality)|Jennifer Kale]]
+|Member
+|[[Magic (The One Who Theorizes)#Alchemy|Alchemy]]
+|Alive
+|-
+|[[Alice Wu-Gulliver (Prime Reality)|Alice Wu-Gulliver]]
+|Member
+|[[Magic (The One Who Theorizes)#Protective Magic|Protective Magic]]
+|Alive
+|-
+|[[Green Witch (Prime Reality)|Rio Vidal]]
+|Member
+|[[Magic (The One Who Theorizes)#Earth Magic|Earth Magic]]
+|Alive
+|-
+|[[Natalia Harkness-Vidal (Prime Reality)|Natalia Harkness-Vidal]]
+|Member
+|[[Magic (The One Who Theorizes)#Witchcraft|Witchcraft]]
+|Alive
+|-
+|[[Nicholas Scratch (Prime Reality)|Nicholas Scratch]]
+|Member
+|
+|Inactive
+|-
+|Sharon Davis
+|Member
+|
+|Deceassed
+|}
+
+[[Category:Organizations]]
+[[Category:Coven of Chaos]]
+[[Category:Organizations by The One Who Theorizes]]</text>
+      <sha1>6hwtsw9qy26pgfb7h7833nkoprysb8v</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Brotherhood of Evil Mutants (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>38443</id>
+    <revision>
+      <id>145555</id>
+      <parentid>105797</parentid>
+      <timestamp>2026-08-06T03:41:56Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <minor/>
+      <comment>Categorizing</comment>
+      <origin>145555</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4613" sha1="7pgk5k5n42fx3d38tu5nfkdw96hgxbl" xml:space="preserve">{{DISPLAYTITLE:Brotherhood of Evil Mutants}}
+{{Property|The One Who Theorizes}}
+{{Organization
+|image = Cassandra Nova Crew.webp
+|leaders = [[Mystique (Reality 10005)/Branch 62082005|Mystique]]
+|members = Lady Deathstrike, Mastermind, Avalanche.
+|formerleaders = Magneto †&lt;br&gt;[[Cassandra Nova (Reality 10005)/Branch 114052001|Cassandra Nova]] †
+|formermembers = Sabretooth, Toad, Azazel, Callisto, Juggernaut, Psylocke, Russian, Bullseye, Blob, Quill.
+|locations = [[Void at the End of Time (The One Who Theorizes)|Void at the End of Time]]
+|headquarters = Cassandra Nova's Compound
+|movie = ''[[Deadpool &amp; Wolverine (The One Who Theorizes)|Deadpool &amp; Wolverine]]''
+|status = Active
+}}
+{{Quote|In the [[Void at the End of Time (The One Who Theorizes)|Void]], you're either food for [[Alioth (The One Who Theorizes)|Alioth]] or you join a faction, like [[Cassandra Nova (Reality 10005)/Branch 114052001|hers]].|[[Human Torch (121698)|Human Torch]] to [[Deadpool (10005 Reality)|Deadpool]] and [[Wolverine (Reality 10005)/Branch 70012009|Wolverine]]|Deadpool &amp; Wolverine}} 
+The '''Brotherhood of Evil Mutants''' is a group of [[Mutants (The One Who Theorizes)|mutants]] that were expelled from the [[United Kingdom of Mutants and Inhumans (Void) (The One Who Theorizes)|United Kingdom of Mutants and Inhumans]] for defending mutant supremacy and persecuting Inhumans. They were leadered by a variant of Magneto, but he was overthroned and replaced by a variant of [[Cassandra Nova (Reality 10005)/Branch 114052001|Cassandra Nova]], Xavier's twin sister. Due to Cassandra Nova being a Omega-level Mutant and having powerful mutants on her side, the Brotherhood of Evil Mutants controls and have influence over a great part of the south and southwest of the Void. After Nova's defeat, only [[Mystique (Reality 10005)/Branch 62082005|Mystique]], [[Mastermind (Reality 10005)/Unknown Branch|Mastermind]], [[Avalanche (Reality 10005)/Unknown Branch|Avalanche]] and [[Lady Deathstrike (Reality 10005)/Unknown Branch|Lady Deathstrike]] survived, and Mystique became the new leader.
+
+When [[Deadpool (Reality 10005)|Deadpool]] and [[Wolverine (10005 Reality)/Branch 70012009|Wolverine]] arrived in the Void, Wolverine killed [[Sabretooth (Reality 10005)/Unknown Branch|Sabretooth]], but they were captured by Toad. Cassandra, initially amused by them, intended to sacrifice them to Alioth and killed Johnny Storm. However, Deadpool and Wolverine managed to escape.
+
+During a battle in the Void, most of the villains were killed by Wolverine, Deadpool, [[Elektra (Reality 701306)/Unknown Branch|Elektra]], [[X-23 (Reality 10005)|X-23]], [[Blade (Reality 26320)/Unknown Branch|Blade]], and [[Gambit (Reality 10005)/Unknown Branch|Gambit]]. [[Pyro (10005 Reality)/Unknown Branch|Pyro]] was killed by Cassandra after attempting to betray and kill her. Ultimately, Cassandra was defeated and killed by Wolverine and Deadpool after her attempt to destroy the Multiverse.
+
+[[Lady Deathstrike (Reality 10005)/Unknown Branch|Lady Deathstrike]], who possesses similar powers to Wolverine, is presumed to have either survived in the Void or been killed by Alioth.
+
+==Members==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;"
+! scope="col" |Name
+! scope="col" |Position
+! scope="col" |Status
+|-
+|[[Magneto (Reality 10005)/Unknown Branch|Magneto]]
+|Founder &amp; Leader
+|Unknown; Inactive
+|-
+|[[Cassandra Nova (Reality 10005)/Branch 114052001|Cassandra Nova]]
+|Leader
+|Alive; Inactive
+|-
+|[[Mystique (Reality 10005)/Branch 62082005|Mystique]]
+|Leader
+|Alive
+|-
+|[[Pyro (Reality 10005)/Unknown Branch|John Allerdyce]]
+|Member
+|Deceased
+|-
+|[[Sabretooth (Reality 10005)/Unknown Branch|Victor Creed]]
+|Member
+|Deceased
+|-
+|[[Toad (Reality 10005)/Unknown Branch|Mortimer Toynbee]]
+|Member
+|Deceased
+|-
+|[[Azazel (Reality 10005)/Unknown Branch|Azazel]]
+|Member
+|Deceased
+|-
+|[[Callisto (Reality 10005)/Unknown Branch|Callisto]]
+|Member
+|Deceased
+|-
+|[[Juggernaut (Reality 10005)/Unknown Branch|Cain Marko]]
+|Member
+|Deceased
+|-
+|[[Lady Deathstrike (Reality 10005)/Unknown Branch|Yuriko Oyama]]
+|Member
+|Alive
+|-
+|[[Mastermind (Reality 10005)/Unknown Branch|Jason Wyngarde]]
+|Member
+|Alive
+|-
+|[[Avalanche (Reality 10005)/Unknown Branch|Dominikos Petrakis]]
+|Member
+|Alive
+|-
+|[[Psylocke (Reality 10005)/Unknown Branch|Elizabeth Braddock]]
+|Member
+|Deceased
+|-
+|Russian
+|Member
+|Deceased
+|-
+|Fred Dukes
+|Member
+|Deceased
+|-
+|Lester
+|Member
+|Deceased
+|-
+|Quill
+|Member
+|Deceased
+|}
+
+[[Category:Organizations]]
+[[Category:Brotherhood of Evil Mutants]]
+[[Category:Organizations by The One Who Theorizes]]</text>
+      <sha1>7pgk5k5n42fx3d38tu5nfkdw96hgxbl</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Heralds of Death (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>43956</id>
+    <revision>
+      <id>145556</id>
+      <parentid>125691</parentid>
+      <timestamp>2026-08-06T03:42:02Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <minor/>
+      <comment>Categorizing</comment>
+      <origin>145556</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5552" sha1="658idn8j8x5lu51cj11ri4gwp1ocwmy" xml:space="preserve">{{DISPLAYTITLE:Heralds of Death}}
+{{Property|The One Who Theorizes}}
+{{Organization
+|name=Heralds of Death
+|founder=[[Death (The One Who Theorizes)|Death]]
+|leader=[[Death (The One Who Theorizes)|Death]]
+|members=[[Knull (The One Who Theorizes)|Knull]]&lt;br&gt;[[Malekith (Prime Reality)|Malekith]]&lt;br&gt;[[Cain (Prime Reality)|Cain]]&lt;br&gt;[[Ultron (Prime Reality)|Ultron]]&lt;br&gt;[[Hela (Prime Reality)|Hela]]&lt;br&gt;[[Gorr (Prime Reality)|Gorr the God Butcher]]&lt;br&gt;'''Alternate Realities:'''&lt;br&gt;{{Infobox List|[[Ultron (Reality 29929)|Infinity Ultron]]&lt;br&gt;[[Scarlet Witch (Reality 955)|Lore]]&lt;br&gt;[[Green Witch (Reality 5110108)|Rio Vidal]]}}
+|formermembers=[[Loki (Prime Reality)|Loki]]&lt;br&gt;[[Ronan the Accuser (Prime Reality)|Ronan the Accuser]] †&lt;br&gt;[[Thanos (Prime Reality)|Thanos]] †&lt;br&gt;[[Agatha Harkness (Prime Reality)|Agatha Harkness]]
+|affiliation=[[Death (The One Who Theorizes)|Death]]&lt;br&gt;[[The Natural Order (The One Who Theorizes)|The Natural Order]]
+|movie=''[[The Avengers (The One Who Theorizes)|The Avengers]]''&lt;br&gt;''[[Guardians of the Galaxy (film) (The One Who Theorizes)|Guardians of the Galaxy]]''&lt;br&gt;''[[Avengers: Age of Ultron (The One Who Theorizes)|Avengers: Age of Ultron]]''&lt;br&gt;''[[Thor: Ragnarök (The One Who Theorizes)|Thor: Ragnarök]]''&lt;br&gt;''[[Avengers: Infinity War (The One Who Theorizes)|Avengers: Infinity War]]''&lt;br&gt;''[[Avengers: Endgame (The One Who Theorizes)|Avengers: Endgame]]''&lt;br&gt;''[[Midnight Sons (film) (The One Who Theorizes)|Midnight Sons]]''
+|tv series=''[[WandaVision (The One Who Theorizes)|WandaVision]]''&lt;br&gt;''[[Agatha All Along (TV series)/The One Who Theorizes|Agatha All Along]]''
+|status=Active
+}}
+The '''Heralds of Death''', are individuals selected to uphold the [[The Natural Order (The One Who Theorizes)#Life and Death|cosmic balance between life and death]], representing the "death" portion. Multiple Heralds of Death can exist in one given universe, appointed by the [[Abstract Entities (The One Who Theorizes)|abstract entity]] [[Death (The One Who Theorizes)|Death]]. Their antitheses are known as "[[Heralds of Life (The One Who Theorizes)|Heralds of Life]]".
+
+They are imbued with a fraction of Death's cosmic power, unlocking new abilities related to death, decay, the dead and the afterlife. They may or may not be assigned to a specific place/dimension, where they have a supernatural connection and draw strength from it, enhancing their power into extraordinary levels and enabling them to perform incredible supernatural feats.
+
+==Known Members==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;"
+! scope="col" |Name
+! scope="col" |Species
+! scope="col" |Position
+! scope="col" |Place Assigned
+! scope="col" |Reality
+! scope="col" |Status
+|-
+|[[Death (The One Who Theorizes)|Death]]
+|[[Abstract Entities (The One Who Theorizes)|Abstract Entity]]
+|Founder &amp; Leader
+|
+|[[Multiverse/The One Who Theorizes|Multiverse]]
+|Alive
+|-
+|[[Knull (Prime Reality)|Knull]]
+|[[Elder Gods (The One Who Theorizes)|Elder God]]
+|Member
+|
+|[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|Alive
+|-
+|[[Malekith (Prime Reality)|Malekith]]
+|[[Dark Elves (The One Who Theorizes)|Dark Elf]]
+|Member
+|[[Svartalfheim (The One Who Theorizes)|Svartalfheim]]
+|[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|Alive
+|-
+|[[Cain (Prime Reality)|Cain]]
+|[[Demons (The One Who Theorizes)|Demon]]/[[Human]] Hybrid
+|Member
+|[[Earth]]
+|[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|Alive
+|-
+|[[Ultron (Prime Reality)|Ultron]]
+|[[Artificial Intelligence (The One Who Theorizes)|Artificial Intelligence]]
+|Member
+|
+|[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|Alive
+|-
+|[[Hela (Prime Reality)|Hela]]
+|[[Asgardians (The One Who Theorizes)|Asgardian]]
+|Member
+|[[Asgard (The One Who Theorizes)|Asgard]]
+|[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|Alive
+|-
+|[[Gorr (Prime Reality)|Gorr the God Butcher]]
+|
+|Member
+|
+|[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|Alive
+|-
+|[[Scarlet Witch (Reality 955)|Lore]]
+|[[Witches (The One Who Theorizes)|Witch]]/[[Mutant/The One Who Theorizes|Mutant]] Hybrid
+|Member
+|[[The Witches' Road (The One Who Theorizes)#Witches' Underworld|Witches' Underworld]]
+|[[Reality 955 (The One Who Theorizes)|Reality 955]]
+|Alive
+|-
+|[[Green Witch (Reality 5110108)|Rio Vidal]]
+|[[Witches (The One Who Theorizes)|Witch]]
+|Member
+|[[Earth]]
+|[[Reality 5110108 (The One Who Theorizes)|Reality 5110108]]
+|Alive
+|-
+|[[Agatha Harkness (Prime Reality)|Agatha Harkness]]
+|[[Witches (The One Who Theorizes)|Witch]]
+|Member
+|[[Earth]]
+|[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|Inactive
+|-
+|[[Loki (Prime Reality)|Loki]]
+|[[Asgardians (The One Who Theorizes)|Asgardian]]/[[Frost Giants (The One Who Theorizes)|Frost Giant]] Hybrid
+|Member
+|
+|[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|Deceased
+|-
+|[[Ronan the Accuser (Prime Reality)|Ronan the Accuser]]
+|[[Kree (The One Who Theorizes)|Kree]]
+|Member
+|
+|[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|Deceased
+|-
+|[[Thanos (Prime Reality)|Thanos]]
+|[[Titans (The One Who Theorizes)|Titan]]
+|Member
+|
+|[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|Deceased
+|-
+|[[Ultron (Reality 29929)|Infinity Ultron]]
+|[[Synthezoids (The One Who Theorizes)|Synthezoid]]
+|Member
+|[[Multiverse/The One Who Theorizes|Multiverse]]
+|[[Reality 29929 (The One Who Theorizes)|Reality 29929]]
+|Deceased
+|}
+
+[[Category:Organizations]]
+[[Category:Heralds of Death (The One Who Theorizes)]]
+[[Category:Organizations by The One Who Theorizes]]</text>
+      <sha1>658idn8j8x5lu51cj11ri4gwp1ocwmy</sha1>
+    </revision>
+  </page>
+</mediawiki>

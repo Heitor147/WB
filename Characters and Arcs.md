@@ -1,0 +1,29 @@
+﻿# Characters and Arcs
+## [OC:] 
+- **Real Name**: 
+- **Species**: 
+- **Role**: 
+- **Power Classification**: 
+- **Status**: 
+- **Born**: 
+- **Died**:
+- **Counterpart**: 
+- **Gender Identity**: 
+- **Orientation**: sexual orientation
+- **Powers and Abilities**
+  - Power 1
+    - Subpower 1
+    - Subpower 2
+      - Etc
+  - Power 2
+  - Etc
+- **Weaknesses and Limitations**
+  - **Psychological**
+    - Weakness 1
+    - Weakness 2
+    - Etc
+  - **Biological**
+    - Weakness 1
+    - Weakness 2
+    - Etc
+- **History and Arcs**

@@ -1,0 +1,392 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Marvel Cinematic Universe Fanon Wiki</sitename>
+    <dbname>marvelcinematicuniversefanon</dbname>
+    <base>https://marvel-cinematic-universe-fanon.fandom.com/wiki/Marvel_Cinematic_Universe_Fanon_Wiki</base>
+    <generator>MediaWiki 1.43.9</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Marvel Cinematic Universe Fanon Wiki</namespace>
+      <namespace key="5" case="first-letter">Marvel Cinematic Universe Fanon Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Book of Vishanti (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48867</id>
+    <revision>
+      <id>144148</id>
+      <parentid>144147</parentid>
+      <timestamp>2026-07-22T22:48:44Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <comment>Undo revision [[Special:Diff/144146|144146]] by [[Special:Contributions/The One Who Theorizes|The One Who Theorizes]] ([[User talk:The One Who Theorizes|talk]])</comment>
+      <origin>144148</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="6129" sha1="hzjs9r3omu52y68ndpbb1hukesomdjn" xml:space="preserve">{{DISPLAYTITLE:Book of Vishanti}}
+&lt;center&gt;{{Property|The One Who Theorizes}}&lt;/center&gt;
+{{Item
+|name=Book of Vishanti
+|image=BookofVishanti.jpg
+|creator=[[Vishanti (The One Who Theorizes)|Vishanti]]
+|made=Millennia ago
+|owners=[[Agamotto (Prime Reality)|Agamotto]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Ancient One (Prime Reality)|Ancient One]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Doctor Strange (Prime Reality)|Stephen Strange]]&lt;br&gt;[[Illuminati (The One Who Theorizes)|Illuminati]] &lt;small&gt;(formerly)&lt;/small&gt;
+|users=[[Agamotto (Prime Reality)|Agamotto]]&lt;br&gt;[[Ancient One (Prime Reality)|Ancient One]]&lt;br&gt;[[Doctor Strange (Prime Reality)|Stephen Strange]]&lt;br&gt;[[Doctor Strange (Reality 838)|Stephen Strange]] &lt;small&gt;(formerly)&lt;/small&gt;
+|movie=''[[Doctor Strange (film) (The One Who Theorizes)|Doctor Strange]]'' &lt;small&gt;(mentioned)&lt;/small&gt;&lt;br&gt;''[[Doctor Strange in the Multiverse of Madness (The One Who Theorizes)|Doctor Strange in the Multiverse of Madness]]''&lt;br&gt;''[[Avengers: Secret Wars - Part I (The One Who Theorizes)|Avengers: Secret Wars - Part I]]''
+|tv series=''[[Wiccan (TV series) (The One Who Theorizes)|Wiccan]]'' &lt;small&gt;(mentioned)&lt;/small&gt;
+|status=Extant
+}}
+{{Quote|The Book of Vishanti is the ultimate grimoire of [[Magic (The One Who Theorizes)#White Magic|white magic]]. Whatever spell you need to combat dark forces, whatever counter-magic is required to restore balance, it is written within its pages.|[[Ancient One (Prime Reality)|Ancient One]] to [[Doctor Strange (Prime Reality)|Stephen Strange]]}}
+The '''Book of Vishanti''', also known as the '''Book of Light''' or the '''Grimoire of the Absolute''', is a sacred grimoire of spells containing transcribed [[Magic (The One Who Theorizes)#White Magic|white magic]] and defensive sorcery, created by the [[Vishanti (The One Who Theorizes)|Vishanti]]—[[Agamotto (Prime Reality)|Agamotto]], [[Oshtur (Prime Reality)|Oshtur]], and [[Hoggoth (Prime Reality)|Hoggoth]]. Functioning as the absolute antithesis to the [[Darkhold (The One Who Theorizes)|Darkhold]], the Book of Vishanti contains all extant knowledge of light magic, protective wards, and counter-spells designed to preserve life, defeat extra-dimensional threats, and maintain balance across the [[Multiverse/The One Who Theorizes|Multiverse]].
+
+==History==
+===Creation===
+Millennia ago, following the rise of [[Magic (The One Who Theorizes)#Dark Magic|dark magic]] and the spread of corrupting grimoires like the Darkhold written by [[Chthon (Prime Reality)|Chthon]], the divine triumvirate known as the [[Vishanti (The One Who Theorizes)|Vishanti]] bound their collective magical wisdom into a single, incorruptible grimoire. The book was gifted to [[Agamotto (Prime Reality)|Agamotto]], who became the first [[Mage Supreme (The One Who Theorizes)#Sorcerer Supreme|Sorcerer Supreme]], establishing the artifact as the ultimate safeguard and symbol of defense for the [[Masters of the Mystic Arts (The One Who Theorizes)|Masters of the Mystic Arts]].
+
+===Guardianship &amp; Seclusion===
+For centuries, early chapters and copies of the Vishanti's teachings were guarded by successive Sorcerers Supreme, including the [[Ancient One (Prime Reality)|Ancient One]] in [[Kamar-Taj (The One Who Theorizes)|Kamar-Taj]]. Recognizing that the full power of the Book of Vishanti could cause multiversal imbalance if sought by dark entities, the true, complete tome, along with most, if not all of its copies, was hidden beyond physical reality in the [[Superflow (The One Who Theorizes)|Gap Junction]]—the space between realities.
+
+===Multiverse===
+====Reality 838====
+During the multiversal threats involving [[Chthon (Prime Reality)|Chthon]] and his attempts to conquer Earth using the True Darkhold, [[Doctor Strange (Prime Reality)|Stephen Strange]] and [[America Chavez (The One Who Theorizes)|America Chavez]] sought out the Book of Vishanti as the ultimate counter-measure against the [[Elder Gods (The One Who Theorizes)|Elder God]]'s [[Magic (The One Who Theorizes)#Dark Magic|dark magic]]. In [[Reality 838 (The One Who Theorizes)|Reality 838]], the [[Illuminati (The One Who Theorizes)|Illuminati]] guarded the way to the Book's sanctuary, viewing it as the ultimate weapon against dark entities and rogue magic.
+
+[[Christine Palmer (Reality 838)|Christine Palmer]] led Doctor Strange and America Chavez through the sewers until they reached a hatch at the end. Having no options, Palmer gave Strange his watch back, which he used to open the hatch. They then entered the Gap Junction and Strange grabbed the Book of Vishanti. But [[Chthon (Prime Reality)|Chthon]], arrived and grabbed Chavez. He then destroyed the Book of Vishanti before Strange could use it.
+
+==Capabilities==
+The Book of Vishanti is the supreme repository of [[Magic (The One Who Theorizes)#White Magic|light magic]] and defensive sorcery in existence. Unlike the [[Darkhold (The One Who Theorizes)|Darkhold]], which is forged from dark matter and corrupts the soul of anyone who reads it, the Book of Vishanti possesses a pristine, incorruptible nature and cannot be used for malicious, selfish, or dark purposes.
+
+The Book dynamically reveals the exact spell, counter-charm, or ward needed to defeat whatever threat or [[Magic (The One Who Theorizes)#Dark Magic|dark magic]] the user is confronting. It contains counter-measures for every known spell written in the Darkhold. The Book cannot be manipulated by dark magic, nor can it infect the reader with corruption or madness. It grants its wisdom only to those seeking to protect [[The Natural Order (The One Who Theorizes)|the Natural Order]] and defend life Wielding the Book grants a sorcerer unmatched defensive capabilities, allowing them to cast impenetrable shields, sever dark connections (such as Dreamwalking or demon-binding), and restore broken magical boundaries across dimensions.
+
+==Trivia==
+''To be added''
+
+==Behind the Scenes==
+''To be added''
+
+[[Category:Items]]
+[[Category:Items by The One Who Theorizes]]
+[[Category:Doctor Strange in the Multiverse of Madness (The One Who Theorizes) Items]]
+[[Category:Avengers: Secret Wars - Part I (The One Who Theorizes) Items]]</text>
+      <sha1>hzjs9r3omu52y68ndpbb1hukesomdjn</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Darkhold (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>43828</id>
+    <revision>
+      <id>144149</id>
+      <parentid>143955</parentid>
+      <timestamp>2026-07-22T22:51:02Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>144149</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="12943" sha1="eom8ln7nxin20h5ky9xqe8e5rbh1jkd" xml:space="preserve">{{DISPLAYTITLE:Darkhold}}
+{{Property|The One Who Theorizes}}
+{{Item
+|name = Darkhold
+|image = Darkhold.jpg
+|creator = [[Chthon (Prime Reality)|Chthon]]
+|owners = [[Lilith (Prime Reality)|Lilith]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Morgan le Fay (Prime Reality)|Morgan le Fay]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Darkholders (The One Who Theorizes)|Darkholders]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Salemites (The One Who Theorizes)|Salemites]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Aida (Prime Reality)|Aida]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Agatha Harkness (Prime Reality)|Agatha Harkness]]&lt;br&gt;[[Scarlet Witch (Prime Reality)|Scarlet Witch]]&lt;br&gt;[[Chthon (Prime Reality)|Chthon]] &lt;small&gt;(formerly)&lt;/small&gt;
+|users = [[Lilith (Prime Reality)|Lilith]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Morgan le Fay (Prime Reality)|Morgan le Fay]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Darkholders (The One Who Theorizes)|Darkholders]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Salemites (The One Who Theorizes)|Salemites]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Aida (Prime Reality)|Aida]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Agatha Harkness (Prime Reality)|Agatha Harkness]]&lt;br&gt;[[Scarlet Witch (Prime Reality)|Scarlet Witch]]&lt;br&gt;[[Chthon (Prime Reality)|Chthon]] &lt;small&gt;(formerly)&lt;/small&gt;
+|movie = ''[[Doctor Strange in the Multiverse of Madness (The One Who Theorizes)|Doctor Strange in the Multiverse of Madness]]''&lt;br&gt;''[[Midnight Sons (The One Who Theorizes)|Midnight Sons]]''&lt;br&gt;''[[Avengers: Coven of Chaos (The One Who Theorizes)|Avengers: Coven of Chaos]]''
+|tv series = ''[[Agents of S.H.I.E.L.D. (TV series) (The One Who Theorizes)|Agents of S.H.I.E.L.D.]]''&lt;br&gt;''[[Runaways (TV series) (The One Who Theorizes)|Runaways]]''&lt;br&gt;''[[WandaVision (TV series) (The One Who Theorizes)|WandaVision]]''&lt;br&gt;''[[Agatha All Along (TV series)/The One Who Theorizes|Agatha All Along]]''&lt;br&gt;''[[Wiccan (TV series) (The One Who Theorizes)|Wiccan]]''
+|status = Extant
+}}
+{{Quote|'''Strange''': I heard [[Chthon (Prime Reality)|he]]'s got the Darkhold, Wanda.&lt;br&gt;'''Wanda''': Are you familiar with the Darkhold?&lt;br&gt;'''Strange''': I know it's the Book of the Danmed, a grimoire with all knowledge of the dark arts that exists, and that corrupts everything and everyone it touches.&lt;br&gt;'''Wanda''': Worse, he is the one who wrote it. Every plague, evildeed, destruction and corruption caused by this book, it's on him. Most of the greatest masters of the dark arts had a copy of the Darkhold on their possession, I'm talking about [[Morgan le Fay (Prime Reality)|Morgan le Fay]] level of dark witch.|[[Doctor Strange (Prime Reality)|Stephen Strange]] and [[Scarlet Witch (Prime Reality)|Wanda Maximoff]]}}
+The '''Darkhold''', also known as the '''Book of Sins''', the '''Book of Spells''', or the '''Book of the Damned''', was a book of spells containing transcribed [[Magic (The One Who Theorizes)#Dark Magic|Dark Magic]], wrote by the [[Elder Gods (The One Who Theorizes)|Elder God]] [[Chthon (Prime Reality)|Chthon]], originally created to be his personal grimoire. Not only does the Darkhold possess all the extant knowledge of the dark arts, but also possess all the extant knowledge of magic as whole, but had a corrupting effect on the user. Only a few copies of the Darkhold have surfaced in recent times.
+
+==Copies==
+===True Darkhold===
+The first copy of the Darkhold, known as the True Darkhold, was wrote million years ago by Chthon, right before he fled to his dimension [[K'lay (The One Who Theorizes)|K'lay]]. The True Darkhold eventually ended up in [[Lilith (Prime Reality)|Lilith]]'s possession, in which she used to study and master magic, but she found out about the corrupting effect of the Darkhold and how dangerous it can be, specially when she casted the spell that created the [[Vampires (The One Who Theorizes)|Vampires]] and other supernatural races, so she hid it. Centuries later, the [[Witches (The One Who Theorizes)|witch]]/[[Fairies (The One Who Theorizes)|fairy]] hybrid [[Morgan le Fay (Prime Reality)|Morgan le Fay]] acquired the True Darkhold, and became a master of the dark arts, and she founded the [[Darkholders (The One Who Theorizes)|Darkholders]], a coven of witches that followed her and dedicated themselves to the dark arts, and they were also responsable for creating and writing several copies of the Darkhold. The True Darkhold was lost when le Fay was banished to the [[Dark Dimension (The One Who Theorizes)|Dark Dimension]] and the Darkholders were forced to work in the shadows.
+
+The True Darkhold resurfaced in modern times when it was finally found by Joseph and Lucy Bauer, although the Darkhold corrupted them along with Eli Morrow, who tried to kill his co-workers to take the book for himself. Five years later, after Morrow's demise, the book was used by [[Aida (Prime Reality)|Aida]] and Holden Radcliffe to upgrade the Framework virtual reality, which was used to trap several [[S.H.I.E.L.D. (The One Who Theorizes)|S.H.I.E.L.D.]] agents. Aida used the True Darkhold to create herself a human body using dark matter, pitting her against [[Ghost Rider (Roberto Reyes) (Prime Reality)|Ghost Rider]], who helped S.H.I.E.L.D. defeat her before taking the book back to the Dark Dimension. The True Darkhold was eventually retrieved by Morgan le Fay in an attempt to merge the Dark Dimension with Earth. However, she was stopped by the Runaways and PRIDE, who used the book to imprison her in the Dark Dimension. The True Darkhold was hidden by S.H.I.E.LD.
+
+In 2024, [[Chthon (Prime Reality)|Chthon]] managed to return to Earth, and was able to retrieve the True Darkhold, and used it to compensate the fact that he was not yet in full strength. Even after being defeated by [[Doctor Strange (Prime Reality)|Doctor Strange]] and the [[Scarlet Witch (Prime Reality)|Scarlet Witch]], Chthon managed to hide the book in a safe place, and so, when he returned again 2 years later, he retrieved the book and fought the [[Avengers (The One Who Theorizes)|Avengers]], [[Young Avengers (The One Who Theorizes)|Young Avengers]], [[X-Men (The One Who Theorizes)|X-Men]], [[Thunderbolts (The One Who Theorizes)|Thunderbolts]] and [[Midnight Sons (The One Who Theorizes)|Midnight Sons]] combined, and won. When Chthon was defeated for the last time, the True Darkhold was gave to the [[Masters of the Mystic Arts (The One Who Theorizes)|Masters of the Mystic Arts]] by [[Wiccan (Prime Reality)|Wiccan]].
+
+===Agatha Harkness' Copy===
+One of the many copies produced by the [[Darkholders (The One Who Theorizes)|Darkholders]] ended up in the hands of the [[Salemites (The One Who Theorizes)|Salemites]], a coven lead by [[Evanora Harkness (Prime Reality)|Evanora Harkness]], and the Darkhold was heavily guarded as they wanted to prevent it from ending up in the hands of ill intented witches. Evanora's youngest daughter, [[Agatha Harkness (Prime Reality)|Agatha]], discovered the book by accident, and thanks to it, Agatha discovered she was a [[Magic (The One Who Theorizes)#Dark Magic|violet witch]], however, she returned the book because she feared it.
+
+In 1711, after Agatha finished walking the [[The Witches' Road (The One Who Theorizes)|Witches' Road]], she used her wish to acquire the Darkhold in order to defeat Morgan le Fay, so the Road gave her the copy owned by her mother's coven. She used the book to develop and master her dark powers and witchcraft skills, and eventually ended up corrupted and controled by the book. Centuries later, after being defeated by [[Scarlet Witch (Prime Reality)|Wanda Maximoff]], the current Scarlet Witch, she took this copy and used to create another copy without its corrupting properties, and then she destroyed the book.
+
+===Wanda Maximoff's Copy===
+When Wanda Maximoff took the copy of the Darkhold owned by Agatha Harkness, she created a new copy of the Darkhold in order to study and use it without risking to fall under its corruption. Through this, Maximoff learned more about [[Witches (The One Who Theorizes)|witches]], her role as the current Scarlet Witch, her nature as a [[The Natural Order (The One Who Theorizes)#Nexus Beings|Nexus Being]] and [[Magic (The One Who Theorizes)#Chaos Magic|Chaos Magic]]. After the Scarlet Witch was presumed dead after defeating Chthon, Strange took the copy to study, and later gave it to Wiccan, who gave it to Agatha Harkness as he had no interest in the book.
+
+This is the only known copy of the Darkhold that does not have a corrupting effect on its user, being the safest version of the book.
+
+==Capabilities==
+The Darkhold, as [[Chthon (Prime Reality)|Chthon]]'s personal grimoire, was wrote to contain all of his knowledge about magic, specially chaos magic and dark magic, magical systems of his own creation. However, the book also contained all extant knowledge about magic as a whole, so, the book could potentially allow its user to know all that is to know about magic. Despite the book being older than any human language, the book magically translates itself to the native language of the user.
+
+The Darkhold was created with a combination of dark matter and [[Magic (The One Who Theorizes)#Dark Magic|dark magic]], and because of it, the Darkhold has a influence over the user's mind, much like dark magic itself. Once someone uses the book, they are connected to Chthon's hive mind on a unconscious mode, where while they retain their autonomy, they enter in some kind of trance state, where their mind is completely influenced by Chthon without them even realizing. The connection, and by extent, the corruption can only be sustained as the user has constant contact with the book, so if a person uses the book a few times but does not use it constantly can avoid its corruption, and if they stay separated from the book for a long time, the corruption loses its effect and goes away on its own. 
+
+The Darkhold creates and cultivates on its reader a dangerous obsession over itself. A person who had used the Darkhold for a long time may not want others to even touch it. Even a brief skim through the book can corrupt the reader's mind, like in the case of Holden Radcliffe, who, despite recognizing the danger the book posed and not even attempting to read it properly, allowed himself to betray his friends simply to regain possession of the book Abiotic beings, such as the [[Life-Model Decoy (The One Who Theorizes)|Life-Model Decoy]] [[Aida (Prime Reality)|Aida]], could also become corrupted if they read the book. The Darkhold could even corrupt people who have yet to read it; an example is Eli Morrow, who attempted to murder his Momentum Labs coworkers after learning the capabilities of the machine they were building.
+
+The extended use of the dark magic filled within the Darkhold not only caused deep corruption to the user's soul, but it also latched on to their biggest fears and desires, amplifying them to such an extent that they almost turned insane. The way the Darkhold corrupted people manifested in different ways. The Darkhold's corruption of its user could only be broken through their own conscience and sheer will, with guilt acting as a counter to break it, as shown with Strange and Radcliffe. 
+
+Despite the short amount of the time that a person used the Darkhold, it still could permanently corrupt the user upon use, as shown when Doctor Strange developed a third eye on his forehead after using the book to temporarily dreamwalk. Due to its prolonged use, and in specific cases, the Darkhold's effects caused its user's fingertips to acquire a black color, looking like rotten flesh, this happened to [[Agatha Harkness (Prime Reality)|Agatha Harkness]], [[Doctor Strange (Reality 838)|838 Doctor Strange]], [[Morgan le Fay (Prime Reality)|Morgan le Fay]] and [[Doctor Strange (Prime Reality)/Branch 0522954|Sinister Strange]].
+
+The Darkhold was able to amplify the user's magic, as shown with Harkness. The witch used the book as an amplification totem, which allowed her to break into the reality known as the Hex. Therefore, she was the only person, besides the disguised Chthon, unable to be controlled by Maximoff and was able to manipulate the course of events of the reality without being noticed. Harkness was able to hold her own against Maximoff due to a combination of her innate powers and the Darkhold's magic. However, this was not enough to overpower the Scarlet Witch.
+
+==Alternate Versions==
+''To be added''
+
+==Trivia==
+''To be added''
+
+[[Category:Items]]
+[[Category:Items by The One Who Theorizes]]
+[[Category:Doctor Strange in the Multiverse of Madness (The One Who Theorizes) Items]]
+[[Category:Midnight Sons (film) (The One Who Theorizes) Items]]
+[[Category:Avengers: Coven of Chaos (The One Who Theorizes) Items]]
+[[Category:Agents of S.H.I.E.L.D. (The One Who Theorizes) Items]]
+[[Category:Runaways (TV series) (The One Who Theorizes) Items]]
+[[Category:WandaVision (The One Who Theorizes) Items]]
+[[Category:Agatha All Along (The One Who Theorizes) Items]]
+[[Category:Wiccan (The One Who Theorizes) Items]]</text>
+      <sha1>eom8ln7nxin20h5ky9xqe8e5rbh1jkd</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Vibranium (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48897</id>
+    <revision>
+      <id>144156</id>
+      <parentid>144155</parentid>
+      <timestamp>2026-07-22T23:38:41Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <comment>Adding categories</comment>
+      <origin>144156</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="15396" sha1="5n446nv4yoft7n8rzmtk8ahwvua1tx6" xml:space="preserve">{{DISPLAYTITLE:Vibranium}}
+{{Property|The One Who Theorizes}}
+{{Item
+|name=Vibranium
+|image=Vibranium.png
+|creator=[[Engineers (The One Who Theorizes)|Engineers]]
+|made=Billions of years ago
+|owners=[[Wakanda (The One Who Theorizes)|Wakanda]]&lt;br&gt;[[Talokan (The One Who Theorizes)|Talokan]]
+|users=[[Wakanda (The One Who Theorizes)|Wakandans]]&lt;br&gt;[[Talokanil (The One Who Theorizes)|Talokanil]]&lt;br&gt;[[Ultron (Prime Reality)|Ultron]]&lt;br&gt;[[Vision (Prime Reality)|Vision]]&lt;br&gt;[[S.H.I.E.L.D. (The One Who Theorizes)|S.H.I.E.L.D.]] &lt;small&gt;(limited quantities)&lt;/small&gt;
+|status=Extant
+|movie=''[[Captain America: The First Avenger (The One Who Theorizes)|Captain America: The First Avenger]]''&lt;br&gt;''[[The Avengers (The One Who Theorizes)|The Avengers]]''&lt;br&gt;''[[Captain America: The Winter Soldier (The One Who Theorizes)|Captain America: The Winter Soldier]]''&lt;br&gt;''[[Avengers: Age of Ultron (The One Who Theorizes)|Avengers: Age of Ultron]]''&lt;br&gt;''[[Avengers: Civil War (The One Who Theorizes)|Avengers: Civil War]]''&lt;br&gt;''[[Spider-Man: Homecoming (The One Who Theorizes)|Spider-Man: Homecoming]]''&lt;br&gt;''[[Black Panther (The One Who Theorizes)|Black Panther]]''&lt;br&gt;''[[Avengers: Infinity War (The One Who Theorizes)|Avengers: Infinity War]]''&lt;br&gt;''[[Avengers: Endgame (The One Who Theorizes)|Avengers: Endgame]]''&lt;br&gt;''[[Doctor Strange in the Multiverse of Madness (The One Who Theorizes)|Doctor Strange in the Multiverse of Madness]]''&lt;br&gt;''[[Black Panther: Wakanda Forever (The One Who Theorizes)|Black Panther: Wakanda Forever]]''&lt;br&gt;''[[Deadpool &amp; Wolverine (The One Who Theorizes)|Deadpool &amp; Wolverine]]''&lt;br&gt;''[[Black Panther: Queen of the Dead (The One Who Theorizes)|Black Panther: Queen of the Dead]]''&lt;br&gt;''[[Captain America: Brave New World (The One Who Theorizes)|Captain America: Brave New World]]''&lt;br&gt;''[[Thunderbolts* (The One Who Theorizes)|Thunderbolts*]]''&lt;br&gt;''[[Avengers: Coven of Chaos (The One Who Theorizes)|Avengers: Coven of Chaos]]''&lt;br&gt;''[[Avengers: Evolutionary War (The One Who Theorizes)|Avengers: Evolutionary War]]''&lt;br&gt;''[[Avengers: The Kang Dynasty (The One Who Theorizes)|Avengers: The Kang Dynasty]]''&lt;br&gt;''[[Avengers: Doomsday (The One Who Theorizes)|Avengers: Doomsday]]''&lt;br&gt;''[[Avengers: Secret Wars - Part I (The One Who Theorizes)|Avengers: Secret Wars - Part I]]''&lt;br&gt;''[[Avengers: Secret Wars - Part II (The One Who Theorizes)|Avengers: Secret Wars - Part II]]''
+|tv series=''[[Agents of S.H.I.E.L.D. (The One Who Theorizes)|Agents of S.H.I.E.L.D.]]''&lt;br&gt;''[[Mutants (TV series) (The One Who Theorizes)|Mutants]]''&lt;br&gt;''[[WandaVision (The One Who Theorizes)|WandaVision]]''&lt;br&gt;''[[The Falcon and The Winter Soldier (The One Who Theorizes)|The Falcon and The Winter Soldier]]''&lt;br&gt;''[[Loki (TV series) (The One Who Theorizes)|Loki]]''&lt;br&gt;''[[What If...? (The One Who Theorizes)|What If...?]]''&lt;br&gt;''[[Eyes of Wakanda (The One Who Theorizes)|Eyes of Wakanda]]''&lt;br&gt;''[[Marvel Zombies (The One Who Theorizes)|Marvel Zombies]]''&lt;br&gt;''[[VisionQuest (The One Who Theorizes)|VisionQuest]]''&lt;br&gt;''[[Messiah (The One Who Theorizes)|Messiah]]''
+}}
+'''Vibranium''' is an extraterrestrial metal of extreme rarity, created by the [[Engineers (The One Who Theorizes)|Engineers]] as an easier-to-handle alternative to [[Adamantium (The One Who Theorizes)|Adamantium]], the material that composes the physical bodies of the [[Celestials (The One Who Theorizes)|Celestials]]. Sacrificing the near-absolute durability and resistance of Adamantium, Vibranium instead stands out for its near-limitless capacity to absorb, store and redirect vibrations of any nature, along with a malleability that allows it to be handled and shaped far more easily. 
+
+Seeded across the cosmos inside meteorites dispersed by the Engineers themselves, Vibranium is responsible for accelerating the technological development of any civilization capable of mastering it, having been the primary driving force behind the rise of [[Wakanda (The One Who Theorizes)|Wakanda]] and [[Talokan (The One Who Theorizes)|Talokan]] as the most technologically advanced societies on [[Earth (The One Who Theorizes)|Earth]].
+
+==History==
+===Creation===
+While developing methods of manipulating [[Adamantium (The One Who Theorizes)|Adamantium]], the material that forms the physical bodies of [[Celestials (The One Who Theorizes)|Celestials]], the [[Engineers (The One Who Theorizes)|Engineers]] found the material's near-absolute hardness and resistance to be prohibitively difficult to work with, even by the standards of their own technology. From this, the Engineers developed Vibranium: a version of a similar underlying composition, but deliberately destabilized at a molecular level to render it malleable, moldable and far cheaper to produce at scale. As a side effect of this induced instability, Vibranium began reacting uniquely to vibration and kinetic energy, absorbing it rather than simply resisting it the way Adamantium did.
+
+Aware that a material with this level of versatility could pose a risk if it fell into hostile hands or was used without restraint, the Engineers developed the '''Anti-Metal''' in parallel: a radioactive isotope of Vibranium itself, engineered to counteract its own source material.
+
+===Distribution Across the Cosmos===
+The Engineers dispersed meteorites loaded with Vibranium and Anti-Metal across numerous star systems in the galaxy, cataloguing and remotely monitoring the impact sites. It's unclear exactly what criteria governed the selection of recipient planets.
+
+===Arrival on Earth===
+[[Earth (The One Who Theorizes)|Earth]] was struck by three separate meteorites tied to this program.
+
+====Antarctic Impact====
+205 million years ago, a meteorite loaded with Anti-Metal struck the region that would, millions of years later, become the base of the Palmer Peninsula in Antarctica. Due to the extreme climate and the geographic isolation the region acquired over time, this deposit remained largely untouched and forgotten for most of the planet's history.
+
+====Yucatán Impact====
+Roughly 66 million years ago, a second meteorite, this one loaded with Vibranium, collided with Earth in the region corresponding to the modern Yucatán Peninsula, in Mexico. The impact, its subsequent climatic effects and the wave of debris and ash thrown into the atmosphere were responsible for the mass extinction event that wiped out the non-avian dinosaurs, paving the way for the rise of mammals. Fragments of the material dispersed across the seafloor of the Gulf of Mexico and the Caribbean Sea, remaining submerged and largely inert for tens of millions of years, until rediscovered by humans in 900 A.D.
+
+====Lake Turkana Impact====
+A third meteorite, also loaded with Vibranium, struck the region north of Lake Turkana, at the meeting point of the modern-day borders of Uganda, South Sudan, Ethiopia and Kenya. Around 270 years before the [[Deviants (The One Who Theorizes)#Earth|Great Cataclysm]], the region was inhabited by five separate tribes living around the crater left by the impact. The panther goddess [[Bast (Prime Reality)|Bast]] guided a warrior named [[Bashenga (Prime Reality)|Bashenga]] to the [[Heart-Shaped Herb (The One Who Theorizes)|Heart-Shaped Herb]], a plant mutated by centuries of exposure to the meteorite's radiation. Consuming the herb granted Bashenga enhanced physical abilities, and he used this newfound power to unite four of the five tribes under a single banner, becoming the first [[Black Panther (The One Who Theorizes)|Black Panther]] and founding what would become the kingdom of [[Wakanda (The One Who Theorizes)|Wakanda]].
+
+===Civilizational Acceleration===
+Prolonged contact with Vibranium has proven capable of accelerating a civilization's technological development by centuries, if not millennia, allowing evolutionary leaps that would normally take generations to achieve through conventional means.
+
+====Wakanda====
+At the time of the [[Deviants (The One Who Theorizes)#Earth|Great Cataclysm]], around 5000 B.C., Wakanda already scored 0.73 on the Kardashev scale, meaning its technological level already matched the tier humanity as a whole currently occupies. In the century following the Cataclysm, fearing that this technological gap would draw unwanted attention from external and internal threats alike, Wakanda adopted a policy of extreme isolationism, hiding itself from the rest of the world behind the disguise of an underdeveloped nation. Free to develop its technology without external interference over the following millennia, Wakanda eventually surpassed the Type I civilization threshold, becoming by a wide margin the most technologically advanced society on the planet.
+
+====Talokan====
+In 900 A.D., when a group of Mayan refugees discovered the Vibranium-infused underwater herb that would transform them into the first [[Talokanil (The One Who Theorizes)|Talokanil]], their civilization's score on the Kardashev scale was -0.23, the same tier as the rest of humanity at the time. With access to the Vibranium deposited on the seafloor, a remnant of the Yucatán impact, the people of [[Talokan (The One Who Theorizes)|Talokan]] reached the same technological level Wakanda occupied around the time of the Great Cataclysm (0.73 on the Kardashev scale) already in the century preceding the start of the Age of Exploration. Talokan's development kept accelerating over the following centuries, and by the time of the First Industrial Revolution, the submerged civilization had already reached the same technological level Wakanda occupied during that same period.
+
+==Characteristics==
+===Physical Properties===
+Vibranium is significantly less hard and resistant than Adamantium, and can be damaged, melted down and reshaped through relatively advanced technology, though it remains an extremely durable material by Earth standards. Its main characteristic is the capacity to absorb sound waves, vibrations and kinetic energy directed at it, redistributing that energy through its molecular structure instead of transferring it to whatever lies behind the material. Depending on the quantity and the way it's worked, Vibranium can be used both to dampen impacts and to store and release that absorbed energy in a controlled manner.
+
+Its extreme malleability allows it to be shaped into extremely thin, lightweight forms without losing its properties, and the material can be combined with conventional alloys to transfer part of its characteristics to other materials, albeit in a diluted form.
+
+===Radiation and Mutagenic Effects===
+Vibranium is naturally radioactive, though its radiation is non-toxic and poses no direct harm to living organisms, unlike conventional radioactive isotopes. However, as Vibranium gradually embedded itself into the local ecosystems surrounding its impact sites over thousands of years, this radiation triggered slow, cumulative mutations in the flora exposed to it.
+
+This process gave rise to two known mutated plants, both capable of enhancing human physiology when consumed: the [[Heart-Shaped Herb (The One Who Theorizes)|Heart-Shaped Herb]] that grew around the crater left by the Lake Turkana impact, and the underwater herb found near the Yucatán impact site, which the ancestors of the [[Talokanil (The One Who Theorizes)|Talokanil]] ingested in 900 A.D. Neither plant is Vibranium itself, but rather a biological byproduct of long-term exposure to its radiation.
+
+===Vibranium vs. Adamantium===
+While [[Adamantium (The One Who Theorizes)|Adamantium]] is nearly indestructible and serves as the definitive material for raw resistance and durability, being the very "skeleton" of the [[Celestials (The One Who Theorizes)|Celestials]], Vibranium prioritizes versatility over absolute durability. This fundamental difference made Vibranium a far more viable material for mortal civilizations to use at scale, since Adamantium would demand a level of technology that no natural species in the universe, besides the [[Engineers (The One Who Theorizes)|Engineers]] and Celestials themselves, has ever achieved.
+
+==Exotic Types== 
+===Anti-Metal=== 
+'''Anti-Metal''' is a naturally-occurring radioactive isotope of Vibranium, sharing the bulk of its parent material's underlying molecular structure. Where standard Vibranium absorbs incoming vibrations, Anti-Metal does the opposite: it constantly emits its own vibrations at a frequency engineered to destabilize the molecular and atomic bonds of other metals, including standard Vibranium itself. 
+
+Exposure to Anti-Metal's emissions causes progressive structural degradation in nearby metallic materials, breaking them down at a molecular level and causing them to liquify. This makes it one of the few known substances capable of neutralizing Vibranium's properties or destroying Vibranium-based constructs outright. 
+
+===Marine Vibranium=== 
+The variant of standard Vibranium found by [[Talokan (The One Who Theorizes)|Talokan]] on the ocean floor near the Yucatán impact site. Centuries of prolonged submersion and contact with saltwater and local marine biology resulted in slightly distinct molecular properties compared to the deposits mined by Wakanda, though its fundamental capabilities remain the same.
+
+==Trivia==
+''To be added.''
+
+[[Category:Items]]
+[[Category:Items by The One Who Theorizes]]
+[[Category:Captain America: The First Avenger (The One Who Theorizes) Items]]
+[[Category:The Avengers (The One Who Theorizes) Items]]
+[[Category:Captain America: The Winter Soldier (The One Who Theorizes) Items]]
+[[Category:Avengers: Age of Ultron (The One Who Theorizes) Items]]
+[[Category:Avengers: Civil War (The One Who Theorizes) Items]]
+[[Category:Spider-Man: Homecoming (The One Who Theorizes) Items]]
+[[Category:Black Panther (The One Who Theorizes) Items]]
+[[Category:Avengers: Infinity War (The One Who Theorizes) Items]]
+[[Category:Avengers: Endgame (The One Who Theorizes) Items]]
+[[Category:Doctor Strange in the Multiverse of Madness (The One Who Theorizes) Items]]
+[[Category:Black Panther: Wakanda Forever (The One Who Theorizes) Items]]
+[[Category:Deadpool &amp; Wolverine (The One Who Theorizes) Items]]
+[[Category:Black Panther: Queen of the Dead (The One Who Theorizes) Items]]
+[[Category:Captain America: Brave New World (The One Who Theorizes) Items]]
+[[Category:Thunderbolts* (The One Who Theorizes) Items]]
+[[Category:Avengers: Coven of Chaos (The One Who Theorizes) Items]]
+[[Category:Avengers: Evolutionary War (The One Who Theorizes) Items]]
+[[Category:Avengers: The Kang Dynasty (The One Who Theorizes) Items]]
+[[Category:Avengers: Doomsday (The One Who Theorizes) Items]]
+[[Category:Avengers: Secret Wars - Part I (The One Who Theorizes) Items]]
+[[Category:Avengers: Secret Wars - Part II (The One Who Theorizes) Items]]
+[[Category:Agents of S.H.I.E.L.D. (The One Who Theorizes) Items]]
+[[Category:Mutants (TV series) (The One Who Theorizes) Items]]
+[[Category:WandaVision (The One Who Theorizes) Items]]
+[[Category:The Falcon and The Winter Soldier (The One Who Theorizes) Items]]
+[[Category:Loki (TV series) (The One Who Theorizes) Items]]
+[[Category:What If...? (The One Who Theorizes) Items]]
+[[Category:Eyes of Wakanda (The One Who Theorizes) Items]]
+[[Category:Marvel Zombies (The One Who Theorizes) Items]]
+[[Category:VisionQuest (The One Who Theorizes) Items]]
+[[Category:Messiah (The One Who Theorizes) Items]]
+[[Category:Metals (The One Who Theorizes)]]
+[[Category:Metals]]</text>
+      <sha1>5n446nv4yoft7n8rzmtk8ahwvua1tx6</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Adamantium (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48953</id>
+    <revision>
+      <id>144162</id>
+      <parentid>144161</parentid>
+      <timestamp>2026-07-23T00:25:30Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>144162</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="7501" sha1="276ijc0p8n3wc0f6jolhqdw8a9mlrkz" xml:space="preserve">{{DISPLAYTITLE:Adamantium}}
+{{Property|The One Who Theorizes}}
+{{Item
+|name=Adamantium
+|image=Adamantium.png
+|creator=[[Celestials (The One Who Theorizes)|Celestials]] &lt;small&gt;(natural)&lt;/small&gt;&lt;br&gt;[[Howard Stark (Prime Reality)|Howard Stark]] &lt;small&gt;(artificial, Pure Adamantium)&lt;/small&gt;&lt;br&gt;Myron MacLain &lt;small&gt;(artificial, Primary/Secondary Adamantium)&lt;/small&gt;
+|made=[[The Natural Order (The One Who Theorizes)#Second Cosmos|Second Cosmos]]
+|owners=[[Celestials (The One Who Theorizes)|Celestials]]&lt;br&gt;[[S.H.I.E.L.D. (The One Who Theorizes)|S.H.I.E.L.D.]]&lt;br&gt;[[Weapon X (The One Who Theorizes)|Weapon X]]
+|users=[[Wolverine (Prime Reality)|Wolverine]]&lt;br&gt;[[Captain America (Prime Reality)|Steve Rogers]] &lt;small&gt;(shield)&lt;/small&gt;
+|movie='''20th Century Fox''':&lt;br&gt;''[[X2: X-Men United (The One Who Theorizes)|X2: X-Men United]]''&lt;br&gt;''[[X-Men Origins: Wolverine (The One Who Theorizes)|X-Men Origins: Wolverine]]''&lt;br&gt;'''Marvel Studios''':&lt;br&gt;''[[X-Men: Fatal Attractions (The One Who Theorizes)|X-Men: Fatal Attractions]]''&lt;br&gt;''[[Deadpool &amp; Wolverine (The One Who Theorizes)|Deadpool &amp; Wolverine]]''&lt;br&gt;''[[Captain America: Brave New World (The One Who Theorizes)|Captain America: Brave New World]]''
+|tv series=''[[Mutants (TV series) (The One Who Theorizes)|Mutants]]''
+|status=Extant
+}}
+'''Adamantium''' is an extraordinarily durable metallic compound that occurs naturally as the physical composition of [[Celestials (The One Who Theorizes)|Celestials]]' bodies. Since the end of the [[The Natural Order (The One Who Theorizes)#Second Cosmos|Second Cosmos]], the Celestials have been the only natural source of Adamantium anywhere in the [[Multiverse/The One Who Theorizes|Multiverse]], as the metal no longer occurs naturally on any planet or in any environment outside of a Celestial's own body. 
+
+Despite this, Adamantium has been successfully replicated through artificial means on at least two known occasions, most notably by [[Howard Stark (Prime Reality)|Howard Stark]] and later by Dr. Myron MacLain, both times through processes involving [[Vibranium (The One Who Theorizes)|Vibranium]] and, in the case of Stark's original discovery, its Anti-Metal isotope.
+
+==History==
+===Natural Origin===
+During the [[The Natural Order (The One Who Theorizes)#Second Cosmos|Second Cosmos]], [[Celestials (The One Who Theorizes)|Celestials]] did not yet possess a physical form, having originated as formless entities during the [[The Natural Order (The One Who Theorizes)#First Cosmos|First Cosmos]]. Within the Second Cosmos, Adamantium occurred naturally and in great abundance, and its extraordinary resistance drew the attention of [[Arishem the Judge (The One Who Theorizes)|Arishem the Judge]], who decreed that Adamantium would become the material composing the physical form of the Celestials from that point onward. This has remained true for every subsequent iteration of the Multiverse since.
+
+Following the end of the Second Cosmos, Adamantium ceased to occur naturally anywhere else in existence, leaving the Celestials as its sole natural source. Because Adamantium is intrinsically tied to a Celestial's own body, it cannot be mined, harvested or found occurring naturally on any planet.
+
+===Artificial Replication===
+====Howard Stark and Pure Adamantium====
+During his efforts to reinforce [[Captain America (Prime Reality)|Steve Rogers]]' shield, [[Howard Stark (Prime Reality)|Howard Stark]] gathered what little [[Vibranium (The One Who Theorizes)|Vibranium]] he could acquire from sources outside of Wakanda or Talokan and combined it into an alloy with iron and steel. While distracted during the process, Stark accidentally spilled two drops of Anti-Metal into the mixture. Once the resulting alloy cooled, the combination of Vibranium, Anti-Metal, iron and steel had inadvertently produced Pure Adamantium, the exact same material composing the Celestials' bodies.
+
+Because Stark never registered the presence of Anti-Metal in the mixture, listing the unknown component only as a "mysterious catalyst," he was never able to replicate the exact same alloy again. This makes his shield, to this day, one of the only known objects made of true, Celestial-grade Adamantium in existence outside of a Celestial's own body. The discovery demonstrates that Vibranium and Anti-Metal can, under the right circumstances, be used together to reverse-engineer Adamantium. Statements made by High Priest [[Razren (Prime Reality)|Razren]] have led some to theorize that this may have been an intentional possibility built into the materials by the [[Engineers (The One Who Theorizes)|Engineers]] themselves, though this has not been confirmed with full certainty.
+
+====Myron MacLain and Primary Adamantium====
+Years later, Dr. Myron MacLain worked from an altered version of Stark's original formula, one that did not include Anti-Metal as a component. This process resulted in the creation of '''Primary Adamantium''', a material notably less resistant than true Pure Adamantium, but still considerably stronger than Vibranium on its own. Primary Adamantium would go on to become the material later used in the [[Weapon X (The One Who Theorizes)|Weapon X]] project, most famously to bond the skeleton of [[Wolverine (Prime Reality)|Logan]].
+
+====Secondary Adamantium====
+Producing Primary Adamantium, even in small quantities, proved to be extraordinarily costly, comparable in expense to manufacturing antimatter. To address this, a cheaper alternative known as '''Secondary Adamantium''' was developed. Secondary Adamantium sacrifices a significant amount of durability compared to its Primary counterpart, to the point of being vulnerable to sufficiently powerful physical force, with beings such as [[Thor (Prime Reality)|Thor]] capable of bending or breaking it using raw physical strength alone.
+
+==Characteristics==
+===Malleability===
+Adamantium can only be shaped or manipulated while heated beyond its boiling point of approximately 815°C (1,499°F). Once melted, the material remains workable for a window of only 8 minutes, after which it solidifies permanently regardless of any further application of heat, rendering it impossible to reshape again through conventional thermal means.
+
+===Durability===
+*'''Pure Adamantium''' is the material composing a Celestial's body, and is virtually indestructible by any conventional means.
+*'''Primary Adamantium''' is less durable than Pure Adamantium, but remains virtually invulnerable to physical damage under ordinary circumstances. It can only be manipulated or deformed by beings possessing extraordinarily potent magnetic abilities, such as [[Mutants (The One Who Theorizes)#Omega-level Mutants|Omega-level]] [[Mutants (The One Who Theorizes)|Mutants]] like [[Magneto (Prime Reality)|Erik Lehnsherr]].
+*'''Secondary Adamantium''' trades away a substantial portion of that durability in exchange for a far lower production cost, making it vulnerable to sufficiently strong physical force, such as that of a superhuman or godlike being.
+
+==Trivia==
+''To be added.''
+
+[[Category:Items]]
+[[Category:Items by The One Who Theorizes]]
+[[Category:X2: X-Men United (The One Who Theorizes) Items]]
+[[Category:X-Men Origins: Wolverine (The One Who Theorizes) Items]]
+[[Category:X-Men: Fatal Attractions (The One Who Theorizes) Items]]
+[[Category:Deadpool &amp; Wolverine (The One Who Theorizes) Items]]
+[[Category:Captain America: Brave New World (The One Who Theorizes) Items]]
+[[Category:Metals (The One Who Theorizes)]]
+[[Category:Metals]]</text>
+      <sha1>276ijc0p8n3wc0f6jolhqdw8a9mlrkz</sha1>
+    </revision>
+  </page>
+</mediawiki>

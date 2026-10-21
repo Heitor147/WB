@@ -1,0 +1,158 @@
+﻿# The Boys AU - Organizations
+## Vought International
+-   **Type**: Multinational corporation
+-   **Status**: Active
+-   **Founded**: 1947 _(as Vought-American; renamed Vought International in the mid-1980s)_
+-   **Headquarters**: Vought Tower, New York City
+-   **Executive Leadership**
+    -   **Founder**: Frederick Vought
+    -   **Current CEO**: Madame Vought
+    -   **Former CEOs**: Frederick Vought, Stan Edgar _(ousted following the FBSA press conference debacle in Season 3, using a forged letter bearing his signature to formalize Joanne's ascent to Chairwoman/President and pre-approve her as successor)_, Ashley Barrett _(Season 3–4; installed by Homelander as a figurehead, with Joanne enforcing her decisions as Chairwoman)_
+    -   **Chairwoman/President**: Joanne Maddison _(S3 onwards, before assuming the CEO position)_
+-   **Corporate Structure**
+    - **Corporate Hierarchy**: General Shareholders' Assembly → Board of Directors → Executive Board → Management → Operations.
+    - **Shareholder Structure by Era**
+      -   **Frederick Vought Era** _(founding → death)_: Concentrated capital. One majority shareholder holding 50% of ordinary shares; one controlling shareholder — Frederick himself — holding 50%+1. Strictly vertical structure. Methods: passive-aggressive.
+      - **Stan Edgar Era**: Control block structure. No single dominant shareholder; instead, competing blocks each holding between 20–40% of ordinary shares. Significantly more horizontal, though still leaning vertical in practice. Methods: institutional and coldly pragmatic.
+      - **Ashley Barrett Era** _(enforced by Joanne)_: Complete pulverization. No individual shareholder or group holds more than 5–10% of ordinary shares. Structure largely unchanged from the previous era, but methods transitioned to openly aggressive. Joanne engineered this pulverization deliberately as part of her plan to destabilize the company from within.
+      - **Madame Vought Era** _(current)_: Joanne reversed the pulverization upon assu ming the CEO position, restoring the concentrated capital structure of the Frederick era — with herself as the controlling shareholder.
+    -   **Departments and C-Suite (CxO)**
+        -   **Hero Management**
+            -   **Function**: Oversees hero contracts, public personas, team assignments, and all operational aspects of Vought's sponsored Supes. Acts as the primary interface between the corporation and its hero roster.
+            -   **Current CHMO** _(Chief Hero Management Officer)_: _(to be filled)_
+            -   **Former CHMOs**: The Legend, Madelyn Stillwell, Joanne Maddison
+            - **Notable Staff**: Ashley Barrett _(former personal assistant to the CHMO)_
+        -   **Science, Research & Development (SR&D, or just R&D)**
+            -   **Function**: Synthesis, research, testing, and development of Compound V and all its variants, including V24. Upon becoming Chairwoman, Joanne ordered a complete halt to V production, confiscated all formula documentation, and placed it under her personal control — effectively freezing the department's primary function and making herself the sole person with access to the formula.
+            - **Current CSO** _(Chief Scientist Officer)_: _(vacant / classified)_
+            - **Former CSOs**: Dr. Jonah Vogelbaum, Dr. Sameer Shah _(removed prior to Season 4; later worked independently under Butcher's coercion)_
+            - **Notable Projects**: V24 synthesis _(approved by Stan Edgar at Joanne's coordination)_, Project Odessa _(classified; see Clandestine Programs)_
+            - **Notable Staff**: Dr. Edilson Cardosa _(The Woods program; deceased)_, Dr. Vogelbaum _(Project Odessa; status unknown)_
+        -   **Crisis Management**
+            - **Function**: Identifies, contains, and manages institutional threats — including Supe incidents, legal exposure, political blowback, and internal scandals — before they reach the public in uncontrolled form. Operates independently from Marketing and PR, with its own escalation chain.
+            -   **Current CCMO** _(Chief Crisis Management Officer)_: _(to be filled)_
+            -   **Notable Former CCMOs**: Joanne Maddison _(worked here early in her career at Vought)_
+        -   **Marketing**
+            -   **Function**: Builds and promotes the commercial brands of Vought's heroes and the corporation itself. Manages product deals, licensing, sponsorships, and campaign strategy across all markets.
+            -   **Current CMO** _(Chief Marketing Officer)_: _(to be filled)_
+            -   **Notable Former CMOs**: Joanne Maddison
+        -   **Public Relations**
+            -   **Function**: Manages external communications, hero public personas, press relationships, and the narrative infrastructure that sustains the public's perception of Supes as aspirational figures. Distinct from Crisis Management — PR operates under normal conditions; Crisis Management activates when things go wrong.
+            -   **Current CPRO** _(Chief Public Relations Officer)_: _(to be filled)_
+            -   **Notable Former CPROs**: Joanne Maddison
+        -   **Legal**
+            -   **Function**: Handles criminal charges, civil suits, and institutional cover-ups involving Supes under Vought's umbrella. Responsible for burying cases including the incident involving Firecracker and a minor in Davie, Florida.
+            -   **Current CLO** _(Chief Legal Officer)_: _(to be filled)_
+        -   **Media & Entertainment**
+            -   **Function**: Manages Vought's media holdings across news broadcasting, film and television production, gaming, and adult entertainment.
+            -   **Current CMEO** _(Chief Media & Entertainment Officer)_: _(to be filled)_
+            -   **Subsidiaries and Divisions**:
+                -   **VNN** _(Vought News Network)_: Vought's primary broadcast news channel. Current host: Firecracker _(Misty Tucker Gray)_. Former host: Cameron Coleman _(deceased — killed during Homelander's Season 4 cleanup operation)_.
+                -  **Vought Studios**: Vought's film and television production studio. Responsible for all original content produced under the Vought banner, including the Vought Cinematic Universe and its associated productions.
+                    - **Vought Cinematic Universe** _(VCU)_: Vought Studios' flagship superhero film franchise. Notable production: _Dawn of the Seven_.
+                -   **Vought Games**: Gaming division. Notable title: _Tournament of Heroes_, a Mortal Kombat-style fighting game — Crimson Countess's in-game moveset reflects her Payback-era peak rather than her actual capabilities at the time of release.
+                -   **SupePorn.com**: Adult entertainment division.
+-   **Hero Teams and Programs**
+    -   **The Seven**: Current flagship hero team. Membership has fluctuated significantly across seasons.
+    -   **The Avenging Squad**: Secondary hero team, led by Madame Vought.
+    -   **Payback**: Former flagship team, active primarily through the 1980s. Disbanded following the Nicaragua incident in 1984, in which the team conspired with Stan Edgar to hand Soldier Boy over to the Soviets.
+    -   **Teenage Kix**: Junior-tier team. Former members include Ultra Woman (Eleanor Walter) and A-Train.
+    -   **Capes for Christ**: Christian Supe circuit affiliated with Vought. Former participants include Starlight (Annie January) and Firecracker (then operating as Sparkler).
+-   **Subsidiaries and Affiliated Institutions**
+    -   **Godolkin University**: Affiliated academic institution for Supes. Site of The Woods (clandestine underground program) and the broader infrastructure of Project Odessa.
+    -   **Global Wellness Center**: Vought-administered therapeutic facility in Malibu, California, dedicated to retired heroes.
+        - **Elmira Adult Rehabilitation Center**:  A specialized branch of the Global Wellness Services that acts as a rehabilitation and detention facility for troubled adult Supes.
+    -   **Sage Grove Wellness Center**: Psychiatric facility operated on Vought's behalf by Stormfront (Clara Vought) during Season 2. Patients were injected with varying doses of Compound V without consent as part of Stormfront's effort to develop a stable adult-viable formula toward a Supe army.
+    -   **Voughtland**: Vought's theme park chain. Former employer of Crimson Countess (Vanda Markovic), who performed live shows there until a public incident ended her contract.
+    -   **Samaritan's Embrace**: A megachurch-affiliated Christian organization operating as an evangelization group and charitable institution. Functioned as Vought's primary covert distribution channel for Compound V inside the United States — routing the serum to hospitals disguised as medical supplies, typically through pharmaceutical packaging: common childhood vaccines, growth supplements, and low-cost medications accessible to low-income families. The arrangement was central to Vought's domestic Supe production pipeline under Stan Edgar, providing plausible religious and charitable cover for what was in practice a non-consensual biological program targeting the working class.
+-   **Clandestine Programs**
+    -   **Project Odessa**: Classified program to engineer Omega-Tier Supes through controlled V-Odessa administration and selective genetic pairing — the realization of a vision Frederick Vought originally outlined but never lived to see completed. Shut down by Stan Edgar following Marie Moreau's birth. Covertly reconstructed by Thomas Godolkin, operating through Cipher, without Vought's institutional knowledge.
+    -   **The Woods**: Underground facility beneath Godolkin University used for illegal medical experiments on Supes. Operated under Dean Indira Shetty. Responsible for the creation of the Godolkin Virus (V-SBP) by Dr. Edilson Cardosa.
+-   **Objectives**
+    -   **Official**: A publicly traded multinational corporation operating across pharmaceuticals, defense contracting, media, entertainment, and consumer products, with superhero management as its most visible commercial operation.
+    -   **Founding Intent (Frederick Vought)**: The creation of a Supe caste system — a biologically engineered hierarchy that would place Omega-Tier Supes at the apex of human civilization, with Vought as the institution that produced and controlled them.
+    -   **Under Stan Edgar**: Pragmatic institutional self-preservation above all else. Edgar managed Supes as products and liabilities in equal measure — containing Homelander, neutralizing threats, and maintaining the company's political and financial insulation. On the production side, his tenure was defined by the Samaritan's Embrace pipeline and a deliberate targeting of working-class and low-income families across the US, to whom Vought offered financial incentives and material benefits in exchange for permission to administer Compound V to their children — including testing new formula variants. Compound V was distributed covertly through Samaritan's Embrace as pharmaceutical products, giving the public no reason to question the source of the country's Supes, who were widely understood to be divinely chosen. On the commercial side, Edgar's sustained push was toward integrating Supes into the armed forces as private military contractors — a revenue stream that government contracts would have made enormous, despite Supes being, as a category, generally incompetent and undisciplined soldiers.
+    -   **Under Joanne Maddison**: The deliberate destruction of Vought from within — permanent and irreparable, engineered through a decades-long cascade of controlled dominos. Having centralized all Compound V formula documentation under her personal control and ordered R&D to cease production, Joanne holds a structural chokehold over the Supe population: no new Supes can be created without her approval, and the existing population will diminish over time without institutional support. The financial dimension of Joanne's endgame is equally deliberate: she began systematically hollowing out Vought's resources through wasteful investments, budget cuts, redirected funds, and mass layoffs — accelerating the institution's structural collapse from the inside while maintaining its public surface.
+-   **Resources and Capabilities**
+    -   Effectively unlimited financial resources, with holdings spanning pharmaceuticals, defense contracting, media, entertainment, consumer products, and theme parks.
+    -   Full institutional control over Compound V production and distribution — or, under Joanne, deliberate cessation of it.
+    -   Extensive political influence, including the cultivation of controlled political assets such as Victoria Neuman, whose public anti-Supe activist persona was itself engineered and managed by Joanne.
+    -   A proprietary roster of Supes under contract, ranging from the flagship Seven to hundreds of lower-profile heroes across regional markets.
+    -   Access to classified military and governmental infrastructure through decades of strategic partnership with the U.S. government.
+-   **Relations with Other Organizations**
+    -   **Allies**: U.S. Government _(historically a strategic partner; by Season 5, the boundary between the two institutions has effectively dissolved — see History)_; Democratic Church of America _(Season 5; Homelander's messianic project, managed through Vought's media apparatus)_; Samaritan's Embrace _(covert Compound V distribution partner)_
+    -   **Rivals/Enemies**: The Boys, Starlight's underground resistance _(Season 5)_
+    -   **Subordinated/Controlled**: The Seven, The Avenging Squad, Godolkin University, Global Wellness Center, Voughtland, VNN, SupePorn.com, Vought Games, Vought Cinematic Universe
+    -   **Political Assets**: Victoria Neuman _(managed by Joanne as a controlled opposition figure until her death in Season 4)_
+    -   **Former Internal Threats**: Homelander _(attempted corporate takeover, neutralized by Joanne's structural positioning)_, Stan Edgar _(ousted; operating independently as of Season 5)_
+-   **History**
+    -   **Founding and Origins**
+        -   Vought International was founded in 1947 under the name **Vought-American** by Frederick Vought, a German geneticist whose work on Compound V was conducted through years of experimentation on Holocaust victims during the Nazi regime. Clara Vought (Stormfront) was the first successful subject — the first human being injected with Original V, surviving when every previous attempt had produced death or grotesque mutation.
+        -   As Germany's collapse became inevitable, Frederick negotiated his defection to the Allies under Operation Paperclip. He brought Clara with him. In the United States, Vought-American was founded and established primarily as a pharmaceutical and defense research contractor, dedicated to the continued development of Supes as living weapons and the refinement of Compound V's formula.
+        -   In 1952, the company underwent its first major corporate restructuring and brand expansion — an era internally referred to as **V52** — marking the shift from purely military institution to cultural and media property. This was the moment Vought stopped being exclusively a government contractor and began building the mythology of the superhero, marketing Supes to the public as figures of inspiration and national pride, eventually becoming the multibilion megaconglomerate it is today. It was also during this period that the company expanded its operations internationally and was formally renamed **Vought International** in mid-1980s.
+    -   **Mid-20th Century**
+        -   The decades following defection were a period of consolidation. Frederick developed Standard V from Original V, expanding the program beyond the narrow instability window Original V imposed. First-generation Supes — Stormfront (as Liberty), Soldier Boy, and Madame Vought — operated during this period under carefully managed public profiles.
+        -   Following Frederick's death, Stan Edgar assumed the CEO position and continued the company's unethical practices with the same institutional efficiency and without Frederick's ideological baggage. By this point, Compound V was so thoroughly obscured from public understanding that most Americans genuinely believed superheroes were divinely chosen — a mythology Vought cultivated deliberately and maintained without difficulty. The actual distribution mechanism was routed through **Samaritan's Embrace**, a megachurch-affiliated Christian charity and evangelization organization, which delivered V-laced serum to hospitals across the US disguised as medical supplies — often packaged as common childhood vaccines, infant growth supplements, and low-cost pharmaceuticals. Vought also directly approached working-class and low-income families, offering financial incentives and material benefits in exchange for their consent to have Compound V administered to their children, including experimental variants still under development.
+        -   The two dominant commercial objectives under Edgar were closely related: first, to capitalize on the Supe roster by closing protection deals with cities and states; and second, to formally integrate Supes into the US armed forces as private military contractors, creating a revenue stream through government contracts that would have been massive — even if Supes themselves were, as a rule, undisciplined and operationally unreliable soldiers.
+        -   Liberty's public disappearance in 1975, following the murder of Joanne Maddison's wife and daughter, was managed personally by Frederick — pulling Clara from public exposure before the fallout could cause irreparable institutional damage. He did not anticipate the long-term cost of that decision.
+        -   Payback was assembled as Vought's flagship team in the early 1980s. Its dissolution following the Nicaragua incident in 1984 — engineered by Stan Edgar, who coordinated the team's betrayal of Soldier Boy to the Soviets — marked the end of that era and began the transition toward The Seven as Vought's dominant public property.
+    -   **Pre–The Boys Season 1**
+        -   The Seven were assembled in 2010, with Homelander at the center as the company's primary commercial asset. Stan Edgar's long tenure as CEO was defined by managing Homelander as simultaneously the company's most valuable product and most significant liability.
+        -   Joanne Maddison had by this point been embedded in Vought's crisis management, marketing, and PR departments for years, rising through the ranks while quietly engineering the first dominos of her decades-long plan.
+    -   **The Boys Season 1**
+        -   Joanne rises to Senior VP of Hero Management following Madelyn Stillwell's death — itself an indirect consequence of the dominos she had already placed.
+    -   **The Boys Season 2**
+        -   Stan Edgar and Joanne are the two structural forces preventing Homelander from achieving absolute control. Joanne's third domino — routing the Church of the Collective toward A-Train and engineering the leak of Stormfront's Nazi history — plays out across the season, ending in Stormfront's public destruction. Joanne had recommended Stormfront's placement in The Seven specifically to set this up.
+    -   **The Boys Season 3**
+        -   Stan Edgar moves to expose Homelander through an FBSA press conference — a plan Joanne already knew would backfire. She uses the chaos to maneuver a forged letter promoting her to Chairwoman/President. Once in the position, she confiscates all Compound V formula documentation and orders R&D to cease production entirely. Ashley Barrett is installed as de jure CEO; Joanne, as Chairwoman, becomes the only structural obstacle between Homelander and actual institutional control.
+    -   **The Boys Season 4**
+        -   Joanne places Sister Sage on Homelander's radar, triggering Phase II of her plan. At the season's end, the clone she used as her Joanne persona is retired. She assumes the CEO position openly.
+    -   **The Boys Season 5**
+        -   Homelander's messianic consolidation, managed through the Democratic Church of America and VNN, reaches its institutional endpoint. Through Sister Sage's orchestration, elected President Robert Singer is removed from office via the 25th Amendment; Senate Speaker Steven Calhoun assumes the presidency and, under Homelander's effective control, declares martial law. All Supes are enlisted to serve under Homelander's direct command, and the Supe dictatorship Homelander had been working toward is formalized. The boundary between Vought and the US federal government, already eroded across the previous seasons, ceases to exist in any meaningful sense — the two institutions merge into a single apparatus with Homelander at its apex.
+        -   Joanne, now CEO, does not resist this outcome — she has been deliberately accelerating Vought's internal collapse throughout her tenure, draining resources through wasteful spending, redirected funds, and institutional downsizing. The dictatorship does not interrupt her plan. It may be part of it.
+
+## Federal Bureau of Superhuman Affairs (FBSA)
+-   **Type**: Federal government and law enforcement agency
+-   **Status**: Active _(Dismantled following Homelander's seizure of power, re-established during the interim government of Private Angel)_
+-   **Founded**: Following the public exposure of Stormfront's Nazi past in Season 2
+-   **Headquarters**: Washington, D.C.
+-   **Jurisdiction**: Department of Justice
+-   **Leadership**
+    -   **Founding Director**: Victoria Neuman _(resigned her congressional seat upon appointment, as required by the Incompatibility Clause — U.S. Constitution, Article I, Section 6, Clause 2, which prohibits federal officers from simultaneously holding seats in Congress)_
+    -   **Notable Staff**: Hughie Campbell _(joined the agency in Season 2, seeking a legal alternative to The Boys' clandestine operations)_, John Stillwell (_State Director of North Dakota Bureau of Superhuman Affairs)_, Artemis Marshall (_Special Agent-In-Charge of Huntsville Superhuman Field Office_)
+-   **Members and Affiliates**
+    -   **Active Members**: Robert Singer/"Dakota Bob" _(Director)_, Hughie Campbell, contracted field operatives from The Boys, John Stillwell, Artemis
+    -  Marshall
+    -   **Contracted**: The Boys _(brought in for direct field operations — the enforcement work the agency could not or would not conduct through official channels)_
+- **Bureau Structure**
+  - **Hierarchy**: Director of Superhuman Affairs → Regional Director of Superhuman Affairs → State Director of Superhuman Affairs → Special Agent-in-Charge of Superhuman Affairs → Supervisionary Special Agent of Superhuman Affairs →  Senior Special Agent of Superhuman Affairs → Special Agent of Superhuman Affairs → Agent in Training
+  - **Jurisdiction Levels**:
+    - **Federal**: FBSA itself
+    - **Regional**: (region name) Regional Superhuman Bureau, headed by the Regional Director
+    - **State**: (state name) Bureau of Superhuman Affairs, headed by the State Director
+    - **City**: (city name) Superhuman Field Office, headed by the Special Agent-in-Charge
+    - **Town & Districtal**: (city/county name) Superhuman Resident Agency, headed by the Supervisional Special Agent
+-   **Objectives**
+    -   **Official**: Monitor, police, detain, and prosecute members of the Supe community suspected of criminal activity within the boundaries of the US legal system.
+    -   **Real**: The same — with a structural ceiling. Victoria Neuman's interference ensured that enforcement in practice only reached Delta and Gamma-tier Supes with any consistency. Beta-tier cases demanded significantly more institutional effort and rarely concluded cleanly. Alpha and Omega-tier Supes were effectively untouchable through any mechanism the FBSA could realistically deploy. Once the interim government of Private Angel re-established it, Neuman's influence was long gone, allowing the FBSA to finally act with full authority.
+-   **Resources and Capabilities**
+    -   Federal law enforcement authority over Supe-related criminal matters
+    -   Direct access to Department of Justice infrastructure and legal apparatus
+    -   Field operations capacity through The Boys, operating as contracted external agents
+    -   Intelligence gathered through Vought's own disclosures, congressional oversight channels, and The Boys' independent fieldwork
+-   **Relations with Other Organizations**
+    -   **Subordinate to**: Department of Justice, US federal government
+    -   **Contracted**: The Boys
+    -   **Adversarial**: Vought International _(the agency's primary institutional target, which simultaneously held enough political influence to blunt most of its operational effectiveness)_
+    -   **Compromised by**: Victoria Neuman, whose position as Director was itself a Vought-coordinated placement managed by Joanne Maddison — the FBSA's founding was publicly framed as government accountability, but its leadership was selected to ensure that accountability never reached the tiers where it would actually matter. Once the interim government of Private Angel re-established it, Neuman's influence was long gone, allowing the FBSA to finally act with full authority.
+-   **History**
+    -   **Foundation**
+        -   The FBSA was established in the immediate aftermath of Stormfront's public exposure as a Nazi — the congressional massacre, the Liberty footage, the Myron Hunter testimony. The political pressure for some form of federal Supe oversight became impossible to ignore. Victoria Neuman was placed at its head, resigning her congressional seat as required by the Incompatibility Clause. Hughie Campbell, exhausted by The Boys' clandestine methods and genuinely invested in the idea of a legal path forward, joined the agency early in its formation. The Boys were brought in as contracted field operatives — the people who could actually get hands on a Supe when the situation required it.
+    -   **Operational Period**
+        -   The agency functioned, within its constraints. Delta and Gamma-tier Supes who drew enough attention found themselves arrested, tried, and convicted through legitimate channels — a genuine and previously nonexistent form of institutional accountability. Beta-tier cases were slower and harder to close. Alpha and Omega-tier Supes were never meaningfully touched. The ceiling was structural, not incidental: Victoria's interference was quiet, consistent, and effective enough to ensure that no case climbed high enough to threaten Vought's upper tiers or her own position within them.
+        -   Stan Edgar's attempt to expose Homelander through an FBSA press conference in Season 3 represented the most significant moment where the agency's nominal purpose and its actual limitations came directly into contact. The plan backfired — and Joanne used the resulting chaos to accelerate her own ascent within Vought.
+    -   **Dissolution**
+        -   When Homelander consolidated power at the end of Season 4 — through the orchestrated removal of President Singer via the 25th Amendment and the installation of Steven Calhoun as a compliant successor — the FBSA was dissolved as part of the broader dismantling of institutional checks on Supe activity. A significant number of former agents, staff, and affiliated personnel were subsequently detained in the Freedom Camps: internment facilities established by Homelander's government across the continental United States to hold political dissidents and perceived enemies of the new order.
+-   **Notes**
+    -   The FBSA's founding was, in structural terms, a controlled outcome. Joanne Maddison coordinated Victoria Neuman's placement as Director, ensuring that the agency the public understood as government accountability over Supes was, from its inception, headed by a Vought-managed political asset. The agency did real work at the lower tiers — that was necessary to maintain its credibility — but it was never designed to reach the levels where it would have actually threatened Vought's interests.
+    -   Hughie Campbell's time at the FBSA represents the clearest articulation of the institutional path that doesn't work in this universe: the legal system was real, the intent was genuine, and the ceiling was absolute.

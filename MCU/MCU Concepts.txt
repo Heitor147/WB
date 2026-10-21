@@ -1,0 +1,1062 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Marvel Cinematic Universe Fanon Wiki</sitename>
+    <dbname>marvelcinematicuniversefanon</dbname>
+    <base>https://marvel-cinematic-universe-fanon.fandom.com/wiki/Marvel_Cinematic_Universe_Fanon_Wiki</base>
+    <generator>MediaWiki 1.43.9</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Marvel Cinematic Universe Fanon Wiki</namespace>
+      <namespace key="5" case="first-letter">Marvel Cinematic Universe Fanon Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>The Natural Order (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>41659</id>
+    <revision>
+      <id>145281</id>
+      <parentid>143918</parentid>
+      <timestamp>2026-08-02T00:19:23Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>145281</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="41652" sha1="b4xw7zywxhllv0wf0zff0t1tdoe28p5" xml:space="preserve">{{DISPLAYTITLE:The Natural Order}}
+{{Property|The One Who Theorizes}}
+'''The Natural Order''' or what is usually called '''The Sacred Balance''', '''Laws of Nature''', '''Rules''', '''The Balance''', is a powerful force, collection of almighty laws and rules that governs Creation and all aspects. It is impartial and it is not known how long it has existed, since it was the first thing created by the [[One Above All (The One Who Theorizes)|One Above All]].
+
+Some of the disturbances of The Natural Order do not pose many significant dangers to existence as a whole, yet they are strongly discouraged. It is said that when disturbances to The Natural Order end, a reset occurs and a new balance is established.
+
+==Fundamental Laws of Magic==
+The '''Fundamental Laws of Magic''' are the laws and rules that govern all Magic, similar to how the laws of chemistry, physics, and biology govern reality and nature. The origin of the Fundamental Laws of Magic are as mysterious as the origin of Magic itself. All is known that they were created in the Fifth Cosmos by the [[Abstract Entities (The One Who Theorizes)|abstract entity]] [[The-Powers-That-Be (The One Who Theorizes)|The-Powers-That-Be]], and they are as old as Magic itself, these Fundamental Laws were studied and discovered by many sorcerers and witches across centuries. The known Fundamental Laws of Magic are:
+
+#Magic will always choose the path of least resistance. Magic will naturally flow in a way that requires the least effort or energy. Practitioners must understand this principle to effectively harness their abilities, as complex spells may fail if there is an easier route for the magic to take.
+#Real magic takes time to fully manifest. Once a spell is cast, it requires time to marinate and gestate before it takes full effect. The time needed can decrease with the caster’s skill and power. This encourages patience and skill development among practitioners.
+#All magic systems operate like a muscle. Practitioners must regularly practice and train to develop and maintain their magical abilities. Failure to do so results in atrophy of their powers, making recovery difficult and requiring focused effort.
+#Most forms of magic are innate and hereditary. Magic is often passed down through bloodlines, and while bloodline strength can influence the starting potency of one's magic, all practitioners must train to fully unlock their potential.
+#The more a practitioner uses darker forms of magic, the more their mind is corrupted by it. Using dark magic enhances a practitioner's deepest desires and fears, which can lead to insanity if left unchecked. Corruption is challenging to reverse and often requires purification spells or rituals.
+#Certain types of magic counterbalance others. Some magic systems, like white and dark magic, are designed to counteract each other, creating a balance in the magical landscape.
+#Each magic system has its own set of rules and laws. Practitioners of one magic system do not automatically understand another. Training is necessary for effective spellcasting in different systems, with cross-training being challenging, especially between opposing systems.
+#Certain magic systems allow interaction with magical objects and dimensions. Systems like Sorcery and Dark Magic provide the ability to manipulate magical artifacts or traverse dimensions, but this requires great expertise and carries inherent risks.
+#All magic systems require specific focus and intent. Spells are cast through gestures, incantations, or mental focus, with the complexity of the spell often dictating the level of focus required. Some systems may necessitate additional elements, such as sacrifices or ritual objects.
+#Magic can draw from different sources. Various types of magic access unique sources. Each source presents its own risks and rewards, and overuse can lead to corruption or possession.
+#No practitioner can become omnipotent. While magic can grow stronger through practice, inherent limitations exist based on the user's skill or the laws that rule over existence.
+#Magicians use magical energy to power their spells. As practitioners train, they expand their reservoir of magical energy, allowing more powerful spells to be cast with simpler actions over time.
+#Proximity to other mages amplifies magical power. When mages are near one another, their magic interacts and strengthens, particularly in covens, where the collective energy enhances individual abilities.
+#Lineage leaders have full potential within their system. Direct descendants of the first practitioner of a magic system can explore its full potential without limits, while others face natural limitations regardless of skill.
+#No magical system can be permanently extinguished. Even if all practitioners of a system are killed and the knowledge is lost, a new practitioner will eventually arise, whether through innate ability or by mastering the system from another lineage.
+#Once a spell is cast, it cannot be changed. A spell, once initiated, remains fixed. If the caster dies or loses their magic, the spell becomes nearly irreversible, eventually fading away if it loses its energy source.
+#Powerful spells can only be undone by the caster or practitioners of equal power. High-energy spells require equal or greater skill and power to be undone, making them particularly challenging to reverse once established.
+#Magic always leaves traces or residual energy. Every spell cast leaves behind remnants of magical energy, which can be sensed or harnessed by skilled practitioners.
+#All living beings have a magical spark within them. This spark enables the use of magic, and the permanent absorption or theft of magical energy is only possible if no spark remains; otherwise, the target can gradually recover their lost magic.
+#Intention, commitment, and concentration affect spell outcomes. The caster’s mindset influences how the magic manifests. Misaligned intentions or lack of focus can lead to volatile outcomes or negative effects.
+#Spellcasting must be completed once started. A spell, once initiated, cannot be interrupted. Failing to complete the casting can result in dangerous backlashes, including explosive failures, curses turning against the caster, or the spell simply not working at all.
+#Undone spells return to raw magical essence. When spells are unraveled, the magic does not vanish; instead, it transforms back into raw magical essence, which can be harnessed by practitioners. This raw essence is volatile and requires skill to control.
+#The only way to end a negative spell is to face it. To neutralize a negative spell, such as a curse, the affected individual must confront the spell's consequences directly, facing their fears or the challenges presented by the magic.
+#Every magical action, such as spells and etc, always have a reaction of equal force. It may not always come instantly, but it always come.
+
+== Manifestation of Higher Beings ==
+Due to their nature, higher beings require vessels in order to manifest on lesser planes and interact with lesser beings, and this can be done in 5 major ways: manifestations, avatars, possession, fusionism and/or incarnation.
+
+===Manifestations===
+# The Manifestations are a race of living fractals that reside in the Dimension of Manifestations, capable of shaping themselves in an infinite manner, serving as Manifestation-Bodies (also called M-Bodies) to Abstract Entities, with whom they share a symbiotic bond as they provide power to feed the Manifestations. The entities the Manifestations represent have input on how they like to be represented. Some have very specific requirements while others give the Manifestations free rein. Frequently, Manifestations form the M-Body as the mental image of the beholder; in other words, the appearance changes depending on the person looking. This method in particular is exclusive to [[Abstract Entities (The One Who Theorizes)|Abstract Entities]].
+
+===Avatars===
+# The Avatars are lesser entities created as ontological fragments of the higher entity, a avatar is a being that can be used to perceive and interact with different environments without being truly physically present, sensing through the avatar's senses, and this avatar may or may not have consciousness and will of its own. The entity can directly possess the avatar whenever it wishes and restore it to its previous state when finished.
+## In the specific case of the [[Abstract Entities (The One Who Theorizes)|abstract entities]], as they are unique in the Multiverse and have no variants, they have a avatar in every single reality enjoying varying degrees of autonomy, responsible for enforcing and wielding the entity's will on that specific universe without requiring the entity to personally interfere.
+
+===Possession===
+# Possession is perhaps the most simple method; the entity hijacks and takes full control over the body, mind, and sometimes the soul, of the being they intend to use. This method, however, is not fully secure and permanent, because if the being possessed has strong will and/or superhuman abilities, they might be able to resist the entity's hold and potentially even expelling and forcing it out.
+
+===Fusionism===
+# Fusionism is one of the least used method, as it is that which poses the most danger to reality, specially when performed by beings of immense power. is the rarest and most intimate method by which an entity may manifest on a lesser plane. Rather than inhabiting or controlling a separate vessel, the entity permanently merges its essence with that of a host, creating a single shared existence. Despite its name, Fusionism does not necessarily begin as a complete union of identities. Most fusions initially exist as a symbiotic relationship in which both consciousnesses remain distinct, gradually influencing one another as the bond deepens. Depending on their compatibility, this process may culminate in complete integration, remain a stable symbiosis, or collapse into psychological imbalance. Fusionism is fundamentally the meeting of two vastly different modes of existence. The host must adapt to immense cosmic power and perspective, while the entity must simultaneously experience the limitations, emotions and individuality of mortal existence. Because power naturally amplifies one's inner nature, both participants influence one another: the host's emotions and psychological state shape how the entity expresses itself, while the entity's instincts and cosmic imperatives become increasingly filtered through the host's mind. As a result, the personality displayed during Fusionism is never solely that of the host or the entity, but the product of their ongoing interaction. The main entities that use this method are the [[Phoenix Force (The One Who Theorizes)|Phoenix Force]] and its opposite, the [[Goblin Force (The One Who Theorizes)|Goblin Force]].
+
+===Incarnation===
+# Incarnation is the rarest and most extreme method through which an entity may exist on a lower plane. Unlike Manifestations, Avatars, Possession, or Fusionism, Incarnation does not involve the coexistence or union of two separate beings. Instead, the entity voluntarily relinquishes its higher mode of existence and is genuinely reborn as a lesser being, allowing a new life to develop naturally from birth. During the process, the entity's cosmic awareness, memories, powers, and higher-dimensional perception become deeply dormant, while its abstract essence remains intrinsically woven into the individual's soul. As a result, the incarnated being experiences life as a completely ordinary member of its species, forming its own personality, memories, relationships, and worldview without any conscious awareness of its true nature. Although its supernatural essence continues to unconsciously influence its instincts, affinities, and existential role, the incarnated entity does not possess access to its former identity or abilities until a certain point, which may occur naturally or be triggered by a external force, where the entity's real nature awakes and gradually returns. The awakening is not the emergence of a second consciousness nor the restoration of a forgotten personality, but rather the gradual reconciliation between the individual's mortal life and the abstract truth they have unknowingly embodied since birth. Throughout the entire process, only a single consciousness has ever existed. Because Incarnation requires an entity to abandon its cosmic existence and fully embrace the limitations of mortality, it is undertaken only under the rarest of circumstances. Through this experience, the entity is capable of understanding finite existence not as an outside observer, but as one who genuinely lives, suffers, loves, fears, and grows within it.
+
+== Multiversal Elements, Constants, Laws and Phenomena ==
+
+===Nexus Event===
+A Nexus Event is the name used by the Time Variance Authority for the quantum fluctuations that create a branch of a Sacred Timeline, as well as the quantum fluctuations that create a new Sacred Timeline.
+
+=== Absolute Point in Time===
+Specific events within a universe whose consequences have a major influence on the fate of that universe become fixed, immutable, and unalterable. If an Absolute Point in Time were to be broken, it would trigger a space-time paradox that would cause the universe to collapse in on itself.
+
+=== Babylon Event ===
+A Babylon Event is triggered by a severe disruption in the Natural Order, whether an initially minor disturbance that escalated or a major violation from the outset. If not corrected in time, the Babylon Event will cause a catastrophic cataclysm that will end up with the destruction of that entire reality; if the destroyed reality is a Sacred Timeline, there is a great chance that all branches and derived realities will also be erased. Despite its seriousness, there is a significant time lag between the triggering of the Babylon Event and its climax, which allows time for it to be resolved, but this depends on the specific trigger; A Babylon Event triggered by the breaking of an Absolute Point in Time is significantly faster than others, leaving a much shorter time window and forcing rapid intervention.
+
+=== Multiversal Travel ===
+'''Multiversal Travel''' is the concept of travelling into another universe, be it a branch located in the Local Tree that universe belongs, or a another Local Tree. The known Laws of Multiversal Travel are:
+
+#Alternate universes are kept stable and separate by invisible cosmic filaments, and those filaments are nearly undestructable, so breaking through them to travel across realities require immense energy from higher planes of existence, such as the FIfth and Sixth Dimension.
+#The cosmic filaments are not present within the Local Tree, so the travel between branches is way more easy.
+#As branches are located within the same Local Tree and follow the same universal laws, travellers can remain there as long as they please, however, the same doesn't apply when travelling to another Local Tree, potentially triggering '''Incursions'''.
+
+==== Incursions ====
+When a being travels between the Local Trees, its presence destabilizes the cosmic filaments that keep the Local Trees stable and separate, and the greater the change the traveller causes in the universe visited, the weaker the filament will become, to the point where it will rupture and cause the visited universe and the traveller's home universe to collide and merge, in a cosmic event that results in the complete destruction of one or both.
+
+== Creation, Destruction and Transmutation ==
+Although most civilizations throughout the [[Multiverse/The One Who Theorizes|Multiverse]] speak of "creating" and "destroying" things, these concepts are fundamentally misunderstood. According to the Natural Order, absolute creation and absolute destruction are exceedingly rare ontological processes, entirely distinct from the countless transformations that occur within reality every moment.
+
+Nearly every act commonly described as creation or destruction is, in truth, transmutation: the rearrangement, conversion, or reshaping of existence that already belongs to the Multiverse. Matter may become energy, stars may collapse into black holes, souls may change form, and even universes may be restructured, yet no existence is added to or removed from reality. Only its state changes.
+
+Absolute creation occurs when something that exists beyond the Multiverse is brought into reality. Every concept, possibility, and archetype already exists within the [[House of Ideas (The One Who Theorizes)|House of Ideas]], itself part of the [[Multiverse/The One Who Theorizes#Outside|Outside]]. To create something absolutely is therefore not to produce existence from nothing, but to manifest into reality something that had previously existed only beyond it.
+
+Conversely, absolute destruction occurs when an existing being, object, concept, or structure is completely removed from the Multiverse and banished to the Outside. Such entities are not annihilated into nonexistence, but cease entirely to participate in reality, leaving behind no matter, energy, soul, information, or causal influence within the Multiverse.
+
+Thus, the Natural Order recognizes only three fundamental ontological operations:
+
+* '''Transmutation:''' The alteration, conversion, or rearrangement of existence already contained within the [[Multiverse/The One Who Theorizes|Multiverse]].
+* '''Absolute Creation:''' The transfer of existence from the [[House of Ideas (The One Who Theorizes)|House of Ideas]] into the Multiverse.
+* '''Absolute Destruction:''' The transfer of existence from the Multiverse into the [[Multiverse/The One Who Theorizes#Outside|Outside]].
+
+From this perspective, the Multiverse functions as a largely closed ontological system. The total amount of existence within it remains constant under transmutation alone. Only the exceedingly rare processes of Absolute Creation and Absolute Destruction alter what participates in reality itself. Nothing can truly come from nothing, nor can anything be reduced to nothingness. Existence can only change its ontological domain: from the Outside into the Multiverse, within the Multiverse itself, or from the Multiverse back into the Outside.
+
+== Time Travel ==
+'''Time Travel''' is the concept of travelling either backwards or forwards in time from the present date. The known Laws of Time Travel are:
+
+#If the time-traveller goes back in time to the past of their own timeline, this action often produces a clean split which causes the creation of a new timeline since the future cannot change if the past is altered.
+#The new timeline that has been created as a result of time travel will follow the same path as to the one it diverged from. However, this can change according to the further actions of the time-traveller in the branched timeline.
+#For one universe, there are several parallel universes. If one perceives the future, it is likely that said person is just sensing the nearest future of their timeline in the time stream.
+#Time travelling methods that draw energy from higher dimensions, such as the [[Multiverse/The One Who Theorizes#Fifth Dimension|Fifth Dimension]], are the only ones that can travel backwards or forwards without creating divergences in the timeline. The known methods that allow it are:
+##TVA and Kang's technology, which draw energy from the Sixth and Seventh Dimension.
+##Energy from the [[Quantum Realm (The One Who Theorizes)|Quantum Realm]].
+##[[Infinity Stones (The One Who Theorizes)|Infinity Stones]].
+#If there is a causal loop within the timeline, then time travel will not create a branch in time.
+#If a time-travel journey—undertaken via one of the known methods that do not branch the timeline—causes an alteration in the past, the original timeline is not simply rewritten and erased; instead, it is preserved as a parallel reality, while the new timeline replaces it as the new canon.
+
+== Balances and Cycles ==
+There is a balance of opposite concepts and a cycle in the universe, which are ruled by laws that ensure a balance between them, preventing them from fully dominating, the known laws of the balances and cycles are:
+
+=== Life and Death ===
+#Every non-[[Immortality (The One Who Theorizes)|immortal]] living thing that is born will someday die.
+#If life or death predominates too much, The Natural Order will be disturbed, and a new equilibrium will be established with its opposite infiltrating it to balance the scales.
+##If life predominates too much, it self-destructs, with diseases, natural disasters, wars and other catastrophes.
+##If death predominates too much, life adapts, with population booms, beneficial climate changes, mutations and acquisition of favorable characteristics and others.
+#The death of a living being is determined by a bunch of factors: physical and mental health, lifestyle, choices and environment. However, when death happens, it is permanent
+#There is a record of the living and the dead.
+##The only method in which death can be reversed without disrupting The Natural Order is by taking another life to "take their place".
+##If a death is reversed without another life being taken to take its place, that person is considered alive and dead simultaneously, disturbing The Natural Order.
+#Once dead, a being can choose not to go to the afterlife and remain in the physical plane, becoming [[Ghosts (The One Who Theorizes)|Ghosts]].
+#The afterlife one's soul is sent after death is determined by their beliefs, familiarity with them, serving and/or worshipping supernatural beings.
+
+=== Order and Chaos ===
+#Every period of great order is followed by a period of chaos, and than it starts again.
+#Every being that rules will eventually be ruled. Authority is a wheel that never stops turning.
+#If order or chaos predominates too much, The Natural Order will be disturbed, and a new equilibrium will be established with its opposite infiltrating it to balance the scales.
+##If order predominates too much, there will be constant defyings, rebellions and revolutions until it finally collapses.
+##If chaos predominates too much, new orders will arise from it and fight each other for dominance until one finally wins and takes over.
+#Chaos is unpredictable, dangerous and untamable by nature, and any attempt to contain or subjugate will always fail no matter what. This effects also extends to whatever forces that have chaos as a power source, such as [[Magic (The One Who Theorizes)#Chaos Magic|Chaos Magic]].
+##On the other hand, order is rigid, stable and restrict, and at the same time it is way easier to contain and control, it may be extremely limited on its scope of action, not allowing anything that contradicts its rules. This effects also extends to whatever forces that have order as a power source, such as [[Magic (The One Who Theorizes)#Earth Magic|Earth Magic]] or [[Magic (The One Who Theorizes)#Witchcraft|Witchcraft]].
+
+=== Creation and Destruction ===
+==== Multiversal Cycles ====
+Since the Celestial War, reality has gone through [[The Natural Order (The One Who Theorizes)#Multiversal Cycles|cycles]] of creation, destruction and renewal, which are the main manifestation of the cycle of creation and destruction. Multiverses have a natural lifespan, although they can also end early due to other means. Each iteration of the next Multiverse would go through a different instance of renewal, which constitutes in the destruction and re-creation of everything there is starting from zero, with each renewal prompting the Multiverse to evolve further. The start of the current cycle is referred to as "the dawn of time"; the end of the current cycle is referred to as "the end of time"; and beings like [[Galactus (The One Who Theorizes)|Galactus]] or [[Knull (The One Who Theorizes)|Knull]], who predate the current cycle, are described to be "older than time." Previous cycles are called "the time before time," and future cycles are called "a time beyond time." The gap between cycles is also called "a time before time" and "a space before space." 
+
+The current Multiverse was originally the Seventh Cosmos, until it was destroyed and reborn as the Eighth Cosmos, a direct continuation of the Seventh.
+
+===== First Cosmos =====
+In the beginning, there was only one universe: the First Cosmos. The First Cosmos was a single Universe instead of a multiverse. Embodied by the [[First Firmament (The One Who Theorizes)|First Firmament]], it was a perfect, unchanging cosmos. Loneliness caused the First Firmament to create the [[Aspirants (The One Who Theorizes)|Aspirants]] and [[Celestials (The One Who Theorizes)|Celestials]], who then fought a Celestial War. The Celestials wanted change, evolution, and mortality, and at the end of the war, they shattered the First Cosmos into countless pieces, and from these pieces were born countless universes, thus forming the first ever Multiverse of infinite possibilities, the Second Cosmos. This also kickstarted the multiversal cycles.
+
+===== Second Cosmos =====
+The Celestials colonized the Second Cosmos and created servitors called "[[Beyonders (The One Who Theorizes)|Omegas]]" to help them manage the newly-created Multiverse. However, the Second Cosmos only lasted a few millennia because everything at the time was new, including the concept of an "all-death." The personification of the [[Second Cosmos (The One Who Theorizes)|Second Cosmos]] was eager to try it, and thus willingly died.
+
+After its death, it was reborn as the Third Cosmos. The Celestials moved on to the next Multiverse, while the Omegas decided to stay outside of the Multiverse in the remnants of the Second Cosmos. Because of this, the Omegas became known as the Beyonders.
+
+===== Third Cosmos =====
+The [[Third Cosmos (The One Who Theorizes)|Third Cosmos]] was the first to be born from a completed multiversal cycle (as the First Cosmos did not go through cycles and the Second was born from its war-torn fragments). The Third Cosmos was noted to be basic. Having learned the states of being and non-being from the Second Cosmos, the conflict in the Third Cosmos (the earliest form of "narrative") was between existence and nothingness. This conflict was represented by the battle of [[Lifebringer One (The One Who Theorizes)|Lifebringer One]] (the first sentry, or first hero) and the [[Anti-All (The One Who Theorizes)|Anti-All]] (the primal void). Lifebringer One defeated the Anti-All; thus, existence conquered non-existence. However, the Anti-All shattered into countless fragments, speculated to be variations of the great nothingness that will appear in future cosmoi. A unknown being passed on to the Fourth Cosmos as What-Must-Be, the Devourer of Worlds.
+
+===== Fourth Cosmos =====
+The [[Queen of Nevers (The One Who Theorizes)|Fourth Cosmos]] was inhabited by archetypal beings who were bound by patterns. They fought in endless cycles, in accordance to those patterns. When the "What-Must-Be" (the archetype for the Devourer of Worlds) threatened the other archetypes, Cloud (who travelled to the Fourth Cosmos alongside the Defenders) convinced the archetypes to break their old patterns to unite against it. The "What-Must-Be" was transformed into the "What-Can-Be" (the archetype for the Lifebringer). The archetypes and patterns from the Fourth Cosmos were passed on into future cosmoi. The being known as What-Must-Be passed on to the Fifth Cosmos as a unnamed Devourer of Worlds
+
+===== Fifth Cosmos =====
+The Fifth Cosmos was the first to have [[Magic (The One Who Theorizes)|magic]]. One of its inhabitants was [[Moridun (Fifth Cosmos)|Moridun]], who was [[Mage Supreme (The One Who Theorizes)|Mage Supreme]]. At the end of the Fifth Cosmos, Moridun presumably bonded with the [[Fifth Cosmos (The One Who Theorizes)|Sentience of the Cosmos]] and passed on to the Sixth Cosmos as Omnimax, the Devourer of Worlds.
+
+===== Sixth Cosmos =====
+The [[Sixth Cosmos (The One Who Theorizes)|Sixth Cosmos]] was devoted to science and is said to have begun the concept. One of its planets was Taa, a highly advanced world said to be unmatched by any other. A [[Taa-ans (The One Who Theorizes)|Taa-an]] named [[Galactus (Prime Reality)|Galan]] found out that their universe was dying due to a "plague" known as the [[Black Winter (The One Who Theorizes)|Black Winter]]. The last Taa-ans launched a ship to the terminal point of the universe and Galan met the Sentience of the Cosmos, who informed him that they were both dying but would pass on to the next cycle as a new lifeform: Galactus, the Devourer of Worlds.
+
+===== Seventh Cosmos =====
+The Seventh Cosmos was the most well-known Multiverse as it was the present-day Multiverse, and contrary to its predecessors, this cosmos was embodied by two entities: [[Eternity (The One Who Theorizes)|Eternity]], who embodied the temporal aspect, and [[Infinity (The One Who Theorizes)|Infinity]], who embodied the spatial aspect.
+
+After the Multiversal War, the Seventh Cosmos was reduced to a single reality controled by [[Loki (Reality 96576)|She Who Remains]], who also stuck the cosmos into a temporal loop in which she was defeated and returned to power by manipulating a variant of her. When [[Loki Laufeyson (Nexus Event-2012/246)|Loki]] became the [[Multiverse/The One Who Theorizes#Seventh Dimension|God of Stories]], the loop was interrupted and broke after its 12th cycle, but the Seventh Cosmos eventually died during the Multiversal War that followed it.
+
+===== Eighth Cosmos =====
+The Eighth Cosmos was created by [[Loki (Reality 052027)|The Goddess Who Restores All]] following the destruction of the Seventh Cosmos, but instead of starting over from scratch, most of the Seventh Cosmos was carried over to the Eighth Cosmos. The Eighth Cosmos is the only case of a continuation. In addition, the next Multiverse is normally embodied by a completely different being, but for the Eighth Cosmos, it is still Eternity and Infinity.
+
+===== Ninth Cosmos =====
+The Ninth Cosmos is the denomination given to the Multiverse following the end of the Eighth Cosmos. It is a future Multiverse that does not exist yet. In one possible rendition of it, an alternate Hulk possessed by the [[One Below All (The One Who Theorizes)|One Below All]] passed on from the Eighth to the Ninth Cosmos upon killing the Sentience of the Universe. As the Breaker-Apart, this Hulk destroyed all life in this cosmos.
+
+[[Franklin Richards (Prime Reality)|Franklin Richards]], like Galan of Taa and Moridun before him, is the actual person destined to pass on from the Eighth Cosmos to the Ninth as its Galactus-like being. [[Mister Immortal (Prime Reality)|Mister Immortal]] supposedly has the same destiny, although the One Below All clarifies that he is the contingency plan in case Franklin irrevocably dies.
+
+In another possible rendition of it, emulating [[Knull (The One Who Theorizes)|Knull]] and taking up the mantle of the Anti-All, Eddie rampages across the universe leading a horde of insectoid symbiotes similar to Symbiote Dragons in order to find and test a worthy successor to the role of the King in Black, declaring his intent to destroy the Ninth Cosmos should none arise.
+
+===== Cosmic Hierarchy =====
+Each cycle has its own cosmic hierarchy. The following is the cosmic hierarchy from the Seventh Cosmos (excluding the [[One Above All (The One Who Theorizes)|One Above All]] and the [[One Below All (The One Who Theorizes)|One Below All]]).
+
+#[[The Living Tribunal (The One Who Theorizes)|The Living Tribunal]]
+#[[Oblivion (The One Who Theorizes)|Oblivion]], [[Eternity (The One Who Theorizes)|Eternity]], [[Infinity (The One Who Theorizes)|Infinity]], [[Life (The One Who Theorizes)|Life]], [[Death (The One Who Theorizes)|Death]]
+#[[Phoenix Force (The One Who Theorizes)|Phoenix Force]], [[Goblin Force (The One Who Theorizes)|Goblin Force]], [[The-Powers-That-Be (The One Who Theorizes)|The-Powers-That-Be]], [[The-Natural-Order-of-Things (The One Who Theorizes)|The-Natural-Order-of-Things]], [[Queen of Nevers (The One Who Theorizes)|Queen of Nevers]], [[Griever at the End of All Things (The One Who Theorizes)|Griever at the End of All Things]] 
+#[[Abraxas (The One Who Theorizes)|Abraxas]], [[Singularity (The One Who Theorizes)|Singularity]]
+#[[Master Order (The One Who Theorizes)|Master Order]], [[Lord Chaos (The One Who Theorizes)|Lord Chaos]], [[Mistress Love (The One Who Theorizes)|Mistress Love]] and [[Sire Hate (The One Who Theorizes)|Sire Hate]].
+#[[Multiverse/The One Who Theorizes#Seventh Dimension|Gods and Goddesses of Stories]] ([[Loki (Reality 96576)|She Who Remains]] and [[Loki Laufeyson (Nexus Event-2012/246)|Loki]])
+#[[Galactus (The One Who Theorizes)|Galactus]] and the [[Watchers (The One Who Theorizes)|Watchers]]
+#[[Celestials (The One Who Theorizes)|Celestials]], [[Elder Gods (The One Who Theorizes)|Elder Gods]],
+#[[Engineers (The One Who Theorizes)|Engineers]], [[Gods (The One Who Theorizes)|Gods]]
+#[[Elders of the Universe (The One Who Theorizes)|Elders of the Universe]]
+#[[Angels (The One Who Theorizes)|Angels]] and [[Demons (The One Who Theorizes)|Demons]]
+#[[Eternals (The One Who Theorizes)|Eternals]] and [[Deviants (The One Who Theorizes)|Deviants]]
+#[[Witches (The One Who Theorizes)|Witches]], [[Mutant/The One Who Theorizes|Mutants]] and [[Inhumans (The One Who Theorizes)|Inhumans]]
+#[[Human|Humans]], [[Skrulls (The One Who Theorizes)|Skrulls]], [[Kree (The One Who Theorizes)|Kree]], [[Xandarians (The One Who Theorizes)|Xandarians]] and other species.
+
+However, at the start of each cycle, the hierarchy of the previous cycle is rendered obsolete and the power rankings of all the cosmic entities are temporarily in flux while the new hierarchy is being established. The One Above All and the One Bellow All are the only ones that keep their positions every time the cycle restarts. Galactus had switched roles from the Devourer of Worlds to the Lifebringer, and after failing to force him to revert back, Order and Chaos tried to appeal to the Living Tribunal. However, the Living Tribunal sided with Galactus as the old cosmic order is no more and the new order is yet to be set, meaning Galactus is allowed to change roles. It is currently unknown if the cosmic hierarchy of the Eighth Cosmos has been established yet, and if it has, how it differs from the Seventh Cosmos.
+
+=== Reaction ===
+When a disruption is triggered, The Natural Order begins to punish reality in order to rebalance it. According to [[Green Witch (Prime Reality)|Rio Vidal]], every corrective action is a mathematical search for vital equivalence. And this search takes terrifying forms: premature deaths, delayed deaths, unforeseen climate disasters, supernatural butterfly effects, wars that should not have happened and others. As [[Death (The One Who Theorizes)|Death]] explains, The Natural Order, desperate to “fix the numbers,” begins to cut things at random to balance the score.
+
+When the anomaly is finally eliminated or properly balanced by equivalent exchange, the scales stabilize. The Natural Order that once punished reality now acts to restore that which was unjustly harmed by its own defensive reaction. Its acts of compensation include: miracles, supernatural luck, unnatural fertility and abundance, collective artistic inspirations, and others.
+
+== Types of Special Beings ==
+=== Nexus Beings ===
+'''Nexus Beings''' are agents of the [[Queen of Nevers (The One Who Theorizes)|Queen of Nevers]], the embodiment of possibility. They are rare individual entities with the ability to affect probability and the future, altering the flow of a [[Multiverse/The One Who Theorizes#Sacred Timelines|Sacred Timeline]]. These beings, each referred to as a nexus, act as the keystones of the [[Multiverse/The One Who Theorizes|Multiverse]] and are crucial to its ultimate coherence and stability. 
+
+Given the anomalous nature of Nexus Beings, they are said to be untethered from the Natural Order, which allows them to bend and manipulate its laws while also being immune to the possible consequences of doing that, including the cycle of life and death and the laws regarding time travel. Nexus Beings are vigilantly watched over by cosmic forces such as the [[Time Variance Authority (The One Who Theorizes)|Time Variance Authority]] to be aware of any temporal changes that the nexi may cause to the timeline and act accordingly. Even [[Loki (Reality 96576)|She Who Remains]], a [[Multiverse/The One Who Theorizes#Seventh Dimension|Goddess of Stories]], stated that a Nexus Beings is "the last person in existence that you would want to mess with", and they were the only entitIes in the Sacred Timeline that were able to defy her rigid control and her script, and she opted to just rewrite and adapt the script instead of confronting them.
+
+Each universe has one Nexus Being, and as one dies, another will be born. The nexus personifies the "character" of their universe, anchors its reality, and acts as living focal point for their reality's energies, giving them potential access to any form of power. It has been claimed that no two Nexus Beings can exist on the same plane of reality, though this has been inconsistent in practice, as both the [[Scarlet Witch (Prime Reality)|Scarlet Witch]] and [[Scarlet Witch (Reality 955)|Lore]] coexist in the [[Prime Reality (The One Who Theorizes)|same reality]] with no significant problem. Nexus Beings have a vague empathetic connection. When one suffers deep pain, the emotion may ripple to other Nexus Beings across the Multiverse.
+
+Although they can be similar, no two Nexus Beings are identical. Some Nexus Beings are even variants of each other. Each Nexus Being may have a power unique to themselves, but they all affect probability, whether they know it or not. A hypothetical "Ultimate Nexus" can exist, who would have influence over all possible realities in all possible worlds and would be the recipient of all the nexus-powers in the Multiverse.
+
+=== Anchor Beings ===
+'''Anchor Beings''' are beings whose existence is so vital to their universe that their death sparks the slow decimation of their universe in 2,000 years. Regardless of when the Anchor Being's death occurs in the timeline, the decay of reality affects the past, present, and future simultaneously. 
+
+Unlike Nexus Beings, Anchor Beings are unique individuals and are always sapient, and naturally only occur once. When they die, the abstract entities gather to decide whether that universe should continue to live, and if they agree that it should, [[Life (The One Who Theorizes)|Life]] will induce the birth of a new Anchor Being. Even if the cosmic entities decided to let the universe die, they can reconsider their decision if a individual proves themselves worthy to be the new Anchor Being, though it is quite rare, with the most notable case being [[Deadpool (Reality 10005)|Deadpool]] and [[Wolverine (Reality 10005)/Branch 70012009|Wolverine]] in [[Reality 10005 (The One Who Theorizes)|Reality 10005]], with [[Death (The One Who Theorizes)|Death]] turning them into the new Anchor Beings of that reality after their heroic and selfless sacrifice.
+
+===Devourers of Worlds===
+A Devourer of Worlds (also called World-Eater, Planet-Killer, Destroyer of Worlds, Great Devourer, Cosmic Eater, and other similar terms) is a nigh-omnipotent cosmic being plagued by an immense hunger that could only be temporarily satiated through the consumption of planets, preferably those thriving with life. Although this being is often seen as a malevolent force to mortals, the Devourer is a neutral entity and is foretold to give back to the universe more than what was taken away. Each iteration of the Multiverse had its own Devourer of Worlds, being the last survivor of the previous multiverse merged with that universes' essence. The Devourer of the Seventh/Eighth Cosmos is [[Galactus (The One Who Theorizes)|Galactus]], a survivor from the Sixth Cosmos; the earliest known Devourer is What-Must-Be, a archetypal entity that lived in the Fourth Cosmos.
+
+Despite the term "Devourer of Worlds," the Devourer does not truly consume worlds by biting into them. Rather, the Devourer consumes the energy that the worlds possess. Furthermore, life-sustaining energies are the most nutritious. 
+
+The true purpose of the Devourer is not to just destroy worlds, but to absorb the inhabitants' culture, emotions, and most importantly their desperate will to live against all odds. By amassing this desire for life, the Devourer would carry this energy until the end of the current universe, and once that universe passed the Devourer would reach critical mass and unleash it when a catalyst came to spark it, which would lead to a Big Bang. This explosion of cultures and will for survival would lead to the creation of a new and improved universe based on the last one, and after countless iterations a perfect universe would eventually be created in which all of the suffering caused by the Devourer would be worth it in the end. If the Devourer was prevented from absorbing enough of this energy, then the creation of the next iteration of the universe would be more difficult to achieve.
+
+It seems that different Devourers can exist in the same cosmos in different scales; in the Seventh/Eighth Cosmos, Galactus is the Devourer of Worlds and acts consumes planets, but the entity known as [[Black Winter (The One Who Theorizes)|Black Winter]] is also said to be a Devourer of Worlds, one that consumes entire realities instead of planets.
+
+[[Category:Concepts]]
+[[Category:Concepts by The One Who Theorizes]]</text>
+      <sha1>b4xw7zywxhllv0wf0zff0t1tdoe28p5</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Magic (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>39257</id>
+    <revision>
+      <id>143970</id>
+      <parentid>143537</parentid>
+      <timestamp>2026-07-21T01:09:40Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>143970</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="29663" sha1="22y0atk118kd5b9uovzfbnuaipsgm1g" xml:space="preserve">{{DISPLAYTITLE:Magic}}
+{{Property|The One Who Theorizes}}
+[[File:Magic.png|thumb|320x134px|[[Ancient One (Prime Reality)|Ancient One]] using Sorcery.]]
+'''Magic''', also spelled '''Magick''', is a force older than mankind with the power to manipulate a target, whether tangible like an object or the environment, or something intangible like time, by supernatural means. Magic allows a user to bypass normal limitations and achieve results that are often not possible based on understanding laws of science. Magic can often be split into black and white, though depending on the situation, may also be neutral. All creatures (both [[Humans|human]] and non-human) are connected to this power and are able to access it through practice and training. However, whilst anyone can theoretically cast spells and perform other feats of magic with access to the proper texts and materials, [[Mages (The One Who Theorizes)|mages]] generally have more knowledge and understanding of the mystical energies and supernatural forces that charged the entire universe. Supernatural beings are usually imbued with magical energy inside their bodies giving them their powers.
+
+Magic was created in the [[The Natural Order (The One Who Theorizes)#Fifth Cosmos|Fifth Cosmos]], initially created as the system known as '''Omnimancy''' and are ruled by the [[The Natural Order (The One Who Theorizes)#Fundamental Laws of Magic|Fundamental Laws of Magic]].
+
+==Source of Magic==
+The magical energy used to power spells can be drawn from a variety of sources, both personal and foreign. The known sources of magical power are:
+
+# '''Egocentric Magic''': Personal powers of the body/mind/soul.
+# '''Ecocentric Magic''': Infinite natural supply of magical energy from the universe.
+# '''Exocentric Magic''': Invoking and draining power from supernatural entities and/or energies from other dimensions.
+
+The egocentric and/or ecocentric systems are more adherent and strict in relation to the Fundamental Laws of Magic. The exocentric systems  reless adherent and fmore lexible it relation to the Fundamental Laws of Magic.
+
+==Branches and Schools of Magic==
+===Alchemy===
+'''Alchemy''', also known as '''Potions''' or '''Transmutation Magic''', is an ancient and mystical art centered on the transformation and manipulation of matter and life forces. Practitioners of this magic are called Pink Warlocks/Witches, also alternatively called Potions Warlcoks/Witches or simply Alchemists, tap into the fundamental elements of existence to transmute substances, manipulate the life-force within living beings, and create or alter mystical objects. Alchemy is considered mainly ecocentric.
+
+The power of Alchemy manifests as a pink energy mixed with darker pink and black hues, glowing with an otherworldly luminosity. Alchemy usually manifests in potion brewings, where the Pink Warlocks/Witches can create potions for various purposes, such as antitode for a magical poison or healing severe injuries.
+
+Alchemy grants its user a wide range of abilities, from the transmutation of base metals into precious ones to the manipulation of life forces and elemental energies. Alchemists are able to tap into the natural elements—earth, air, fire, and water—bending them to their will in creative and often profound ways. They also possess the ability to channel life magic, using it to heal or alter the life-force of living beings. Alchemy’s unique relationship with matter extends to mystical object manipulation, allowing alchemists to craft or imbue artifacts with powerful properties, making them valuable creators of enchanted items.
+
+===Blood Magic===
+'''Blood Magic''', also known as '''Hematomancy''', is a powerful and ancient magical system, one of the oldest known, that uses blood and its esoteric nature to cast spells. It is a form of magic so ancient that it predates even magic based on words and incantations, and is also considered one of the most powerful and dangerous forms of magic. Practitioners of this magic are called Blood Warlocks/Witches or Hematomancers. Blood Magic is the only magical system that is totally egocentric.
+
+Blood Magic manifests itself as blood glowing scarlet red, and is activated when the user makes a blood offering, which is simply the voluntary spilling of blood, whether their own or that of others. It grants its user a wide range of abilities, such as blood manipulation, conjuration, binding and releasing, manipulation and control over life and death, using water and liquids to communicate, opening portals, performing magical oaths known as Blood Pacts, and even distorting reality.
+
+The potency of Blood Magic depends not only on the skill and training of its practitioner, but is also linked to the amount of blood offered, so the more blood offered, the more potent the spell will be.
+
+Blood Magic, like other forms of magic, can also have objects imbued with its power, such as the [[Bloodstone (The One Who Theorizes)|Bloodstone]] and the [[Staff of One (The One Who Theorizes)|Staff of One]].
+
+===Chaos Magic===
+'''Chaos Magic''', also known as '''Red Craft''', is a volatile and powerful system created by the [[Elder Gods (The One Who Theorizes)|Elder God]] [[Chthon (Prime Reality)|Chthon]] that thrives on unpredictability. Its core is tied directly to the user's emotions, meaning that the magic's strength and stability are influenced by the user's emotional state. When the practitioner is calm and centered, Chaos Magic can be harnessed for both creation and destruction, with the ability to reshape reality, manipulate matter, or wield elemental and cosmic forces. However, as emotions become more erratic or intense, the magic grows stronger but also more unstable, potentially spiraling out of control. Practitioners of this magic are called Scarlet Warlocks/Witches, also alternatively called Chaos Warlocks/Witches. Chaos Magic is considered egocentric and ecocentric.
+
+This system manifests as a luminescent red mist or vapor, swirling with darker red and black hues, symbolizing the dynamic tension between order and disorder, light and darkness. The shifting colors reflect the balance—or imbalance—within the user, mirroring their inner turmoil or tranquility.
+
+According to [[Abigail Harkness (Prime Reality)|Abigail Harkness]], Chaos Magic taps into the raw forces of creation and destruction, enabling the wielder to generate disasters, alter space and time, transmute matter, or manipulate the void. It is both a force of transformation and devastation, granting users immense power but at a cost. The more intense the user's emotions, the more potent the magic, but also the more dangerous it becomes, as it can act independently or against the user's will if emotional stability is lost.
+
+===Dark Magic===
+'''Dark Magic''', also known as '''Dark Arts''', is a magical system focused on using magic for selfish, self-serving and/or nefarious purposes, created by the [[Elder Gods (The One Who Theorizes)|Elder God]] [[Chthon (Prime Reality)|Chthon]]. This magic is not simply a tool; it is a living, corrupting force that intertwines with the user’s innermost desires and fears, amplifying them until they spiral into madness. It is learned by those who seek ultimate power at any cost, but its seductive nature ensures that once the magic is embraced, it begins to consume its wielder's mind and soul. Practitioners of this magic are called Violet Warlocks/Witches, also alternatively called Dark Warlocks/Witches. Dark Magic is considered egocentric and ecocentric.
+
+When used, Dark Magic manifests as a violet energy mixed with darker violet and black hues. This eerie energy drifts and swirls around the caster, radiating an ominous presence. The effects of Dark Magic extend far beyond mere spells or incantations—it has a profound impact on the user’s psyche, eroding their moral compass and ethical reasoning. Over time, it feeds on their ambition, fear, and desire, heightening these emotions until they dominate the user’s thoughts, driving them toward insanity. The addiction to this power grows with each use, pulling the practitioner deeper into its embrace.
+
+This magic spans a vast range of abilities, including the manipulation of blood, disease, curses, and corruption. It commands the forces of death, destruction, and even the underworld itself. Users can warp reality, bend space and time, and harness cosmic forces. Yet, its most terrifying aspect is its ability to manipulate the user as much as the world around them. With powers that can absorb, corrupt, and annihilate, Dark Magic is also fiercely opposed to lighter, good-natured forms of magic, often working as an anti-magic force against them.
+
+Dark Magic is not for the faint of heart, as its use comes at the cost of the practitioner’s sanity, morality, and ultimately their humanity. Though it offers immense power, it is a power that consumes from within, making those who wield it both feared and cursed.
+
+===Divination===
+'''Divination''' is a mysterious and intuitive magic that grants its user the ability to perceive hidden truths, foresee events, and sense the forces that shape reality. Rather than being a force that is actively summoned like other magical disciplines, Divination often occurs involuntarily, emerging when the user needs it most. However, through careful training and discipline, practitioners can learn to control and activate this power at will, allowing them to tap into profound sources of knowledge and insight Practitioners of this magic are called Yellow Warlocks/Witches, also alternatively called Divination Warlocks/Witches. Divination is considered mainly ecocentric.
+
+The power of Divination manifests as a yellow energy mixed with darker yellow and black hues. Divination's abilities varies, ranging from trances and full visions to minor insights flowing through the witch's mind. Divination can also manifest while the witch is asleep, such as when Calderu had a vision of the [[Salem's Seven (The One Who Theorizes)|Salem's Seven]] when they entered the [[The Witches' Road (The One Who Theorizes)|Witches' Road]]. These divinations can sometimes come in pieces, and because of their disorienting nature, they can be repeated incoherently. Calderu had a premonition that warned her not to let [[Alice Wu-Gulliver (Prime Reality)|Alice Wu-Gulliver]] save [[Agatha Harkness (Prime Reality)|Agatha Harkness]] during the latter's trial. However, she was not able to effectively communicate her vision to Wu-Gulliver, resulting in the protection witch's death at the hands of Harkness.
+
+The abilities granted by Divination are vast and diverse. Practitioners can detect danger, sense death, and perceive the flow of destiny itself. They have the ability to access knowledge beyond the physical realm, communicate with divine entities, and see across dimensions. With their enhanced perception, they can track the supernatural, perceive hidden weaknesses, and glimpse the interconnected patterns that shape probability and events. This deep well of extrasensory power allows diviners to not only foresee outcomes but also gain wisdom and guidance from realms beyond ordinary human understanding.
+
+Divination also allows its practitioners to mentally time travel, that is, their mind travels through time and possesses their own body in the past or future, and while the mind travels, their past or future self comes to the present, and when the present self returns, their past or future self cannot remember what happened while their present self possessed them. However, this is a rare ability and are is only present in lineages directly descended of the original Divination Witch. The only known divination witch with this ability is [[Lilia Calderu (Prime Reality)|Lilia Calderu]].
+
+===Druidic Magic===
+Druidic Magic is an ancient magical system developed by the druids, rooted in harmony with nature, the elements, spirits, and divine forces. Practitioners of this magic are called Druids. Druidic Magic is considered mainly ecocentric, but has some exocentric touches.
+
+The manifestation of Druidic Magic is a luminescent emerald green mist or vapor, swirling with darker green and black hues.  Druidic Magic's power includes, but is not limited to, manipulating nature, the elements, the animals and beasts, contact spirits, purification, healing, cast blessings, enchantments, illusionism and protection against evil. Druidic Magic also shares elements and abilities with Divination and Alchemy, and the druids can also use rituals, sacrifices and symbols to greatly enhance the potence of the spells.
+
+While both Druidic Magic and Witchcraft are branches of Magic that manipulate nature, the key difference is that, Witchcraft draw power from nature but witches must act upon it: via spells, chants, sigils, brews. Druids, on the other side, due to their relationship with nature and [[The Natural Order (The One Who Theorizes)|the natural order of things]], druids can develop a supernatural and metaphysical connection to nature so strong that they don't even have to cast spells or do anything to activate their magic, their magic is automatically activated according to their mood, desires and needs, and nature answers to it. [[Doctor Druid (Prime Reality)|Doctor Druid]] describes the druids' relationship with nature as being very simillar to those of a [[Symbiotes (The One Who Theorizes)|symbiote]] and its host, where they form a great mutually benefic agreement, and are basically the same. So, in summary, witches need to cast spells, they need to call upon nature in order to use its power, the druids don't need that, as nature automayically answers to their needs.
+
+===Earth Magic===
+'''Earth Magic''', also known as '''Green Craft''' or '''Order Magic''', represents control, balance, and stability in the universe, focusing on aligning elements of reality to achieve harmony and peace, a system created by the [[Elder Gods (The One Who Theorizes)|Elder Goddess]] [[Gaea (Prime Reality)|Gaea]]. It embodies the power to shape destiny, maintain order in chaotic situations, and manipulate the fundamental forces of nature, space, and time. Practitioners of this magic, called Green Warlocks/Witches, also alternatively called Earth Warlocks/Witches, can influence both the physical and metaphysical realms with precision and restraint, ensuring that things remain in equilibrium. Earth Magic is considered egocentric and ecocentric.
+
+The manifestation of Earth Magic is a luminescent green mist or vapor, swirling with darker green and black hues.
+
+While both Earth Magic and Witchcraft are branches of Magic that manipulate nature, the key difference is that Earth Magic can manipulate and shape the very concept of nature, order, and life, and can also manipulate the laws that govern these concepts. While Witchcraft allows the witch to harness and use the forces of nature to their advantage, it does not allow the laws of nature to be changed, only Earth Magic can do that.
+
+Earth Magic enables its user to manipulate matter, reality, and cosmic forces, but always with the intention of maintaining balance. It can dispel chaos and restore harmony by regulating energy flows, negating destructive magic, and influencing the fabric of time and space. Its anti-magic abilities further enhance this stabilizing force, as it nullifies chaotic or disruptive magical influences.
+
+===Necromancy===
+'''Necromancy''', also known as '''Death Magic''', is a dark and forbidden branch of magic that delves into the manipulation of death, spirits, and the essence of life itself. Practitioners of this art seek to command the forces of the dead, gaining power over blood, bones, and souls. Unlike other forms of magic, Necromancy lacks a distinct physical manifestation, typically adopting the appearance of the user's main magical system. Whether through energy, energy, or any other visual cue, Necromancy remains a hidden force, subtly working behind the scenes of more overt magical displays. Practitioners of this magic are called Black Warlocks/Witches, also alternatively called Death Warlocks/Witches or simply Necromancers. Necromancy is considered mainly ecocentric.
+
+The essence of Necromancy lies in its ability to control life and death, allowing the necromancer to raise the dead, bind spirits, and manipulate the vital energies of living and non-living entities alike. From summoning skeletal armies to drawing power from the souls of the departed, Necromancy grants its user a terrifying mastery over forces that most would deem unnatural. Its reach also extends into divination, where necromancers peer into the veil of death to gain knowledge of the past, present, and future. Through osteomancy, they can control bones, while through soul magic, they bind spirits and even influence the flow of life and death itself.
+
+However, the power of Necromancy comes at a steep cost. This magic exerts a corrupting influence on the mind, twisting the user's perspective until concepts like right and wrong become blurred or irrelevant. The necromancer grows increasingly addicted to this power, the allure of controlling death becoming an insatiable desire that slowly consumes their will and humanity.
+
+===Omnimancy===
+'''Omnimancy''' is an all-encompassing magic system that grants its user access to every magical system within their universe. The practitioner can channel and absorb mystical energies from all sources, making them incredibly versatile and powerful. By drawing on the full spectrum of magical forces, they are capable of wielding any form of magic, from elemental and psychic abilities to cosmic manipulation and reality warping. Omnimancy is usually exclusive to [[The Natural Order (The One Who Theorizes)#Nexus Beings|Nexus Beings]] and their relatives. Omnimancy is considered egocentric, ecocentric and exocentric, being the only magical system that draws power from all the three sources at the same time.
+
+When Omnimancy is activated, it manifests as a luminescent mist or vapor, the color being of the user's main magic system. This vibrant display reflects the user's ability to tap into a wide array of magical powers, each one represented by its own unique color within the mist.
+
+The essence of Omnimancy lies in its boundless potential. With access to every magic system, the user can adapt to any situation, counter any threat, and overcome any obstacle by drawing upon the most appropriate form of magic. However, the sheer scale of power available to Omnimancers also demands immense control, as the blending of so many magical forces can be overwhelming without mastery.
+
+In essence, Omnimancy is the ultimate form of magical prowess, allowing its wielder to transcend the limitations of any single system and become a master of all mystical energies in existence.
+
+===Protective Magic===
+'''Protective Magic''', also known as '''Warding Magic''' and '''Apotropaic Magic''', is a protective and defensive form of magic that focuses on warding off evil, misfortune, and dark forces. Rooted in ancient traditions, this magic is designed to repel harm, neutralize curses, and shield the practitioner and others from malevolent influences. It is a magic that draws upon rituals, symbols, and energy manipulation to create barriers of protection and reflect or negate harmful magic. Practitioners of this magic are called Orange Warlocks/Witches, they are also alternatively called Protection Warlocks/Witches. When activated, Protective Magic manifests as a orange energy mixed with darker orange and black hues that surrounds the caster, acting as a tangible shield of protection. Protective Magic is considered mainly egocentric.
+
+===Rune Magic===
+'''Rune Magic''', also known as '''Runic Magic''', is a form of magic that uses runes and runestones, a type of raised stone with a runic inscription, as a conduit. The user's magical capabilities vary on the runestones they use as each one is capable of a different type of magic, depending on the runes they are inscribed with. The practitioners can cast spells for a nearly limitless variety of purposes by tracing and combining runes with a specific intent—whether using pre-existing runes or custom ones of their own creation.
+
+===Sorcery===
+'''Sorcery''', also known as '''Eldritch Magic''', is a powerful and intricate magic system that taps into mysterious forces beyond the natural world. Those who learn to wield it can access power that allows them to draw power from alternate dimensions and/or supernatural entities, making Sorcery the only known magical system that is totally exocentric. Practitioners of Sorcery are called Sorcerers/Sorceresses. 
+
+Sorcery is a light-based magic that produces sparks and fiery energy in a yellow/orange color palette that is capable of giving off not only light, but also warmth. Being highly versatile, it can be shaped into different forms, from tangible energy constructs such as shields and weapons to specific formations such as symbols and geometric patterns that are often used to produce various effects known to sorcerers as spells, which are utilized for various purposes. While many of these arrays of intricate symbols commonly appear as disks projected in front of the caster's hands, others can appear as rings or bands that surround the caster's arms.
+
+==== Voodoo ====
+'''Voodoo''' is a vibrant and multifaceted magical system deeply rooted in African, Caribbean, and American spiritual traditions. It is characterized by its integration of rituals, spiritual practices, and symbolic elements. Unlike some other forms of magic, Voodoo does not have a distinct visual manifestation of its own. Instead, it often mirrors the visual aspects of the practitioner’s primary magic system, reflecting its adaptability and personal nature. Voodoo is considered egocentric and exocentric.
+
+At its core, Voodoo revolves around the interaction with spirits, ancestors, and divine entities. Practitioners use various forms of magic to influence their surroundings, protect themselves, and achieve their goals. This system encompasses a range of practices including the creation and manipulation of mystical objects, the casting of spells through the channeling of spiritual powers, and the use of ritualistic symbols and effigies.
+
+Central to Voodoo is the ability to channel divine or spiritual energy, often through rituals that involve blessings, curses, and other forms of supernatural influence. Practitioners can also harness herbalism and body magic to affect physical and spiritual states, and they employ animancy, the practice of bringing entities or spirits into action, which contrasts with necromancy’s focus on the dead.
+
+The practice of Voodoo involves shaping and directing magical forces through various means such as symbolic magic, the creation of talismans, and the mastery of puppet-like figures to control or influence individuals. Shapeshifting and sympathetic magic are also integral, allowing practitioners to transform their forms or affect others indirectly through magical correspondences.
+
+===Witchcraft===
+'''Witchcraft''', also known as '''Nature Magic''', is a multifaceted magic system characterized by its deep connection to nature, the psychic realm, and the spirit world. Practitioners, known as witches, harness a variety of magical abilities that can manipulate the natural and metaphysical aspects of reality. Magicians who use this kind of magic, are usually the one who got their power at birth, which means they are born with witchcraft and have the ability to control it. Witchcraft is also defined the ability to tap into the witch's body/mind/soul and the universe's infinite store of ambient magical energy and manipulate these to a variety of effects, meaning Witchcraft is egocentric and ecocentric. Practitioners of this magic are called Sapphire Warlocks/Witches, or simply Witches.
+
+Witchcraft's power includes, but is not limited to, control over the natural environment, allowing them to manipulate plants, animals, manipulate natural elements, also grants the user psionic abilities such as telepathy, telekinesis and mind control and even control gravity.
+
+The manifestation of this magic is visually represented by a blue energy mixed with darker blue and black hues. This ethereal blue haze appears whenever magic is being utilized, serving as a visual indicator of the magical energy at work. The energy varies in intensity and form, reflecting the strength and nature of the magic being performed, and adds a mystical and captivating element to the practice of Witchcraft.
+
+===White Magic===
+'''White Magic''', also known as '''White Arts''', is a magical system focused on using magic for unselfish, self-sacrificing and/or noble purposes, created by the [[Elder Gods (The One Who Theorizes)|Elder Goddess]] [[Oshtur (Prime Reality)|Oshtur]]. It is a magic deeply connected to the forces of life, light, and celestial realms, offering its wielder the power to mend, protect, and uplift. Practitioners of this are called Light Warlocks/Witches. White Magic is considered egocentric and ecocentric.
+
+When used, White Magic manifests as a while energy mixed with darker white and black hues, glowing with an ethereal brilliance, able to shape reality, manipulate cosmic forces, and bring about miraculous effects like healing the sick, restoring life, or purifying corruption. Its reach extends across space and time, touching upon celestial and spiritual realms.
+
+One of White Magic’s most profound aspects is its impact on the caster’s mind. As it weaves itself into the user’s psyche, it heals their emotional and mental scars, fostering clarity, peace, and inner strength. This magic reinforces the practitioner's moral and ethical compass, guiding them toward acts of compassion and righteousness. Unlike darker forms of magic, which degrade the soul, White Magic strengthens the user’s integrity and sense of virtue, aligning them with higher spiritual ideals.
+
+Though focused on creation, protection, and healing, White Magic is not without its defensive capabilities. It possesses the power to counteract and dispel evil and dark forces, acting as a form of anti-magic specifically directed at corrupting and harmful spells. This makes it a powerful tool against malign energies and practitioners of dark arts.
+
+== Species-Specific Types of Magic ==
+Some species evolved in environments with great magical presence, which allows them to develop unique magical systems that are exclusive to them and are perfectly designed to them, so, these magical systems are mainly egocentric or ecocentric. These systems can only be wielded by other beings through Sorcery.
+
+===Asgardian Magic===
+Asgardian Magic, also known as Aesir Magic, is a powerful magical system developed and used primarily by [[Asgardians (The One Who Theorizes)|Asgardians]] and the very source of their power, granting them superhuman physique, longevity and regeneration, it's also notable for manipulating reality around them, with its scope and spectrum of abilities is very extensive. The Asgardian people do not see their magic as some elusive "mystical energy," they instead consider it to be an advanced field of science and part of every living being.
+
+Naturally, Asgardian Magic is at its strongest in [[Asgard (The One Who Theorizes)|Asgard]]'s dimension, and becomes weaker far from it, though it can be empowered by environments marked by the constant presence of [[Asgardians (The One Who Theorizes)|Asgardians]], such as places where they used to be worshipped as [[Gods (The One Who Theorizes)|gods]].
+
+===Dragon Magic===
+Dragon Magic is a powerful magical system developed and used primarily by [[Dragons (The One Who Theorizes)|Dragons]] and the very source of their power, and is notable for manipulating elements, aura, [[Chi (The One Who Theorizes)|chi]], life-force and the mind. This magic is visually marked by manifestations in yellow and orange tones.
+
+Through the usage of Sorcery, humans can harness Dragon Magic and utilize it in some degree, that can be manipulated by the dragon that is the source of their magic, and can also prevent them to use this magic. Notable examples are the inhabitants of the dimension of [[Ta Lo (The One Who Theorizes)|Ta Lo]] and their deal with the [[Great Protector (Prime Reality)|Great Protector]].
+
+===Frost Giant Magic===
+Frost Giant Magic, also known as Jötunn Magic, is a powerful magical system developed and used primarily by [[Frost Giants (The One Who Theorizes)|Frost Giants]] and the very source of their power, granting them superhuman physique, longevity and regeneration, it's also notable for manipulating ice, cold and the cold aspects of the weather, as well as granting total immunity to ice and cold.
+
+Naturally, Frost Giant Magic is at its strongest in [[Jotunheim (The One Who Theorizes)|Jotunheim]]'s dimension, and becomes weaker far from it, though it can be empowered by cold and icy environments. In addition, only full-blooded Frost Giants can harness the full potential of this magic, while Frost Giant hybrids are limited, and sometimes this magic doesn't even manifest unless certain conditions are met, a notable example being [[Loki (Prime Reality)|Loki]], turned a [[Asgardians (The One Who Theorizes)|Asgardian]]/Frost Giant hybrid and raised in Asgardian Royalty, could only activate his innate Frost Giant Magic by having contact with Frost Giants, Jotunheim and/or objects and items imbued with its power, and the same applies to most of his variants, at least those with the same basic background.
+
+[[Category:Concepts]]
+[[Category:Concepts by The One Who Theorizes]]</text>
+      <sha1>22y0atk118kd5b9uovzfbnuaipsgm1g</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Emergence (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48835</id>
+    <revision>
+      <id>144806</id>
+      <parentid>143893</parentid>
+      <timestamp>2026-07-27T17:54:23Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <minor/>
+      <comment>testing</comment>
+      <origin>144806</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5275" sha1="log3794v8a70dccz1j597t02hna5ha3" xml:space="preserve">{{DISPLAYTITLE:Emergence}}
+{{Property|The One Who Theorizes}}
+The '''Emergence''' is the natural reproductive process through which a [[Celestials (The One Who Theorizes)|Celestial]] is born. The process begins when a Celestial implants a '''Celestial Seed''' within a suitable planet. Over millions of years, the Seed absorbs the metaphysical energy generated by intelligent life, gradually maturing until it reaches the point where a new Celestial can be born.
+
+Unlike a physical embryo, a Celestial Seed exists primarily as a higher-dimensional singularity anchored to the planet. The world itself acts as an incubator, allowing the Seed to accumulate the energy required for its development. As civilizations evolve, every thought, emotion, discovery, belief, conflict and act of creation contributes to the Seed's growth.
+
+Once the required amount of energy has been accumulated, the Emergence begins. During this event, the planet's biosphere, matter and energy are converted into primordial cosmic matter, allowing the Seed to manifest its complete higher-dimensional form. The immense release of energy destroys the planet entirely, while a newborn Celestial emerges.
+
+==Overview==
+The [[Celestials (The One Who Theorizes)|Celestials]] reproduce through a cycle that spans millions of years. Shortly after the formation of a suitable planet, a Celestial implants a Seed within its dimensional structure. The Seed remains dormant until intelligent life evolves naturally upon the planet.
+
+Unlike ordinary biological organisms, Celestial Seeds do not feed on biomass. Instead, they absorb the metaphysical energy continuously generated by intelligent civilizations. Population growth alone is insufficient; rather, the complexity of consciousness, culture, technological advancement, mystical development and social evolution all accelerate the maturation of the Seed.
+
+For this reason, planets inhabited only by primitive organisms contribute little to a Seed's development, whereas worlds containing advanced civilizations rapidly approach Emergence.
+
+==Celestial Seed==
+A '''Celestial Seed''' is a higher-dimensional construct containing the complete informational blueprint of a future [[Celestials (The One Who Theorizes)|Celestial]].
+
+Only a minute fraction of the Seed exists within normal space-time. The vast majority of its structure resides beyond conventional dimensions, remaining connected to the host planet through an invisible metaphysical anchor. As the Seed matures, its higher-dimensional body gradually forms outside the observable universe until enough energy has accumulated for its birth. Because of this, the enormous size of a newborn Celestial is not created solely from the host planet's matter. The planet merely provides the initial matter, energy and informational complexity necessary for the construction of the Celestial's physical manifestation.
+
+When a Seed reaches maturity, the connection between the planet and its higher-dimensional structure becomes unstable. The planet experiences increasingly severe anomalies, including gravitational disturbances, seismic instability, atmospheric disruption and large-scale dimensional fluctuations. As the process reaches its climax, the Seed begins converting the planet's matter and life energy into primordial cosmic matter. Once this conversion is complete, the Celestial fully manifests, consuming the planet in the process. No known civilization has survived a completed Emergence.
+
+==Role of Intelligent Life==
+Intelligent life is an essential component of the Celestial life cycle. Every sentient species continuously generates metaphysical energy through thought, emotion, creativity, conflict, cooperation, scientific progress, mystical practices and cultural evolution. Collectively, these phenomena produce the energy required for the Seed's maturation.
+
+For this reason, the extinction of intelligent civilizations greatly delays an Emergence, while periods of rapid population growth or cultural expansion significantly accelerate it.
+
+==Role of the Deviants and Eternals==
+The [[Deviants (The One Who Theorizes)|Deviants]] were originally created by the Celestials to eliminate apex predators and environmental threats capable of preventing intelligent life from emerging.
+
+However, their ability to evolve unpredictably eventually caused them to prey upon intelligent species themselves, disrupting the very process they had been created to protect. This failure ultimately led the Celestials to create the [[Eternals (The One Who Theorizes)|Eternals]].
+
+The Eternals were created to ensure that intelligent civilizations survive long enough for a Celestial Seed to mature. Rather than directly guiding technological development, the Eternals preserve the long-term stability of planetary ecosystems by eliminating Deviants and preventing catastrophic events capable of causing premature extinction.
+
+==Known Emergences==
+*Unnamed Celestial — Centuri-Six
+*'''[[Tiamut the Communicator (The One Who Theorizes)|Tiamut]]''' — Prevented after the Eternals interrupted the maturation of Earth's Celestial Seed.
+
+[[Category:Concepts]]
+[[Category:Concepts by The One Who Theorizes]]
+[[Category:Celestials (The One Who Theorizes)]]
+[[Category:Eternals (The One Who Theorizes)]]</text>
+      <sha1>log3794v8a70dccz1j597t02hna5ha3</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Collective Consciousness (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48836</id>
+    <revision>
+      <id>143888</id>
+      <parentid>143887</parentid>
+      <timestamp>2026-07-20T00:27:48Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>143888</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4626" sha1="9yzqza4tavvlmxu4eoqvo9h2dgcbbfe" xml:space="preserve">{{DISPLAYTITLE:Collective Consciousness}}
+{{Property|The One Who Theorizes}}
+
+A '''Collective Consciousness''' is a single emergent mind formed through the integration of multiple individual consciousnesses into a unified metaphysical, biological or artificial cognitive system. Although the participating individuals may retain their own identities, the network itself gives rise to an independent intelligence whose cognitive capabilities exceed those of any single constituent mind.
+
+Collective Consciousnesses naturally emerge in various forms throughout the universe and have independently evolved or been artificially created by numerous civilizations. Depending on their nature, they may be sustained through psychic resonance, biological interconnection, magical synchronization or technological networking.
+
+==Overview==
+A Collective Consciousness is neither simple telepathy nor the exchange of information between individuals.
+
+Instead, it is a higher-order intelligence produced when multiple conscious minds become sufficiently interconnected to function as a single cognitive entity. The resulting consciousness possesses its own perception, reasoning and decision-making processes while simultaneously drawing upon the memories, knowledge and experiences of its constituent minds.
+
+The degree of individuality retained by participants varies according to the nature of the connection. Some Collective Consciousnesses merely allow the sharing of information, while others produce a fully emergent personality capable of acting independently.
+
+==Formation==
+Collective Consciousnesses may arise through several different mechanisms.
+
+*'''Metaphysical Synchronization''' — Minds become connected through psychic or spiritual resonance, allowing consciousness itself to synchronize. This method is employed by the [[Uni-Mind (The One Who Theorizes)|Uni-Mind]].
+*'''Technological Integration''' — Individual minds are digitally recorded, simulated or continuously connected through advanced computational systems. Examples include the [[Supreme Intelligence (The One Who Theorizes)|Supreme Intelligence]] and the [[Worldmind (The One Who Theorizes)|Xandarian Worldmind]].
+*'''Biological Networks''' — Organisms become neurologically linked through shared biological structures, forming a distributed intelligence.
+*'''Mystical Connection''' — Magical forces temporarily unite multiple souls or consciousnesses into a single mental construct.
+
+==Characteristics==
+Although every Collective Consciousness differs in origin, most exhibit several common properties.
+
+*Shared memories and knowledge.
+*Parallel cognitive processing.
+*Simultaneous perception through multiple individuals.
+*Collective decision-making.
+*Knowledge retention beyond the lifespan of individual members.
+*Emergent intelligence exceeding the sum of its components.
+
+Some Collective Consciousnesses are capable of manifesting an independent personality distinct from any participating individual, while others function purely as distributed information networks.
+
+===Artificial Collective Consciousnesses===
+Many advanced civilizations have successfully replicated the phenomenon through technology.
+
+Rather than naturally synchronizing minds, these systems digitize, preserve or emulate the knowledge and personalities of countless individuals, allowing later generations to access the accumulated wisdom of their civilization.
+
+Although artificial Collective Consciousnesses often rival natural ones in intelligence, they generally lack the complete metaphysical unity found in naturally occurring examples.
+
+===Natural Collective Consciousnesses===
+Certain species possess an innate ability to synchronize their consciousnesses without technological assistance.
+
+Among the best known examples is the [[Uni-Mind (The One Who Theorizes)|Uni-Mind]], the collective consciousness naturally formed by the [[Eternals (The One Who Theorizes)|Eternals]]. Because every Eternal originates from the same Celestial template, their minds can resonate with one another and temporarily function as a single intelligence.
+
+Some cosmologists speculate that the [[Celestials (The One Who Theorizes)|Celestials]] themselves represent the highest known form of Collective Consciousness, possessing an intrinsic cognitive unity beyond the comprehension of lesser species.
+
+==Known Collective Consciousnesses==
+*[[Uni-Mind (The One Who Theorizes)|Uni-Mind]]
+*[[Supreme Intelligence (The One Who Theorizes)|Supreme Intelligence]]
+*[[Worldmind (The One Who Theorizes)|Xandarian Worldmind]]
+
+[[Category:Concepts]]
+[[Category:Concepts by The One Who Theorizes]]</text>
+      <sha1>9yzqza4tavvlmxu4eoqvo9h2dgcbbfe</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Uni-Mind (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48837</id>
+    <revision>
+      <id>143967</id>
+      <parentid>143966</parentid>
+      <timestamp>2026-07-21T00:48:41Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>143967</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5390" sha1="sqv8te76k81csg2587hl1lwb38wao23" xml:space="preserve">{{DISPLAYTITLE:Uni-Mind}}
+{{Property|The One Who Theorizes}}
+[[File:UniMind.jpg|thumb|350x345px|[[Druig (Prime Reality)|Druig]], [[Sersi (Prime Reality)|Sersi]], and [[Makkari (Prime Reality)|Makkari]] activating the Uni-Mind.]]
+The '''Uni-Mind''' is a psionic [[Collective Consciousness (The One Who Theorizes)|collective consciousness]] formed when two or more [[Eternals (The One Who Theorizes)|Eternals]] synchronize their minds, souls and cosmic energy into a single metaphysical network. Although each Eternal retains their individuality, the connection allows every participant to simultaneously share memories, knowledge, perceptions, emotions and power, functioning as a unified intelligence.
+
+The Uni-Mind is an innate ability possessed by all Eternals due to their common origin. Since every Eternal was created from the same [[Celestials (The One Who Theorizes)|Celestial]] design, they all possess identical metaphysical frequencies that allow them to naturally synchronize with one another. While the phenomenon is most commonly achieved through the guidance of the Prime Eternal, any sufficiently synchronized group of Eternals is capable of forming a Uni-Mind.
+
+At its highest level of synchronization, the Uni-Mind transcends being merely a psychic link and becomes an emergent collective consciousness capable of independent thought while remaining composed entirely of its participants.
+
+==Overview==
+Unlike conventional telepathy, the Uni-Mind does not transmit individual thoughts between participants. Instead, it temporarily links multiple minds into a single distributed consciousness while preserving the identity and free will of every Eternal involved.
+
+Within the Uni-Mind, all participants gain instantaneous access to the collective knowledge, memories, sensory perceptions, combat experience and intellectual capabilities of every other member. As more Eternals join the network, its processing capacity and efficiency increase exponentially.
+
+The Uni-Mind also allows cosmic energy to circulate freely among its participants, enabling them to channel their combined power through one or more individuals.
+
+==Formation==
+Every Eternal possesses a unique metaphysical signature derived from the Celestial that created their species. These signatures naturally resonate with one another and can be synchronized through concentration, mutual cooperation or the leadership of the Prime Eternal.
+
+The quality of the synchronization depends largely upon the emotional and psychological harmony between the participants. Distrust, internal conflict or incompatible intentions reduce the stability of the Uni-Mind and may prevent its formation altogether. Although the Prime Eternal traditionally coordinates the synchronization process, the Uni-Mind itself belongs equally to every participant. When synchronization reaches a sufficient level, the Uni-Mind becomes more than a communication network.
+
+The combined consciousness of its participants gives rise to an emergent intelligence capable of processing information independently from any single Eternal. This collective consciousness reflects the thoughts, experiences and personalities of every participant simultaneously while remaining distinct from each individual. Despite its independent reasoning, the Uni-Mind cannot exist without active participants and immediately ceases once the connection is broken.
+
+==Capabilities==
+Through the Uni-Mind, every participating Eternal gains access to the abilities, knowledge and experiences of the entire collective.
+
+Among its known capabilities are:
+
+*Instantaneous exchange of memories and information.
+*Shared sensory perception.
+*Collective strategic analysis.
+*Simultaneous coordination across vast distances.
+*Redistribution and amplification of cosmic energy.
+*Temporary enhancement of individual abilities through collective power.
+*Direct communication without spoken language.
+
+Under exceptional circumstances, the Uni-Mind can generate an immense concentration of cosmic energy capable of interacting directly with Celestial constructs, including Celestial Seeds during an [[Emergence (The One Who Theorizes)|Emergence]].
+
+==Limitations==
+The Uni-Mind depends entirely upon synchronization between its participants.
+
+Psychological instability, conflicting objectives or severe emotional discord weaken the connection and may cause the network to collapse. Likewise, the collective consciousness cannot survive independently and immediately dissipates once the participating Eternals are disconnected.
+
+Although extremely powerful, the Uni-Mind does not grant omniscience or unlimited power, remaining constrained by the combined knowledge, experience and cosmic energy of its participants.
+
+==History==
+The Uni-Mind has existed since the creation of the first Eternals by the [[Celestials (The One Who Theorizes)|Celestials]]. Originally intended as a means of coordinating Eternal societies across entire planets, it eventually became one of the species' most sacred traditions.
+
+Throughout history, the Uni-Mind has been employed during planetary crises, conflicts against the [[Deviants (The One Who Theorizes)|Deviants]], and on rare occasions when the Eternals sought to interfere with the birth of a Celestial during an Emergence.
+[[Category:Concepts]]
+[[Category:Concepts by The One Who Theorizes]]
+[[Category:Eternals (The One Who Theorizes)]]</text>
+      <sha1>sqv8te76k81csg2587hl1lwb38wao23</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Mahd Wy'ry (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48838</id>
+    <revision>
+      <id>143969</id>
+      <parentid>143891</parentid>
+      <timestamp>2026-07-21T01:07:56Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>143969</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="8203" sha1="r75x3bji1ohddzdhzmmthvfe6pojrof" xml:space="preserve">{{DISPLAYTITLE:Mahd Wy'ry}}
+{{Property|The One Who Theorizes}}
+[[File:MahdWyry.jpg|thumb|320x320px|Mahd Wy'ry-influenced [[Thena (Prime Reality)|Thena]].]]
+'''Mahd Wy'ry''' is a rare neuropsychiatric and metaphysical disorder affecting [[Eternals (The One Who Theorizes)|Eternals]], characterized by the progressive breakdown of the mnemonic architecture responsible for maintaining the continuity of memory, identity and conscious experience. As the disorder advances, previously isolated memories become increasingly disorganized, causing cognitive impairment, dissociation, traumatic re-experiencing and, in severe cases, psychotic manifestations.
+
+Although historically believed to occur spontaneously, modern Eternal research has demonstrated that Mahd Wy'ry results from irreversible corruption of an Eternal's memory restoration process. The condition is exceptionally rare, with [[Thena (Prime Reality)|Thena]] representing the only confirmed documented case following the deliberate sabotage of her mnemonic reconstruction.
+
+==Overview==
+The minds of Eternals are composed of an intricate mnemonic architecture designed to preserve millions of years of accumulated experiences while maintaining a coherent personal identity. During each restoration cycle, an Eternal's consciousness is reconstructed from this preserved mnemonic structure, allowing continuity of identity despite physical destruction.
+
+Mahd Wy'ry develops when this reconstruction process is corrupted, leaving portions of the mnemonic architecture improperly organized. Rather than erasing memories, the disorder disrupts their chronological, emotional and autobiographical organization, allowing memories from different periods of the Eternal's existence to intrude upon conscious awareness without context or temporal separation.
+
+As a result, affected individuals progressively lose the ability to distinguish between past and present experiences while their sense of identity becomes increasingly fragmented.
+
+==Pathophysiology==
+Unlike neurological disorders observed in humans, Mahd Wy'ry is not caused by neuronal degeneration. Instead, it arises from structural corruption of the metaphysical framework responsible for organizing an Eternal's consciousness.
+
+Because every memory remains preserved, the disorder does not destroy information. Instead, it compromises the mechanisms responsible for indexing, compartmentalizing and retrieving memories. Experiences separated by millions of years may therefore become psychologically indistinguishable from current events.
+
+This progressive collapse of autobiographical continuity eventually disrupts perception, emotional regulation and conscious awareness itself.
+
+==Clinical Manifestations==
+Mahd Wy'ry progresses gradually, with symptoms becoming increasingly severe as the integrity of the mnemonic architecture deteriorates. Although progression varies between individuals, periods of relative stability are often interrupted by acute episodes of neurological and psychological decompensation.
+
+===Cognitive Symptoms===
+The earliest manifestations primarily affect memory and higher cognitive functions.
+
+*Memory loss.
+*Impaired formation of new memories.
+*Temporal disorientation.
+*Inability to distinguish past experiences from present events.
+*Temporal blindness, resulting in the loss of a coherent chronological perception of one's own existence.
+*Progressive impairment of reasoning, planning and other complex cognitive abilities.
+
+===Dissociative Symptoms===
+As the disorder advances, consciousness and identity become increasingly unstable.
+
+*Trance episodes characterized by a partial or complete loss of awareness of the immediate surroundings accompanied by a partial or complete loss of personal identity. During these episodes, affected individuals may continue performing complex behaviors automatically, frequently without any subsequent recollection.
+*Depersonalization.
+*Derealization.
+
+===Emotional Symptoms===
+Corruption of the mnemonic architecture also disrupts emotional regulation.
+
+*Emotional dysregulation.
+*Anxiety.
+*Irritability.
+*Panic reactions.
+*Emotional numbing.
+
+===Trauma-Related Symptoms===
+Because traumatic experiences remain permanently preserved within an Eternal's memory, the collapse of mnemonic barriers frequently causes them to intrude into conscious awareness.
+
+*Intrusive memories.
+*Flashbacks.
+*Hypervigilance.
+*Defensive aggression triggered by perceived threats.
+
+Affected individuals often experience these memories as though they are occurring in the present rather than being recollections of distant events.
+
+===Psychotic Manifestations===
+In advanced stages, conflicting memories and sensory information may become impossible to reconcile with present reality.
+
+Manifestations may include:
+
+*Hallucinations.
+*Delusions.
+*Disorganized thought.
+*Disorganized behavior.
+
+Unlike primary psychotic disorders, these manifestations arise from genuine autobiographical memories being experienced outside their proper temporal context rather than from the creation of false memories or beliefs.
+
+==Progression==
+Mahd Wy'ry is a progressive disorder. Early stages are generally characterized by mild memory disturbances and episodes of temporal confusion. As the disease advances, dissociative symptoms become increasingly frequent, followed by emotional instability and traumatic re-experiencing. In its most advanced stages, the affected Eternal becomes progressively unable to maintain a coherent perception of reality or a continuous sense of personal identity.
+
+Despite Mahd Wy'ry progressively worsening like a dementia, Mahd Wr'ry does not affect the abilities of the affected Eternal, since Thena's fighting skills remained completely unaffected even after many centuries of suffering from Mahd Wr'ry, though it may be explained since she is not suffering from the later stages of the disease.
+
+Without intervention, the disorder ultimately results in profound psychological disorganization and permanent loss of functional autonomy.
+
+==Treatment==
+Although there is no known therapy capable of repairing a corrupted mnemonic architecture within an active Eternal consciousness, Mahd Wy'ry is considered fully reversible through complete mnemonic reconstruction. 
+
+Conventional treatment focuses on symptom management through psychological support and supervision by other Eternals. Controlled participation in a [[Uni-Mind (The One Who Theorizes)|Uni-Mind]] may temporarily stabilize the affected individual's consciousness by reinforcing damaged mnemonic structures and reducing dissociative episodes. Mahd Wy'ry episodes could be contained if the victim were to remember their memories in the correct order. [[Ajak (Prime Reality)|Ajak]] was able to use her powers to temporarily stop Thena during a Mahd Wy'ry episode, although Thena resumed her madness upon hearing new gunfire; while Sprite was able to calm down Thena by reminding her of who she was. An outburst of Mahd Wy'ry could also be ended if the victim was knocked unconscious, as demonstrated by Gilgamesh against Thena.
+
+The only definitive treatment is a complete memory restoration cycle. During this process, the affected Eternal's consciousness is terminated and reconstructed from an intact mnemonic archive preserved by the [[World Forge (The One Who Theorizes)|World Forge]]. Because the corruption exists only within the reconstructed consciousness rather than the archived mnemonic template itself, the newly restored Eternal emerges free of Mahd Wy'ry. While this procedure permanently eliminates the disorder, it also erases all memories and experiences acquired since the most recent archived restoration point.
+
+==History==
+The only confirmed case of Mahd Wy'ry occurred in [[Thena (Prime Reality)|Thena]], whose mnemonic restoration process was intentionally sabotaged. The resulting corruption caused memories from numerous previous life cycles to become progressively intertwined with her active consciousness, producing severe cognitive deterioration and recurrent dissociative episodes over thousands of years.
+
+[[Category:Concepts]]
+[[Category:Concepts by The One Who Theorizes]]
+[[Category:Eternals (The One Who Theorizes)]]</text>
+      <sha1>r75x3bji1ohddzdhzmmthvfe6pojrof</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Temporal Aura (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48873</id>
+    <revision>
+      <id>143965</id>
+      <parentid>143964</parentid>
+      <timestamp>2026-07-21T00:47:00Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <comment>Adding categories</comment>
+      <origin>143965</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="8102" sha1="ivggxcq6skdzax8s5ew0vv5im4uhfdz" xml:space="preserve">{{DISPLAYTITLE:Temporal Aura}}
+&lt;center&gt;{{Property|The One Who Theorizes}}&lt;/center&gt;
+[[File:TemporalAura.jpg|thumb|A temporal aura captured in a [[Time Variance Authority (The One Who Theorizes)|TVA]] machine.|255x240px]]
+The '''Temporal Aura''', also referred to as a '''Chronal Signature''', '''Temporal Signature''' or '''Chronological Imprint''', is the unique metaphysical property that anchors every being, object and phenomenon to its rightful place within space-time. Rather than representing time itself, a Temporal Aura identifies an existence's causal identity, recording the origin and continuity of its history regardless of where or when it is physically located.
+
+Every entity that has ever existed possesses a Temporal Aura from the instant of its creation until its destruction. Unlike physical characteristics or magical energy, a Temporal Aura cannot normally be altered or removed, as it constitutes one of the fundamental ontological properties recognized by [[The Natural Order (The One Who Theorizes)|The Natural Order]]. It enables reality to distinguish not merely ''when'' something exists, but ''where it belongs'' within the causal structure of history.
+
+Because of this, Temporal Auras became one of the cornerstones of temporal science, multiversal law enforcement and chronal navigation, particularly within the [[Time Variance Authority (The One Who Theorizes)|Time Variance Authority]].
+
+==Overview==
+A Temporal Aura exists independently of an entity's physical location in time. If an individual born in 2000 travels to the year 1200, their body occupies the thirteenth century, yet their Temporal Aura continues to identify them as an existence originating from the twenty-first century. Reality therefore recognizes them as a temporal foreign body despite their physical presence.
+This distinction allows the space-time continuum to preserve causal consistency during temporal displacement. Without Temporal Auras, the universe would possess no reliable mechanism to distinguish native inhabitants of an era from travelers originating elsewhere.
+
+Temporal Auras are not a form of energy. Instead, they are intrinsic metaphysical attributes comparable to identity itself. They cannot normally be consumed, transferred or generated artificially, although they may be analyzed, copied or partially obscured through sufficiently advanced technology or magic.
+
+==Characteristics==
+Every Temporal Aura contains numerous chronal properties that collectively define an entity's relationship with time.
+
+===Temporal Origin===
+The Temporal Origin identifies the precise point in history at which an existence first entered reality. Regardless of future time travel, this origin never changes.
+
+===Temporal Vector===
+The Temporal Vector represents the natural direction through which an existence progresses across time. For ordinary beings this follows the universal progression from past toward future, although certain temporal anomalies may partially alter or disrupt this vector.
+
+===Temporal Frequency===
+Every Temporal Aura possesses a unique chronal frequency. Differences between an individual's frequency and the surrounding era become increasingly pronounced the farther one travels from their native time.
+
+Large frequency discrepancies may contribute to temporal instability, chronal sickness or other side effects associated with prolonged displacement.
+
+===Temporal Coherence===
+Temporal Coherence measures the stability of an entity's causal existence.
+
+Stable individuals possess exceptionally high coherence, while paradoxes, unstable variants and severely altered timelines often display progressively lower coherence. As coherence decreases, reality becomes increasingly likely to correct, erase or destabilize the affected existence.
+
+==Variants==
+Although variants originate from the same individual, no two possess identical Temporal Auras.
+
+Each divergence in history permanently alters the resulting aura, creating a unique chronal identity. Nevertheless, variants retain an underlying structural similarity inherited from their shared causal ancestry.
+
+This similarity allows chronal analysis to determine whether two different signatures belong to the same "variant family", even if they originate from completely different timelines.
+
+The earlier a timeline diverges, the greater the difference between the resulting Temporal Auras.
+
+==Temporal Residue==
+Whenever an entity manipulates time, minute traces of its Temporal Aura remain embedded within the surrounding space-time.
+Known as '''Temporal Residue''', these remnants gradually dissipate but may persist long enough to be detected through advanced chronal sensors.
+
+Temporal Residue allows investigators to reconstruct temporal events, identify unauthorized time travel and determine whether an individual has manipulated causality.
+
+==Temporal Resonance==
+Temporal Auras possessing exceptionally similar structures naturally interact through a phenomenon known as '''Temporal Resonance'''.
+
+This most commonly occurs between variants, younger and older versions of the same individual, or direct ancestors and descendants with unusually close causal relationships.
+
+Temporal Resonance may produce involuntary emotional synchronization, intuitive awareness, memories resembling déjà vu or subconscious recognition.
+
+==Temporal Contamination==
+Prolonged residence outside one's native era gradually causes a Temporal Aura to absorb characteristics of the surrounding historical period.
+
+This phenomenon, known as '''Temporal Contamination''', slowly reduces the distinction between traveler and native inhabitant.
+Individuals who remain displaced for sufficiently long periods may eventually become fully integrated into their adopted era, making their continued existence progressively easier for reality to accommodate.
+
+==Detection==
+The [[Time Variance Authority (The One Who Theorizes)|Time Variance Authority]] developed highly sophisticated methods for detecting and cataloguing Temporal Auras.
+
+Upon arrest, every variant underwent a non-destructive extraction procedure that produced an exact chronal imprint of its Temporal Aura. Contrary to popular belief, this process did not remove the individual's actual aura, but merely created an extraordinarily precise copy suitable for archival and forensic analysis.
+
+These imprints were permanently stored within the TVA's Chronal Archive, allowing investigators to compare newly detected Temporal Residue against millions of previously recorded signatures.
+
+The structural similarities shared between variants proved especially valuable. Rather than searching for a single exact signature, TVA systems could identify entire variant families by recognizing common chronal patterns. During the long pursuit of [[Sylvie Laufeydottir (Nexus Event-956 A.D./28)|Sylvie]], investigators frequently relied upon archived Temporal Auras from numerous Loki variants to predict and identify chronal signatures consistent with her own.
+
+==Obfuscation==
+Although naturally immutable, sufficiently advanced chronal technology or powerful temporal manipulation can partially conceal a Temporal Aura.
+
+This process, commonly referred to as '''Temporal Shielding''', suppresses the aura's detectability without fundamentally altering its underlying identity.
+
+Temporal Shielding became one of the rarest and most valuable techniques in existence, as it could prevent detection by chronal sensors, hinder TVA investigations and reduce the effectiveness of temporal tracking systems.
+
+==Trivia==
+*Temporal Auras are considered ontological properties rather than forms of energy.
+*Every physical object possesses its own Temporal Aura, allowing different temporal versions of the same object to be distinguished from one another.
+*Two Temporal Auras can never be perfectly identical, even between variants of the same individual.
+*Temporal Residue serves as the chronal equivalent of forensic evidence, allowing investigators to reconstruct past temporal events long after they occurred.
+[[Category:Concepts]]
+[[Category:Concepts by The One Who Theorizes]]</text>
+      <sha1>ivggxcq6skdzax8s5ew0vv5im4uhfdz</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Kardahsev Scale (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48966</id>
+    <revision>
+      <id>144209</id>
+      <parentid>144208</parentid>
+      <timestamp>2026-07-23T20:32:15Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>144209</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="12989" sha1="kf462hbcn4o4hvyatnpkso4kwimd5lh" xml:space="preserve">{{DISPLAYTITLE:Kardashev Scale}} 
+{{Property|The One Who Theorizes}}
+The '''Kardashev Scale''' is a method of measuring a civilization's level of technological advancement based on the total amount of energy it is capable of harnessing and consuming. Devised by the [[Engineers (The One Who Theorizes)|Engineers]] as a universal metric to catalogue the countless civilizations spawned from their seeded worlds, the scale has since been adopted, independently rediscovered, or reverse-engineered by several advanced species across the [[Multiverse/The One Who Theorizes|Multiverse]].
+
+==Origin== 
+The Kardashev Scale predates recorded history on most seeded worlds, having first been formulated by the [[Engineers (The One Who Theorizes)|Engineers]] during their long campaign of cataloguing the biospheres and civilizations descended from their [[Engineers (The One Who Theorizes)#Trivia|life seeds]]. Because the Engineers seeded thousands of worlds across the cosmos, each maturing at a different rate and under different stellar and planetary conditions, they required a classification system that could meaningfully compare civilizations without being tied to the specific characteristics of any single homeworld, star, or galaxy. The result was a scale defined not by arbitrary cultural or military milestones, but by a strict mathematical relationship between energy consumption and technological tier.
+
+==The Formula== 
+A civilization's placement on the Kardashev Scale, referred to as its '''Kardashev Type''' (K), is calculated using the formula:
+
+&lt;math&gt;K = \frac{\log_{10}(P) - 6}{10}&lt;/math&gt;
+
+Where '''P''' is the total power, measured in watts, that a civilization is capable of harnessing and consuming. Because the formula is logarithmic, each whole increase in K represents a tenfold increase in the exponent of energy consumption, meaning the practical gap in raw power between adjacent integer types is staggering.
+
+The scale extends from Type -3.0, requiring roughly 10&lt;sup&gt;-24&lt;/sup&gt; watts, up to Type 4.0, requiring 10&lt;sup&gt;46&lt;/sup&gt; watts. Civilizations scoring below -3.0 are not formally classified by the Engineers, as they fall below any meaningful threshold of organized energy use, while no civilization has ever been confirmed to exceed Type 4.0, a figure most scholars of the scale hold to be a hard physical ceiling rather than merely the current recorded maximum.
+
+==Classification Tiers== 
+While K is a continuous value, and a civilization's exact score can fall anywhere along the scale, the Engineers established four broad tiers to describe the general scope of a civilization's energy use.
+
+===Type I: Planetary Civilizations=== 
+A Type I civilization has learned to harness the total stellar energy available to its homeworld, typically by capturing all, or close to all, of the radiation its home star delivers to the planet. This does not require the civilization's actual output to match that number exactly, only that it possesses the technological means to approach or exceed it.
+
+===Type II: Stellar Civilizations=== 
+A Type II civilization has surpassed planetary limitations entirely, harnessing energy on the scale of its home star's total luminosity, that is, the entire energy output of the star itself rather than merely the fraction that happens to strike a single planet. Civilizations at this tier are typically capable of megastructures, stellar engineering, or comparable feats.
+
+===Type III: Galactic Civilizations=== 
+A Type III civilization operates on the scale of its home galaxy's total luminosity, harnessing energy equivalent to the combined output of every star within it. Civilizations at this level are exceedingly rare, and Engineer records suggest most seeded worlds never approach this tier before the natural end of their civilizational lifespan.
+
+===Type IV: Universal Civilizations=== 
+Type IV represents the theoretical ceiling of the scale, a civilization that can harness the entire energy in the universe, requiring 10&lt;sup&gt;46&lt;/sup&gt; watts of usable energy regardless of the civilization's point of origin. No confirmed civilization has ever reached this threshold, and it is generally treated by the Engineers less as a practical classification and more as an absolute boundary condition of the formula itself.
+
+==Reference-Dependent Nature of Types I-III== 
+Unlike Type IV, whose defining energy requirement is a fixed constant across every reality and every possible frame of reference, Types I, II, and III are inherently relative measurements. Because they are defined respectively by the total stellar energy reaching a homeworld, the total luminosity of a home star, and the total luminosity of a home galaxy, their exact numerical thresholds shift depending on which planet, star, and galaxy are used as the civilization's reference.
+
+For example, using [[Earth (The One Who Theorizes)|Earth]], the Sun, and the Milky Way as reference points: 
+*'''Type I''' requires approximately 1.7 x 10&lt;sup&gt;17&lt;/sup&gt; watts, the total energy Earth receives from the Sun. 
+*'''Type II''' requires approximately 3.8 x 10&lt;sup&gt;26&lt;/sup&gt; watts, the total luminosity of the Sun, a G2V-class star. 
+*'''Type III''' requires approximately 5.7 x 10&lt;sup&gt;36&lt;/sup&gt; watts, the total luminosity of the Milky Way.
+
+By contrast, a civilization native to [[Hala (The One Who Theorizes)|Hala]], orbiting the star Pama within the Large Magellanic Cloud, is measured against an entirely different set of values for its own Type I, II, and III thresholds, since Pama's luminosity and the total output of the Large Magellanic Cloud differ from those of the Sun and the Milky Way. As a result, two civilizations can both be labeled "Type II" while possessing wildly different absolute energy outputs, depending entirely on the star each one calls home.
+
+This relativity means the Kardashev Scale, despite its precise mathematical foundation, is not a perfectly universal yardstick below Type IV. A civilization's designation always carries an implicit "relative to its own star system," even when quoted without further clarification. For this reason, Engineer records typically append the specific reference values used whenever comparing civilizations from different star systems or galaxies.
+
+==Known Reference Frames==
+Because Types I, II, and III shift according to a civilization's home planet, star, and galaxy, Engineer records maintain a growing archive of reference frames so that any two civilizations can be compared on equal footing. Two of the most extensively documented reference frames belong to [[Earth (The One Who Theorizes)|Earth]] and to [[Hala (The One Who Theorizes)|Hala]], homeworld of the [[Kree (The One Who Theorizes)|Kree]].
+
+Hala's frame of reference departs from Earth's chiefly on the strength of its size rather than any assumption about its star. The Kree homeworld possesses 10.9 Earth masses and 1.9 Earth radii, with a bulk composition comparable to Earth's, and orbits Pama, a K5V-class star, within its habitable zone, an unsurprising placement given that Hala sustains the Kree, one of the most formidable species catalogued by the Engineers. Because a Type I threshold scales with the cross-sectional area a planet presents to its star, and that area scales with the square of the planet's radius, Hala's greater bulk alone pushes its Type I threshold to roughly 3.6 times Earth's, independent of Pama's own output.
+
+[[Xandar (The One Who Theorizes)|Xandar]] shares Hala's bulk composition but not its scale: its mass and radius sit close enough to Earth's that its Type I threshold, assuming the same habitable-zone insolation, comes out effectively identical to Earth's own. What sets Xandar's reference frame apart is its home system, [[Tranta (The One Who Theorizes)|Tranta]], a trinary composed of a G0IV subgiant, a G0V main-sequence star, and a K0III giant. For Type II purposes, Engineer methodology treats a civilization's threshold as the total luminosity available within its home system rather than the output of any single star, so Tranta's three components are summed together. The K0III giant alone contributes the overwhelming majority of that total, its luminosity dwarfing both of its companions combined, which pushes Xandar's Type II threshold well above Earth's despite Xandar itself being no larger than the planet it orbits three stars instead of one.
+
+A third case, [[Aerie (The One Who Theorizes)|Aerie]], homeworld of the [[Shi'ar (The One Who Theorizes)|Shi'ar]], shares the same bulk composition, mass, and radius as Earth, yielding an identical Type I threshold. Its star, Sharra, is an A6VI, whose imminent death eventually drove the Shi'ar to construct [[Chandilar (The One Who Theorizes)|Chandilar]], an artificial world built around K'ythri, a more stable G7V star, as a means of escape. The reference values below consider only Aerie itself, prior to that relocation.
+
+{| class="wikitable" style="text-align:center;"
+|-
+! Reference Frame !! Type I !! Type II !! Type III
+|-
+| [[Earth (The One Who Theorizes)|Earth]] / Sun / Milky Way || 1.7 x 10&lt;sup&gt;17&lt;/sup&gt; W || 3.8 x 10&lt;sup&gt;26&lt;/sup&gt; W || 5.7 x 10&lt;sup&gt;36&lt;/sup&gt; W
+|-
+| [[Hala (The One Who Theorizes)|Hala]] / Pama / Large Magellanic Cloud || 6.1 x 10&lt;sup&gt;17&lt;/sup&gt; W || 6.1 x 10&lt;sup&gt;25&lt;/sup&gt; W || 1.1 x 10&lt;sup&gt;36&lt;/sup&gt; W
+|-
+| [[Xandar (The One Who Theorizes)|Xandar]] / Tranta / Andromeda || 1.7 x 10&lt;sup&gt;17&lt;/sup&gt; W || 2.5 x 10&lt;sup&gt;28&lt;/sup&gt; W || 9.7 x 10&lt;sup&gt;36&lt;/sup&gt; W
+|-
+| [[Aerie (The One Who Theorizes)|Aerie]] / Sharra / Triangulum Galaxy || 1.7 x 10&lt;sup&gt;17&lt;/sup&gt; W || 2.2 x 10&lt;sup&gt;27&lt;/sup&gt; W || 1.5 x 10&lt;sup&gt;36&lt;/sup&gt; W
+|}
+
+Notably, while Hala's Type I threshold sits well above Earth's, a direct consequence of the Kree homeworld's greater mass and radius, its Type II threshold remains close to Earth's own, since Pama, a K5V star, is intrinsically dimmer than the Sun's G2V classification, largely offsetting the difference. Xandar, sharing Hala's composition but not its bulk, matches Earth almost exactly at Type I, yet its Type II threshold sits roughly two orders of magnitude higher, a consequence of Tranta's giant component rather than of Xandar's own size. This illustrates precisely why the Kardashev Scale cannot be treated as a single fixed ladder below Type IV: a civilization's tier is only ever meaningful once its reference frame is specified alongside it.
+
+==Known Civilizations==
+The following classifications, drawn from Engineer and successor records, illustrate how widely a civilization's Kardashev Type can vary even among species sharing the same homeworld. The great spacefaring empires stand at the far end of the scale that Earth-bound civilizations rarely approach.
+
+{| class="wikitable" style="text-align:center;"
+|-
+! Civilization !! Reference !! Approximate K !! Notes
+|-
+| [[Human|Humanity]] (modern era) || [[Earth (The One Who Theorizes)|Earth]] || 0.73 || Baseline for present-day human technology.
+|-
+| [[Wakanda (The One Who Theorizes)|Wakanda]] (circa 5000 B.C.) || [[Earth (The One Who Theorizes)|Earth]] || 0.73 || Matched present-day humanity's tier at the time of the [[Deviants (The One Who Theorizes)#Earth|Great Cataclysm]], millennia ahead of the rest of the planet.
+|-
+| Ancestors of the [[Talokanil (The One Who Theorizes)|Talokanil]] (900 A.D.) || [[Earth (The One Who Theorizes)|Earth]] || -0.23 || Score of the rest of humanity at the same point in history, prior to [[Vibranium (The One Who Theorizes)|Vibranium]] exposure.
+|-
+| [[Talokan (The One Who Theorizes)|Talokan]] (pre-Age of Exploration) || [[Earth (The One Who Theorizes)|Earth]] || 0.73 || Reached Wakanda's Great Cataclysm-era tier within a few centuries of first contact with Vibranium.
+|-
+| [[Wakanda (The One Who Theorizes)|Wakanda]] and [[Talokan (The One Who Theorizes)|Talokan]] (modern era) || [[Earth (The One Who Theorizes)|Earth]] || 1.12 || Surpassed Earth's Type I threshold; the most technologically advanced society on the planet.
+|-
+| [[Kree Empire (The One Who Theorizes)|Kree Empire]] || [[Hala (The One Who Theorizes)|Hala]] || 3.0 || Colonized and dominated the entire Large Magellanic Cloud.
+|-
+| [[Shi'ar Empire (The One Who Theorizes)|Shi'ar Empire]] || [[Aerie (The One Who Theorizes)|Aerie]] || 3.0 || Colonized and dominated the entire Triangulum Galaxy.
+|-
+| [[Nova Empire (The One Who Theorizes)|Nova Empire]] || [[Xandar (The One Who Theorizes)|Xandar]] || 2.9 || Fully conquered a single spiral arm of Andromeda, though its practical influence extends well beyond its formal borders.
+|-
+| [[Skrull Empire (The One Who Theorizes)|Skrull Empire]] (height) || [[Skrullos (The One Who Theorizes)|Skrullos]] || 2.9 || Peak territorial and technological extent, prior to its decline.
+|-
+| [[Skrull Empire (The One Who Theorizes)|Skrull Empire]] (present) || [[Earth (The One Who Theorizes)|Earth]] || ~2.0 || Diminished from its former height; barely exceeds its own Type II threshold in its current state.
+|}
+
+[[Category:Concepts]] 
+[[Category:Concepts by The One Who Theorizes]]</text>
+      <sha1>kf462hbcn4o4hvyatnpkso4kwimd5lh</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Adaptive Gene (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>49191</id>
+    <revision>
+      <id>145355</id>
+      <parentid>145354</parentid>
+      <timestamp>2026-08-04T01:44:03Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <minor/>
+      <comment>The One Who Theorizes moved page [[Adaptative Gene (The One Who Theorizes)]] to [[Adaptive Gene (The One Who Theorizes)]]</comment>
+      <origin>145354</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="9053" sha1="6uek385gmpegpgtfv945y37kjs103nm" xml:space="preserve">{{DISPLAYTITLE:Adaptive Gene}} 
+{{Property|The One Who Theorizes}} 
+The '''Adaptive Gene''' is a hereditary genetic trait found in certain human lineages that allows the body to metabolize mutagenic stimuli into a controlled biological transformation instead of succumbing to it. Where an ordinary [[Humans|human]] exposed to a lethal mutagenic event would suffer radiation sickness, genetic rejection, cellular necrosis or outright death, a carrier of the Adaptive Gene survives the same exposure and, in most cases, gains superhuman abilities as a direct result. Those individuals are collectively known as '''Mutates'''.
+
+==Origin== 
+Of the species descended from ''Homo heidelbergensis'' and the [[Deviants (The One Who Theorizes)|Deviants]]' unstable genome, namely [[Humans|Homo sapiens]], [[Mutants (The One Who Theorizes)|Homo superior]] and ''[[Witches (The One Who Theorizes)|Homo magi]]'' (disregarding the extinct ''Homo neanderthalensis'' and Denisovans), baseline humans inherited the least of the Deviants' adaptive and mutative potential, making them the most biologically fragile of the surviving lineages.
+
+This changed as ''Homo sapiens'' interbred with its sister human species during prehistory: with Neanderthals in Europe and with Denisovans in Asia and Oceania. These unions reintroduced fragments of the Deviant-derived instability that ''Homo sapiens'' had otherwise lost, concentrated in certain lineages as a single hereditary locus. Carriers of this locus are able to intercept cellular damage caused by a mutagenic agent and use it as a template for controlled biological reorganization, rather than letting the damage run its course unchecked.
+
+Because the trait descends directly from interbreeding events specific to certain geographic populations, it is not evenly distributed. Lineages with little to no Neanderthal or Denisovan ancestry are correspondingly less likely to carry a functional copy of the gene.
+
+==Mechanism== 
+The Adaptive Gene is purely reactive. Unlike the [[Mutants (The One Who Theorizes)#Creation|X-Gene]], which activates on its own in response to internal stress, trauma or puberty, the Adaptive Gene remains completely inert without an external mutagenic trigger, such as radiation, foreign genetic material, or an exotic serum. Absent that trigger, a carrier can live their entire life without ever learning they possess the gene.
+
+Once triggered, the gene does not resist the mutagen; it processes it. The exact outcome depends on the nature of the trigger itself, which has led researchers to informally classify its manifestation into three broad types.
+
+===Hybridization=== 
+When the mutagenic trigger carries foreign genetic material, such as the bite of a genetically-altered animal, the Adaptive Gene splices the two genomes together instead of rejecting the intrusion. The exchange runs in both directions, altering the donor organism as well as the carrier, and produces a stable human/animal hybrid rather than two incompatible sets of DNA fighting for dominance.
+
+===Energetic Metabolization=== 
+When the mutagenic trigger is a form of raw energy, such as gamma or cosmic radiation, the Adaptive Gene functions as a translator, converting what would otherwise be catastrophic cellular damage into a directed biological restructuring. The transformation is guided and active rather than the slow, passive mutation seen across generations of environmental exposure, such as the vibranium-affected herb that gave rise to the [[Talokanil (The One Who Theorizes)|Talokanil]].
+
+===Hereditary Replication=== 
+The Adaptive Gene does not always require direct exposure to a raw mutagen. When a carrier receives biological material, such as blood, from another carrier whose gene has already processed a mutation, the recipient's gene can recognize and replicate the resulting transformation instead of processing the original stimulus from scratch.
+
+==Stability and Risk== 
+The severity of the initial exposure and the condition of the carrier's body at the moment of exposure both affect how stable the resulting transformation is. Raw, unprocessed mutagenic exposure carries the highest risk of failure, instability or death, even among carriers, since the gene must reorganize the damage from nothing. Genetic material that has already been filtered through another carrier's Adaptive Gene, such as a blood transfusion, is comparatively predictable, but only if the recipient's own biology is otherwise stable; if the carrier's body has already been altered or destabilized by a prior exposure, the gene is processing a mutation on top of a compromised baseline, and the result tends to be far less controlled.
+
+This variance also explains why expression of the gene itself is not binary. Carriers vary in how effectively their copy of the gene can process a given mutagen, meaning the same exposure or the same serum can transform one carrier cleanly while destabilizing another.
+
+==Scope and Limitations== 
+The Adaptive Gene does not explain every case of a human surviving what should have killed them. It only intervenes when the threat is genuine mutagenic damage that the body has no other means of surviving, and even then, it can only work with what the body gives it.
+
+It plays no role in the success of the [[Super Soldier Serum (The One Who Theorizes)|Super Soldier Serum]], since Vita-Radiation itself stabilizes the transformation directly. A carrier of the Adaptive Gene has no particular advantage over a non-carrier in that process, which is why Project Rebirth's candidates were not screened for it.
+
+It likewise plays no role in [[Extremis (The One Who Theorizes)|Extremis]] failures. When Extremis fails, it is because the body rejects the formula or the dosage is mishandled, not because of unprocessed mutagenic damage. There is no damage for the Adaptive Gene to metabolize, so a carrier is no safer from a bad dose of Extremis than anyone else.
+
+==Known Carriers and Manifestations== 
+===Hybridization=== 
+*[[Spider-Man (Prime Reality)|Peter Parker]] and [[Silk (Prime Reality)|Cindy Moon]] were both bitten by the [[Spider Goddess (Prime Reality)|same genetically-modified spider]]. In an ordinary human, the bite would have simply been venomous. In both of them, the Adaptive Gene triggered a bidirectional hybridization, granting each of them arachnid physiology and abilities. 
+*Curt Connors injected himself with a serum derived from reptilian DNA in an attempt to regrow his missing arm. The Adaptive Gene spliced the reptilian genetic material into his own instead of rejecting it, transforming him into the [[Lizard (Prime Reality)|Lizard]].
+
+===Energetic Metabolization=== 
+*[[Hulk (Prime Reality)|Bruce Banner]] attempted to recreate the Super Soldier Serum using gamma radiation instead of Vita-Radiation. Any other test subject would have suffered a fatal dose of acute radiation syndrome; Banner's Adaptive Gene metabolized the exposure instead, transforming him into the [[Hulk (Prime Reality)|Hulk]]. 
+*The members of the [[Fantastic Four (team) (The One Who Theorizes)|Fantastic Four]] all carried the Adaptive Gene, which allowed their exposure to cosmic radiation during their space mission to reshape their biology into their respective powers instead of killing them. 
+*Max Dillon was subjected to a massive electrical discharge that should have killed him outright. His Adaptive Gene metabolized the surge instead, restructuring his body around the electricity and turning him into [[Electro (Prime Reality)|Electro]]. 
+*Flint Marko was caught in an experimental particle physics accident involving irradiated sand. Rather than being obliterated, his Adaptive Gene fused his body with the sand at a cellular level, transforming him into [[Sandman (Prime Reality)|Sandman]].
+
+===Hereditary Replication=== 
+*[[She-Hulk (Prime Reality)|Jennifer Walters]] shares the Adaptive Gene with her cousin Bruce Banner. When she received a transfusion of his blood, her gene did not process raw gamma radiation, but instead replicated the transformation already resolved in Banner's blood, granting her a controlled and stable version of his condition as She-Hulk. 
+*[[Abomination (Prime Reality)|Emil Blonsky]] also carried the Adaptive Gene and was likewise exposed to Hulk's blood, but his body had already been altered by an earlier experimental serum. With no stable baseline for the gene to build on, the mutation compounded on top of the existing instability instead of resolving cleanly, and he was warped into a monstrous, uncontrolled form as the Abomination.
+
+===Gamma Mutates=== 
+'''Gamma Mutates''' is not a species or race in its own right, but an informal classification for Adaptive Gene carriers whose defining trigger, whether direct or inherited, traces back to gamma radiation. [[Hulk (Prime Reality)|Bruce Banner]], [[She-Hulk (Prime Reality)|Jennifer Walters]] and [[Abomination (Prime Reality)|Emil Blonsky]] are all considered Gamma Mutates.
+
+[[Category:Concepts]] 
+[[Category:Concepts by The One Who Theorizes]] 
+[[Category:Humans]]</text>
+      <sha1>6uek385gmpegpgtfv945y37kjs103nm</sha1>
+    </revision>
+  </page>
+</mediawiki>

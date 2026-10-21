@@ -1,0 +1,1065 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Marvel Cinematic Universe Fanon Wiki</sitename>
+    <dbname>marvelcinematicuniversefanon</dbname>
+    <base>https://marvel-cinematic-universe-fanon.fandom.com/wiki/Marvel_Cinematic_Universe_Fanon_Wiki</base>
+    <generator>MediaWiki 1.43.9</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Marvel Cinematic Universe Fanon Wiki</namespace>
+      <namespace key="5" case="first-letter">Marvel Cinematic Universe Fanon Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Far Shore (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>38714</id>
+    <revision>
+      <id>143899</id>
+      <parentid>143851</parentid>
+      <timestamp>2026-07-20T02:24:28Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>143899</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4678" sha1="c5s25goxp8atnpqh5aqdstc1lyufz4u" xml:space="preserve">{{DISPLAYTITLE:Far Shore}}
+{{Property|The One Who Theorizes}}
+{{Location
+|name=Far Shore
+|creator=[[One Above All (The One Who Theorizes)|One Above All]]
+|ruler=[[Oblivion (The One Who Theorizes)|Oblivion]]
+|location=[[Multiverse/The One Who Theorizes#Ninth Dimension|Ninth Dimension]]
+|residents=[[Kang the Conqueror (Unknown Reality)|Kang the Conqueror]]&lt;br&gt;[[Kang the Conqueror (Reality 6311)|Kang the Conqueror]]&lt;br&gt;[[Doctor Doom (Reality 828)|Doctor Doom]]&lt;br&gt;[[Thanos (Reality 082024)|Thanos]]
+|film=''[[Avengers: Coven of Chaos (The One Who Theorizes)|Avengers: Coven of Chaos]]''&lt;br&gt;''[[Avengers: The Kang Dynasty (The One Who Theorizes)|Avengers: The Kang Dynasty]]''&lt;br&gt;''[[Avengers: Secret Wars - Part I (The One Who Theorizes)|Avengers: Secret Wars - Part I]]''&lt;br&gt;''[[Avengers: Secret Wars - Part II (The One Who Theorizes)|Avengers: Secret Wars - Part II]]''
+|tv series=[[Loki (TV series) (The One Who Theorizes)|Loki]] &lt;small&gt;(mentioned)&lt;/small&gt;&lt;br&gt;''[[Void of Thrones (TV series) (The One Who Theorizes)|Void of Thrones]]''
+}}
+The '''Far Shore''', also known as the '''Ginnugagap''' or '''Primordial Chaos''', is a primordial extradimensional expanse ontologically anchored to the [[Multiverse/The One Who Theorizes#Ninth Dimension|Ninth Dimension]], yet existing completely beyond the structure of the [[Multiverse/The One Who Theorizes|Multiverse]], space-time and conventional reality. It is neither a universe nor a dimension in the traditional sense, but an endless realm of unbeing that predates the creation of the Multiverse itself and into which all creation will ultimately return.
+
+Existing at the absolute edge of creation, the Far Shore marks the boundary between the Omniverse and [[The Mystery (The One Who Theorizes)|the Mystery]], serving as the final threshold before the unknowable realms beyond existence. It is ruled by the [[Abstract Entities (The One Who Theorizes)|Abstract Entity]] [[Oblivion (The One Who Theorizes)|Oblivion]], whose domain encompasses absolute nonexistence and the inevitable end of all things.
+
+Owing to its complete separation from the Multiverse and the impossibility of escaping its boundaries through any conventional means, the Far Shore became the ultimate prison for threats that even the [[Void at the End of Time (The One Who Theorizes)|Void at the End of Time]] could no longer contain. Throughout history, numerous multiversal conquerors have been exiled there, including at least two variants [[Kang the Conqueror (Unknown Reality)|of]] [[Kang the Conqueror (Reality 6311)|Kang the Conqueror]], [[Doctor Doom (Reality 828)|Doctor Doom]] and a variant of [[Thanos (Reality 082024)|Thanos]].
+
+== Characteristics ==
+The Far Shore is ontologically rooted in the Ninth Dimension, yet it does not exist ''within'' the Omniverse's topology. Rather, it occupies a state of absolute exteriority, detached from every Multiverse, every Megaverse and every lower-dimensional framework. It has no measurable position, no spatial coordinates and no temporal progression, existing as an infinite metaphysical horizon beyond creation itself.
+
+Although inaccessible from within the Far Shore, the entirety of the Multiverse can be perceived as a finite structure suspended against the endless primordial void. Every universe, timeline and dimension exists as only a minute fragment of reality when viewed from this higher perspective.
+
+As the primordial source from which creation emerged, the Far Shore exists in a perpetual state of nonbeing. Space, time, entropy and even death possess no meaning within its boundaries. Consequently, those exiled there neither age nor experience the passage of time, remaining indefinitely suspended unless removed by the direct intervention of a [[Abstract Entities (The One Who Theorizes)|Abstract Entity]].
+
+The Far Shore also serves as the final threshold before [[The Mystery (The One Who Theorizes)|the Mystery]], the unknowable realms lying beyond the Omniverse, making it the furthest confirmed frontier of existence.
+
+==Notable Inhabitants==
+*[[Oblivion (The One Who Theorizes)|Oblivion]]
+*[[Kang the Conqueror (Unknown Reality)|Kang the Conqueror]]
+*[[Kang the Conqueror (Reality 6311)|Kang the Conqueror]]
+*[[Doctor Doom (Reality 828)|Doctor Doom]]
+*[[Thanos (Reality 082024)|Thanos]]
+
+[[Category:Locations]]
+[[Category:Dimensions]]
+[[Category:Void of Thrones (The One Who Theorizes) Locations]]
+[[Category:Avengers: The Kang Dynasty (The One Who Theorizes) Locations]]
+[[Category:Avengers: Secret Wars - Part I (The One Who Theorizes) Locations]]
+[[Category:Avengers: Secret Wars - Part II (The One Who Theorizes) Locations]]
+[[Category:Locations by The One Who Theorizes]]</text>
+      <sha1>c5s25goxp8atnpqh5aqdstc1lyufz4u</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Multiverse/The One Who Theorizes</title>
+    <ns>0</ns>
+    <id>38338</id>
+    <revision>
+      <id>145324</id>
+      <parentid>145323</parentid>
+      <timestamp>2026-08-03T19:20:55Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>145324</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="17188" sha1="sct0x2a1rae122hwtaydrh6ovatdlqy" xml:space="preserve">{{DISPLAYTITLE:Multiverse}}
+{{Property|The One Who Theorizes}}
+{{Location
+|name = Multiverse
+|image = Loki multiverse.webp
+|creator=[[One Above All (The One Who Theorizes)|One Above All]]
+|ruler=[[Loki (Nexus Event-2012/246)|Loki]]&lt;br&gt;[[Loki (Reality 96576)|She Who Remains]] &lt;small&gt;(formerly)&lt;/small&gt;
+}}
+The '''Multiverse''' is the aggregate of all dimensions and parallel realities in existence, created by the [[One Above All (The One Who Theorizes)|One Above All]]. Although dimensions are just portions of reality within a universe, there are also parallel universes that coexist with one another. The Multiverse is believed to be explained by the eternal inflation system; however, the exact nature of its existence is largely unknown to its inhabitants. The Multiverse is complex and has multiple layers, with a hierarchy system over the different levels of reality, where each is derived from the Prime Reality. Since the Celestial War, reality has gone through [[The Natural Order (The One Who Theorizes)#Multiversal Cycles|cycles]] of destruction and renewal. Multiverses have a natural lifespan, although they can also end early due to other means.
+
+Once the [[Multiversal War (The One Who Theorizes)|Multiversal War]] was brought to an end, [[Loki (Reality 96576)|She Who Remains]] and deleted all the realities, enclosing the Prime Reality in an eternal time loop and minimising quantum fluctuations as most as she could; branches were allowed as long as they didn't deviate much from the Prime Reality's history, existing as parallel timelines that are physically stacked together (at least from a 7-dimensional point of view). To protect the Prime Reality, the [[Time Variance Authority (The One Who Theorizes)|Time Variance Authority]] was created. 
+
+Once She Who Remains was pruned and exilied to the [[Void at the End of Time (The One Who Theorizes)|Void at the End of Time]], her control over the Prime Reality stopped, freeing it from the temporal loops and allowing branches to form freely again, fully recreating the Multiverse.
+
+== Multiversal Structure ==
+=== Multiversal Yggdrasill ===
+The Multiversal Yggdrasill is the primordial cosmic framework that contains the potential for all possible universes and timelines within a specific Multiverse. Its central trunk represents the Sacred Timeline of Prime Reality, the origin and reference point for all realities. 
+
+The Yggdrasill generates primary branches, which represent major divergences or “primordial instances” in the Multiverse. Each primary branch gives rise to a new local Big Bang, which creates a set of physical laws and specific initial conditions. These conditions generate a distinct universe, such as Earth-838 or Earth-10005. 
+
+Each time a [[The Natural Order (The One Who Theorizes)#Multiversal Cycles|multiversal renewal cycle]] is completed, a new Multiversal Yggdrasil is created, and the previous one is kept preserved and frozen in [[The Mystery (The One Who Theorizes)|the Mystery]]. 
+
+=== Local Tree ===
+After a local Big Bang occurs, it develops into a Local Tree with its own Sacred Timeline. This tree represents all the timelines and possibilities within that universe. For example, the Earth-838 tree would contain all the possible branches of that specific universe, such as alternate versions of the Illuminati or divergent outcomes to major events, being the 838 Local Multiverse. 
+
+Although each local tree is independent in its structure and internal dynamics, it remains connected to the Multiversal Yggdrasill. This connection is made through invisible cosmic filaments that ensure an interconnection between all the trees.
+
+The eternal inflation and the continuous emergence of new branches of Yggdrasill ensure the creation of new trees. These trees can be born from secondary branches of Yggdrasill or even as an independent expansion, depending on the conditions of the Multiverse.
+
+=== Sacred Timelines ===
+The Sacred Timelines, also referred as Alternate Realities, Realities or Universes, are the primary paths of evolution within each universe, representing the unique development and history of that particular universe from its Big Bang onward, each with its own laws of nature and initial conditions, while also being the trunk of the Local Trees where all branches come from. 
+
+The flow of time of the Sacred Timelines is immutable, traveling to the past or future to change them will only result in a new branch emerging, as the simple existence of someone at a point in time different from theirs already generates enough fluctuation to for a branch to emerge, and only doing [[The Natural Order (The One Who Theorizes)#Time Travel|time travel]] through specific methods. However, when this universe is visited by someone that is not from this universe, it will be unable to branch as long as the visitor is in the universe.
+
+Only [[Abstract Entities (The One Who Theorizes)|Cosmic Entities]], [[The Natural Order (The One Who Theorizes)#Nexus Beings|Nexus Beings]], [[The Natural Order (The One Who Theorizes)#Anchor Beings|Anchor Beings]] and a God of Stories are able to alter the time flow of Sacred Timelines without creating timeline branches.
+
+=== Branches ===
+A Branch is an alternative universe created by a quantum fluctuation and is part of a Local Tree, the branches are infinite and represent the infinity of outcomes and alternative paths for events, and can a branch can also branch into another branches.
+
+However, when this universe is visited by someone that is not from this universe, it will be unable to branch as long as the visitor is in the universe.
+
+== Planes of Existence ==
+The Planes of Existence represent different planes through which reality unfolds, created by the [[One Above All (The One Who Theorizes)|One Above All]]. Each Plane provides a distinct perspective or capability, allowing beings to perceive and interact with existence at varying levels of complexity. These layers are hierarchical and each layer provides a different scope of reality, ranging from the most basic to the all-encompassing.
+
+Several extradimensional domains are ontologically anchored to these dimensions despite not existing within the dimensions themselves.
+
+=== Fourth Dimension ===
+According to Mobius, time as most perceive it, with past, present and future being distinct things, only exists from the point of view of those who live in the Third Dimension. In the Fourth Dimension, this does not exist, a 4-dimensional being would see every person and object in the Third Dimension at every point of their existence, from beginning to end, all at once. The [[Time Variance Authority (The One Who Theorizes)|Time Variance Authority]] exists here, it explain how they can observe and interect with any moment, because past and future are the same thing to them
+
+=== Fifth Dimension ===
+The Fifth Dimension is a higher plane of existence where it's possible to see all the branches of a universe. 
+
+Notable beings known to inhabit the Fifth Dimension are the [[Watchers (The One Who Theorizes)|Watchers]], with each of them being assigned to watch over a specific Sacred Timeline and its branches.
+
+=== Sixth Dimension ===
+The Sixth Dimension is a higher plane of existence where it's possible to see a entire Local Tree. 
+
+[[America Chavez (The One Who Theorizes)|America Chavez]] and her [[Fuertonas (The One Who Theorizes)|species]] were considered 6-dimensional beings, because they can travel through all realities and branches of any Local Tree and have the potential to control a entire Local Tree.
+
+=== Seventh Dimension ===
+The Seventh Dimension is a higher plane of existence where it's possible to see the entire Multiversal Yggdrasill.
+
+A entity native from the Seventh Dimension is called a God or Goddess of Stories. A God of Stories is an extremely powerful being, who transcends space and time, and is capable of completely controlling everything within the Megaverse.
+
+A God of Stories has absolute control over all aspects of reality, capable of manipulating everything that exists within a Multiversal Yggdrasill, even altering the structure itself into the form that pleases them most, being virtually omnipotent, omniscient and omnipresent over the lesser planes of existence.
+
+=== Eighth Dimension ===
+The Eighth Dimension, also called Megaverse, is a higher plane of existence where it's possible to see worlds that are completely different and alien in structure and nature, being made and structured way beyond the three-dimensional logic, and also all Multiversal Yggdrasils extant.
+
+Notable beings known to inhabit the Eighth Dimension are the [[Celestials (The One Who Theorizes)|Celestials]], [[Aspirants (The One Who Theorizes)|Aspirants]] and the [[Beyonders (The One Who Theorizes)|Beyonders]].
+
+The most notable dimension here is the [[Void at the End of Time (The One Who Theorizes)|Void at the End of Time]].
+
+=== Ninth Dimension ===
+The Ninth Dimension, also called Omniverse, is a higher plane of existence, encompassing everything that exist, its also where the "source code" that creates every existing and imaginable universe originates.
+
+Notable beings known to inhabit the Ninth Dimension are the [[Abstract Entities (The One Who Theorizes)|Abstract Entities]], beings that have absolute power over everything within the Omniverse.
+
+=== Tenth Dimension ===
+The Tenth Dimension is the highest plane of existence, encompassing absolutely everything that exist and doesn't exist, including things that make no sense by any standard.
+
+The only known 10-dimensional being is the [[One Above All (The One Who Theorizes)|One Above All]], the most powerful entity in existence and the creator of all, able to create, manipulate and destroy entire Omniverses.
+
+=== Outside ===
+Even while ignoring the different dimensions that make up each reality, there are many layers to the Multiverse. Starting within a single universe, going beyond will enter the [[Superflow (The One Who Theorizes)|Superflow]], the space between universes. Going beyond further will enter the [[Neutral Zone (The One Who Theorizes)|Neutral Zone]], the furthest possible point of the Multiverse, where matter and antimatter can coexist. While locations like the Neutral Zone are outside all universes, they are still contained within the Multiverse. The '''Outside''' refers to regions completely outside the Multiverse and beyond Eternity's influence.
+
+In the [[Far Shore (The One Who Theorizes)|Far Shore]], there is no space/time or death. After the Shaper of Worlds died and fell into oblivion, he saw what lay beyond: In the Far Shore, nothing dies -- everything lives. Anything beyond the Far Shore is called [[The Mystery (The One Who Theorizes)|the Mystery]], which includes the so-called '''Upper Realms''' like the [[Beyond (The One Who Theorizes)|Beyond]], Overspace, the Well Beyond the Worlds, the [[White Hot Room (The One Who Theorizes)|White Hot Room]], the City of Judgment, the [[Land of Couldn't-Be-Shouldn't-Be (The One Who Theorizes)|Land of Couldn't-Be-Shouldn't-Be]], and the Dimension of Manifestations. Beyond them lies the [[House of Ideas (The One Who Theorizes)|House of Ideas]] and more, because the Mystery is infinite.
+
+== Dimensions/Realms ==
+In addition to the "Earthly Plane", the dimension where Earth is located, there are a wide variety of another dimensions (portions of reality within a universe):
+
+{|width=100% class="wikitable"
+|-
+!width="15%"|Dimension
+!width="15%"|Image
+|-
+|style="text-align:center"|'''[[Yggdrasill (The One Who Theorizes)|Yggdrasill]]'''
+|style="text-align:center"|[[File:Yggdrasil.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Dark Dimension (The One Who Theorizes)|Dark Dimension]]'''
+|style="text-align:center"|[[File:DarkDimension.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Crossroads (The One Who Theorizes)|Crossroads]]'''
+|style="text-align:center"|[[File:SelvigLession.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Quantum Realm (The One Who Theorizes)|Quantum Realm]]'''
+|style="text-align:center"|[[File:QuantumRealm.png|center|250px]]
+|-
+|style="text-align:center"|'''[[K'un-Lun (The One Who Theorizes)|K'un-Lun]]'''
+|style="text-align:center"|[[File:KunLun.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Hell (The One Who Theorizes)|Hell]]'''
+|style="text-align:center"|[[File:Hell.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Astral Dimension (The One Who Theorizes)|Astral Dimension]]'''
+|style="text-align:center"|[[File:AstralDimension.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Mirror Dimension (The One Who Theorizes)|Mirror Dimension]]'''
+|style="text-align:center"|[[File:MirrorDimension.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Actiniaria Dimension (The One Who Theorizes)|Actiniaria Dimension]]'''
+|style="text-align:center"|[[File:ActinariaDimension.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Flowering Incense Dimension (The One Who Theorizes)|Flowering Incense Dimension]]'''
+|style="text-align:center"|[[File:FlowIncense.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Mandelibus Dimension (The One Who Theorizes)|Mandelibus Dimension]]'''
+|style="text-align:center"|[[File:Mandelibus.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Grass Jelly Dimension (The One Who Theorizes)|Grass Jelly Dimension]]'''
+|style="text-align:center"|[[File:GrassJelly.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Quadriverse (The One Who Theorizes)|Quadriverse]]'''
+| rowspan="2" | &lt;center&gt;-&lt;center/&gt;
+|-
+|style="text-align:center"|'''[[Realm of Madness (The One Who Theorizes)|Realm of Madness]]'''
+|-
+|style="text-align:center"|'''[[Soulworld (The One Who Theorizes)|Soulworld]]'''
+|style="text-align:center"|[[File:Soulworld.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Fear Dimension (The One Who Theorizes)|Fear Dimension]]'''
+|style="text-align:center"|[[File:FearDimension.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Nexus of All Realities (The One Who Theorizes)|Nexus of All Realities]]'''
+|style="text-align:center"|[[File:NexusofAllRealities.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Ta Lo (The One Who Theorizes)|Ta Lo]]'''
+|style="text-align:center"|[[File:TaLo.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Fault (The One Who Theorizes)|Fault]]'''
+|style="text-align:center"|[[File:Fault.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Gap Junction (The One Who Theorizes)|Gap Junction]]'''
+|style="text-align:center"|[[File:GapJunction.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Jinnistan (The One Who Theorizes)|Jinnistan]]'''
+|style="text-align:center"|[[File:QuantumZone.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Omnipotence City (The One Who Theorizes)|Omnipotence City]]'''
+|style="text-align:center"|[[File:OmnipotenceCity.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Shadow Dimension (The One Who Theorizes)|Shadow Dimension]]'''
+|style="text-align:center"|[[File:ShadowRealm.png|center|250px]]
+|-
+|style="text-align:center"|'''[[Eternity Realm (The One Who Theorizes)|Eternity Realm]]'''
+|style="text-align:center"|[[File:EternityRealm.png|center|250px]]
+|-
+|}
+
+== Known Universes ==
+*'''[[Prime Reality (The One Who Theorizes)|Prime Reality]]'''
+**Nexus Event-2012/246
+**Nexus Event-956 A.D./28
+**[[Reality 96576 (The One Who Theorizes)|Reality 96576]]
+**[[Reality 617 (The One Who Theorizes)|Reality 617]]
+**[[Reality 811 (The One Who Theorizes)|Reality 811]]
+**[[Reality 828 (The One Who Theorizes)|Reality 828]]
+**[[Reality 838 (The One Who Theorizes)|Reality 838]]
+**[[Reality 954 (The One Who Theorizes)|Reality 954]]
+**[[Reality 94152 (The One Who Theorizes)|Reality 94152]]
+**[[Reality 1610 (The One Who Theorizes)|Reality 1610]]
+**[[Reality 6311 (The One Who Theorizes)|Reality 6311]]
+**Reality 82111
+**Reality 218218
+**Reality 51825
+**Reality 17516
+**Reality 91126
+**Reality 91233
+**Reality 89521
+**Reality 32938
+**Reality 72124
+**Reality 29929
+**Reality 122223
+**Reality 122323
+**Reality 122423
+**Reality 122523
+**Reality 122623
+**Reality 122723
+**Reality 122823
+**Reality 122923
+**'''[[Reality 10005 (The One Who Theorizes)|Sacred Timeline of Reality 10005]]'''
+***[[Realty 10005/Branch 114052001|Branch 114052001]]
+***[[Reality 10005/Branch 70012009|Branch 70012009]]
+**'''Sacred Timeline of Reality 26320'''
+** '''Sacred Timeline of Reality 701306'''
+**'''Sacred Timeline of Reality 121698'''
+***Branch 040126
+
+== Trivia ==
+*There is a comprehensive reality-naming system developed and used by the [[Time Variance Authority (The One Who Theorizes)|Time Variance Authority]]. When a new reality is cataloged, it receives the suffix TRN (Temporary Reality Number) and is designated "Reality TRN[Number]." Once it receives an official profile, a permanent number is assigned, and it is renamed "Reality [Number]." When referring to events at specific locations within that reality, it is common to use the naming convention "[Location]-[Reality Number]"—leading to designations such as Earth-838 or Xandar-625—and these names often completely replace the official designation.
+
+[[Category:Concepts]]
+[[Category:Locations by The One Who Theorizes]]</text>
+      <sha1>sct0x2a1rae122hwtaydrh6ovatdlqy</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Reality 94152 (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>38868</id>
+    <revision>
+      <id>145329</id>
+      <parentid>145327</parentid>
+      <timestamp>2026-08-03T19:23:17Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>145329</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1748" sha1="dddq8w55w5nxjhlxn3jamik4npa4w1t" xml:space="preserve">{{DISPLAYTITLE:Reality 94152}}
+{{Property|The One Who Theorizes}}
+{{Location
+|name=Reality 94152
+|location=[[Multiverse/The One Who Theorizes|Multiverse]]
+|notable=*[[Scarlet Witch (Reality 94152)|Wanda Maximoff]] &lt;small&gt;(formerly)&lt;/small&gt;
+|film=''[[Doctor Strange in the Multiverse of Madness (The One Who Theorizes)|Doctor Strange in the Multiverse of Madness]]'' &lt;small&gt;(mentioned)&lt;/small&gt;
+|tv series=''[[Agatha All Along (TV series) (The One Who Theorizes)|Agatha All Along]]'' &lt;small&gt;(mentioned)&lt;/small&gt;
+}}
+The '''Reality 94152''', also called '''Earth-94152''' and initially designated as '''Reality TRN955''', was a universe where [[Magic (The One Who Theorizes)#Necromancy|necromancy]] was common and never lost its ground.
+
+== History ==
+The Reality 94152 was created during the Middle Ages, when necromancers refused to submit to the oppression of the Catholic Church and fought back with all their might. Thus, [[Magic (The One Who Theorizes)#Necromancy|necromancy]] never lost its ground, in fact becoming much more common, with more and more people turning to this branch of magic. 
+
+Eventually, the [[The Natural Order (The One Who Theorizes)#Nexus Beings|nexus being]] of this reality, [[Scarlet Witch (Reality 955)|Wanda Maximoff]] turned to necromancy and [[Magic (The One Who Theorizes)#Dark Magic|dark magic]], but ended up being driven mad and corrupted by these branches of magic, and ended up draining all the life force and magical energy from her world, causing her death and then ceasing to exist. Maximoff, now known as Lore, became the last survivor of this reality.
+
+== Residents ==
+* [[Scarlet Witch (Reality 94152)|Wanda Maximoff/Lore]]
+
+[[Category:Alternate Universes]]
+[[Category:Locations by The One Who Theorizes]]</text>
+      <sha1>dddq8w55w5nxjhlxn3jamik4npa4w1t</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Reality 6311 (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>38425</id>
+    <revision>
+      <id>145346</id>
+      <parentid>145318</parentid>
+      <timestamp>2026-08-03T20:42:41Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <comment>Adding categories</comment>
+      <origin>145346</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="10093" sha1="fffq91r1944p0qzqx1inl6kmu5gkg9h" xml:space="preserve">{{Property|The One Who Theorizes}}
+{{Location 
+|name=Reality 6311
+|location=[[Multiverse/The One Who Theorizes|Multiverse]]
+|notable=*[[Kang the Conqueror (Reality 6311)|Kang the Conqueror]] &lt;small&gt;(formerly)&lt;/small&gt;
+|film = ''[[Ant-Man and the Wasp: Quantumania (The One Who Theorizes)|Ant-Man and the Wasp: Quantumania]]'' &lt;small&gt;(post-credits scene)&lt;/small&gt;
+|tv series = ''[[Loki (TV series) (The One Who Theorizes)|Loki]]''
+}}
+{{Quote|It's a TVA Guidebook. Perhaps you recognize it? It was delivered to me... when I was a child. Dropped into my life by some... divine hand.|[[Kang the Conqueror (6311 Reality)|Victor Timely]] to [[Ravonna Renslayer (Unknown Reality)|Ravonna Renslater]]}}
+The '''Reality 6311''', also called '''Earth-6311''', is a universe where a young [[Kang the Conqueror (6311 Reality)|Victor Timely]] was given a copy of the ''Time Variance Authority Official Handbook''.
+
+== History ==
+This universe was created in 1868, when [[Ravonna Renslayer (Unknown Reality)|Ravonna Renslayer]] arrived in this universe via a Timedoor. Appearing in Chicago, Illinois, Renslayer met with Miss Minutes in a barn, who relayed a directive from [[Loki (Reality 96576)|She Who Remains]]. Miss Minutes told Renslayer to drop a package containing the ''Time Variance Authority Official Handbook'' through the window of [[Kang the Conqueror (6311 Reality)|Victor Timely]]'s workshop, which she acted on. Hearing the sound of the handbook as it fell on his workshop's floor, Timely went over, picked up the handbook, and began to read its contents. Using the advanced knowledge contained in the book, She Who Remains hoped that Timely created inventions far greater than her and succeed her as leader of the Time Variance Authority.
+
+Using the knowledge found in the ''Time Variance Authority Official Handbook'', Timely created a variety of time-based inventions, which he housed in his Wisconsin laboratory due to the lower taxes of the state. Due to the limitations of his time's technology, Timely often faked his inventions during demonstrations. One of his inventions was a pair of Mechanical Trousers, which Timely gifted to a World's Columbian Exposition councilman. Another one of these inventions, the Temporal Loom, was patented by Timely and attracted the attention of multiple wealthy investors.
+
+Now that Renslayer had given Timely the handbook, she, alongside Miss Minutes, traveled forward in time to the 1893 World's Columbian Exposition, hoping to see if their interference with Timely paid off. While waiting for the day of Timely's demonstration at the event to come, Miss Minutes repeatedly terrorized the exposition's attendants as a ghostly apparition the local media dubbed the "Ghost Clock on Midway." In pursuit of Renslayer and Miss Minutes, [[Loki (Nexus Event-2012/246)|Loki]] and [[Mobius M. Mobius (Unknown Reality)|Mobius M. Mobius]] briefly visited Chicago in 1868 before using a Timedoor to follow Renslayer to the year 1893. Arriving in 1893, Loki and Mobius began searching the fairgrounds of the World's Columbian Exposition for Ravonna Renslayer and Miss Minutes. While searching the grounds, the pair came across Norway's pavilion with three wooden statues of [[Asgardians (The One Who Theorizes)|Asgardians]], which Loki called a "crass overgeneralization." When the two stepped away from the statues, Loki noticed a sign that advertised "Victor Timely and His Astounding Temporal Marvels", a demonstration that would be held later that night in the exposition's German Village Beer Hall. Knowing that Renslayer and Miss Minutes would be interested in an demonstration about time, Loki and Mobius planned to attend the event, hoping to catch Renslayer there. Renslayer, with Miss Minutes hiding alongside her in a bag, arrived in the German Village Beer Hall just as a polka band was finishing their set, with Loki and Mobius arriving shortly thereafter. Just before Timely's demonstration was set to begin, Mobius spotted Renslayer and attempted to pursue her, only to be stopped by Loki, who didn't want them to be spotted.
+
+When Victor Timely finished his demonstration, Mobius M. Mobius told Loki that they needed to take Timely back to the Time Variance Authority Office with them so that they could use his temporal aura to expand their Temporal Loom. As Timely walked off stage, he was intercepted by Ravonna Renslayer, who attempted to speak with him before being pushed aside by Robber Baron's men. Robber Baron, who watched Timely's presentation, offered to purchase the patent from Timely, but Timely rejected his offer and moved his way to the door. On his way there, Guy Pennyman III also attempted to purchase the Loom from Timely, which sparked a bidding war between Robber Baron and Pennyman. Robber Baron eventually won out with a final offer of one thousand dollars. Taking the money from Robber Baron, Timely headed outside, where Renslayer attemptted to continue her conversation with Timely before she was interrupted by Mobius and Loki. As Timely walked through the fairgrounds, the two parties attempted to get a word in with Timely before they were interrupted by Robber Baron, who confronted Timely after discovering that his Temporal Loom was a fake. This caused Timely to run, with the Robber Baron giving chase, as well as Renslayer, Mobius, and Loki. Making his way up to the ground's ferris wheel, Timely successfully tricked Robber Baron and his men into riding in one of the ferris wheels' carriages, allowing Timely to escape from their grasps. As a group of guests were exiting the next ferris wheel carriage, Loki held Timely by the collar before the two were escorted into the carriage by [[Loki (Nexus Event-956 A.D./28)|Sylvie Laufeydottir]] who was pointing her sword at them. As the ferris wheel began to turn again, Loki defended Timely from Laufeydottir, who had come to this universe to kill Timely due to him being a potential sucessor for She Who Remains. Loki attempted to convince Laufeydottir that Timely needed to live to save the Multiverse, but she refused to listen to him. As their carriage returned to the ground, Loki and Laufeydottir sent out blasts of magic that clashed with each other and sent Loki and Timely flying out of the carriage. While Mobius helped Loki get to his feet, Renslayer attended to Timely. 
+
+With Robber Baron now out of the ferris wheel as well, he returned to his pursuit of Timely. Not wanting to lose Timely again, Renslayer had Miss Minutes grow to giant size and scare the crowd, causing a distraction. While this didn't stop Robber Baron, Loki, Mobius, and Laufeydottir from continuing their pursuit of Timely, it gave him enough time to slip into his residence on the fairgrounds alongside Renslayer and Miss Minutes. Renslayer and Miss Minutes told him the story of He Who Remains and convinced him that Loki and Mobius weren't to be trusted. When Robber Baron began knocking at the door of Timely's abode, Renslayer and Miss Minutes followed Timely as climbed out the window so that he could head to his laboratory and retrieve his latest prototype. 
+
+Outside, they were confronted by Loki and Mobius, who began to chase the trio before the pair was cut off by Robber Baron and his goons. Using his magic, Loki blasted Robber Baron and his henchmen out of the way and continued his search for Timely alongside Mobius. However, Timely successfully evaded them by hiding in a nearby building's fake wall and boarded the ''S.S. Herron'' alongside Renslayer and Miss Minutes to make their way across Lake Michigan and to his laboratory.
+
+Aboard the ''S.S. Herron'', Victor Timely, Ravonna Renslayer, and Miss Minutes rested in one of the canoes strapped to the side of the steamboat. Timely learned that it was Renslayer who gave him the ''Time Variance Authority Official Handbook'' all those years ago. 
+
+At his laboratory, Timely gathered his things and was ready to leave for the Time Variance Authority Office, but Miss Minutes told him that they should instead lay low for a while. Renslayer then emerged from the shadows holding a prototype Time Stick, using it to threaten Timely. Loki and Mobius M. Mobius then burst through the lab's door, with Mobius attempting to talk Renslayer down, but his efforts were futile. Just as Renslayer was about to use the Time Stick on Timely, Sylvie Laufeydottir revealed herself and used a burst of magic to knock everyone else in the lab to the floor.
+
+Ready to kill Timely, Laufeydottir walked up to him with her sword out, but Timely pleaded for his life. Timely assured Laufeydottir that he wasn't She Who Remains and was free to make his own choices. Upon hearing this, she allowed Loki and Mobius to take him to the Time Variance Authority Office via a Timedoor. Loki and Mobius followed Timely through the Timedoor before Laufeydottir used her TemPad to banish Renslayer to the [[Citadel at the End of Time (The One Who Theorizes)|Citadel at the End of Time]].
+
+In the 31st century of this reality, Timely, now as Kang the Conqueror returned, and using the futuristic technology of that time he restored his costume and powers, then left it to continue his conquests. It is unclear what happened to this reality after that.
+==Residents==
+*Thor
+*Odin
+*Balder the Brave
+*Blair/Robber Baron
+*Ferdinand Lang
+*Guy Pennyman III
+*Henrietta Bauer
+*Horus
+*Hugo
+*Karl Böhm Graf
+*Osiris
+*Tim
+*[[Kang the Conqueror (6311 Reality)|Victor Timely]] &lt;small&gt;(formerly)&lt;/small&gt;
+
+==Landmarks==
+*Brazil
+*Bulgaria
+*China
+*Colombia
+*Egypt
+*France
+*German Empire
+*Guatemala
+*Japan
+*Mexico
+*Norway
+*Persia
+*Portugal
+*Russia
+*Scotland
+*South Korea
+*Spain
+*Sweden
+*Switzerland
+*Thailand
+*United Kingdom
+*United States of America
+**Chicago, Illnois
+***{{WPS|Midway Plaisance}}
+**Wisconsin
+***Victor Timely's Laboratory
+**Lake Michigan
+*Uruguay
+
+==Trivia==
+''To be added''
+
+==Behind the Scenes==
+''To be added''
+[[Category:Alternate Universes]]
+[[Category:Locations by The One Who Theorizes]]
+[[Category:Ant-Man and the Wasp: Quantumania (The One Who Theorizes) Locations]]
+[[Category:Loki (TV series) (The One Who Theorizes) Locations]]</text>
+      <sha1>fffq91r1944p0qzqx1inl6kmu5gkg9h</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Yggdrasill (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>43933</id>
+    <revision>
+      <id>140343</id>
+      <parentid>125612</parentid>
+      <timestamp>2026-05-01T19:57:21Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <comment>Adding categories</comment>
+      <origin>140343</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2848" sha1="2h6opjlek643fb5ql263fklw1vdrfh4" xml:space="preserve">{{DISPLAYTITLE:Yggdrasill}}
+{{Property|The One Who Theorizes}}
+{{Location
+|name=Yggdrasill
+|image=Yggdrasil.png
+|creator=[[Bor (Prime Reality)|Bor]]
+|ruler=[[Valkyrie (Prime Reality)|Valkyrie]]&lt;br&gt;[[Thor (Prime Reality)|Thor]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Hela (Prime Reality)|Hela]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Loki (Prime Reality)|Loki]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Odin (Prime Reality)|Odin]] &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Bor (Prime Reality)|Bor]] &lt;small&gt;(formerly)&lt;/small&gt;
+|location=[[Prime Reality (The One Who Theorizes)|Prime Reality]]
+|film=''[[Thor (film) (The One Who Theorizes)|Thor]]'' &lt;small&gt;(drawing &amp; mentioned)&lt;/small&gt;&lt;br&gt;''[[Captain America: The First Avenger (The One Who Theorizes)|Captain America: The First Avenger]]'' &lt;small&gt;(carving &amp; mentioned)&lt;/small&gt;&lt;br&gt;''[[Thor: The Dark World (The One Who Theorizes)|Thor: The Dark World]]'' &lt;small&gt;(vision)&lt;/small&gt;
+}}
+'''Yggdrasill''', also known as the '''Tree of the World''' or the '''World's Tree''', is a cosmic axis that connects multiple dimensions, possibly all of them, with each branch or root representing one of the [[Ten Realms (The One Who Theorizes)|Ten Realms]].
+
+== Characteristics ==
+Yggdrasil is a concept used by the [[Asgardians (The One Who Theorizes)|Asgardians]] to describe the tree-shaped cosmic axis, with each branch or root representing one of the Ten Realms. The earthly realm of [[Earth|Midgard]] is where all the connections pass. Initially, there were Ten Realms, the lost realm of [[Heven (The One Who Theorizes)|Heven]] was cut from Yggdrasill by [[Odin (Prime Reality)|Odin]] after the war between Asgard and Heven seemingly cost the life of his newborn daughter [[Angela (Prime Reality)|Aldrif]].
+
+At its base are three wells: Urdarbrunnr (Well of Fate), from which the tree was watered by the [[Fates (The One Who Theorizes)|Norns]] (the Fates); Hvergelmir (Roaring Kettle), in which dwelt Nidhogg, the monster that gnawed at the tree’s roots; and Mímisbrunnr (Mimir’s Well), source of wisdom, for the waters of which Odin sacrificed an eye. The Loom of the Fates was also located at the base of Yggdrasill. After [[Ragnarök (The One Who Theorizes)|Ragnarök]], the world tree, though badly shaken, was to be the source of new life.
+
+== [[Ten Realms (The One Who Theorizes)|Ten Realms]] ==
+*[[Alfheim (The One Who Theorizes)|Alfheim]]
+*[[Asgard (The One Who Theorizes)|Asgard]]
+*[[Heven (The One Who Theorizes)|Heven]]
+*[[Jotunheim (The One Who Theorizes)|Jotunheim]]
+*[[Earth|Midgard]]
+*[[Muspelheim (The One Who Theorizes)|Muspelheim]]
+*[[Nidavellir (The One Who Theorizes)|Nidavellir]]
+*[[Nilfheim (The One Who Theorizes)|Nilfheim]]
+*[[Svartalfheim (The One Who Theorizes)|Svartalfheim]]
+*[[Vanaheim (The One Who Theorizes)|Vanaheim]]
+
+[[Category:Locations]]
+[[Category:Concepts]]
+[[Category:Locations by The One Who Theorizes]]</text>
+      <sha1>2h6opjlek643fb5ql263fklw1vdrfh4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Witches' Road (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>38906</id>
+    <revision>
+      <id>143856</id>
+      <parentid>143641</parentid>
+      <timestamp>2026-07-19T02:29:41Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>143856</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="7113" sha1="lavornysucnj3o4b2f4fbdpqdhdtozj" xml:space="preserve">{{DISPLAYTITLE:Witches' Road}}
+{{Property|The One Who Theorizes}}
+{{Location
+|name=Witches' Road
+|image=WitchesRoad.png
+|creator=[[The-Powers-That-Be (The One Who Theorizes)|The-Powers-That-Be]]
+|ruler=[[The-Powers-That-Be (The One Who Theorizes)|The-Powers-That-Be]]&lt;br&gt;[[Arcanna (Prime Reality)|Arcanna]] &lt;small&gt;(Witches' Elysium)&lt;/small&gt;&lt;br&gt;[[Scarlet Witch (Reality 955)|Lore]] &lt;small&gt;(Witches' Underworld)&lt;/small&gt;
+|film=''[[Doctor Strange in the Multiverse of Madness (The One Who Theorizes)|Doctor Strange in the Multiverse of Madness]]'' &lt;small&gt;(mentioned)&lt;/small&gt;&lt;br&gt;''[[Scarlet Witch: Down the Road (The One Who Theorizes)|Scarlet Witch: Down the Road]]''&lt;br&gt;''[[Avengers: Coven of Chaos (The One Who Theorizes)|Avengers: Coven of Chaos]]''
+|tv series=''[[Agatha All Along (TV series) (The One Who Theorizes)|Agatha All Along]]''&lt;br&gt;''[[Wiccan (TV series) (The One Who Theorizes)|Wiccan]]''
+}}
+The '''Witches' Road''' is a magical dimension parallel to Earth that can only be accessed by [[Witches (The One Who Theorizes)|witches]] and practitioners of magic that promises to give a person the thing they desire most if they survive magical trials.
+
+== Characteristics ==
+=== Biomes &amp; Physics ===
+The Witches' Road has an environment very similar to Earth, containing several biomes and similar elements, however, it stands out mainly for being full of pure magical energy and being inhabited by several mystical entities. Time on the Witches' Road is 7 times slower than on Earth, for exemple: If 2 days have passed on the Witches' Road, on Earth it would have been only 6 hours.
+
+The Witches' Road is mainly the origin of all magic and the home of several mystical entities, so it is incredibly vast, but it has other functions besides this. The Witches' Road serves as an afterlife for witches and practitioners of magic, and because of this, souls are sent to two smaller dimensions within the Witches' Road depending on their actions in life:
+
+==== Witches' Elysium ====
+'''Witches' Elysium''' is the destination for souls who were good in life and used magic for noble and altruistic purposes, it is a paradisiacal realm where souls are eternally rewarded for their actions.
+
+==== Witches' Underworld ====
+'''Witches' Underworld''' is the destination for souls who in life were evil and used magic for selfish and nefarious purposes, it is a hellish realm where souls are constantly tormented by their greatest fears and regrets. 
+
+=== Trials ===
+The Trials are a unique phenomenon that happens within The Trial Road, a specific region. The Trials are activated once one enters the dimension. The magical trials of The Road are divided into major trials and minor trials: Major trials occur in specific locations (usually in the form of houses, huts, etc), are associated with an element of nature and a phase of the moon, are themed after their worst fears and nightmares, last for 30 minutes, and are designed to test their knowledge and skill, as well as character. Minor trials occur along The Road and are subtle, character-focused, usually manifesting as problems and obstacles that try to prevent them from continuing, and don't have a defined duration. If the witch manage to successfully complete their trial, their wish is granted and slowly manifest as they walk The Road. Also, it is said that what they lack the most are waiting them at the end of The Road, it is granted as they reach the end, however, when and how it does is not clear and varies from witch to witch.
+
+The Road will only cast Trials for mages who perform the ritual, pass through a portal opened by the ritual, or are summoned directly into the dimension by a witch already on The Road. Those who enter through a means other than any of the above will be considered "intruders" and "clandestines", and will therefore not be subject to either major or minor trials. However, The Road will constantly attempt to prevent them from hindering other mages by any means available, slowly escalating as they insist on that, ranging from obstructing their path, expelling them from The Road, or even killing them, depending on the need. For most of its history, it was unclear if the Trials are automatically performed by magic, or if there is an conscious entity that is behind them, as there are sometimes where The Road appears to be alive; Witchcraft later explained that The Road is not a living entity, but rather a myriad of hidden, elaborated and magical mechanics that act together to form a system that behaves on a semi-intelligent way despite not actually having a mind of its own.
+
+The Road also has rules, the main ones being:
+
+# Once you enter the place where a major trial will take place, you cannot leave until it is over.
+# Once a major trial has begun, it cannot be interrupted in any way.
+# It is not possible to leave The Road once you have entered, and any attempt to do so will only lead back to The Road.
+
+Any attempt to violate these rules will result in penalties for the violator.
+
+The [[Primordial Witches (Prime Reality)|Primordial Witches]] are the only mages that have free access to the Witches' Road and can walk through the dimension without restrictions, they can also bring others with them.
+
+=== Society, Culture &amp; Law ===
+The Witches' Road does not have a defined hierarchy, much less a society per se. Its inhabitants, whether the souls of mages or the mystical entities native to the dimension, help each other and live together, but without actually forming a society, however, they value the concept of the strongest protecting the weakest.
+
+The Witches' Road as a whole is ruled by the [[The-Powers-That-Be (The One Who Theorizes)|The-Powers-That-Be]], the Witches' Elysium is currently ruled by the witch [[Arcanna (Prime Reality)|Arcanna]] and the Witches' Underworld is ruled by [[Scarlet Witch (Reality 955)|Lore]], an evil variant of the Scarlet Witch.
+
+== Notable Inhabitants ==
+*[[Arcanna (The One Who Theorizes)|Sarah Proctor/Arcanna]]
+*[[Iryna Maximoff (Prime Reality)|Iryna Maximoff/Scarlet Witch]]
+*[[Evanora Harkness (Prime Reality)|Evanora Harkness]]
+*[[Lorna Wu (Prime Reality)|Lorna Wu]]
+*[[Abigail Harkness (Prime Reality)|Abigail Harkness]] &lt;small&gt;(formerly)&lt;/small&gt;
+*[[Lilia Calderu (Prime Reality)|Lilia Calderu]] &lt;small&gt;(formerly)&lt;/small&gt;
+*[[Alice Wu-Gulliver (Prime Reality)|Alice Wu-Gulliver]] &lt;small&gt;(formerly)&lt;/small&gt;
+*[[Salem's Seven (The One Who Theorizes)|Salem's Seven]] &lt;small&gt;(formerly)&lt;/small&gt;
+**[[Vertigo (Prime Reality)|Vertigo]] &lt;small&gt;(formerly)&lt;/small&gt;
+*[[Scarlet Witch (Reality 955)|Wanda Maximoff/Lore]]
+*[[Scarlet Witch (Prime Reality)|Wanda Maximoff/Scarlet Witch]] &lt;small&gt;(formerly)&lt;/small&gt;
+*[[Wiccan (Prime Reality)|Billy Maximoff/Billy Kaplan/Wiccan]] &lt;small&gt;(formerly)&lt;/small&gt;
+
+[[Category:Locations]]
+[[Category:Dimensions]]
+[[Category:Agatha All Along (The One Who Theorizes) Locations]]
+[[Category:Wiccan (The One Who Theorizes) Locations]]
+[[Category:Scarlet Witch: Down the Road (The One Who Theorizes) Locations]]
+[[Category:Avengers: Coven of Chaos (The One Who Theorizes) Locations]]
+[[Category:Locations by The One Who Theorizes]]</text>
+      <sha1>lavornysucnj3o4b2f4fbdpqdhdtozj</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Void at the End of Time (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>37986</id>
+    <revision>
+      <id>143526</id>
+      <parentid>143449</parentid>
+      <timestamp>2026-07-13T22:11:12Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <comment>/* Kang Dynasty */</comment>
+      <origin>143526</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="17093" sha1="g4x355jyttrbs1301mz6lny2zh6r2wi" xml:space="preserve">{{DISPLAYTITLE:Void at the End of Time}}
+{{Property|The One Who Theorizes}}
+{{Location
+|image=Deadpool,_Wolverine,_CN_Tower_and_20th_Century_Fox_logo_in_the_Void.webp
+|creator=[[Loki (Reality 96576)|She Who Remains]]
+|ruler=[[Thor (Reality 8720)|Rune Queen Thor]]&lt;br&gt;[[Kang the Conqueror (Unknown Reality)|Kang the Conqueror]] &lt;small&gt;(formerly)&lt;/small&gt;
+|location=[[Multiverse/The One Who Theorizes#Eighth Dimension|Eighth Dimension]]
+|interest=Loki Palace&lt;br&gt;Cassandra Nova's Compound&lt;br&gt;Resistance Hideout&lt;br&gt;Joe's Diner
+|notable=[[Alioth (The One Who Theorizes)|Alioth]]&lt;br&gt;[[Hub:Loki (The One Who Theorizes)|Loki Variants]]&lt;br&gt;[[Cassandra Nova (10005 Reality/Branch 114052001)|Cassandra Nova]]&lt;br&gt;[[Brotherhood of Evil Mutants (The One Who Theorizes)|Brotherhood of Evil Mutants]]&lt;br&gt;[[Hub:Scarlet Witch (The One Who Theorizes)|Scarlet Witch Variants]]&lt;br&gt;[[Legacy Heroes (The One Who Theorizes)|Legacy Heroes]]&lt;br&gt;[[Hub:Deadpool (The One Who Theorizes)|Deadpool Variants]]
+|film=''[[Deadpool &amp; Wolverine (The One Who Theorizes)|Deadpool &amp; Wolverine]]''&lt;br&gt;''[[Avengers: The Kang Dynasty (The One Who Theorizes)|Avengers: The Kang Dynasty]]''&lt;br&gt;''[[Avengers: Secret Wars - Part I (The One Who Theorizes)|Avengers: Secret Wars - Part I]]''&lt;br&gt;''[[Avengers: Secret Wars - Part II (The One Who Theorizes)|Avengers: Secret Wars - Part II]]''
+|tv series=''[[Loki (TV series) (The One Who Theorizes)|Loki]]''&lt;br&gt;''[[Void of Thrones (TV series) (The One Who Theorizes)|Void of Thrones]]''
+}}
+The '''Void''' is a self-contained extradimensional domain whose existence is anchored to the [[Multiverse/The One Who Theorizes#Eighth Dimension|Eighth Dimension]], yet remains completely detached from the topology of the Megaverse. Because of this separation, it cannot be reached through conventional travel across space, time or dimensions, and can only be accessed by traversing the Eighth Dimension itself.  
+
+Following the end of the [[Multiversal War (The One Who Theorizes)|Multiversal War]], [[Loki (Reality 96576)|She Who Remains]] created the Void by isolating and severing a fragment of the Eighth Dimension's ontological structure from the rest of the Megaverse. She then reshaped this newly independent pocket universe into an environment capable of sustaining lower-dimensional life, giving it the appearance of a planet beneath an artificial sun so that three-dimensional beings could perceive and inhabit it without suffering the incomprehensible effects of its true nature. 
+
+The [[Time Variance Authority (The One Who Theorizes)|Time Variance Authority]] subsequently adopted the Void as the destination for every branch, object and individual pruned from the timeline, while [[Alioth (The One Who Theorizes)|Alioth]] was tasked with guarding the realm and preventing any escape.
+
+Tired of ruling, Amara guides Sylvie, a female variant of Loki and a variant that emerged during the Avengers' Time Heist, to the Citadel to determine her fate, where they could take her place or they could prune her and allow the Multiverse to return to exist. After a brief duel, Sylvie prunes Amara sending her to the Void at the End of Time for eternity.
+
+After learning that [[Paradox (TVA)|Paradox]] plotted to annihilate his home timeline, [[Deadpool (10005 Reality)|Deadpool]] was sent to the Void alongside an alternate version of his [[Wolverine (10005 Reality/Branch 70012009)|Wolverine]], with whom he formed a very uneasy alliance to escape. The two new friends were able to thwart Paradox's plans and kill [[Cassandra Nova (10005 Reality/Branch 114052001)|Cassandra Nova]] before she could erase all timelines with the help of the [[Legacy Heroes (The One Who Theorizes)|Legacy Heroes]] and the [[Coven of Chaos (Void) (The One Who Theorizes)|Coven of Chaos]], and thus, Wilson invited Logan into his world and continued working for the TVA.
+
+==Characteristics==
+===Biomes &amp; Physics===
+Although the Void is ontologically anchored to the Eighth Dimension, it is not physically located within it. Instead, it exists as a completely independent pocket universe whose geometry has been detached from the topology of the Megaverse. Its true form transcends lower-dimensional comprehension, and can only be directly perceived by native eighth-dimensional beings.
+
+To all lower-dimensional visitors, the Void automatically manifests as a habitable world beneath an artificial sun, an adaptive representation imposed upon its incomprehensible structure. This perceptual translation allows three-dimensional beings to survive and interact with the realm without being driven insane by its true nature.
+
+Despite its artificial origin, the Void possesses stable geography, including forests, deserts, mountains and countless remnants of pruned civilizations. At its outermost limits lie the '''Borderlands''', where the fabricated landscape gradually breaks down and gives way to the underlying extradimensional structure of the realm.
+
+===Society, Culture &amp; Law===
+Although it is a desolate, chaotic and lawless environment, the Void has a rudimentary type of civilization and society organized by the various variants exiled to the Void. Where hierarchy, laws, etc. are determined by the strongest individuals, where subordinates would not hesitate to betray their superiors due to the rise of a new, more powerful being or due to their own limits. An individual's level of raw power is what determines their level of influence and their position in the hierarchy.
+
+The Void does not have a formal central authority and ruler, the nextest to a supreme ruler of the Void is the animalistic Alioth and the only one powerful enough to subdue any being in this dimension. Therefore, it is made up of several variant factions, all of which have the common goal of surviving Alioth, but they may also have their own goals, where some seek to rule the Void while others simply wish to resume their previous lives.
+
+The [[Illuminati (Void) (The One Who Theorizes)|Illuminati]] is not a central, governing authority, but is an alliance formed by the leaders of each faction where they can come together when their interests are aligned and/or when they are willing to resolve differences diplomatically.
+
+Because the Void is governed by the law of the strongest, only extremely powerful individuals with divine or cosmic levels can be candidates for the position of supreme ruler of the Void.
+
+
+==Notable Inhabitants and Objects==
+===Loki Society===
+*'''Status''': Active
+*'''Founder''': [[Loki (Reality 96576)|Amara Laufeydottir/She Who Remains]]
+*'''Leader''': [[Loki (Reality 96576)|Amara Laufeydottir/She Who Remains]]
+*'''Members''': All [[Loki Laufeyson/The One Who Theorizes|variants of Loki]].
+*'''Description''': After being exiled to the Void, Amara decided to live and start a new life there, so with her immense powers, she gathered all Loki Variants (incluinding Kid Loki and President Loki) existent in the Void and merged all their factions into one called Loki Society. Loki Society controls and have influence over a great part of the center of the Void.
+
+===[[Kang Dynasty (Void) (The One Who Theorizes)|Kang Dynasty]]===
+*'''Status''': Active
+*'''Founder''': [[Kang the Conqueror (Unknown Reality)|Nathaniel Richards/Kang the Conqueror]]
+*'''Leader''': [[Kang the Conqueror (Unknown Reality)|Nathaniel Richards/Kang the Conqueror]]
+*'''Members''': All [[Hub:Kang the Conqueror (The One Who Theorizes)|variants of Kang the Conqueror]]. 
+*'''Description''': After winning the Multiversal War, the variants of Kang the Conqueror all reunited themselves into the Kang Dynasty and sought to control and rule the Void. They would be the biggest rivals to almost every other faction, as they wished to enslave or annihilate all the other factions.
+
+=== United Kingdom of Mutants and Inhumans ===
+*'''Status''': Active
+*'''Founder''': [[Professor X (10005 Reality/Branch 1072019)|Charles Xavier/Professor X]] &amp; [[Magneto (10005 Reality/Branch 1072019)|Erik Lehnsherr/Magneto]] &amp; [[Black Bolt (10005 Reality/Branch 1072019)|Blackagar Boltagon/Black Bolt]]
+*'''Leader''': [[Professor X (10005 Reality/Branch 1072019)|Charles Xavier/Professor X]] &amp; [[Magneto (10005 Reality/Branch 1072019)|Erik Lehnsherr/Magneto]] &amp; [[Black Bolt (10005 Reality/Branch 1072019)|Blackagar Boltagon/Black Bolt]]
+*'''Members''': All pruned mutants and inhumans.
+*'''Description''': The United Kingdom of Mutants and Inhumans is a nation composed exclusively of pruned mutants and inhumans, founded and leadered by a triumvirate consisting of Professor X, Magneto, and Black Bolt. They are located on a large island where they can exist peacefully without the chaos of the rest of the Void and are a sanctuary.
+
+===[[Brotherhood of Evil Mutants (The One Who Theorizes)|Brotherhood of Evil Mutants]]===
+*'''Status''': Active
+*'''Founder''': Erik Lehnsherr/Magneto
+*'''Leader''': Erik Lehnsherr/Magneto &lt;small&gt;(formerly)&lt;/small&gt;, [[Cassandra Nova (10005 Reality/Branch 114052001)|Cassandra Nova]] &lt;small&gt;(formerly)&lt;/small&gt;, [[Mystique (10005 Reality/Branch 62082005)|Raven Darkhölme/Mystique]]
+*'''Members''': Victor Creed/Sabretooth, Mortimer Toynbee/Toad, Azazel, Callisto, Cain Marko/Juggernaut, Yuriko Oyama/Lady Deathstrike, Elizabeth Braddock/Psylocke, Raven Darkhölme/Mystique, Jason Wyngarde/Mastermind, Dominikos Petrakis/Avalanche, Ivan/Russian, Lester/Bullseye, Fred Dukes/Blob, Quill.
+*'''Description''': The Brotherhood of Evil Mutants is a group of mutants that were expelled from the United Kingdom of Mutants and Inhumans for defending mutant supremacy and persecuting inhumans. They were leadered by Magneto, but he was overthroned and replaced by Cassandra Nova, Xavier's twin sister. Due to Cassandra Nova being a Omega-level Mutant and having powerful mutants on her side, the Brotherhood of Evil Mutants controls and have influence over a great part of the south and southwest of the Void. After Nova's defeat, only Mystique, Mastermind, Avalanche and Lady Deathstrike survived, and Mystique became the new leader.
+
+===[[Deadpool Corps (The One Who Theorizes)|Deadpool Corps]]===
+*'''Status''': Active
+*'''Founder''': Unknown
+*'''Leader''': [[Ladypool (10005 Reality/Branch 7012010)|Wanda Wilson/Ladypool]]
+*'''Members''': All [[Hub:Deadpool (The One Who Theorizes)|variants of Deadpool]]. 
+*'''Description''': The Deadpool Corps is a team comprising multiple variants of Deadpool who were exiled to the Void. The level of control and influence they have in the Void is not clear, but they are highly known, respected and feared across the Void, not only due to their cruelty and homicidal nature, but as they were immortal and impossible to be controlled, even a Omega-level Mutant like Cassandra Nova wasn't able to do this. The Deadpool Corps often allied with the Brotherhood of Evil Mutants during Cassandra Nova's leadership, but cutted ties once Mystique rose as the new leader.
+
+===[[Coven of Chaos (Void) (The One Who Theorizes)|Coven of Chaos]]===
+*'''Status''': Active
+*'''Founder''': [[Chthon (Prime Reality)|Chthon]]
+*'''Leader''': [[Chthon (Prime Reality)|Chthon]] &lt;small&gt;(formerly)&lt;/small&gt;
+*'''Members''': Wanda Maximoff/Scarlet Witch, Rio Vidal, Morgan le Fay, Scarlet Warlock, Agatha Harkness, Stephen Strange/Doctor Strange, Jennifer Kale, Billy Maximoff/Asgardian, Peter Maximoff/Quicksilver, Wong.
+*'''Description''': The Coven of Chaos is a group formed by the Elder God Chthon disguised, bringing together variants of the Scarlet Witch and other mages and mutants to survive Alioth. His level of control and influence in the Void was equivalent to that of Cassandra Nova, controlling the north of the Void and some regions of the Borderlands.
+
+===[[HYDRA (The Void) (The One Who Theorizes)|HYDRA]]===
+*'''Status''': Active
+*'''Founder''': [[Red Skull (Void) (The One Who Theorizes)|Johann Schmidt/Red Skull]]
+*'''Leader''': [[Red Skull (Void) (The One Who Theorizes)|Johann Schmidt/Red Skull]]
+*'''Members''': Most of pruned HYDRA agents, such as: Variants of [[Hub:Red Skull (The One Who Theorizes)|Red Skull]], Baron Wolfgang von Strucker, Daniel Whitehall, Gideon Malick and others.
+*'''Description''': HYDRA was formed by several pruned variants of HYDRA agents, who plan to establish an authoritarian and fascist regime in the Void. It is known for being one of the most aggressive and authoritarian factions in the Void, constantly warring with its neighbors in search of expanding its power and influence.
+
+===Latveria===
+*'''Status''': Active
+*'''Founder''': [[Doctor Doom (Void) (The One Who Theorizes)|Victor von Doom/Doctor Doom]]
+*'''Leader''': [[Doctor Doom (Void) (The One Who Theorizes)|Victor von Doom/Doctor Doom]] &amp; [[Scarlet Witch (Prime Reality/Branch 3112010)|Wanda Maximoff/Scarlet Witch]]
+*'''Members''': Variants of Doctor Doom, one variant of his parents, evil variants of the Fantastic Four and Doombots
+*'''Description''': Latveria is a recreation of Doctor Doom's home country of the same name, and brought together variants of himself, some variants of the Fantastic Four (notably Sue and Johnny Storm) and Doombots, robots that are physical and mental copies identical to Doctor Doom. It is the only faction besides Asgardia that does not actively seek to dominate the Void.
+
+===Asgardia===
+* '''Status''': Active
+*'''Founder''': [[Buri (Unknown Reality)|Buri]]
+*'''Leader''': [[Hela (Prime Reality/Branch Unknown)|Hela]]
+*'''Members''': [[Hub:Odin (The One Who Theorizes)|Variants of Odin]], [[Hub:Thor (The One Who Theorizes)|Thor]], [[Hub:Hela (The One Who Theorizes)|Hela]], [[Hub:Angela (The One Who Theorizes)|Angela]], [[Hub:Heimdall (The One Who Theorizes)|Heimdall]], [[Hub:Frigga (The One Who Theorizes)|Frigga]] and other [[Asgardians (The One Who Theorizes)|Asgardians]].
+*'''Description''': Asgardia is a recreation of Asgard, and brought together variants of Odin, Thor, Hela and other relevant Asgardians, it was founded by a variant of Buri, Thor's great-grandfather and now its leadered by a benevolent variant of Hela. It is the only faction besides Latveria that does not actively seek to dominate the Void.
+
+===Unity League===
+*'''Status''': Active
+*'''Founder''': [[Iron Man (Prime Reality/Branch Unknown)|Tony Stark/Iron Man]]
+*'''Leader''': [[Iron Man (Prime Reality/Branch Unknown)|Tony Stark/Iron Man]] &amp; [[Captain America (Prime Reality/Branch Unknown)|Steve Rogers/Captain America]]
+*'''Members''': [[Hub:Avengers (The One Who Theorizes)|Variants of Avengers]], [[Hub:Fantastic Four (The One Who Theorizes)|Fantastic Four]], [[Hub:Guardians of Galaxy (The One Who Theorizes)|Guardians of Galaxy]] and [[Hub:X-Men (The One Who Theorizes)|X-Men]]. 
+*'''Description''': The Unity League is a group containing variants of the Avengers, Fantastic Four, Guardians of the Galaxy, and X-Men who rescue vulnerable variants and exiled from other factions and actively seek to build a stable community.
+
+===Disbanded Factions===
+
+==== Legacy Heroes ====
+* '''Status''': Disbanded
+*'''Founder''': [[X-23 (10005 Reality)|Laura/X-23]]
+*'''Leader''': [[X-23 (10005 Reality)|Laura/X-23]] 
+* '''Members''': Elektra, Eric Brooks/Blade, Remy LeBeau/Gambit, Johnny Storm/Human Torch, Erik Lehnsherr/Magneto, Peter Maximoff/Quicksilver, Matt Murdock/Daredevil, Frank Castle/Punisher, [[Deadpool (10005 Reality)|Wade Wilson/Deadpool]], [[Wolverine (10005 Reality/Branch 70012009)|James Howlett/Logan/Wolverine]].
+*'''Description''': The Legacy Heroes was a team that consisted of heroes that were banished to the [[Void]]. After the team's disbandment with each surviving member returning to their home realities, all territories controlled by Legacy Heroes were divided between the Deadpool Corps, Coven of Chaos, HYDRA and the Unity League.
+
+==== Kid Loki's Crew ====
+*'''Status''': Disbanded
+*'''Founder''': [[Kid Loki (Prime Reality/Branch 052021)|Kid Loki]] 
+* '''Leader''': [[Kid Loki (Prime Reality/Branch 052021)|Kid Loki]]
+* '''Members''': Alligator Loki, Classic Loki, Boastful Loki.
+*'''Description''': Kid Loki's Crew is a group of Loki Variants loyal to the self-proclamed King of the Void, Kid Loki. Despite their leader claming himself the King of the Void, Kid Loki's Crew has little to no control and influence in the Void, the group focused exclusively on surviving the looming threat of [[Alioth (The One Who Theorizes)|Alioth]] and avoiding rival Loki Variants.
+
+====President Loki's Crew====
+*'''Status''': Disbanded
+*'''Founder''': President Loki
+*'''Leader''': President Loki
+*'''Members''': Several variants of Loki.
+*'''Description''': President Loki's Crew is a group of Loki Variants loyal to President Loki. They also have little to no control and influence in the Void, but they were the biggest rivals to Kid Loki's Crew.
+
+[[Category:Locations]]
+[[Category:Dimensions]]
+[[Category:Loki (TV series) (The One Who Theorizes) Locations]]
+[[Category:Avengers: The Kang Dynasty (The One Who Theorizes) Locations]]
+[[Category:Avengers: Secret Wars - Part I (The One Who Theorizes) Locations]]
+[[Category:Avengers: Secret Wars - Part II (The One Who Theorizes) Locations]]
+[[Category:Locations by The One Who Theorizes]]</text>
+      <sha1>g4x355jyttrbs1301mz6lny2zh6r2wi</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Superflow (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48828</id>
+    <revision>
+      <id>143861</id>
+      <timestamp>2026-07-19T03:01:29Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <comment>Created page with "{{DISPLAYTITLE:Superflow}} &lt;center&gt;{{Property|The One Who Theorizes}}&lt;/center&gt; {{Location |name=Superflow |image=GapJunction.png |location=[[Multiverse/The One Who Theorizes#Sixth Dimension|Sixth Dimension]] |residents=[[Vishanti (The One Who Theorizes)|Vishanti]] |film=''[[Avengers: Infinity War (The One Who Theorizes)|Avengers: Infinity War]]''&lt;br&gt;''[[Doctor Strange in the Multiverse of Madness (The One Who Theorizes)|Doctor Strange in the Multiverse of Madness]]''&lt;br&gt;..."</comment>
+      <origin>143861</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1923" sha1="gowefv6z56162921hmapbdlbus0ev3d" xml:space="preserve">{{DISPLAYTITLE:Superflow}}
+&lt;center&gt;{{Property|The One Who Theorizes}}&lt;/center&gt;
+{{Location
+|name=Superflow
+|image=GapJunction.png
+|location=[[Multiverse/The One Who Theorizes#Sixth Dimension|Sixth Dimension]]
+|residents=[[Vishanti (The One Who Theorizes)|Vishanti]]
+|film=''[[Avengers: Infinity War (The One Who Theorizes)|Avengers: Infinity War]]''&lt;br&gt;''[[Doctor Strange in the Multiverse of Madness (The One Who Theorizes)|Doctor Strange in the Multiverse of Madness]]''&lt;br&gt;''[[Avengers: Secret Wars - Part I (The One Who Theorizes)|Avengers: Secret Wars - Part I]]''
+|short=''[[G.O.D.S. (The One Who Theorizes)|G.O.D.S.]]''
+}}
+The '''Superflow''', also known as '''The Space Between Universes''' and '''Gap Junction''', is the informational space between universes. 
+
+==Characteristics==
+It is said to be where dreams, ideas, and visions come from, and where telepathy operates. Weather in the Superflow influences the zeitgeist. High-level cosmic beings ([[Abstract Entities (The One Who Theorizes)|abstracts]], [[Aspirants (The One Who Theorizes)|Aspirants]], [[Celestials (The One Who Theorizes)|Celestials]], etc.) can also enter the Superflow at will. 
+
+The Superflow has been described as the level of aspects, the realm of the abstract entities, and a conceptual space where signifier and signified become one, metaphors and reality meet, and concepts make war. Combat in the Superflow is a metaphor and abstract entities can be directly damaged there.
+
+==Notable Inhabitants==
+*[[Vishanti (The One Who Theorizes)|Vishanti]]
+
+[[Category:Locations]]
+[[Category:Locations by The One Who Theorizes]]
+[[Category:Dimensions]]
+[[Category:Avengers: Infinity War (The One Who Theorizes) Locations]]
+[[Category:Doctor Strange in the Multiverse of Madness (The One Who Theorizes) Locations]]
+[[Category:Avengers: Secret Wars - Part I (The One Who Theorizes) Locations]]
+[[Category:G.O.D.S (The One Who Theorizes) Locations]]</text>
+      <sha1>gowefv6z56162921hmapbdlbus0ev3d</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>White Hot Room (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48862</id>
+    <revision>
+      <id>143944</id>
+      <parentid>143943</parentid>
+      <timestamp>2026-07-20T21:37:21Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>143944</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="7206" sha1="rc9iit0ec6s7eke30mdbws4h4rqco38" xml:space="preserve">{{DISPLAYTITLE:White Hot Room}}
+&lt;center&gt;{{Property|The One Who Theorizes}}&lt;/center&gt;
+{{Location
+|name=White Hot Room
+|image=WhiteHotRoom.png
+|creator=[[Phoenix Force (The One Who Theorizes)|Phoenix Force]]
+|ruler=[[Phoenix Force (The One Who Theorizes)|Phoenix Force]]&lt;br&gt;[[Jean Grey (Prime Reality)|Jean Grey]] &lt;small&gt;(Anchor Matrix)&lt;/small&gt;
+|location=[[Multiverse/The One Who Theorizes#Ninth Dimension|Ninth Dimension]]
+|notable=[[Phoenix Force (The One Who Theorizes)|Phoenix Force]]&lt;br&gt;[[Jean Grey (Prime Reality)|Jean Grey]]
+|film=''[[Avengers: Secret Wars - Part I (The One Who Theorizes)|Avengers: Secret Wars - Part I]]''&lt;br&gt;''[[Avengers: Secret Wars - Part II (The One Who Theorizes)|Avengers: Secret Wars - Part II]]''
+|tv series=''[[Void of Thrones (TV series) (The One Who Theorizes)|Void of Thrones]]'' &lt;small&gt;(mentioned)&lt;/small&gt;
+}}
+The '''White Hot Room''', also known as the '''Heart of the Phoenix''' or the '''Cosmic Combustion Engine''', is a sovereign, nine-dimensional extradimensional nexus ontologically anchored to the [[Multiverse/The One Who Theorizes#Ninth Dimension|Ninth Dimension]], operating within the hyper-dimensional boundary known as [[The Mystery (The One Who Theorizes)|the Mystery]]. Existing entirely transcendent and outside to the standard topology of the [[Multiverse/The One Who Theorizes|Multiverse]], space-time, and conventional reality, the White Hot Room serves as the core processing matrix and laboratory for the [[Phoenix Force (The One Who Theorizes)|Phoenix Force]]. Its opposite is the [[Dark Cold Room (The One Who Theorizes)|Dark Cold Room]].
+
+It functions as an impartial cosmic recycling mechanism where vital and psionic energies across all timelines are gathered, distilled, and re-seeded back into the lower dimensions to prevent total entropic decay. Because of its location within the Upper Realms of the Mystery, it exists completely outside the jurisdiction of traditional cosmic entities like [[Eternity (The One Who Theorizes)|Eternity]] or [[Infinity (The One Who Theorizes)|Infinity]].
+
+==Characteristics==
+===Metaphysical Mechanics &amp; The White Box Paradox===
+The White Hot Room is a 9th-dimensional nexus, meaning its geometric and operational structure completely transcends lower-dimensional comprehension. To any three-dimensional or carbon-based visitor who somehow breaches its perimeter without proper synchronization, the realm automatically manifests as an infinite, blindingly white void. This phenomenon—the '''White Box Paradox'''—is not an empty vacuum, but a visual translation of absolute, infinite density. It represents the aggregate of every soul, timeline blueprint, and psionic spark that has ever existed or will exist, held simultaneously as raw, unmanifested potential.
+
+Operating outside standard cosmic frameworks, space, time, entropy, and linear causality possess no meaning within the room. Beings residing within its boundaries do not age, decay, or experience chronological progression. Instead, the White Hot Room runs on a systemic cycle of structural restoration and energy preservation, operating under a cosmic conservation law: psionic and vital forces are finite assets that cannot be permitted to fade into permanent nonbeing.
+
+===The Combustion Cycle===
+When a reality, timeline, or major sentient collective within a [[Multiverse/The One Who Theorizes#Local Tree|Local Tree]] faces total collapse or falls out of structural balance due to extreme systemic friction (such as the parasitic intervention of the [[Goblin Force (The One Who Theorizes)|Goblin Force]]), the White Hot Room coordinates a corrective sequence:
+
+#'''Ingestion''': The Phoenix Force physically consumes the corrupted or dying sector of reality, reducing its material output to raw, unfiltered information and soul-metrics.
+#'''Distillation''': The raw metadata is drawn directly up into the sterile environment of the White Hot Room, where historical trauma, temporal rot, and anomalies are systematically stripped away.
+#'''Re-Seeding''': The purified vital energy is returned to its baseline state and re-channeled back down into the lower planes of existence to fuel the creation of new cosmic instances and local Big Bangs.
+
+==Matrix Zones==
+Though non-spatial, the structural architecture of the White Hot Room is divided into distinct functional zones that manage the state of energy currently residing within the processing nexus:
+
+===The Locus Core===
+Also classified as the ''Throne of the Singularity'', this is the absolute point of alignment where the core consciousness of the Phoenix Force interfaces with its primary anchors. It manages the grand cosmic balance against the [[Goblin Force (The One Who Theorizes)|Goblin Force]] and dictates the execution layer of the combustion cycles.
+
+===The Echo Chambers===
+The ''Archive of Extinguished Eras'', a massive structural data reservoir holding the permanent blueprints, cultural templates, and evolutionary logs of previous multi-cosmos cycles. It functions as a failure-proof, cross-timeline hard drive for all intelligent life.
+
+===The Crucible Fields===
+The ''Psionic Greenhouse'' of the nexus. This sector is reserved for broken souls, fragmented psychic frameworks, and traumatized vital forces. Here, entities undergo radical metaphysical restoration, cleansing their baseline code before they are redistributed into the lower-dimensional framework.
+
+==The Anchor Matrix==
+Because the White Hot Room operates as a higher-dimensional processing engine, standard lifeforms cannot enter its matrix without suffering immediate molecular and psychic dissolution. To safely bridge this structural asymmetry, the room utilizes an evolutionary interface known as the '''Anchor Matrix'''. 
+
+Under the '''Law of the Crown''', a lower-dimensional mortal must achieve absolute psionic synchronization with the Phoenix consciousness. Upon cross-dimensional integration, the host does not merely enter the White Hot Room—they become a localized terminal of it. This grants the host direct authority to edit reality at the source code level, allowing them to manipulate biological evolution, probability, and causality across their native multiverse.
+
+However, if a host loses logical stability or succumbs to emotional volatility while integrated into the Anchor Matrix, the sterile environment of the room becomes contaminated. This triggers '''The Dark Phoenix Anomaly''': a corrective systemic reboot where the White Hot Room shifts from a precision laboratory into a violent, untamed furnace, aggressively incinerating the infected dimensional sectors until absolute equilibrium is restored.
+
+==Notable Inhabitants==
+*[[Phoenix Force (The One Who Theorizes)|Phoenix Force]]
+*[[Jean Grey (Prime Reality)|Jean Grey]] &lt;small&gt;(White Phoenix of the Crown)&lt;/small&gt;
+*[[Rachel Summers (Reality 811)|Rachel Summers]] &lt;small&gt;(formerly)&lt;/small&gt;
+*[[Hope Summers (Prime Reality)|Hope Summers]] &lt;small&gt;(formerly)&lt;/small&gt;
+
+[[Category:Locations]]
+[[Category:Dimensions]]
+[[Category:Avengers: Secret Wars - Part I (The One Who Theorizes) Locations]]
+[[Category:Avengers: Secret Wars - Part II (The One Who Theorizes) Locations]]
+[[Category:Locations by The One Who Theorizes]]</text>
+      <sha1>rc9iit0ec6s7eke30mdbws4h4rqco38</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Reality 811 (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>49219</id>
+    <revision>
+      <id>145345</id>
+      <timestamp>2026-08-03T20:41:28Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <comment>Created page with "{{DISPLAYTITLE:Reality 811}} {{Property|The One Who Theorizes}} {{Location |name=Reality 811 |creator=[[Rachel Summers (Reality 811)|Rachel Summers]] &lt;small&gt;(involuntarily)&lt;/small&gt; |location=[[Multiverse/The One Who Theorizes|Multiverse]] |notable=*[[Rachel Summers (Reality 811)|Rachel Summers]] *[[Kate Pryde (Reality 811)|Kate Pryde]] *[[Storm (Reality 811)|Ororo Monroe]] *[[Colossus (Reality 811)|Piotr Rasputin]] *[[Wolverine (Reality 811)|James Howlett]] *Franklin Ric..."</comment>
+      <origin>145345</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="9994" sha1="1tehzm8jubuk97q4smnx1t2cfoueh6e" xml:space="preserve">{{DISPLAYTITLE:Reality 811}}
+{{Property|The One Who Theorizes}}
+{{Location
+|name=Reality 811
+|creator=[[Rachel Summers (Reality 811)|Rachel Summers]] &lt;small&gt;(involuntarily)&lt;/small&gt;
+|location=[[Multiverse/The One Who Theorizes|Multiverse]]
+|notable=*[[Rachel Summers (Reality 811)|Rachel Summers]]
+*[[Kate Pryde (Reality 811)|Kate Pryde]]
+*[[Storm (Reality 811)|Ororo Monroe]]
+*[[Colossus (Reality 811)|Piotr Rasputin]]
+*[[Wolverine (Reality 811)|James Howlett]]
+*Franklin Richards
+*[[Magneto (Reality 811)|Erik Lensherr]]
+|film=''[[X-Men: Days of Future Past (MCU film) (The One Who Theorizes)|X-Men: Days of Future Past]]''
+|tv series=''[[Excalibur (TV series) (The One Who Theorizes)|Excalibur]]''
+}}
+The '''Reality 811''', also called '''Earth-811''', is a universe where U.S. Senator Robert Kelly was assassinated by the [[Brotherhood of Mutants (The One Who Theorizes)|Brotherhood of Mutants]] and the [[Sentinels (The One Who Theorizes)|Sentinels]] were unleashed, launching a massive genocide against [[Mutants (The One Who Theorizes)|mutants]].
+
+==History==
+Contrary to popular belief, the earliest point of divergence between [[Prime Reality (The One Who Theorizes)|Earth-616]] and Earth-811 predates Kelly's assassination; it occurred during the incident where [[Jean Grey (Prime Reality)|Jean Grey]] lost control and transformed into the [[Phoenix Force (The One Who Theorizes)|Dark Phoenix]].
+
+She returned to the home of her parents, and driven by Dark Phoenix's rage she demonstrated her powers in front of them. On Earth-616, this led her father to disown her and cast her out. However, on Earth-811 her father realized that, as a telepath, Jean could feel the subconscious fear that her parents and sister felt in her presence. Realizing that this was causing her pain that she could not block out, he chose not to cast her out. Another major difference is that, like Earth-616, [[Cyclops (Reality 811)|Cyclops]] and [[Jean Grey (Reality 811)|Jean Grey]] were the last two X-Men standing in the Duel of Honor, but in this timeline, the Phoenix did not reemerge and possess Jean Grey again. Rather, the two made a brave final stand, though they fell.
+
+Back at Lilandra's flagship, the X-Men, battered but alive, witnessed as the [[Shi'ar (The One Who Theorizes)|Shi'ar]] explained that they could not kill her, because if they did the Phoenix might be freed and destroy the universe. Instad, they decided to perform a psychic lobotomy, removing the portion of her brain relating to her psionic powers. Wolverine argued that she would be as good as if all her senses were gone and she would be better off dead, but Cyclops said they had to respect the outcome of the battle. As the psychic surgery began, Cyclops stayed with Jean as she screamed in pain, and their psychic rapport dissolved. Jean collapsed into Cyclops's arms.
+
+Lilandra, shaken at what she was forced to do, tried to reach out and asked Cyclops if she could do anything to help, but Cyclops angrily rebuffed her, saying she had already done enough. Lilandra explained she grieved for Jean, enough as if she was her own daughter, but even if she had been she would have done the same. Cyclops sullenly left with the X-Men, as Lilandra said her love would be with them always despite what had happened. On the Moon, Watcher observed the events, and said he believed humanity's future would be one of "splendid promise and potential fulfilled." As a result, Jean Grey did not die in the Shi'ar duel of honor. She married Scott Summers and had a single child, whom they named [[Rachel Summers (Reality 811)|Rachel Summers]] and who inherited Jean's psychic powers. At some point, Jean Grey apparently regained her psychic powers, but was able to control the power of the Phoenix.
+
+A second point of divergence occurred on Halloween 2018. On Earth-811, on this date, U.S. Senator Robert Kelly, Charles Xavier, and Moira MacTaggert were attacked and killed by the [[Brotherhood of Mutants (The One Who Theorizes)|Brotherhood of Mutants]] led by [[Mystique (Reality 811)|Mystique]] in Washington, D.C. The death of Senator Kelly made mutants the objects of fear and hatred among baseline humans. At around this time, there were violent anti-mutant riots. In one such riot, John and Elaine Grey, Jean Grey's parents, were killed. In 2020's election, a "rabid anti-mutant candidate" was elected President of the United States. Within a year, the first Mutant Control Act was passed, although the Supreme Court had it struck down as unconstitutional. Nevertheless, a second Mutant Control Act was passed in 2028 and upheld.
+
+The US administration reactivated the [[Sentinels (The One Who Theorizes)|Sentinels]], programming them to eliminate the mutant threat once and for all. The robots concluded that the best way to accomplish this would be to take over the whole country. During the takeover, they killed not only mutants, but other beings with superpowers, including the [[Avengers (The One Who Theorizes)|Avengers]] and the [[Fantastic Four (The One Who Theorizes)|Fantastic Four]]. Survivors were sent to concentration camps. By the year 2040, Sentinels ruled the entire North American continent. The rest of the world became more frightened of the Sentinels than of mutants, and threatened war if the Sentinels ever moved outside of North America. The Sentinels operated out of their main headquarters in the Baxter Building, New York City.
+
+The entire society was controlled in a rigid caste system and marked with specific letters on skin:
+# Baseline Humans (H) have no mutant genes, and are permitted to breed;
+# Anomalous Humans (A) are not mutants themselves, but possess mutant genetic potential, and are forbidden to breed;
+# Mutants (M) who are forced to live in concentration camps and serve the Sentinels, and are shunned and hated by other humans.
+
+At this time, the only surviving X-Men were [[Kate Pryde (Reality 811)|Kate Pryde]], [[Storm (Reality 811)|Storm]], Colossus, and [[Wolverine (Reality 811)|Wolverine]]. Wolverine had managed to escape Sentinel capture and became a Colonel in the Canadian Resistance Army, although the other three had been captured and lived at the South Bronx Mutant Internment Center, where they formed another Anti-Sentinel resistance along with Franklin Richards, [[Rachel Summers (Reality 811)|Rachel Summers]], and a paraplegic [[Magneto (Reality 811)|Magneto]]. 
+
+===Days of Future Past===
+The Anti-Sentinel Resistance discovered that the [[Sentinels (The One Who Theorizes)|Sentinels]], driven by their Prime Directive, were planning to move out of North America and invade other countries. Knowing that this would automatically trigger a full-scale nuclear strike from the other great powers, and thus destroy the world in a nuclear holocaust, they made a plan to change history and prevent the Sentinels from taking power. Believing that Kelly's assassination was the key moment, [[Rachel Summers (Reality 811)|Rachel Summers]] would use her powers of fourth-dimensional energy manipulation to send the consciousness of one member of the resistance back to Halloween 2018, to swap bodies with their younger self and prevent the assassination of Senator Kelly. Kate Pryde was chosen, since in 2018 her younger self had only recently joined the X-Men and had not yet been trained to defend herself from psychic attack. 
+
+With Logan's help, they constructed a "jammer" to disrupt the effectiveness of their control collars, allowing Rachel to send Kate's consciousness back in time to 2018, and allowing the resistance members to remove the collars permanently and regain the use of their powers. Logan then helped them escape from the internment center, leaving Magneto behind to cover their escape. They were tracked down by Sentinels, and though they managed to defeat the Sentinels with their powers, Franklin Richards was slain. Leaving Rachel alone to protect Kate's body (and the consciousness of the younger Kitty Pryde), Logan, Ororo, and Peter attempted to launch an attack on the Sentinels' headquarters in the Baxter Building, only to be swiftly and mercilessly killed. 
+
+Back in 2018, Kate Pryde warned the X-Men of Senator Kelly's assassination and the bleak future it would cause. They traveled to Washington, where Kate successfully prevented the assassination, but Rachel lost concentration. Kate and Kitty switched places, and as the timeline was overwritten, Rachel was transported into the new reality, and these alterations became the new canon for Earth-616, while the original timeline was preserved as Earth-811. The backlash of temporal energy released during the rewrite rippled outward into the new history, altering events that had nothing to do with Kelly's survival, such as causing John Grey to disown and reject Jean Grey instead, which caused her to loose what little control she still had over the Phoenix Force, which lead her to kill herself in the Moon during the Shi'ar Duel of Honor.
+
+===Resistance Victorious===
+[[Rachel Summers (Reality 811)|Rachel Summers]] returned to her future with her teammates from [[Excalibur (The One Who Theorizes)|Excalibur]]. They arrived in Britain two years after she had escaped to the past, and discovered that the Sentinels were seeking to take over the world. Battling the Sentinels were the Asian Alliance's Mega-Robots, Soviet Super Soldiers, and resistance groups in both South America and Europe. The Sentinels were also planning to send Nimrod units to every possible timeline to eradicate mutantkind. Excalibur joined forces with the remnants of the British Resistance Coordination Executive, and were able to put an end to the Sentinels' genocidal plans by changing their Prime Directive to ensure that all life was protected.
+
+==Trivia==
+''To be added''
+
+[[Category:Locations]]
+[[Category:Locations by The One Who Theorizes]]
+[[Category:X-Men: Days of Future Past (MCU film) (The One Who Theorizes) Locations]]
+[[Category:Excalibur (TV series) (The One Who Theorizes) Locations]]</text>
+      <sha1>1tehzm8jubuk97q4smnx1t2cfoueh6e</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Sokovia (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>49301</id>
+    <revision>
+      <id>145708</id>
+      <parentid>145504</parentid>
+      <timestamp>2026-08-07T16:29:52Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>145708</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="9136" sha1="2ff7bep5b1mpxlxb94crxufib8249li" xml:space="preserve">{{DISPLAYTITLE:Sokovia}} 
+{{Property|The One Who Theorizes}} 
+{{Location 
+|name=Sokovia
+|image=Map of Sokovia.png
+|continent=[[Europe (The One Who Theorizes)|Europe]] 
+|location=[[Earth (The One Who Theorizes)|Earth]]
+|interest=*[[Mount Wundagore (The One Who Theorizes)|Mount Wundagore]]
+*HYDRA Research Base
+*Sokovian Memorial
+|flag=[[File:Flag of Sokovia.png|40px]]
+|coat=[[File:Sokovia Coat of Arms.png|40px]]
+|capital=Novi Grad 
+|government=Constitutional Presidential Republic 
+|notable=Baron Wolfgang von Strucker †&lt;br&gt;Olek Maximoff †&lt;br&gt;[[Iryna Maximoff (Prime Reality)|Iryna Maximoff]] †&lt;br&gt;[[Quicksilver (Prime Reality)|Pietro Maximoff]] †&lt;br&gt;[[Scarlet Witch (Prime Reality)|Wanda Maximoff]]&lt;br&gt;[[Polaris (Prime Reality)|Lorna Maximoff]]&lt;br&gt;[[Baron Zemo (Prime Reality)|Helmut Zemo]]&lt;br&gt;Jonathan Drew † &lt;small&gt;(formerly)&lt;/small&gt;&lt;br&gt;[[Spider-Woman (Prime Reality)|Jessica Drew]] &lt;small&gt;(formerly)&lt;/small&gt;
+|population=Sokovians 
+}} 
+'''Sokovia''' is a small nation in Central Europe, situated between the [[Czech Republic (The One Who Theorizes)|Czech Republic]] and [[Slovakia (The One Who Theorizes)|Slovakia]]. Its capital is Novi Grad. A constitutional presidential republic, Sokovia has been marked throughout its modern history by chronic political instability and deeply entrenched corruption, culminating in the events surrounding [[Ultron (Prime Reality)|Ultron]] and the Battle of Sokovia, from which the country has never fully recovered.
+
+==History== 
+===Origins and Independence=== 
+The Sokovian people existed as a distinct ethnic group for centuries prior to statehood, having lived for generations under the rule of the Austrian Empire, and later, Austria-Hungary. Sokovia emerged as a sovereign nation in the aftermath of the First World War, following the empire's collapse and the redrawing of Central Europe's borders.
+
+===Mount Wundagore=== 
+Within the Javornik Mountains, in Sokovia's countryside, lies [[Mount Wundagore (The One Who Theorizes)|Mount Wundagore]]. The mountain has long served as a base of operations for the [[High Evolutionary (Prime Reality)|High Evolutionary]], who periodically travels to Earth from it to conduct his genetic experiments under the human identity of Herbert Wyndham. Wundagore would later become the site of his final confrontation during the [[Avengers: Evolutionary War (The One Who Theorizes)|Evolutionary War]].
+
+Geneticist Dr. Jonathan Drew worked as Wyndham's partner during this period, residing in Sokovia together with his wife and their daughter, Jessica. Jessica Drew grew up immersed in Sokovian culture, speaking the language, raised in the Sokovian Orthodox faith, and remaining closely connected to the country's traditions throughout her life. Though American by nationality, she has come to consider herself ethnically Sokovian. She would later become known as [[Spider-Woman (Prime Reality)|Spider-Woman]].
+
+===Soviet Satellite State=== 
+Following the Second World War, Sokovia fell within the Soviet sphere of influence and became a socialist satellite republic, formally joining the Warsaw Pact. Decades of Soviet-aligned rule did little to resolve the country's underlying instability, and corruption remained endemic within its political institutions throughout this period. Sokovia left the Warsaw Pact in 1991, following the collapse of the Soviet Union, but independence brought no lasting stability, and the years that followed were marked by continued political fragility.
+
+===Novi Grad Bombings===
+{{Quote|I've read a lot about the war crimes tribunal at The Hague. I would like to submit a motion.|Baron Zemo|Avengers: Civil War}} Sokovia's persistent instability made it a target for foreign intervention. The United States Air Force carried out multiple strikes against the country, most notably in the capital of Novi Grad, in operations that made use of weapons manufactured by [[Tony Stark (Prime Reality)|Stark Industries]]. Among the casualties of these bombings were the parents of [[Quicksilver (Prime Reality)|Pietro]] and [[Scarlet Witch (Prime Reality)|Wanda Maximoff]], killed in front of their children.
+
+The bombings ignited widespread anti-American sentiment across Sokovia, with public anger directed at the United States, Stark Industries, and later the [[Avengers (The One Who Theorizes)|Avengers]] as well. Pietro and Wanda, orphaned and radicalized by the loss of their parents, became active participants in the resulting anti-American protests.
+
+===Rise of HYDRA and the Scepter Experiments=== 
+The chronic instability that followed the bombings created fertile ground for [[HYDRA (The One Who Theorizes)|HYDRA]] to expand its influence within Sokovia. Operating under the cover of Baron Wolfgang von Strucker's facility, HYDRA conducted a program of human experimentation using the Scepter, which unknown to Strucker at the time housed the [[Mind Stone (The One Who Theorizes)|Mind Stone]]. Pietro and Wanda Maximoff, seeking to avenge their parents and purge their country of the strife that had consumed it, volunteered for the experiments. The Mind Stone awakened and amplified Wanda's latent capacity for [[Magic (The One Who Theorizes)#Chaos Magic|Chaos Magic]], while Pietro's exposure activated his latent [[Mutants (The One Who Theorizes)|mutant]] gene, granting him superhuman speed.
+
+===Ultron and the Battle of Sokovia=== 
+Sokovia's suffering deepened considerably when [[Ultron (Prime Reality)|Ultron]], having recovered the Scepter following HYDRA's fall, set in motion a plan to trigger a global extinction event. Ultron's scheme centered on Sokovia itself: using [[Vibranium (The One Who Theorizes)|vibranium]]-derived technology, he lifted a portion of Novi Grad, along with the city built atop it, into the sky, intending to let the mass fall back to the surface to generate an extinction-level impact.
+
+The plan was ultimately thwarted by the [[Avengers (The One Who Theorizes)|Avengers]] and their allies, with limited assistance from the Sokovian police, though the elevated landmass itself was destroyed in the fighting before it could be brought back down. Pietro Maximoff was killed during the battle protecting Clint Barton and a civilian, while Wanda survived and would go on to join the Avengers.
+
+Among the Sokovian casualties of the battle's fallout was the family of Helmut Zemo, who lost his father, wife, and only son. Zemo would later swear vengeance against the Avengers for their role in his family's death, a vendetta that led directly to his manipulation of the Avengers' Civil War and his advocacy, under the guise of legal recourse, for what became known as the Sokovia Accords.
+
+===Aftermath=== 
+Unlike the devastation wrought upon it, Sokovia managed to retain its independence in the wake of the battle. The country nevertheless remains deeply fragile, its infrastructure, economy, and political institutions never having fully recovered from the combined weight of the bombings, HYDRA's activities, and Ultron's attack.
+
+Years later, Sokovia would once again become significant in the life of the Maximoff family, as Wanda's search for the truth about her mother, [[Iryna Maximoff (Prime Reality)|Iryna]], led her back to her homeland, where she reunited with her aunt Marya Maximoff and uncovered further ties to her family's mythic legacy as bearers of the Scarlet Witch title. It was also to Sokovia that [[Death (The One Who Theorizes)|Death]] sent Wanda to live in obscurity under the identity of Natalya Kazimova after suppressing her memories in 2026.
+
+==Notable Citizens== 
+*Olek Maximoff † 
+*[[Iryna Maximoff (Prime Reality)|Iryna Maximoff]] † 
+*Marya Maximoff 
+*[[Quicksilver (Prime Reality)|Pietro Maximoff]] † 
+*[[Scarlet Witch (Prime Reality)|Wanda Maximoff]] 
+*[[Polaris (Prime Reality)|Lorna Maximoff]] 
+*[[Baron Zemo (Prime Reality)|Helmut Zemo]] 
+*Helmut Zemo's father †
+*Helmut Zemo's wife †
+*Helmut Zemo's son †
+*Dr. Jonathan Drew †
+*[[Spider-Woman (Prime Reality)|Jessica Drew]]
+
+==Language and Cultural Inspiration== 
+Sokovia's principal ethnic group, the Sokovians, are a West Slavic people, deeply traditional in character. A significant number of Sokovians also carry Romani ancestry.
+
+The Sokovian language is a West Slavic language, belonging to a sister branch of Czech and Slovak, though it has been shaped predominantly by Russian, which functioned as a superstrate, and to a considerable degree by Serbo-Croatian. It is written using both the Serbian Cyrillic alphabet and an adapted version of the Czech Latin alphabet.
+
+Sokovians are a religious people, with the vast majority adhering to the Sokovian Orthodox Church, an autocephalous Eastern Orthodox church in full communion with other Eastern Orthodox churches. The importance of religion within Sokovian culture is reflected in the fact that past generations of Sokovians built a church at the exact center of Novi Grad, so that "everyone could be equally close to God."
+
+Chicken paprikash is a well-known Sokovian dish.
+
+[[Category:Locations]] 
+[[Category:Locations by The One Who Theorizes]]
+[[Category:Countries]]
+[[Category:Countries (The One Who Theorizes)]]</text>
+      <sha1>2ff7bep5b1mpxlxb94crxufib8249li</sha1>
+    </revision>
+  </page>
+</mediawiki>

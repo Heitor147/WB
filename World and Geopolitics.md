@@ -1,0 +1,39 @@
+﻿# World and Geopolitics
+## [Country Name]
+- **Official Name**: 
+- **Capital**:
+- **Largest City**: 
+- **Languages**: 
+- **Ethnic Groups**:
+- **Religions**:
+- **Demonym**: 
+- **Government**: [System]
+- **Head of State**: [Role and Occupant] The one who represents the state.
+- **Head of Government**: ... The one who actually commands the executive power.
+- **Legislature**: 
+- **Military**: 
+  - **Hierarchy** (top-down): 
+- **Historical Era**: 
+- **Foundation/Establishment**:
+- **Dissolved/Collapsed**:  
+- **Area**: 
+  - **Total** ($\text{km}^2$):
+  - **Water** (%): 
+- **Population**: 
+  - **Total**:
+  - **Density** ($\text{km}^2$): 
+- **GDP** (PPP):
+  - **Total**:
+  - **Per capita**: 
+- **GDP** (nominal):
+  - **Total**:
+  - **Per capita**: 
+- **Gini**: 
+- **HDI**: 
+- **Currency**: 
+- **Time Zone**: 
+- **Date Format**: 
+- **Calling Code**: 
+- **ISO 3166**:
+- **Internet TLD**: 
+- **History**: 
