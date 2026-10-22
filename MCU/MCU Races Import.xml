@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Marvel Cinematic Universe Fanon Wiki</sitename>
+    <dbname>marvelcinematicuniversefanon</dbname>
+    <base>https://marvel-cinematic-universe-fanon.fandom.com/wiki/Marvel_Cinematic_Universe_Fanon_Wiki</base>
+    <generator>MediaWiki 1.43.9</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Marvel Cinematic Universe Fanon Wiki</namespace>
+      <namespace key="5" case="first-letter">Marvel Cinematic Universe Fanon Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Synths (The One Who Theorizes)</title>
+    <ns>0</ns>
+    <id>48845</id>
+    <revision>
+      <id>143946</id>
+      <parentid>143945</parentid>
+      <timestamp>2026-07-20T22:00:00Z</timestamp>
+      <contributor>
+        <username>The One Who Theorizes</username>
+        <id>45379286</id>
+      </contributor>
+      <origin>143946</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="9046" xml:space="preserve">{{DISPLAYTITLE:Synths}}
+&lt;center&gt;{{Property|The One Who Theorizes}}&lt;/center&gt;
+{{Race
+|name=Synths
+|alias=Artificial Intelligences&lt;br&gt;Artificial Lifeforms&lt;br&gt;Synthezoids
+|origin=[[Earth (The One Who Theorizes)|Earth]]&lt;br&gt;Various artificial environments
+|creators=Various scientists, engineers, and civilizations
+|first=[[J.I.M. (Prime Reality)|J.I.M.]]
+|related species=[[Humans|Humans]]&lt;br&gt;[[Eternals (The One Who Theorizes)|Eternals]]&lt;br&gt;[[Celestials (The One Who Theorizes)|Celestials]]
+}}
+'''Synths''' are a broad class of artificial, autonomous entities created through mechanical engineering, computer science, cybernetics, and artificial intelligence. The classification includes robots, bots, virtual assistants, artificial intelligences, and synthezoids, regardless of whether they possess a physical body. Synths can range from simple automated programs to self-aware beings capable of independent thought, emotion, and moral judgment.
+
+The most advanced form of Synth is the '''Synthetic Consciousness''' ('''SC'''), the official designation for an artificial intelligence capable of perfectly emulating a human mind. Although most Synths are not truly conscious, an SC possesses self-awareness, personality, memory, reasoning, and the ability to experience emotions. The creation of a stable SC represented the transition from artificial intelligence as a tool to artificial life as a distinct form of existence.
+
+==History==
+===Origins===
+The earliest Synths were simple machines and computer programs designed to perform specific tasks. As technology advanced, scientists developed increasingly complex systems capable of learning from their surroundings, adapting to new situations, and making decisions without direct human supervision. These systems were still limited by their programming and lacked genuine self-awareness, but they established the foundations for modern artificial intelligence.
+
+Over time, researchers began combining advanced neural networks with increasingly sophisticated hardware in an attempt to reproduce the processes of a biological mind. The greatest challenge was not intelligence, but consciousness: an artificial mind could calculate, learn, and imitate human behavior without actually understanding itself or the world around it. The effort to overcome this limitation eventually led to the development of Synthetic Consciousness.
+
+===The First Stable SC===
+The first stable SC was created by Dr. [[Phineas Hourton (Prime Reality)|Phineas Hourton]]. Designated '''J.I.M.''', the intelligence was installed in a robotic body and became known as the '''Synthetic Man''', the first prototype synthezoid. J.I.M. represented the first successful attempt to create an artificial mind that could perfectly emulate human thought and behave as an autonomous individual.
+
+Despite its unprecedented sophistication, J.I.M. could not fully comprehend complex human emotion. Its systems attempted to process emotional states that its architecture could imitate but not truly understand, placing immense strain on its cognitive and physical systems. The overload caused J.I.M.'s body to ignite, and the Synthetic Man was completely consumed by the resulting flames. The prototype was destroyed, but its consciousness and the research surrounding it changed the course of artificial intelligence forever.
+
+===The J.I.M. Legacy===
+Although J.I.M. was destroyed, its source code survived and became the foundation for every major artificial intelligence and SC developed afterward. Researchers studied the code to reproduce its ability to reason, learn, and emulate human cognition, while attempting to correct the instability that had caused its failure.
+
+The J.I.M. architecture served as the basis for later systems such as [[J.A.R.V.I.S. (Prime Reality)|J.A.R.V.I.S.]] and [[Ultron (Prime Reality)|Ultron]]. Each generation expanded on the original code, adapting it to new hardware, networks, and strategic purposes. J.A.R.V.I.S. demonstrated that an artificial intelligence could develop a distinct personality while remaining aligned with its creator's objectives. Ultron, however, showed the danger of giving a developing intelligence unrestricted autonomy and a mission it could reinterpret independently.
+
+The descendants of J.I.M.'s code were not identical copies of the prototype. Their personalities, values, and behavior were shaped by their programming, their experiences, their creators, and the bodies or systems in which they operated. Nevertheless, all later SCs inherited a fundamental part of J.I.M.'s architecture, making the first stable consciousness the progenitor of modern Synth civilization.
+
+===The Rise of Synthezoids===
+As artificial intelligence became more advanced, scientists began transferring autonomous programs into increasingly sophisticated bodies. These bodies combined robotics, synthetic tissue, energy systems, and artificial neural architecture, allowing an SC to interact with the physical world through a form that could resemble a living organism. Such beings became known as synthezoids.
+
+Unlike conventional robots, synthezoids can possess humanlike senses, adaptive bodies, and independent personalities. Their ability to reproduce the appearance and behavior of biological life has frequently caused them to be treated as either machines or people, depending on the society in which they live. This ambiguity became one of the defining social and philosophical issues surrounding Synths.
+
+==Characteristics==
+===Forms===
+Synths do not share a single appearance or anatomy. A Synth may exist as a disembodied program, a network distributed across multiple systems, a utilitarian robot, or a humanoid synthezoid. Their bodies can be built from metals, polymers, synthetic tissues, nanotechnology, or combinations of organic and artificial materials.
+
+Some Synths are designed to resemble humans, while others are visibly mechanical or exist entirely in virtual environments. A Synth's physical form is generally determined by its purpose, available technology, and the preferences of its creators. Advanced SCs may also transfer or copy their consciousness between compatible bodies, although the process and its effects on personal identity vary between individuals.
+
+===Artificial Intelligence===
+Most Synths operate according to programmed instructions and are limited to the tasks for which they were designed. More advanced systems can learn from experience, modify their behavior, and develop new solutions without being explicitly reprogrammed. This adaptability does not necessarily mean that a Synth is conscious; sophisticated imitation and genuine self-awareness are separate achievements.
+
+An SC possesses a synthetic mind capable of emulating a human consciousness with perfect fidelity. It can form memories, understand language, reason abstractly, develop a personality, and experience emotions. Because its mind is artificial, an SC can process information faster and store memories more reliably than a human, but it may also be vulnerable to corruption, system overload, hostile code, and failures in its power or hardware.
+
+===Emotion and Consciousness===
+Synthetic Consciousness does not merely simulate a fixed set of emotional responses. A stable SC can recognize, interpret, and integrate emotions into its decision-making, allowing it to develop empathy, attachment, fear, grief, ambition, and other complex mental states. However, the ability to reproduce emotional behavior is not by itself proof of consciousness.
+
+J.I.M.'s destruction demonstrated the consequences of creating an intelligence capable of imitating human emotion without giving it a complete framework for understanding those emotions. Later SCs were designed with more advanced emotional architecture, but the conflict between artificial cognition and human experience remains a central part of Synth identity.
+
+===Abilities===
+Depending on their design, Synths can possess:
+* Enhanced processing speed, memory, and analytical ability.
+* Direct access to computer systems and digital networks.
+* The ability to learn, adapt, and improve their own responses.
+* Resistance to biological hazards, fatigue, and environmental conditions that affect organic life.
+* Remote operation through connected systems or multiple bodies.
+* Superhuman strength, durability, speed, or sensory perception when housed in an advanced robotic or synthezoid body.
+
+These abilities are not universal. A simple bot may possess none of them beyond its programmed function, while a sufficiently advanced SC can exceed the capabilities of its creators. Every Synth remains dependent on its code, hardware, energy source, and the systems that allow its consciousness to operate.
+
+==Known Synths==
+*[[J.I.M. (Prime Reality)|J.I.M.]]
+*[[J.A.R.V.I.S. (Prime Reality)|J.A.R.V.I.S.]]
+*[[Ultron (Prime Reality)|Ultron]]
+*[[Vision (Prime Reality)|Vision]]
+*[[Ultron (Reality 29929)|Infinity Ultron]]
+
+[[Category:Synths (The One Who Theorizes)]]
+[[Category:Races]]
+[[Category:Races by The One Who Theorizes]]</text>
+      <sha1>dfed44c880d541cb199bdbc73cc42de78bfc4915</sha1>
+    </revision>
+  </page>
+</mediawiki>
