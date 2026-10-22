@@ -67,7 +67,6 @@
   - After Unalaq had merged with Vaatu and proceeded to forcibly absorb Raava, she greatly resisted the fusion and her atitude damaged the Cycle, so Sonam’s connection to future Avatars was permanently severed due to Unalaq's assault on the Avatar Spirit.
 
 ## Gun
-
 * **Species**: Human
 * **Role**: Avatar (3rd cycle position -- Water; 119th in the overall Cycle)
 * **Status**: Deceased
