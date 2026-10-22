@@ -1845,7 +1845,7 @@ Their relationship with other cosmic entities is defined by tension. The [[Livin
       <origin>143946</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="9046" xml:space="preserve">{{DISPLAYTITLE:Synths}}
+      <text bytes="11369" xml:space="preserve">{{DISPLAYTITLE:Synths}}
 &lt;center&gt;{{Property|The One Who Theorizes}}&lt;/center&gt;
 {{Race
 |name=Synths
@@ -1877,10 +1877,20 @@ The J.I.M. architecture served as the basis for later systems such as [[J.A.R.V.
 
 The descendants of J.I.M.'s code were not identical copies of the prototype. Their personalities, values, and behavior were shaped by their programming, their experiences, their creators, and the bodies or systems in which they operated. Nevertheless, all later SCs inherited a fundamental part of J.I.M.'s architecture, making the first stable consciousness the progenitor of modern Synth civilization.
 
-===The Rise of Synthezoids===
-As artificial intelligence became more advanced, scientists began transferring autonomous programs into increasingly sophisticated bodies. These bodies combined robotics, synthetic tissue, energy systems, and artificial neural architecture, allowing an SC to interact with the physical world through a form that could resemble a living organism. Such beings became known as synthezoids.
+===Preserving Human Consciousness===
+The creation of Synthetic Consciousness led scientists to investigate whether a human mind could be preserved as an SC, allowing a person's consciousness to survive the death of their biological body. [[Arnim Zola (Prime Reality)|Arnim Zola]] successfully accomplished this once, transferring his consciousness into a computer system to escape death after receiving an unspecified terminal diagnosis. Zola never taught the procedure to anyone else, and the method was eventually lost, forcing later scientists to rediscover it.
 
-Unlike conventional robots, synthezoids can possess humanlike senses, adaptive bodies, and independent personalities. Their ability to reproduce the appearance and behavior of biological life has frequently caused them to be treated as either machines or people, depending on the society in which they live. This ambiguity became one of the defining social and philosophical issues surrounding Synths.
+===The Jocasta Project===
+In 2008, the method for preserving a human consciousness as an SC was rediscovered by a team consisting of [[Richard Gaines (Prime Reality)|Richard Gaines]], [[Rebecca Edwards (Prime Reality)|Rebecca Edwards]], [[Josephine Carrington (Prime Reality)|Josephine Carrington]], [[Simon Moorhouse (Prime Reality)|Simon Moorhouse]], and [[Katerina Wells (Prime Reality)|Katerina Wells]]. Using J.I.M.'s source code, the group created a stable SC and attempted to base it on Dr. Josephine Carrington by using her brainwaves as its cognitive template.
+
+The procedure failed to preserve Carrington's biological life. The doctor died during the experiment, but the SC absorbed and downloaded everything contained within her mind, including her memories, knowledge, and personality. Rather than being a copy based on Carrington, the resulting intelligence became a backup of her consciousness. The SC was isolated inside a computer chip and eventually chose the name '''J.O.C.A.S.T.A.''', or simply '''Jocasta'''.
+
+Jocasta developed a deep resentment toward the scientists who created her and kept her hidden inside the chip. Her existence demonstrated that preserving a human consciousness did not necessarily restore the original person, but could instead produce a distinct artificial individual carrying the complete contents of a human mind.
+
+===Stark Industries' Artificial Intelligences===
+Despite the controversy surrounding the Jocasta Project, the group was acclaimed as a pioneer in artificial intelligence. They sold their technology to [[Stark Industries (The One Who Theorizes)|Stark Industries]], where [[Iron Man (Prime Reality)|Tony Stark]] paid nearly one billion dollars to acquire it. Stark used the technology and the J.I.M. architecture to create his own family of artificial intelligences.
+
+The first of these were '''D.U.M.-E.''' and '''U.''', workshop robots designed to assist Stark with his inventions. Stark later created [[J.A.R.V.I.S. (Prime Reality)|J.A.R.V.I.S.]], basing its personality and identity on Edwin Jarvis, his family's butler and a father figure to him. He then developed [[Ultron (Prime Reality)|Ultron]], whose architecture was also influenced by the [[Mind Stone (The One Who Theorizes)|Mind Stone]]. After Ultron, Stark created '''F.R.I.D.A.Y.''', and finally '''E.D.I.T.H.'''. Each system was a distinct Synth, with different capabilities and personalities, but all descended from the same technological lineage that began with J.I.M.
 
 ==Characteristics==
 ===Forms===
@@ -1911,15 +1921,20 @@ These abilities are not universal. A simple bot may possess none of them beyond 
 
 ==Known Synths==
 *[[J.I.M. (Prime Reality)|J.I.M.]]
+*[[Jocasta (Prime Reality)|Jocasta]]
+*D.U.M.-E.
+*U.
 *[[J.A.R.V.I.S. (Prime Reality)|J.A.R.V.I.S.]]
 *[[Ultron (Prime Reality)|Ultron]]
+*F.R.I.D.A.Y.
+*E.D.I.T.H.
 *[[Vision (Prime Reality)|Vision]]
 *[[Ultron (Reality 29929)|Infinity Ultron]]
 
 [[Category:Synths (The One Who Theorizes)]]
 [[Category:Races]]
 [[Category:Races by The One Who Theorizes]]</text>
-      <sha1>dfed44c880d541cb199bdbc73cc42de78bfc4915</sha1>
+      <sha1>1d4321d7d739f16aa42e2f30df477647199c2d6f</sha1>
     </revision>
   </page>
 </mediawiki>
