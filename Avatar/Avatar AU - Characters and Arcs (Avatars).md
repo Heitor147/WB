@@ -7,6 +7,7 @@
 - **Born**: 9849 BG
 - **Died**: 9779 BG
 - **Counterpart**: Dark Avatar Amisut (Water)
+- **Temperament**: Decisive
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Bisexual Biromantic
 - **Powers and Abilities**
@@ -43,6 +44,8 @@
 - **Status**: Deceased
 - **Born**: 4960 BG
 - **Died**: 5000 BG
+- **Counterpart**: Dark Avatar Xialing (Earth)
+- **Temperament**: Unshakable
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Sapphic
 - **Powers and Abilities**
@@ -72,6 +75,8 @@
 * **Status**: Deceased
 * **Born**: 1490 BG
 * **Died**: 1440 BG
+* **Counterpart**: Dark Avatar Sanada (Fire)
+* **Temperament**: Irascible
 * **Gender Identity**: Cisgender Man
 * **Orientation**: Homosexual Homoromantic
 * **Powers and Abilities**
@@ -108,6 +113,7 @@
 - **Born**: 520 BG
 - **Died**: 440 BG
 - **Counterpart**: Dark Avatar Sura (Water)
+- **Temperament**: Methodical
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Asexual Aromantic
 - **Powers and Abilities**
@@ -142,6 +148,7 @@
 - **Born**: 440 BG, Western Air Temple
 - **Died**: 345 BG
 - **Counterpart**: Dark Avatar Liao (Earth)
+- **Temperament**: Meticulous
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Heterosexual Heteroromantic
 - **Powers and Abilities**
@@ -192,6 +199,7 @@
 - **Born**: 345 BG, Northern Water Tribe
 - **Died**: 312 BG, Northern Water Tribe
 - **Counterpart**: Dark Avatar Mitsuyo (Fire)
+- **Temperament**: Volatile
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Heterosexual Heteroromantic
 - **Powers and Abilities**
@@ -230,6 +238,7 @@
 - **Born**: 312 BG
 - **Died**: 82 BG
 - **Counterpart**: Dark Avatar Khando (Air)
+- **Temperament**: Passionate
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Bisexual Biromantic
 - **Powers and Abilities**
@@ -287,7 +296,7 @@
   - The climax unfolded at the Yokoya estate, where Yun confronted Kyoshi, Rangi, and the Flying Opera Company. Desperately trying to save the friend she loved, Kyoshi pursued diplomacy until the very last moment. However, upon realizing that Yun's resentment had rendered him beyond redemption and that he would continue to kill innocents, Kyoshi made a tragic decision: she used icebending to freeze the blood and heart within Yun's chest, ending her former companion's life to protect the world. The pain and losses of her youth deeply shaped Kyoshi's philosophy. Unlike her successors—such as Avatars Roku and Aang—Kyoshi developed a resolute, pragmatic, and unyielding stance. To her, peace could only be maintained through ruthless justice, and she did not hesitate to eliminate definitive threats to the world order.
   - During the reign of the 46th Earth King, the city of Ba Sing Se was shaken by a large-scale popular revolt—the Peasant Uprising—fueled by corruption, poverty, and government tyranny. The Earth King demanded that Kyoshi crush the rebels. Instead of acting merely as the King's military force, Kyoshi confronted the monarchy, compelling the Earth King to grant social reforms and transform the country into a constitutional monarchy, thereby preserving the rights of the people. To protect the capital's cultural integrity, prevent future bloody uprisings, and combat internal corruption, Kyoshi trained and founded an elite, secret group of earthbenders known as the Dai Li. However, this creation ultimately became a source of deep regret for her; in the centuries following her death, the Dai Li became corrupt, evolving into an oppressive secret police force that manipulated and controlled the throne itself.
   - Decades later, the Earth Kingdom faced the militaristic expansion of Chin the Conqueror, a tyrannical warlord who had conquered nearly the entire continent. When Chin's army reached the borders of Kyoshi's native peninsula, she flatly refused to allow his forces to advance upon her people. Clad in full armor and wielding her fans, Kyoshi confronted Chin at the edge of the peninsula. Faced with the conqueror's refusal to retreat, Kyoshi entered the Avatar State and performed a legendary feat of elemental bending: she used deep earthbending to cut through the peninsula's bedrock down to the water table; she used lavabending and airbending to physically sever the landmass from the continent; and she used waterbending and airbending to push the landmass out into the ocean, thereby creating Kyoshi Island. Chin the Conqueror, having stubbornly remained at the edge of the cliff as it crumbled into the ocean, fell to his death. After creating the island, Kyoshi trained local women in martial arts, combat with metal war fans, and the use of her distinctive armor and makeup, founding the order of the Kyoshi Warriors. The organization was established to ensure self-determination, defense, and the preservation of values ​​of justice in her homeland.
-  - Kyoshi lived for an impressive 230 years (312 BG – 82 BG), becoming the longest-lived human in the history of the Avatar world. Her extraordinary lifespan was not solely due to the Avatar spirit, but rather an esoteric meditative technique for cellular preservation that she had learned in her youth from Lao Ge. This technique involved rigorously maintaining mental order and constantly focusing the mind on the continuous reconstruction of the physical body's particles, thereby slowing and reversing cellular aging. Kyoshi had a series of companions throughout her life, and at some point, she had a daughter, Koko, who grew up to become the Governor of Kyoshi Island. Her final Airbender companion was a nun from the Eastern Air Temple named Disha, who joined her when Kyoshi was already over two centuries old. Their last mission together took place in 84 BG, as they pursued a *daofei* leader in the Earth Kingdom. Kyoshi and Disha discovered that the outlaw was the son of a man the Avatar had executed years earlier, and that he had driven his band to commit various atrocities for the sole purpose of drawing Kyoshi's attention and gaining the chance to confront her personally. After challenging the *daofei*, Disha told Kyoshi how the man's actions had been shaped by her own decision to kill his father years ago. The nun believed that many of the problems they faced were direct consequences of the Avatar's past actions and feared what Kyoshi might become if she lived for another century. Kyoshi deeply resented her companion's counsel, and as a result, Disha chose to part ways with the Avatar. When Disha shared her concerns with the Council of Elders, the news spread, and soon, no Airbending master was willing to assist Kyoshi. Kyoshi passed away peacefully in the year 82 BG, leaving behind a pacified world and a stable structure of global order. Although news of Kyoshi's death spread across the world, no one was certain how death had actually managed to claim the Avatar—not even her closest companions. Sister Disha surmised that Kyoshi eventually came to believe Disha knew her better than she knew herself, and simply "let go," choosing to finally end her immortality and allow the Avatar Cycle to continue, it's also possible that she refused to outlive her daughter. Kyoshi passed away by transcending her mortal body, that means, astral projecting and then using energybending to sever the link between her soul and her body, chosing it because simply stopping the technique would've only reignited her aging, and since biologically she is still a 16-year-old girl, it would take much longer for her to finally die of age. After her death, Kyoshi's self was preserved within the Avatar Spirit and could be contacted by future Avatars
+  - Kyoshi lived for an impressive 230 years (312 BG – 82 BG), becoming the longest-lived human in the history of the Avatar world. Her extraordinary lifespan was not solely due to the Avatar spirit, but rather an esoteric meditative technique for cellular preservation that she had learned in her youth from Lao Ge. This technique involved rigorously maintaining mental order and constantly focusing the mind on the continuous reconstruction of the physical body's particles, thereby slowing and reversing cellular aging. Kyoshi had a series of companions throughout her life, and at some point, she had a daughter, Koko, who grew up to become the Governor of Kyoshi Island. Her final Airbender companion was a nun from the Eastern Air Temple named Disha, who joined her when Kyoshi was already over two centuries old. Their last mission together took place in 84 BG, as they pursued a *daofei* leader in the Earth Kingdom. Kyoshi and Disha discovered that the outlaw was the son of a man the Avatar had executed years earlier, and that he had driven his band to commit various atrocities for the sole purpose of drawing Kyoshi's attention and gaining the chance to confront her personally. After challenging the *daofei*, Disha told Kyoshi how the man's actions had been shaped by her own decision to kill his father years ago. The nun believed that many of the problems they faced were direct consequences of the Avatar's past actions and feared what Kyoshi might become if she lived for another century. Kyoshi deeply resented her companion's counsel, and as a result, Disha chose to part ways with the Avatar. When Disha shared her concerns with the Council of Elders, the news spread, and soon, the Air Nomad Confederation officially disencouraged all airbenders from assisting Kyoshi. Kyoshi passed away peacefully in the year 82 BG, leaving behind a pacified world and a stable structure of global order. Although news of Kyoshi's death spread across the world, no one was certain how death had actually managed to claim the Avatar—not even her closest companions. Sister Disha surmised that Kyoshi eventually came to believe Disha knew her better than she knew herself, and simply "let go," choosing to finally end her immortality and allow the Avatar Cycle to continue, it's also possible that she refused to outlive her daughter. Kyoshi passed away by transcending her mortal body, that means, astral projecting and then using energybending to sever the link between her soul and her body, chosing it because simply stopping the technique would've only reignited her aging, and since biologically she is still a 16-year-old girl, it would take much longer for her to finally die of age. After her death, Kyoshi's self was preserved within the Avatar Spirit and could be contacted by future Avatars
   - Kyoshi’s legacy is immense and multifaceted. She is remembered as one of the strongest, most imposing, and most feared incarnations of the Avatar. Her philosophy of unwavering justice significantly influenced future generations. After her death, it was believed that likely no human in history had ever done as much good for the world as Kyoshi. Devotion to her memory was strongest in her adopted homeland; wooden statues of Avatar Kyoshi were erected in every village on Kyoshi Island, and a shrine dedicated to her was built in Suki's village, displaying the late Avatar's robes and war fans. Over time, some villages on Kyoshi Island came to believe they should limit contact with the outside world to a minimum, interpreting Kyoshi’s separation of the island as a "mandate" for isolation. However, other communities on the island continued to trade with the Earth Kingdom. Shortly after her death, the world stood on the brink of a technological renaissance and an industrial revolution—enabled by international collaboration between businesses and academia to solve the era's most pressing problems. Technological institutes sprang up worldwide, while scholars, inventors, and educators forged direct ties with one another in the name of progress. Yet, materials for these new technologies were scarce, and the complex political landscape—combined with the ambitious nature of many world leaders following Kyoshi's death—led nations to begin competing with one another for resources.
   - The peace she had maintained throughout the Earth Kingdom was preserved for a time after her death by the Earth Sages, who strove to uphold her policies and the constitution, continuing to lecture on how these measures could benefit society's poorest members. However, Kyoshi's death allowed Earth King Jialun to begin manipulating the constitution. The Sages of the Earth were confident in speaking out against the king's corruption, but this led to a mass purge orchestrated by the king and the Dai Li, known as the Night of Silenced Sages. The Kyoshi Medal of Freedom—considered the highest honor bestowed upon exemplary military personnel in the Earth Kingdom—and the Kyoshi Bridge in Republic City both bear her name. In the centuries following her death, various details of Kyoshi's life faded from public memory. Notably, it became a point of pride for the inhabitants of Kyoshi Island to claim the location as her birthplace; even one of her successors, Avatar Aang, mistakenly believed she had been born in the area that later became Kyoshi Island. The Avatar's relationship with Rangi also faded from memory in some of the island's villages.
   - Kyoshi's attraction to both men and women remained known to some individuals centuries after her death—including Kya, who shared details of the Avatar's preferences, as well as her failure to establish lasting change and tolerance regarding such relationships in her home nation, with Avatar Korra and her girlfriend, Asami Sato.
@@ -304,6 +313,7 @@
 - **Born**: 82 BG
 - **Died**: 12 BG
 - **Counterpart**: Dark Avatar Pikatti (Water) 
+- **Temperament**: Centered
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Heterosexual Heteroromantic
 - **Powers and Abilities**
@@ -378,6 +388,7 @@
 - **Born**: 12 BG
 - **Died**: 153 AG
 - **Counterpart**: Dark Avatar Xiang Dai (Earth)
+- **Temperament**: Spontaneous
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Pansexual Panromantic
 - **Powers and Abilities**

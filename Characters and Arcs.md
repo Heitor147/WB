@@ -8,6 +8,7 @@
 - **Born**: 
 - **Died**:
 - **Counterpart**: 
+- **Temperament**: 
 - **Gender Identity**: 
 - **Orientation**: sexual orientation
 - **Powers and Abilities**
