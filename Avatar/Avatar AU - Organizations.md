@@ -127,8 +127,34 @@
   * **Aftermath**
     * With Amon, Hiroshi Sato, and the Lieutenant defeated, and the truth about Amon's origins revealed, the Equalists were left without leaders, split into many factions, and many members abandoned the cause. The Crimson Lotus itself survived, but weakened. The militant branch of the revolution was greatly diminished and had caused heavy damage to Republic City, yet the Equalists forced a worldwide dialogue about the representation of non-benders. In the United Republic it led to the dissolution of the unelected Council and to democratic elections, in which Raiko, a non-bender, was elected by the non-bender majority. Even so, a remnant of militant Equalists chose to continue the resistance and went into hiding to avoid detection over the following six months.
 
-## Emerald Lotus
+## Burgundy Lotus
+-   **Type**: Secret society
+-   **Ideology**: Libertarian far-left
+-   **Political Spectrum**: Far-left (libertarian)
+-   **Status**: Active (hidden)
+-   **Founded**: Unknown
+-   **Headquarters**: Unknown
+-   **Executive Leadership**
+    -   **Founder**: Unknown
+    -   **Current Leader**: Unknown
+-   **Members and Affiliates**
+    -   **Active Members**: Benders and non-benders
+-   **Objectives**
+    -   Oppose oppressive and excessively centralized systems of government.
+    -   Establish communities organized around individual freedom and voluntary association.
+    -   Relocate its members to the Republic Forest, where it believes an alternative society can be built away from the other Havens.
+-   **Relationships with Other Organizations**
+    -   **Affiliates**: The other Lotus organizations.
+    -   **Rivals/Enemies**: The Elloran government and the Bending Brigade.
+    -   **Fronts and Facades**: The Faceless, the identity under which the organization operates in Ellora.
+-   **History**
+    -   **Survival after the Cataclysm**
+        -   The Burgundy Lotus survived the Cataclysm and has operated in secret ever since. Little is known about its activities outside Ellora or about operations unrelated to the Faceless.
+    -   **The Faceless**
+        -   In Ellora, the Burgundy Lotus exploits the growing resentment toward the Haven's bureaucratic and oppressive regime, particularly the compulsory service of benders in the Bending Brigade. It operates through the Faceless, a movement that includes both benders and non-benders.
+        -   In recent years, the Faceless have attacked Ellora and stolen various resources. Their objective is to gather what they need for an exodus to the Republic Forest.
 
+## Emerald Lotus
 -   **Type**: Secret society
 -   **Ideology**: Fascism
 -   **Political Spectrum**: Far-right (totalitarian)
