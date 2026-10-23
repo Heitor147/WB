@@ -5,6 +5,7 @@
 ## Culture
 - **Combustion Bender Tattoo**: It is a practice among combustion benders to tattoo the chakra located above the eyes. The tattoo works as an identifier, which is why the slur above targets it directly.
 - **Social Stigma Against Combustion Benders**: Combustion benders suffer a degree of prejudice because people fear them. Their power has also led to them being used as weapons, which feeds that fear.
+- **Air Nomad Honesty**: A popular saying claims that you can always count on an airbender to do the right thing. The Air Nation is therefore historically regarded as an honest, fair, and upright people.
 
 ## Bending
 -   **Humiditybending**: A sub-bending of waterbending that extracts water from the air, far more common in the Southern Water Tribe than in the Northern one. The Southern style works with smaller volumes of water and suits environments without abundant water and ice, so Southern waterbenders learn this sub-bending to be able to extract water anywhere.
