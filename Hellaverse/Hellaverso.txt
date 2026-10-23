@@ -1548,18 +1548,17 @@ TBA
     <ns>0</ns>
     <id>3668</id>
     <revision>
-      <id>25356</id>
-      <parentid>22931</parentid>
-      <timestamp>2026-02-07T23:01:49Z</timestamp>
+      <id>28455</id>
+      <parentid>25356</parentid>
+      <timestamp>2026-10-23T17:57:33Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <comment>/* Hierarchy */</comment>
-      <origin>25356</origin>
+      <origin>28455</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="9554" sha1="hz7rm4nvyevf5lx8qhu9sptjav4reeq" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
+      <text bytes="9933" sha1="30e351bast5q0s48wrb5xt1gdu1seon" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
 
 {{SpeciesBox
 |title1=Ars Goetia
@@ -1582,7 +1581,7 @@ The Goetic Demons are a subspecies of Hellborn Demons native to the Pride Ring, 
 The Goetic Demons have royal status in Hell, holding ranks with noble titles such as Kings, Dukes, Princes, etc., and they are also in charge of studying and performing tasks on various subjects: seeing the future, finding lost things, astronomy, fauna, and others.
 
 ==Culture==
-The Goetic lineage places paramount importance on status and the perpetuation of their heritage. Within this familial framework, elitism reigns, and the role of heirs becomes a critical aspect of maintaining their authority and eminence. The acquisition of successors among the Goetic Demons takes various forms, encompassing arranged unions and even instances of incestuous relationships. Their commitment to adhering rigorously to Hell's hierarchical structure is unwavering, resulting in significant disgrace for any Goetic Demon who engages romantically or intimately with a demon from a lower caste.
+The Goetic lineage places paramount importance on status and the perpetuation of their heritage. Within this familial framework, elitism reigns, and the role of heirs becomes a critical aspect of maintaining their authority and eminence. The acquisition of successors among the Goetic Demons takes various forms, most commonly arranged unions between Goetic houses. Their commitment to adhering rigorously to Hell's hierarchical structure is unwavering, resulting in significant disgrace for any Goetic Demon who engages romantically or intimately with a demon from a lower caste.
 
 They are below the [[Elder Demons (TOWT)|Elder Demons]] and [[Deadly Sins (TOWT)|Deadly Sins]], being the lowest form of Demon Royalty.
 
@@ -1622,7 +1621,10 @@ The majority of the Goetic population comes in the form of anthropomorphic versi
 ===Abilities===
 Like all Demons, Goetic Demons draw their power from Demonic Magic; the range, level, and development of these powers are greatly influenced by their position in the Goetic hierarchy, with Archdemons and Kings being the strongest and Presidents the weakest.
 
-Upon reaching maturity and assuming their title and duties, they are given a grimoire that will help them focus and concentrate their magic in their designated fields of study.
+===Arcane Training===
+Goetic Demons are born with their magic; what they lack at birth is the knowledge to apply it. Around the age they are informed of their domains and duties [idade de início a confirmar, tomei a do Vassago], they receive a grimoire and begin the '''Arcane Training''', a formal education that teaches them to apply Demonic Magic to their designated fields of study. The training does not grant power, it only directs the power they already have toward their field.
+
+Upon reaching maturity, they are formally named and recognized with their title and duties.
 
 ===Mortality===
 Like Sinners and other high-ranking Demons, Goetic Demons are immortal, immune to age and disease, and cannot be killed by ordinary means. The only way to permanently injure and/or kill a Goetic Demon is through [[Magic (TOWT)#Angelic Steel|Angelic Steel]], [[Magic (TOWT)#Demonic Steel|Demonic Steel]], [[Deadly Sins (TOWT)|High]][[Archdemons (TOWT)|er]] [[Elder Demons (TOWT)|Demons]], and [[Gods (TOWT)|Gods]].
@@ -1748,7 +1750,7 @@ TBA
 [[Category:Demons]]
 [[Category:Hellborn]]
 [[Category:TOWT]]</text>
-      <sha1>hz7rm4nvyevf5lx8qhu9sptjav4reeq</sha1>
+      <sha1>30e351bast5q0s48wrb5xt1gdu1seon</sha1>
     </revision>
   </page>
   <page>
@@ -3754,17 +3756,17 @@ TBA
     <ns>0</ns>
     <id>3806</id>
     <revision>
-      <id>18057</id>
-      <parentid>17941</parentid>
-      <timestamp>2025-04-30T20:16:21Z</timestamp>
+      <id>28454</id>
+      <parentid>28453</parentid>
+      <timestamp>2026-10-23T17:49:33Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <origin>18057</origin>
+      <origin>28454</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="14176" sha1="njcejwnb9byvkxpfzhxo4x4qbc2s1uc" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
+      <text bytes="14167" sha1="9izuy3oc4izsbg6na1hsym134gukiv3" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
 
 {{CharacterInfobox
 |title=Stella
@@ -3784,7 +3786,7 @@ StellaFullDemonTOWT.png|Full Demon
 *Witch &lt;small&gt;(by [[Stolas (TOWT)|Stolas]])&lt;/small&gt;&lt;br&gt;
 |date_of_death=2026
 |cause_of_death=Stabbed in the stomach with a blade made of [[Magic (TOWT)#Demonic Steel|Demonic Steel]] by [[Andrealphus (TOWT)|Andrealphus]]
-|species=[[Ars Goetia (TOWT)|Goetic Demons]]
+|species=[[Ars Goetia (TOWT)|Goetic Demon]]
 |gender=Female
 |alignment=Neutral Evil
 |sexuality=Asexual Aromantic
@@ -3798,7 +3800,7 @@ StellaFullDemonTOWT.png|Full Demon
 |relatives=*[[Belial (TOWT)|Belial]] &lt;small&gt;(father)&lt;/small&gt;&lt;br&gt;
 *Tinshemet &lt;small&gt;(mother)&lt;/small&gt;&lt;br&gt;
 *[[Andrealphus (TOWT)|Andrealphus]] &lt;small&gt;(older brother)&lt;/small&gt;&lt;br&gt;
-*[[Stolas (TOWT)|Stolas]] &lt;small&gt;(cousin; ex-husband)&lt;/small&gt;&lt;br&gt;
+*[[Stolas (TOWT)|Stolas]] &lt;small&gt;(ex-husband)&lt;/small&gt;&lt;br&gt;
 *[[Octavia (TOWT)|Octavia]] &lt;small&gt;(daughter)&lt;/small&gt;&lt;br&gt;
 *Numerous unnamed brothers and sisters&lt;br&gt;
 |romantic_interests=[[Stolas (TOWT)|Stolas]] &lt;small&gt;(ex-husband)&lt;/small&gt;
@@ -3919,7 +3921,7 @@ TBA
 [[Category:Antagonists]]
 [[Category:Recurring characters]]
 [[Category:TOWT]]</text>
-      <sha1>njcejwnb9byvkxpfzhxo4x4qbc2s1uc</sha1>
+      <sha1>9izuy3oc4izsbg6na1hsym134gukiv3</sha1>
     </revision>
   </page>
   <page>
