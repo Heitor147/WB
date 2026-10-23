@@ -1548,17 +1548,17 @@ TBA
     <ns>0</ns>
     <id>3668</id>
     <revision>
-      <id>28455</id>
-      <parentid>25356</parentid>
-      <timestamp>2026-10-23T17:57:33Z</timestamp>
+      <id>28456</id>
+      <parentid>28455</parentid>
+      <timestamp>2026-10-23T18:39:34Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <origin>28455</origin>
+      <origin>28456</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="9933" sha1="30e351bast5q0s48wrb5xt1gdu1seon" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
+      <text bytes="11869" sha1="3c6lnc1hire4i3trvaoo2wxzpjxl0yv" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
 
 {{SpeciesBox
 |title1=Ars Goetia
@@ -1633,19 +1633,38 @@ Like Sinners and other high-ranking Demons, Goetic Demons are immortal, immune t
 Goetic Demons age in a manner vaguely similar to that of humans, aging normally until they reach adulthood, where their aging is greatly slowed, or even completely halted, and they have the potential to live forever until killed by the few known methods capable of doing so.
 
 ===Reproduction===
-Like other Hellborn Demon subspecies, the Goetic Demons are fertile and capable of reproducing and producing offspring, however, unlike other subspecies, Goetic Demons will not necessarily have the same level of power even if they are closely related.
+Like other Hellborn Demon subspecies, the Goetic Demons are fertile and capable of reproducing and producing offspring. Unlike other subspecies, however, their rank is tied to an inherited magical matrix that determines their natural power. Lucifer created 75 primordial Goetic couples, organized into 15 ranks with five couples per rank. Each couple founded a Goetic house and was capable of producing offspring with the magical rank of its house.
 
-According to [[Stolas (TOWT)|Stolas]], when the Kings and Queens of the Ars Goetia were born, they were only capable of producing one type of Goetic Demon with different types and levels of power, and thus the internal hierarchy of the Ars Goetia was created. The progeny pattern of the Kings of the Ars Goetia is as follows:
+The 150 primordial adults are immortal, preserving the 75 original genetic matrices. This makes the primordial couples a permanent genetic reserve and reduces the risk of endogamy to almost zero. Their heirs can choose partners with no close common ancestry for five or six consecutive generations of substitute heirs. The system also provides a 50% margin above the minimum biological conservation threshold of 100 individuals: even if a war or plague exterminates 25 heir lineages simultaneously, the 50 surviving lineages remain sufficient to sustain the species without severe inbreeding.
 
-*King [[Baal (TOWT)|Baal]] and Queen Purson produce Kings
-*King Beleth and Queen Moloch produce Dukes
-*King [[Paimon (TOWT)|Paimon]] and Queen [[Octavia (Queen) (TOWT)|Octavia]] produce Princes
-*King [[Belial (TOWT)|Belial]] and Queen Tinshemet produce Marquises
-*King Vine and Queen Babalon produce Counts/Earls
-*King Balam and Queen Astariel produce Knights
-*King Zagan and Queen Lorvathis produce Presidents
+The five primordial couples of each rank share the same rank matrix, but each founded a distinct house. Their descendants normally inherit the matrix of their house and therefore the same level of magical power. If a house's heir dies, a suitable successor can inherit its name, domain, duties, and place in the succession without becoming a biological child of the primordial couple. This is why consecutive royals can bear the same name and rank while belonging to different generations of the same Goetic house.
 
-The progeny of Kings are only capable of producing offspring equal to themselves, that is, with the same rank. If a Goetia's parents are of different ranks, the rank of the more powerful parent will be passed on, an example of this is Goetic Princess [[Octavia (TOWT)|Octavia]], who despite her mother [[Stella (TOWT)|Stella]] being a marchioness, she is a princess because her father Stolas is a prince.
+The primordial couples and their heirs are expected to avoid close-kin unions. If a line of heirs accumulates harmful mutations after several generations, the death of the current heir and the reunification of the immortal primordial founders can reset the house's genetic line and reinject its pure founding material.
+
+If a Goetia's parents belong to different ranks, the more powerful parent's matrix is passed on, as in the case of Goetic Princess [[Octavia (TOWT)|Octavia]], who is a Princess despite her mother [[Stella (TOWT)|Stella]] being a Marchioness because her father Stolas is a Prince. Mixed-rank unions therefore preserve the real magical difference between ranks rather than treating them as merely aristocratic titles.
+
+==Notable Goetic Houses==
+*House of Paimon
+**King [[Paimon (TOWT)|Paimon]] &lt;small&gt;(patriarch)&lt;/small&gt;
+**Queen [[Octavia (Queen) (TOWT)|Octavia]] &lt;small&gt;(matriarch)&lt;/small&gt;
+**Prince [[Stolas (TOWT)|Stolas]]
+**Marchioness [[Stella (TOWT)|Stella]] &lt;small&gt;(by marriage; formerly)&lt;/small&gt;
+**Princess [[Octavia (TOWT)|Octavia]] &lt;small&gt;(Stolas' heir)&lt;/small&gt;
+**Prince [[Zarathos (TOWT)|Zarathos]] &lt;small&gt;(Stolas' heir)&lt;/small&gt;
+*House of Belial
+**King Belial &lt;small&gt;(patriarch)&lt;/small&gt;
+**Queen Tinshemet &lt;small&gt;(matriarch)&lt;/small&gt;
+**Marquis [[Andrealphus (TOWT)|Andrealphus]]
+**Marchioness Amanda &lt;small&gt;(by marriage; formerly)&lt;/small&gt;
+**Marchioness Stella &lt;small&gt;(by birth)&lt;/small&gt;
+**Marquis [[Victor (TOWT)|Victor]] &lt;small&gt;(Andrealphus' heir)&lt;/small&gt;
+*Vassago's unnamed Goetic House
+**Unnamed patriarch
+**Unnamed matriarch
+**Prince [[Vassago (TOWT)|Vassago]]
+**Princess [[Andressa (TOWT)|Andressa]] &lt;small&gt;(Vassago's heir)&lt;/small&gt;
+**Vassago's unnamed ex-wife &lt;small&gt;(formerly)&lt;/small&gt;
+**Vassago's unnamed husband &lt;small&gt;(by marriage)&lt;/small&gt;
 
 ==Notable Goetia==
 ===Greater Keys===
@@ -1750,7 +1769,7 @@ TBA
 [[Category:Demons]]
 [[Category:Hellborn]]
 [[Category:TOWT]]</text>
-      <sha1>30e351bast5q0s48wrb5xt1gdu1seon</sha1>
+      <sha1>3c6lnc1hire4i3trvaoo2wxzpjxl0yv</sha1>
     </revision>
   </page>
   <page>
@@ -3634,17 +3653,17 @@ TBA
     <ns>0</ns>
     <id>3798</id>
     <revision>
-      <id>22880</id>
-      <parentid>22530</parentid>
-      <timestamp>2025-12-05T01:45:13Z</timestamp>
+      <id>28457</id>
+      <parentid>22880</parentid>
+      <timestamp>2026-10-23T18:52:14Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <origin>22880</origin>
+      <origin>28457</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="10527" sha1="qbq2pwy0hxrh561cb9zca53cy9zzq6d" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
+      <text bytes="10545" sha1="b94egrvtdz4ny79f8dwsactotlelplv" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
 
 {{CharacterInfobox
 |title=Vassago
@@ -3662,20 +3681,17 @@ TBA
 *Greater Key Number 33&lt;br&gt;
 *Member of the [[Council of Hell (TOWT)|Council of Hell]]&lt;br&gt;
 *[[Overlords (TOWT)|Overlord]]
-|relatives=*[[Paimon (TOWT)|Paimon]] &lt;small&gt;(father)&lt;/small&gt;&lt;br&gt;
-*[[Octavia (Queen) (TOWT)|Octavia]] &lt;small&gt;(mother)&lt;/small&gt;&lt;br&gt;
-*[[Stolas (TOWT)|Stolas]] &lt;small&gt;(brother)&lt;/small&gt;&lt;br&gt;
-*[[Octavia (TOWT)|Octavia]] &lt;small&gt;(niece)&lt;/small&gt;&lt;br&gt;
+|relatives=*Unnamed father&lt;br&gt;
+*Unnamed mother&lt;br&gt;
 *[[Andressa (TOWT)|Andressa]] &lt;small&gt;(daughter; precautionary heir)&lt;/small&gt;&lt;br&gt;
-*[[Stella (TOWT)|Stella]] &lt;small&gt;(cousin; former sister-in-law)&lt;/small&gt;&lt;br&gt;
-*[[Andrealphus (TOWT)|Andrealphus]] &lt;small&gt;(cousin; former brother-in-law)&lt;/small&gt;&lt;br&gt;
 *Numerous unnamed brothers and sisters&lt;br&gt;
 |romantic_interests=*Unnamed husband&lt;br&gt;
 *Unnamed ex-wife
+*[[Stolas (TOWT)|Stolas]] &lt;small&gt;(childhood crush)&lt;/small&gt;
 |first_appearance=Hazbin Hotel Pilot &lt;small&gt;(non-speaking cameo)&lt;/small&gt;&lt;br&gt;Helluva Boss Season 2: Mastermind &lt;small&gt;(official debut)&lt;/small&gt;
 |headcanon_voice_actor=Harvey Guillén
 }}
-Prince '''Vassago II of the Ars Goetia''', Sovereign Overlord of Hell, is a [[Ars Goetia (TOWT)|Goetic Demon]], the son of King [[Paimon (TOWT)|Paimon]] and Queen [[Octavia (Queen) (TOWT)|Octavia]], the brother of Stolas and the father of [[Andressa (TOWT)|Andressa]], and also one of the [[Overlords (TOWT)|Overlords]] of [[Hell (TOWT)|Hell]]. Vassago is one of the Greater Keys of the Ars Goetia, being the Greater Key Number 33. He is a supporting character who made his debut in "Mastermind".
+Prince '''Vassago II of the Ars Goetia''', Sovereign Overlord of Hell, is a [[Ars Goetia (TOWT)|Goetic Demon]], the father of [[Andressa (TOWT)|Andressa]], and also one of the [[Overlords (TOWT)|Overlords]] of [[Hell (TOWT)|Hell]]. Vassago is one of the Greater Keys of the Ars Goetia, being the Greater Key Number 33. He is a supporting character who made his debut in "Mastermind".
 
 ==Appearance==
 [[File:VassagoSeal.png|thumb|left|Vassago's seal]]
@@ -3691,15 +3707,17 @@ When enraged or when in combat, Vassago can access an ocult, stronger form of hi
 
 ==History==
 ===Past===
-Vassago was born to the King [[Paimon (TOWT)|Paimon]] and Queen [[Octavia (Queen) (TOWT)|Octavia]] as one of the many children of them to replace a previous Goetic Prince with the same name after his precautionary heir died a year before, as such, he is the second Vassago. 
+Vassago was born to one of the five primordial Princely couples as the successor of a previous Goetic Prince with the same name, after that Prince's precautionary heir died a year before; as such, he is the second Vassago. During adolescence, he met Prince [[Stolas (TOWT)|Stolas]] in the Arcane Training under the tutelage of [[Barbatos (TOWT)|Master Barbatos]].
 
-When he was ten, he was informed by Paimon about his domains and duties; studying and seeing the past and future and finding hidden or lost things, and inherited his predecessor's grimoire. He was also informed that he was betrothed to a unnamed female goetic demon and that he would have to conceive at least one precautionary heir with her to replace him in case of death or permmanent disability.
+When he was ten, he was informed by his father about his domains and duties; studying and seeing the past and future and finding hidden or lost things, and inherited his predecessor's grimoire. He was also informed that he was betrothed to a unnamed female goetic demon and that he would have to conceive at least one precautionary heir with her to replace him in case of death or permmanent disability.
+
+During adolescence, he met Prince [[Stolas (TOWT)|Stolas]] in the Arcane Training under the tutelage of [[Barbatos (TOWT)|Master Barbatos]]. Vassago became Stolas's first real friend, and the two quickly became the best students in their class, graduating together at the end of their training. 
 
 Upon reaching maturity, he was formally named and recognized as a Goetic Prince of Hell and married with the demoness he was betrothred to. He followed his father request and fathered one daughter with his wife, the Princess [[Andressa (TOWT)|Andressa]] and his precautionary heir. At some time after she reached maturity, he divorced from his wife, and then he fell in love and married an unnamed male goetic demon.
 
 Vassago started to make soul-binding deals with [[Sinners (TOWT)|Sinners]] and [[Hellborn Demons (TOWT)|Hellborn]] where, in exchange for their souls, he would enhance their vocal range and skill, and could also grant them lesser vocal manipulation abilities and hypnotic voice. He founded a massive network of vocal artists, and after accumulating millions of souls, he became an [[Overlords (TOWT)|Overlord]], being known as the Music Overlord.
 
-Vassago was particularly close to his younger brother [[Stolas (TOWT)|Stolas]], offering support to him and even babysitting his daughter Octavia now and then. According to his mother, Vassago is probably one of the things that prevented Stolas from becoming like [[Stella (TOWT)|Stella]].
+Vassago was particularly close to Prince [[Stolas (TOWT)|Stolas]], offering support to him and even babysitting his daughter Octavia now and then. According to Queen [[Octavia (Queen) (TOWT)|Octavia]], Stolas' mother, Vassago is probably one of the things that prevented Stolas from becoming like [[Stella (TOWT)|Stella]].
 
 ===Hazbin Hotel Pilot===
 When [[Vaggie (TOWT)|Vaggie]] explained to [[Angel Dust (TOWT)|Angel Dust]] about [[Alastor (TOWT)|Alastor]]'s origins, Vassago can be seen alongside several [[Overlords (TOWT)|Overlords]].
@@ -3748,7 +3766,7 @@ TBA
 [[Category:Ars Goetia (TOWT)]]
 [[Category:Recurring characters]]
 [[Category:TOWT]]</text>
-      <sha1>qbq2pwy0hxrh561cb9zca53cy9zzq6d</sha1>
+      <sha1>b94egrvtdz4ny79f8dwsactotlelplv</sha1>
     </revision>
   </page>
   <page>
@@ -5151,17 +5169,17 @@ Similar to his father Stolas, Zarathos is innately flamboyant and theatrical, di
     <ns>0</ns>
     <id>4467</id>
     <revision>
-      <id>23261</id>
-      <parentid>22523</parentid>
-      <timestamp>2025-12-14T14:28:30Z</timestamp>
+      <id>28458</id>
+      <parentid>23261</parentid>
+      <timestamp>2026-10-23T18:52:32Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <origin>23261</origin>
+      <origin>28458</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="17400" sha1="prk00kouj0zeisiawy44o8lz99v46bc" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
+      <text bytes="17392" sha1="aa62eifvb8yd6s79132gn6zu5nbfz8m" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
 {{CharacterInfobox
 |title=Andrealphus
 |image=&lt;gallery&gt;
@@ -5191,7 +5209,7 @@ AndrealphusFullDemonTOWTNew.jpeg|Full Demon
 *Tinshemet &lt;small&gt;(mother)&lt;/small&gt;
 *[[Victor (TOWT)|Victor]] &lt;small&gt;(son)&lt;/small&gt;
 *[[Stella (TOWT)|Stella]] &lt;small&gt;(younger sister)&lt;/small&gt;
-*[[Stolas (TOWT)|Stolas]] &lt;small&gt;(cousin; ex-brother-in-law)&lt;/small&gt;
+*[[Stolas (TOWT)|Stolas]] &lt;small&gt;(ex-brother-in-law)&lt;/small&gt;
 *[[Octavia (TOWT)|Octavia]] &lt;small&gt;(niece)&lt;/small&gt;
 *[[Zarathos (TOWT)|Zarathos]] &lt;small&gt;(nephew)&lt;/small&gt;
 *Numerous unnamed brothers and sisters
@@ -5296,7 +5314,7 @@ TBA
 [[Category:Antagonists]]
 [[Category:Recurring characters]]
 [[Category:TOWT]]</text>
-      <sha1>prk00kouj0zeisiawy44o8lz99v46bc</sha1>
+      <sha1>aa62eifvb8yd6s79132gn6zu5nbfz8m</sha1>
     </revision>
   </page>
   <page>
