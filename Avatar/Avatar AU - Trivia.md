@@ -7,6 +7,9 @@
 - **Social Stigma Against Combustion Benders**: Combustion benders suffer a degree of prejudice because people fear them. Their power has also led to them being used as weapons, which feeds that fear.
 - **Air Nomad Honesty**: A popular saying claims that you can always count on an airbender to do the right thing. The Air Nation is therefore historically regarded as an honest, fair, and upright people.
 
+## Relationships and Running Gags
+- **Roku's Great-Grandson**: After Matsuyo realizes that Zuko is Avatar Roku's maternal great-grandson, he constantly teases both Zuko and Aang about it. He repeatedly points out, in increasingly absurd ways, that Zuko spent two years hunting his own great-grandfather, while calling Aang “great-grandpa” or “great-grandfather-in-law”.
+
 ## Bending
 -   **Humiditybending**: A sub-bending of waterbending that extracts water from the air, far more common in the Southern Water Tribe than in the Northern one. The Southern style works with smaller volumes of water and suits environments without abundant water and ice, so Southern waterbenders learn this sub-bending to be able to extract water anywhere.
 
