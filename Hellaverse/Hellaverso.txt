@@ -5154,17 +5154,17 @@ Similar to his father Stolas, Zarathos is innately flamboyant and theatrical, di
     <ns>0</ns>
     <id>4467</id>
     <revision>
-      <id>28458</id>
-      <parentid>23261</parentid>
-      <timestamp>2026-10-23T18:52:32Z</timestamp>
+      <id>28467</id>
+      <parentid>28466</parentid>
+      <timestamp>2026-10-24T02:04:53Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <origin>28458</origin>
+      <origin>28467</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="17392" sha1="aa62eifvb8yd6s79132gn6zu5nbfz8m" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
+      <text bytes="17410" sha1="4uv34hjbuelulb8swkgatl19civ6087" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
 {{CharacterInfobox
 |title=Andrealphus
 |image=&lt;gallery&gt;
@@ -5186,7 +5186,7 @@ AndrealphusFullDemonTOWTNew.jpeg|Full Demon
 |place_of_origin=[[Hell (TOWT)#Pride Ring|Pride Ring]], [[Hell (TOWT)|Hell]]
 |home=[[Hell (TOWT)#Pride Ring|Pride Ring]], [[Hell (TOWT)|Hell]]
 |status=Alive &lt;small&gt;(In Custody)&lt;/small&gt;
-|fate=Imprisoned in the [[Hell (TOWT)#Despair Ring|Despair Ring]] and forced to serve as a slave to [[Yeush (TOWT)|Yeush]], the [[Deadly Sins (TOWT)#Fatal Flaws|Fatal Flaw]] of Despair, for the next 500 years.
+|fate=Imprisoned in the [[Hell (TOWT)#Despair Ring|Despair Ring]] and forced to serve as a slave to [[Yeush (TOWT)|Yeush]], the [[Deadly Sins (TOWT)#Great Transgressions|Great Transgression]] of Despair, for the next 500 years.
 |occupation=*Marquis of the Ars Goetia
 *Greater Key Number 65
 *Member of [[Council of Hell (TOWT)|Council of Hell]] &lt;small&gt;(formerly)&lt;/small&gt;
@@ -5299,7 +5299,7 @@ TBA
 [[Category:Antagonists]]
 [[Category:Recurring characters]]
 [[Category:TOWT]]</text>
-      <sha1>aa62eifvb8yd6s79132gn6zu5nbfz8m</sha1>
+      <sha1>4uv34hjbuelulb8swkgatl19civ6087</sha1>
     </revision>
   </page>
   <page>
