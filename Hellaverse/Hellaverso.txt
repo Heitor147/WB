@@ -502,17 +502,17 @@ Before being gifted True Free Will, Angels possessed a form of Limited/False Fre
     <ns>0</ns>
     <id>3595</id>
     <revision>
-      <id>25576</id>
-      <parentid>25399</parentid>
-      <timestamp>2026-02-20T15:10:47Z</timestamp>
+      <id>28464</id>
+      <parentid>25576</parentid>
+      <timestamp>2026-10-24T01:58:51Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <origin>25576</origin>
+      <origin>28464</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="23486" sha1="30ljhm3cwzmjcjsm56bc1afk3iabye3" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
+      <text bytes="23269" sha1="3f4eour3kw7pfj4jv8g8v64bkuttdfx" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
 
 {{SpeciesBox
 |title1=Demons
@@ -624,18 +624,12 @@ The hierarchy of power of angels in terms of innate powers and range is&lt;ref&g
 ## Kings — Large Star level
 ## Dukes — Star level
 ## Princes — Small Star level
-## Marquises — Large Planet level
-## Counts — Planet level
-## Earls — Small Planet level
-## Viscounts — Moon level
-## Paladins — Large Continent level
-## Patricians — Continent level
-## Knights — Large Country level
-## Presidents — Country level
-## Barons — Small Country level
-## Baronets — Large Island level
-## Lords Paramount — Island level
-# [[Overlords (TOWT)|Overlords]] — Small Town level (lower limit) to Large Mountain level (upper limit)
+## Marquises — Continent level
+## Counts — Country level
+## Earls — Large Mountain level
+## Knights — Mountain level
+## Presidents — City level
+# [[Overlords (TOWT)|Overlords]] — Small Town level (lower limit) to Small City level (upper limit)
 # [[Kingpins (TOWT)|Kingpins]] — Building level (lower limit) to Multi-City Block level (upper limit)
 # [[Sinners (TOWT)|Sinners]] — Street level (lower limit) to Small Building level (upper limit)
 # [[Hellborn Demons (TOWT)|Hellborn Demons]] — Below Human level (lower limit) to Athlete level (upper limit)
@@ -706,7 +700,7 @@ The most notable example of Artificial Demons are [[Razzle and Dazzle (TOWT)|Raz
 [[Category:TOWT]]
 [[Category:Demon]]
 [[Category:Demons]]</text>
-      <sha1>30ljhm3cwzmjcjsm56bc1afk3iabye3</sha1>
+      <sha1>3f4eour3kw7pfj4jv8g8v64bkuttdfx</sha1>
     </revision>
   </page>
   <page>
@@ -1548,17 +1542,17 @@ TBA
     <ns>0</ns>
     <id>3668</id>
     <revision>
-      <id>28456</id>
-      <parentid>28455</parentid>
-      <timestamp>2026-10-23T18:39:34Z</timestamp>
+      <id>28465</id>
+      <parentid>28456</parentid>
+      <timestamp>2026-10-24T01:59:23Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <origin>28456</origin>
+      <origin>28465</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="11869" sha1="3c6lnc1hire4i3trvaoo2wxzpjxl0yv" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
+      <text bytes="11772" sha1="0k6609j8s09r75sq5ka8p703s8m07jt" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
 
 {{SpeciesBox
 |title1=Ars Goetia
@@ -1595,14 +1589,8 @@ Similar to the categorization of sinners, the Goetic Demons adhere to a distinct
 #Marquis/Marchioness
 #Count/Countess
 #Earl
-#Vicount/Vicountess
-#Paladin
-#Patrician
 #Knight
 #President
-#Baron/Baroness
-#Baronet/Baronetess
-#Lord/Lady Paramount
 
 The Goetic Demons are divided into two groups: Greater Keys and Lesser Keys. The Greater Keys are a group of 72 goetic demons who are the representatives and main members of their race, are forced to assume responsibilities, duties and commitments, in addition to having legions of lesser demons under their command, and are members of the Council of Hell, also, they are the only ones that are knwon to humans in Earth, since they often go there for buisness. The Lesser Keys are the other goetic demons whose participation in political matters is optional, and are largely unknown outside of Hell.
 
@@ -1769,7 +1757,7 @@ TBA
 [[Category:Demons]]
 [[Category:Hellborn]]
 [[Category:TOWT]]</text>
-      <sha1>3c6lnc1hire4i3trvaoo2wxzpjxl0yv</sha1>
+      <sha1>0k6609j8s09r75sq5ka8p703s8m07jt</sha1>
     </revision>
   </page>
   <page>
@@ -1777,18 +1765,17 @@ TBA
     <ns>0</ns>
     <id>3676</id>
     <revision>
-      <id>22534</id>
-      <parentid>17963</parentid>
-      <timestamp>2025-11-28T13:20:14Z</timestamp>
+      <id>28462</id>
+      <parentid>22534</parentid>
+      <timestamp>2026-10-24T01:49:07Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <comment>/* Powers and Abilities */</comment>
-      <origin>22534</origin>
+      <origin>28462</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="9373" sha1="q0h2ceatlm6o8phx258apnto1n8psgx" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
+      <text bytes="9301" sha1="teq1ltfgrqnu6ojybjq84cunubtwh2k" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
 
 {{CharacterInfobox
 |title=Paimon
@@ -1808,7 +1795,6 @@ TBA
 |relatives=*[[Octavia (Queen) (TOWT)|Octavia]] &lt;small&gt;(ex-wife)&lt;/small&gt;&lt;br&gt;
 *[[Stolas (TOWT)|Stolas]] &lt;small&gt;(son)&lt;/small&gt;&lt;br&gt;
 *[[Octavia (TOWT)|Octavia]] &lt;small&gt;(granddaughter)&lt;/small&gt;&lt;br&gt;
-*[[Vassago]] &lt;small&gt;(son)&lt;/small&gt;
 *[[Stella (TOWT)|Stella]] &lt;small&gt;(niece; former daughter-in-law)&lt;/small&gt;&lt;br&gt;
 *[[Andrealphus (TOWT)|Andrealphus]] &lt;small&gt;(nephew)&lt;/small&gt;&lt;br&gt;
 |friends=[[Lucifer Morningstar (TOWT)|Lucifer Morningstar]] &lt;small&gt;(best-friend)&lt;/small&gt;
@@ -1816,7 +1802,7 @@ TBA
 |first_appearance=Helluva Boss Season 2: The Circus
 |headcanon_voice_actor=Jonathan Freeman
 }}
-King '''Paimon of the Ars Goetia''' is a [[Ars Goetia (TOWT)|Goetic Demon]] and the father of Prince [[Stolas (TOWT)|Stolas]] and Prince [[Vassago (TOWT)|Vassago]], as well as many other Princes and Princessess, and is one of the Greater Keys of the Ars Goetia, being the Greater Key Number 9. He is a minor antagonist who made is debut in "The Circus".
+King '''Paimon of the Ars Goetia''' is a [[Ars Goetia (TOWT)|Goetic Demon]] and the father of Prince [[Stolas (TOWT)|Stolas]], as well as many other Princes and Princessess, and is one of the Greater Keys of the Ars Goetia, being the Greater Key Number 9. He is a minor antagonist who made is debut in "The Circus".
 
 ==Appearance==
 [[File:PaimonSeal.png|thumb|left|Paimon's seal]]
@@ -1890,7 +1876,7 @@ TBA
 [[Category:Ars Goetia (TOWT)]]
 [[Category:Antagonists]]
 [[Category:TOWT]]</text>
-      <sha1>q0h2ceatlm6o8phx258apnto1n8psgx</sha1>
+      <sha1>teq1ltfgrqnu6ojybjq84cunubtwh2k</sha1>
     </revision>
   </page>
   <page>
@@ -1898,17 +1884,17 @@ TBA
     <ns>0</ns>
     <id>3680</id>
     <revision>
-      <id>17943</id>
-      <parentid>13586</parentid>
-      <timestamp>2025-04-28T22:52:50Z</timestamp>
+      <id>28461</id>
+      <parentid>17943</parentid>
+      <timestamp>2026-10-24T01:47:28Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <origin>17943</origin>
+      <origin>28461</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="12415" sha1="pvx91l01d7lcj6sly1sora6mefzr2mj" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
+      <text bytes="12328" sha1="ttcvf0etdqno7kqha3rnwz3tpldh1df" xml:space="preserve">'''''&lt;u&gt;This article is the sole property of [[User:The One Who Theorizes|The One Who Theorizes]] (TOWT), do NOT edit, reference or utilize anything here without my explicit permission!&lt;/u&gt;'''''
 {{Youmay|Stolas' mother, Queen Octavia|Stolas' daughter, Princess [[Octavia (TOWT)|Octavia]]}}
 
 {{CharacterInfobox
@@ -1928,14 +1914,13 @@ TBA
 |relatives=*[[Paimon (TOWT)|Paimon]] &lt;small&gt;(ex-husband)&lt;/small&gt;&lt;br&gt;
 *[[Stolas (TOWT)|Stolas]] &lt;small&gt;(son)&lt;/small&gt;&lt;br&gt;
 *[[Octavia (TOWT)|Octavia]] &lt;small&gt;(granddaughter)&lt;/small&gt;&lt;br&gt;
-*[[Vassago (TOWT)|Vassago]] &lt;small&gt;(son)&lt;/small&gt;
 *[[Stella (TOWT)|Stella]] &lt;small&gt;(former daughter-in-law)&lt;/small&gt;&lt;br&gt;
 *[[Andrealphus (TOWT)|Andrealphus]] &lt;small&gt;(former nephew-in-law)&lt;/small&gt;&lt;br&gt;
 |romantic_interests=[[Paimon (TOWT)|Paimon]] &lt;small&gt;(ex-husband)&lt;/small&gt;
 |first_appearance=Helluva Boss Season 2: The Circus &lt;small&gt;(first mentioned)&lt;/small&gt;&lt;br&gt;Helluva Boss Season 2: Mastermind &lt;small&gt;(debut)&lt;/small&gt;
 |headcanon_voice_actor=Jen Cohn
 }}
-Queen '''Octavia of the Ars Goetia''' is a [[Ars Goetia (TOWT)|Goetic Demon]] and the mother of Prince [[Stolas (TOWT)|Stolas]] and Prince [[Vassago (TOWT)|Vassago]], as well as many other Princes and Princessess. She is a supporting protagonist who made her debut in "Mastermind".
+Queen '''Octavia of the Ars Goetia''' is a [[Ars Goetia (TOWT)|Goetic Demon]] and the mother of Prince [[Stolas (TOWT)|Stolas]], as well as many other Princes and Princessess. She is a supporting protagonist who made her debut in "Mastermind".
 
 ==Appearance==
 [[File:QueenOctaviaSealTOWT.png|thumb|left|Octavia's seal]]
@@ -2027,7 +2012,7 @@ TBA
 [[Category:Ars Goetia (TOWT)]]
 [[Category:Protagonists]]
 [[Category:TOWT]]</text>
-      <sha1>pvx91l01d7lcj6sly1sora6mefzr2mj</sha1>
+      <sha1>ttcvf0etdqno7kqha3rnwz3tpldh1df</sha1>
     </revision>
   </page>
   <page>

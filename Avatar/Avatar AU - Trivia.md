@@ -9,6 +9,7 @@
 
 ## Relationships and Running Gags
 - **Roku's Great-Grandson**: After Matsuyo realizes that Zuko is Avatar Roku's maternal great-grandson, he constantly teases both Zuko and Aang about it. He repeatedly points out, in increasingly absurd ways, that Zuko spent two years hunting his own great-grandfather, while calling Aang “great-grandpa” or “great-grandfather-in-law”.
+- **“There Is No War in Ba Sing Se”**: After the Hundred Year War is exposed in the post-war period, people humorously use variations of the Dai Li's denial—“There is no war in Ba Sing Se”—whenever they want to deny that something exists.
 
 ## Bending
 -   **Humiditybending**: A sub-bending of waterbending that extracts water from the air, far more common in the Southern Water Tribe than in the Northern one. The Southern style works with smaller volumes of water and suits environments without abundant water and ice, so Southern waterbenders learn this sub-bending to be able to extract water anywhere.
