@@ -106,7 +106,7 @@
 -   **Role**: Beacon of the Tides (1st Beacon cycle position — Northern Water Tribe)
 -   **Status**: Alive
 -   **Born**: 84 AG, Northern Water Tribe
--   **Died**: 152 AG, Northern Water Tribe
+-   **Died**: 145 AG, Northern Water Tribe
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Achilean
 -   **Powers and Abilities**
@@ -140,7 +140,7 @@
 -   **Role**: Vortex of the Tides (1st Vortex cycle position — Southern Water Tribe)
 -   **Status**: Alive
 -   **Born**: 90 AG, Southern Water Tribe
--   **Died**: 151 AG, Northern Water Tribe
+-   **Died**: 149 AG, Northern Water Tribe
 -  **Gender Identity**: Cisgender Man
 -  **Orientation**: Homosexual Homoromantic
 -   **Powers and Abilities**
