@@ -136,6 +136,7 @@
     - The AHC/BHC dating system. According to this system, events are dated in **years before the Harmonic Convergence (BHC) and years after it (AHC)**. 0 AHC is the year the first ever Harmonic Convergence happened.
     - The BA/AA dating system. According to this system, events are dated in **years before the Avatar (BA) and years after the Avatar (AA)**. 0 BA is the year Wan merged with Raava and became the first Avatar, starting the Avatar Cycle. The White Lotus used it as an alternative alongside the AG/BG system.
     - The ACT/BCT dating system. According to this system, events are dated in **years before the Cataclysm (BCT) and years after the Cataclysm (ACT)**. 0 ACT is the year the Cataclysm happened.
+    - The ATH/BTH dating system. According to this system, events are dated in **years before the Twilight Herald (BTH) and years after the Twilight Herald (ATH)**. 0 ATH is the year the twins Pavi and Nisha were born, becoming the first Twilight Heralds and starting the Twilight Cycle.
 
 ## The Avatar-Dark Avatar Bond
 -   The connection between the Avatar and the Dark Avatar of a given generation runs deep enough to produce a sixth sense tied to the other's vital state. Each of them knows, without needing to be told, when the other is alive, when the other is well, when the other is injured or sick, and when the other dies. This same sense is what lets each of them know the instant the Cycle is about to move to its next stage.
