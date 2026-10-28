@@ -44,8 +44,6 @@
 * Vapor Manipulation
 * Tear Gas Manipulation
 * Atmospheric Adaptation
-* Air Science
-* Air Magic
 
 #### Junior Master
 * Tornado Creation
@@ -74,7 +72,7 @@
 * Air Creation — creating air ex nihilo
 
 ### Earth
-#### Novice Rank
+#### Novice
 * Burying
 * Dust Manipulation
 * Earth Attacks
@@ -87,7 +85,7 @@
 * Tactile Terrakinesis
 * Unearth
 
-#### Advanced Rank
+#### Advanced
 * Burrowing with the choice between simply gliding through the earth or leaving a tunnel.
 * Concussive Force
 * Earth Augmentation
@@ -103,14 +101,13 @@
 * Sand Manipulation
 * Seismic Sense sense/perceive vibrations in the earth.
 
-#### Specialist Rank
+#### Specialist
 * Crystal Manipulation
 * Density Manipulation - By accumulating and pressing the earth and stones.
 * Earth Aura
 * Earth Imprisonment
 * Earth Purification
 * Earth Putrefaction
-* Earth Science
 * Earth Solidification
 * Fossil Manipulation
 * Geokinetic Flight
@@ -128,7 +125,7 @@
 * Salt Manipulation
 * Stone Scrying
 
-#### Junior Master Rank
+#### Junior Master
 * Cause Avalanches, Earthquakes, Mudslides or Quicksand.
 * Earth Absorption
 * Earth Boundary
@@ -136,7 +133,6 @@
 * Earth Empowerment
 * Earth Energy Manipulation
 * Earth Healing
-* Earth Magic
 * Earth Mode
 * Earth Sealing
 * Earth Transformation
@@ -416,7 +412,6 @@
 * Wet Season/Dry Season Manipulation
 * Flood Creation
 * Water Arts
-* Water Magic
 
 #### Senior Master
 * Ocean Manipulation - Total control of sea-/saltwater, ocean waves/currents, tides, etc.
@@ -667,7 +662,7 @@
 - Primordial Order Manipulation
 - Primordial Reality Manipulation
 - Soul Lordship
-- Subjective Reality: Users can manipulate the boundary between _reality_ and _fantasy_ (_what is_ and _what isn't_), turning one into the other and blurring the border between them.
+- Subjective Reality: Users can manipulate Subjective Reality, the boundary between _reality_ and _fantasy_ (_what is_ and _what isn't_), turning one into the other and blurring the border between them.
 - Superior Chi
 - Transcendent Energy Manipulation
 - Transcendent Force Manipulation
@@ -682,6 +677,148 @@
 
 ## Sub-Skills
 - It is important to note that, regarding sub-skills, at the Novice rank, a bender relies on their parent bending discipline to manipulate the target of the sub-skill. At the Advanced and Specialist ranks, the bender becomes increasingly less dependent on the parent discipline, gaining a greater capacity to manipulate the target even in the absence of the parent element. From the Junior Master rank onward, the bender manipulates the target directly, transcending the need for the parent element.
+
+### Electricity
+#### Novice
+* Spark Manipulation
+* Electric Shock / Zap
+* Electric Lighting
+* Static Electricity Manipulation
+* Electric Presence
+* Electric Conductivity
+* Electricity Contact
+* Electric Charging / Ionization / Infinite Electric Charge
+* Electric Projectile
+* Electric Accumulation
+* Electric Support
+* Electric Pull
+* Electric Channeling
+
+#### Advanced
+* Electricity Generation (Personal Electricity Manipulation)
+* Bio-Static Manipulation
+* Electric Aura / Bio-Electric Aura
+* Electric Heating
+* Electrical Bolt Projection (including Electric Discharge, Electrical Beam Emission, Lightning Bolt Projection)
+* Electricity Attacks
+* Electric Augmentation
+* Electrically Enhanced Condition
+* Electroreception & Electrocommunication
+* Electronic Communication
+* Lightning Redirection
+* Positive Electricity Manipulation
+* Prevalent Discharge
+* Super Electric Charge
+* Tactile Electrokinesis
+* Electric Deformation
+* Electrical Wall Crawling
+* Electrical Levitation
+* Electrical Signal Manipulation
+* Electricity Detection
+
+#### Specialist
+* Electric Field Manipulation
+* Electricity Absorption
+* Electrical Constructs
+* Electrical Force-Field Generation & Electric Armor
+* Electrical Regeneration & Electrical Healing (cell charging)
+* Electrical Transportation (Teleportation)
+* Electricity Negation
+* Electricity Solidification
+* Electrokinetic Cloning
+* Electrokinetic Combat
+* Electrokinetic Invisibility
+* Electronic Disruption & Technology Manipulation
+* Bio-Electricity Manipulation
+* Charged Particles & Positron Manipulation
+* Specialized Elemental Variants (Cryo-Electricity, Electric Bubble, Electric Water, Geoelectricity, Underwater-Electricity)
+* Electrolysis on atomized water
+* Electrical Telepathy
+
+#### Junior Master
+* Electrical Conversion
+* Electrical Telekinesis (including Electrokinetic Flight and Electrokinetic Surfing)
+* Lightning Summoning & Manipulation (Calling/Sealing, Strike Barrage, Thunder Manipulation, Thunderstorm Creation)
+* Storm Manipulation
+* Electricity Transformation & Bestowal
+* Electricity Defense & Empowerment
+* Electricity Infusion
+* Electricity Mimicry (Lightning Ball Form)
+* Electricity Portal Creation
+* Electro-Psionics
+* Resurrection (restarting heart or dead nerve cells)
+* Manipulate the properties of electricity
+* Electrical Phenomena Manipulation
+* Electricity Arts
+
+#### Senior Master
+* Brain Manipulation (ion motion across membranes and neuro-electric axonal transmission)
+* Electric Transmutation
+* Electromagnetism Disruption
+
+### Combustion
+#### Novice
+* Spark Generation
+* Heat Generation
+* Light Generation
+* Burst
+* Explosion Sense
+* Explosive Identification
+
+#### Advanced
+* Burning
+* Explosion Inducement
+* Fire Generation
+* Combustion Touch
+* Delayed Ignition
+* Explosive Generation
+* Explosion Reduction
+* Explosion Touch
+
+#### Specialist
+* Explosive Fire Generation
+* Incineration
+* Flashover Inducement
+* Ignition Slash
+* Concussive Force
+* Chain Detonation
+* Explosive Attacks
+* Explosive Constructs
+* Exploding Clones
+* Explosive Shielding
+* Explosive Defense
+* Explosive Infusion
+* Explosive Ingestion
+* Explosive Weaponry
+* Explosive Device Mimicry
+* Fragoportation
+* Kinetic Charging
+
+#### Junior Master
+* Organic Combustion
+* Sonic Combustion
+* Fragokinetic Flight
+* Explosion Absorption
+* Explosion Immunity
+* Personal Explosion Power
+* Repetitive Detonation
+* Explosions Size Manipulation
+* Explosion Arts
+* Explosion Mode
+* Explosion Augmentation
+* Explosion Bestowal
+* Explosive Combat
+* Explosive Negation
+* Explosion Transformation
+* Self-Detonation
+* Volatile Manipulation
+
+#### Senior Master
+* Molecular Combustion
+* Internal Energy Combustion
+* Absolute Explosion
+* Nuclear Explosion Inducement
+* Nova Manipulation
 
 ### Blood
 #### Novice
