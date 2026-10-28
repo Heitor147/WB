@@ -8,3 +8,4 @@ Tradução oficial dos nomes e termos:
 * Crimson Lotus = Lótus Carmesim
 * Burgundy Lotus = Lótus Bordô
 * Seismic Sense = Sentido Sísmico
+* Harshlands = Terras Áridas
