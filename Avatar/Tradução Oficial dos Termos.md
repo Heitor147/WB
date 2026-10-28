@@ -1,7 +1,5 @@
 Tradução oficial dos nomes e termos:
 
-
-
 * Fire Lord/Fire Lady = Senhor(a) do Fogo
 * Overlord of Land = Susserano(a) da Terra
 * Badgermole = Toupeira-Texugo
@@ -9,3 +7,4 @@ Tradução oficial dos nomes e termos:
 * The Equalists = Os Igualitários
 * Crimson Lotus = Lótus Carmesim
 * Burgundy Lotus = Lótus Bordô
+* Seismic Sense = Sentido Sísmico
