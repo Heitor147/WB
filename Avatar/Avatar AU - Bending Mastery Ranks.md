@@ -5,7 +5,7 @@
 * Air/Wind Generation
 * Air Detection
 * Air Interaction
-* Aerokinetic Senses using air/wind
+* Aerokinetic Senses using air/wind (Aero Sense)
 * Breath Manipulation
 * Air Bouncing
 * Air Walking
@@ -305,7 +305,7 @@
 * Tactile Hydrokinesis
 * Liquid Water Manipulation
 * Water Detection
-* Water Vision
+* Water Senses (Hydro Sense)
 * Bubble Manipulation
 * Water Streams/Waves
 * Water Attacks
