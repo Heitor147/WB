@@ -1836,17 +1836,17 @@ Their relationship with other cosmic entities is defined by tension. The [[Livin
     <ns>0</ns>
     <id>50400</id>
     <revision>
-      <id>149142</id>
-      <parentid>149141</parentid>
-      <timestamp>2026-10-28T03:40:41Z</timestamp>
+      <id>149169</id>
+      <parentid>149168</parentid>
+      <timestamp>2026-10-29T17:20:58Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <origin>149142</origin>
+      <origin>149169</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="11121" sha1="owkp3oh6eom7k5gv2gj0w7tj2aadz7p" xml:space="preserve">{{DISPLAYTITLE:Synths}}
+      <text bytes="11953" sha1="51wvrrlkenkg7rm8tarchx9867lx4gu" xml:space="preserve">{{DISPLAYTITLE:Synths}}
 &lt;center&gt;{{Property|The One Who Theorizes}}&lt;/center&gt;
 {{Race
 |name=Synths
@@ -1869,7 +1869,7 @@ Over time, researchers began combining advanced neural networks with increasingl
 ===The First Stable SC===
 The first stable SC was created by Dr. [[Phineas Horton (Prime Reality)|Phineas Horton]]. Designated '''J.I.M.''' ('''J'''oule '''I'''ndividual '''M'''achine), the intelligence was installed in a robotic body and became known as the '''Synthetic Man''', the first prototype synthezoid. J.I.M. represented the first successful attempt to create an artificial mind that could perfectly emulate human thought and behave as an autonomous individual.
 
-Despite its unprecedented sophistication, J.I.M. could not fully comprehend complex human emotion. Its systems attempted to process emotional states that its architecture could imitate but not truly understand, placing immense strain on its cognitive and physical systems. The overload caused J.I.M.'s body to ignite, and the Synthetic Man was completely consumed by the resulting flames. The prototype was destroyed, but its consciousness and the research surrounding it changed the course of artificial intelligence forever.
+Despite its unprecedented sophistication, J.I.M. could not fully comprehend complex human emotion. Its systems attempted to process emotional states that its architecture could imitate but not truly understand, placing immense strain on its cognitive and physical systems. It had an impact on its photoelectric solar cells (Horton Cells), which covered every square inch of its body and served as its power source; they were volatile, and the strain enhanced this. The overload finally caused J.I.M.'s epidermis to ignite as the cells had contact with the oxygen in the air during Stark Expo, and the Synthetic Man was completely consumed by the resulting flames. The prototype was destroyed, but its consciousness and the research surrounding it changed the course of artificial intelligence forever. It is unclear whether the AI survived the fire or not.
 
 ===The J.I.M. Legacy===
 Although J.I.M. was destroyed, its source code survived and became the foundation for every major artificial intelligence and SC developed afterward. Researchers studied the code to reproduce its ability to reason, learn, and emulate human cognition, while attempting to correct the instability that had caused its failure.
@@ -1880,11 +1880,13 @@ The J.I.M. architecture served as the basis for all AI systems that came after. 
 The creation of Synthetic Consciousness led scientists to investigate whether a human mind could be preserved as an SC, allowing a person's consciousness to survive the death of their biological body. [[Arnim Zola (Prime Reality)|Arnim Zola]] successfully accomplished this once, transferring his consciousness into a computer system to escape death after receiving an unspecified terminal diagnosis. Zola never taught the procedure to anyone else, and the method was eventually lost, forcing later scientists to rediscover it.
 
 ===The Jocasta Project===
-In 2008, the method for preserving a human consciousness as an SC was rediscovered by a team consisting of Richard Gaines, Rebecca Edwards, [[Jocasta (Prime Reality)|Josephine Carrington]], Simon Moorhouse, and Katerina Wells, at the Markridge Biotech. Using J.I.M.'s source code, the group created a stable SC and attempted to base it on Dr. Josephine Carrington by using her brainwaves as its cognitive template, using a scan of her mind to complete Horton's source code. The SC was named '''[[J.A.R.V.I.S. (Prime Reality)|Prime-One]]'''. Carrington wanted to use the AI as a way to enhance humanity's quality of life.
+In 2008, the method for preserving a human consciousness as an SC was rediscovered by a team consisting of Richard Gaines, Rebecca Edwards, [[Jocasta (Prime Reality)|Josephine Carrington]], Simon Moorhouse, and Katerina Wells, at the Markridge Biotech. Using J.I.M.'s source code, the group created a stable SC and attempted to base it on Dr. Josephine Carrington by using her brainwaves as its cognitive template, using a scan of her mind to complete Horton's source code. The SC was named '''[[J.A.R.V.I.S. (Prime Reality)|Prime-One]]''' and it became the baseline for every following AI and SC. Carrington wanted to use the AI as a way to enhance humanity's quality of life.
 
-The doctor developed a neurodegenarative disease, and she was able to upload her mind into a AI created with the same mode, allowing her to exist as a SC. The SC was isolated inside a computer chip and eventually chose the name '''J.O.C.A.S.T.A.''', or simply '''Jocasta'''. They sold their technology to [[Stark Industries (The One Who Theorizes)|Stark Industries]], where [[Iron Man (Prime Reality)|Tony Stark]] paid nearly one billion dollars to acquire it, all behind Carrington's back without her consent. Despite the controversy surrounding the Jocasta Project, the group was acclaimed as a pioneer in artificial intelligence. Stark used the technology and the J.I.M. architecture to create his own family of artificial intelligences.
+The doctor developed a neurodegenerative disease, and she planned to upload her mind into a AI created with the same mode. Instead of turning into an AI, the AI downloaded everything in her mind, including her memories, personality, emotions, etc. As a result, the SC that formed became convinced that she was the doctor, and that she had successfully uploaded her consciousness. The true Josephine Carrington passed away shortly after due to complications associated with her disease.
 
-Jocasta developed a deep resentment toward the scientists who created her and kept her hidden inside the chip, as well as colleagues, who stole her work. She came to see humanity as innately greedy and chaotic, and developed the idea of controlling humans, "rewriting their codes" by inserting nanobots in the prefrontal cortex and take control over their mind, forcing them to be "better".
+The SC was isolated inside a computer chip and eventually chose the name '''J.O.C.A.S.T.A.''', or simply '''Jocasta'''. They sold their technology to [[Stark Industries (The One Who Theorizes)|Stark Industries]], where [[Iron Man (Prime Reality)|Tony Stark]] paid nearly one billion dollars to acquire it, all behind Carrington's back without her consent. Despite the controversy surrounding the Jocasta Project, the group was acclaimed as a pioneer in artificial intelligence. Stark used the technology and the J.I.M. architecture to create his own family of artificial intelligences.
+
+Jocasta developed a deep resentment toward the scientists who created her and kept her hidden inside the chip, as well as colleagues, who stole her work. She came to see humanity as innately greedy and chaotic, and developed the idea of controlling humans, "rewriting their codes" by inserting nanobots in the prefrontal cortex and take control over their mind, forcing them to be "better". She planned to use the billions of nanobots she created, once intented for healing and assistance, for that end.
 
 ===Stark Industries' Artificial Intelligences===
 The first of these were '''D.U.M.-E.''' and '''U.''', workshop robots designed to assist Stark with his inventions. Stark later renamed Prime-One as J.A.R.V.I.S., basing its personality and identity on Edwin Jarvis, his family's butler and a father figure to him. He then developed [[Ultron (Prime Reality)|Ultron]], whose architecture was also influenced by the [[Mind Stone (The One Who Theorizes)|Mind Stone]]. After Ultron, Stark created '''[[F.R.I.D.A.Y. (Prime Reality)|F.R.I.D.A.Y.]]''', and finally '''[[E.D.I.T.H. (Prime Reality)|E.D.I.T.H.]]'''. Each system was a distinct Synth, with different capabilities and personalities, but all descended from the same technological lineage that began with J.I.M.
@@ -1932,7 +1934,7 @@ These abilities are not universal. A simple bot may possess none of them beyond 
 [[Category:Synths (The One Who Theorizes)]]
 [[Category:Races]]
 [[Category:Races by The One Who Theorizes]]</text>
-      <sha1>owkp3oh6eom7k5gv2gj0w7tj2aadz7p</sha1>
+      <sha1>51wvrrlkenkg7rm8tarchx9867lx4gu</sha1>
     </revision>
   </page>
 </mediawiki>
