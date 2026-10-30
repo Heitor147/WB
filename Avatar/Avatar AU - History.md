@@ -98,5 +98,5 @@
 ## The Twilight Cycle
 -   The Avatar Cycle and the Dark Avatar Cycle were broken, since Korra and Kiyoteru had technically died in the Avatar State and the Dark Avatar State. Their souls went to the Underworld, and every self went through its own process there. Before they could pass through the Anatta Gate, Sandhya summoned the souls of **Wan** and **Amisut**, the original Avatar and the original Dark Avatar, and restored every self, preserving the karmic progress each of them had accumulated.
 -   Sandhya, Wan, and Amisut formed a new symbiosis, the **Twilight Spirit**, whose human form is known as the **Twilight Herald**.
--   The Twilight Spirit began the **Twilight Cycle** with the twin sisters **Pavi** and **Nisha** in 390 AG. Pavi inherited the yin polarity and Nisha the yang.
+-   The Twilight Spirit began the **Twilight Cycle** with the twin sisters **Pavi** and **Nisha** in 390 AG. Pavi inherited the yang polarity and Nisha the yin.
 -   In the present year, 399 AG, both the Avatar and the Dark Avatar are seen as the destroyers of humanity, and all information about their repeated warnings and sacrifice was lost. Only the White Lotus retains this information.
