@@ -148,3 +148,13 @@
   <div class="image-label">Nisha:</div>
     <img src="../.offline-markdown-preview/remote-images/Nisha.png" alt="Nisha">
 </div>
+
+<div class="image-page">
+  <div class="image-label">Anomaly:</div>
+    <img src="../.offline-markdown-preview/remote-images/Anomaly.png" alt="Anomaly">
+</div>
+
+<div class="image-page">
+  <div class="image-label">Root Chakra:</div>
+    <img src="../.offline-markdown-preview/remote-images/RootChakra.png" alt="RootChakra">
+</div>
