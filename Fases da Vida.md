@@ -1,0 +1,1 @@
+Idades são: Recém-Nascido (nascimento até 2 meses), Bebê (2 meses até 1 ano), Toddler/Criança Pequena (1-3), Criança (4-9), Pré-Adolescente (10-12), Adolescente (13-17), Jovem Adulto (18-30), Adulto (30-65), Idoso (65 em diante).
