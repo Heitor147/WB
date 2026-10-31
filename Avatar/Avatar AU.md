@@ -34,6 +34,12 @@
     -   **Light Chakra**, also known as **Third-Eye Chakra**: governs insight, blocked by illusion, located at the forehead, indigo.
     -   **Thought Chakra**, also known as **Crown Chakra**: governs pure cosmic energy, blocked by earthly attachment, located at the crown of the head, violet.
 
+### The Chakra State
+- The Chakra State is state of enhanced ability and power available exclusively to the symbiosis upon opening one of their chakras. It is distinct from the Symbiotic State (see more in _Spirits_).
+- Upon opening one of their chakras, the symbiosis may gain the ability to enter the Chakra State. In this form, they is enveloped in a luminous aura corresponding to the chakra they have opened, while their eyes pupils the same hue. While in this state, they experiences a significant increase in agility and strength for "a brief, brief time". The Chakra State also enhances all of their bending abilities, including energybending.
+- Though, opening a chakra does not necessarily mean that the symbiosis must enter the Chakra State, as it usually needs a great catalyst, such as bending the energy of one of the planet's chakras.
+- Each times a symbiosis unblock an chakra and enters the Chakra State, they gain access to a fraction of their Symbiotic State. For example, entering the Chakra State upon unblocking the Root Chakra would grant temporary access to 1/7 (one-seventh) of their Symbiotic State's full power, and so on.
+
 ### Chi-Blocking
 - Chi-blocking is an ancient technique that can be used to block someone's chi, rendering the victim's muscles useless and temporarily disabling a bender's abilities. Practiced in secret for centuries, it is mainly used by nonbenders as a means of self-defense or even to attack.
 - Chi-blocking relies on rapidly hitting pressure points with quick jabs and punches, often giving little time for the recipient to react. 
