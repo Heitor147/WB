@@ -2,6 +2,7 @@ Tradução oficial dos nomes e termos:
 
 * Fire Lord/Fire Lady = Senhor(a) do Fogo
 * Overlord of Land = Susserano(a) da Terra
+* Twilight Herald = Arauto(a) do Crepúsculo
 * Badgermole = Toupeira-Texugo
 * The Denied = Os Renegados
 * The Equalists = Os Igualitários
