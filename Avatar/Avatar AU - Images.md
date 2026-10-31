@@ -158,3 +158,8 @@
   <div class="image-label">Root Chakra:</div>
     <img src="../.offline-markdown-preview/remote-images/RootChakra.png" alt="RootChakra">
 </div>
+
+<div class="image-page">
+  <div class="image-label">Sacral Chakra:</div>
+    <img src="../.offline-markdown-preview/remote-images/SacralChakra.png" alt="SacralChakra">
+</div>
