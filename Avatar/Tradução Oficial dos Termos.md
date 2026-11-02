@@ -10,3 +10,5 @@ Tradução oficial dos nomes e termos:
 * Burgundy Lotus = Lótus Bordô
 * Seismic Sense = Sentido Sísmico
 * Harshlands = Terras Áridas
+* Symbiotic Team = Equipe Simbiotica
+* Team Avatar = Equipe Avatar
