@@ -37,7 +37,7 @@ Chapter 13 to 14 — 1.8 days
 Chapter 14 to 15 — 2.4 days
 Chapter 15, 16, 17, and 18 — 0 days
 Chapter 18 to 19 — 3 days
-Chapter 19 \& 20 — 0 days
+Chapter 19 & 20 — 0 days
 Avatar: The Legend of Aang Book Two to Three — 24.5 days
 Chapter 1 to 2 — 1 day
 Chapter 2 to 3 — 1 day
@@ -51,7 +51,7 @@ Chapter 9, 10, and 11 — 0 days
 Chapter 11 to 12 — 1 day
 Chapter 12 to 13 — 1 day
 Chapter 13 to 14 — 1 day
-Chapter 14 \& 15 — 0 days
+Chapter 14 & 15 — 0 days
 Chapter 15 to 16 — 1 day
 Chapter 16 to 17 — 1 day
 Chapter 17, 18, 19, 20, and 21 — 0 days
@@ -85,7 +85,7 @@ Chapter 1 to 2 — 1.5 days
 Chapter 2 to 3 — 4 days
 Chapter 3 to 4 — 2.5 days
 Chapter 4 to 5 — 1.5 days
-Chapter 5 to 6 \& 7 — 3 days
+Chapter 5 to 6 & 7 — 3 days
 Chapter 7 to 8 — 4 days
 Chapter 8 to 9 — 1 day
 Chapter 9 to 10 — 2.5 days
