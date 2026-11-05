@@ -962,3 +962,143 @@
 
 #### Symbiosis/Great Spirit Exclusive
 - Metal Generation (ex nihilo)
+
+### Plasma
+#### Novice
+* Deionization/Ionization
+* Optical Phenomena Manipulation
+* Plasma Attacks
+* Plasma Absorption
+* Plasma Generation
+* Plasma Walking
+* Plasma Aura
+* Plasma Bestowal
+* Plasma Infusion
+* Plasma Movement
+* Plasma Pressure
+* Aurora Manipulation
+* Light Manipulation
+* Fire Manipulation
+* Plasma Fire Manipulation
+* Electric-Fire Manipulation
+* Illuminations Manipulation
+* Lightning Manipulation
+* Static Electricity Manipulation
+
+#### Advanced 
+* Manipulate the properties of plasma.
+* Move/lift plasma.
+* Plasma Flight
+* Matter Surfing using plasma.
+* Magnetic Energy Manipulation
+* Attraction & Repulsion
+* Neon Manipulation
+* Beam Manipulation
+* Laser Manipulation
+* Rainbow Manipulation
+* Rainbow Energy Manipulation
+* Output Manipulation
+* Power Source Manipulation
+* Charging Manipulation
+* Plasma Constructs
+* Plasma Conversion
+* Plasma Solidification
+* Tesla Coil Music
+* Plasmokinetic Flight
+* Pulse Manipulation
+* Solar Augmentation
+* Solar Healing
+* Solar Negation
+* Plasma Imprisonment
+* Rainbow Fire Manipulation
+* Bio-Plasma Manipulation
+
+#### Specialist
+* Magnetic Force-Field Generation
+* Selective Force-Field Generation
+* Force-Field Constructs
+* Static Electricity Manipulation
+* EM Electricity Manipulation
+* Electrostatic Disruption
+* Static Expansion Effect
+* Multicolored Lightning Manipulation
+* Plasma Radiation Manipulation
+* Modulation Manipulation
+* Modulation Energy Manipulation
+* Plasma Radiation Generation
+* Pyric Spectrum Manipulation
+* Electromagnetic Noise Manipulation
+* Sonic Frequency Manipulation
+* Transonic Resonance
+* Ambient Resource Construction
+* Particle Construction
+* Ionikinetic Combat
+* Plasma Isolation; by shaping an insulated electromagnetic buffer around the plasma stream, preventing the ionized gas from interacting with or being influenced by external magnetic forces
+* Plasma Empowerment
+* Solar Empowerment
+* Solar Phenomena Manipulation
+* Stellar Energy Manipulation
+* Electromagnetic Spectrum Manipulation
+* Ultraviolet Manipulation
+* Thermal Manipulation
+* Ice-Fire Manipulation
+* Freezing
+* Heat Absorption
+* Molecular Speed Manipulation
+* Cosmic Weather Manipulation
+* Cosmic Storm
+* Field Manipulation
+* Wave Manipulation
+* Shockwave Manipulation
+* Forceful Propulsion
+* Lateral Repulsion
+* Thunder Manipulation
+* Sonic Boom Generation
+* MCE (More Complete Electromagnetism) Manipulation
+* Adenosine Triphosphate Manipulation
+* Electro-Weak Force Manipulation
+* Atomic Energy Manipulation
+* Geological Phenomena Manipulation
+* Geomechanics Manipulation 
+* Geomagnetism/Geoelectricity Manipulation
+* World Connection
+* Planetary Communication
+* Weather Communication
+* Thermonuclear Manipulation
+* Thermal Radiation Manipulation
+* Climate Manipulation
+* Physical Energy Manipulation
+* Positive Electricity Manipulation
+* Positron Manipulation
+* Fluid Power Manipulation
+* Plasmoid Manipulation by combining plasma with lorentz force.
+* Solar Plasma Manipulation
+* Plasmoid Manipulation
+
+#### Junior Master
+* Fantastic-Element Manipulation as plasma is a recombination of matter & energy in and of itself
+* Fantastic-Radiation Manipulation
+* Graviton Particle Manipulation
+* Remote Energy Manipulation
+
+#### Senior Master
+* Charged Particles Manipulation
+* Atomic Charge Manipulation
+* Atomic Electromagnetism Manipulation
+* Atomic Heat Manipulation
+* Quark Manipulation
+* Interaction Symbiosis
+* Electrical Phenomena Manipulation
+* Electric Field Manipulation
+* Electric Field Negation
+* Atomic Cancellation
+* Antiparticle Manipulation via charged particle inversion.
+* Anti-Energy Manipulation
+* Anti-Magic Particle Manipulation
+* Antimatter Manipulation
+* Dark Particle Manipulation
+* Dark Force Manipulation
+* Dark Energy Manipulation
+* Dark Matter Manipulation via dark plasma hypothosis.
+* Origin Particle Manipulation
+* Primordial Physics Manipulation
