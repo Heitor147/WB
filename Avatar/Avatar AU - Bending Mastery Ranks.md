@@ -249,7 +249,6 @@
 * Dark Fire Manipulation
 * Energetic Combustion
 * Energetic Heating
-* Fire Arts
 * Fire Boundary
 * Fire Empowerment
 * Fire Mode
@@ -411,7 +410,6 @@
 * Water Empowerment
 * Wet Season/Dry Season Manipulation
 * Flood Creation
-* Water Arts
 
 #### Senior Master
 * Ocean Manipulation - Total control of sea-/saltwater, ocean waves/currents, tides, etc.
@@ -486,8 +484,6 @@
 - Energy Travel
 - Ergokinetic Flight
 - Ergokinetic Surfing
-- Elemental Energy Arts
-- Energy Arts
 - Battlefield Adaptation
 - Chi Attacks
 - Chi Blade Construction
@@ -571,7 +567,6 @@
 - Sealing
 - Self-Brain Manipulation
 - Submission
-- Supernatural Arts
 - Vocal Chi
 - Yang Manipulation
 - Yin Manipulation
@@ -584,7 +579,6 @@
 - Ergo-Telekinesis
 - Matter Manipulation/Energy Deformation
 - Science Manipulation/Supernatural Science
-- Aether Arts
 - Aether Attacks
 - Aether Aura
 - Aether Constructs
@@ -749,7 +743,6 @@
 * Resurrection (restarting heart or dead nerve cells)
 * Manipulate the properties of electricity
 * Electrical Phenomena Manipulation
-* Electricity Arts
 
 #### Senior Master
 * Brain Manipulation (ion motion across membranes and neuro-electric axonal transmission)
@@ -803,7 +796,6 @@
 * Personal Explosion Power
 * Repetitive Detonation
 * Explosions Size Manipulation
-* Explosion Arts
 * Explosion Mode
 * Explosion Augmentation
 * Explosion Bestowal
@@ -878,7 +870,6 @@
 
 #### Senior Master
 * Hematology Mastery
-* Blood Arts
 * Bio-Blood Manipulation
 * Blood Energy Manipulation
 * Blood Field Projection
@@ -955,11 +946,64 @@
 - Bio-Metal Manipulation
 - Metal Mimicry
 - Metal Mode
-- Metal Arts
 - Ferro Energy Manipulation
 
 #### Symbiosis/Great Spirit Exclusive
 - Metal Generation (ex nihilo)
+
+### Lava
+#### Novice
+* Heat Generation
+* Fire Generation
+* Heat Absorption
+* Magma Immunity
+* Lava Surfing Intuition
+* Scald Generation
+* Smoke Generation
+* Soot Generation
+
+#### Advanced
+* Ash Generation
+* Melting
+* Heat Projection
+* Ice Cloud Generation
+* Magma Attacks
+* Magma Aura
+* Magma Ball Projection
+* Magma Breathing
+* Magma Combat
+* Magma Generation
+* Move/lift magma
+
+#### Specialist
+* Elemental Invisibility using magma
+* Matter Surfing using magma
+* Magma Absorption
+* Magma Constructs
+* Magma Infusion
+* Magma Fire Manipulation
+* Magma Solidification
+* Magma Support
+* Manipulate the properties of magma
+* Molten Metal Manipulation
+* Obsidian Manipulation
+
+#### Junior Master
+* Geokinetic Flight using magma
+* Lightning Summoning
+* Lightning Bolt Projection
+* Magma Mode
+* Magma Regeneration
+* Magma Transmutation
+* Miasma Manipulation
+* Poison Manipulation
+* Static Electricity Manipulation
+
+#### Senior Master
+* Eruption Inducement
+* Geomagnetism Manipulation
+* Magma Sealing
+* Red Lightning Manipulation
 
 ### Plasma
 #### Novice
@@ -1100,3 +1144,231 @@
 * Dark Matter Manipulation via dark plasma hypothosis.
 * Origin Particle Manipulation
 * Primordial Physics Manipulation
+
+### Sound
+#### Novice
+* Beacon Emission
+* Enhanced Hearing
+* Echolocation
+* Lie Detection
+* Personal Sound
+* Personal Soundtrack
+* Protected Senses
+* Rhythm Detection
+* Sonic Stimulation
+* Sound Detection
+* Sound Detection Field
+* Sound Immunity
+* Soundwave Perception
+* Supernatural Hearing
+* Voice Manipulation
+* Voice Projection
+
+#### Advanced
+* Absolute Hearing
+* Counter Vibration
+* Deafness Inducement
+* Empathic Voice
+* Fearful Scream
+* Muting
+* Sleep Inducement
+* Sonic Flight
+* Sonic Scream
+* Sonokinetic Combat
+* Sound Absorption
+* Sound Accumulation
+* Sound Amplification
+* Sound Amplification Field
+* Sound Aura
+* Sound Defense
+* Sound Infusion
+* Sound Pressure
+* Sound Strike
+* Sound Support
+* Sound Wave Generation
+* Vocal Replication
+
+#### Specialist
+* Audible Inundation
+* Ballistic Scream
+* High-Speed Flight
+* Hyper Acceleration
+* Inaudibility
+* Music Generation
+* Music Manipulation
+* Pressure Manipulation
+* Sonic Frequency Manipulation
+* Sound Concentration
+* Sound Containment
+* Sound Conversion
+* Sound Empowerment
+* Sound Nullification
+* Sound Properties Manipulation
+* Thunder Manipulation
+* Vertigo Inducement
+* Vocal Mind Control
+
+#### Junior Master
+* Death Sound
+* Earthquake Generation
+* Molecular Acceleration
+* Sonic Healing
+* Sonic Teleportation
+* Sono-Telekinesis
+* Sonokinetic Regeneration
+* Sound Attacks
+* Sound Constructs
+* Sound Deformation
+* Sound Mode
+* Sound Portal Creation
+* Sound Sculpting
+* Sound Solidification
+
+#### Senior Master
+* Black Hole Creation
+* Ultimate Sonics
+
+### Vacuum
+#### Novice
+* Air Manipulation
+* Flight
+* Wind Generation
+* Vacuum Defiance
+* Vacuum Hearing
+* Vacuum Immunity
+* Vacuum Walking
+* Vacuum Swimming
+
+#### Advanced
+* Absorption
+* Air Absorption
+* Oxygen Manipulation
+* Nitrogen Manipulation
+* Razor Wind
+* Vacuum Effect
+* Vacuum Attacks
+* Vacuum Aura
+* Vacuum Defense
+* Vacuum Ranged Weaponry
+* Vacuum Weaponry
+* Kenokinetic Combat
+
+#### Specialist
+* Tornado Creation
+* Vacuum Constructs
+* Void Creation
+* Vacuum Empowerment
+* Vacuum Infusion
+* Vacuum Mode
+
+#### Junior Master
+* Implosion Inducement
+* Negating Vacuum
+* Personal Vacuum
+* Vacuum Creation
+* Weather Manipulation
+
+#### Senior Master
+* Gravitational Singularity Generation
+
+### Weather
+#### Novice
+* Aerial Adaptation
+* Ecological Empathy to feel a shift in natural events
+* Environmental Adaptation
+* Meteorology Intuition
+* Weather Immunity
+* Weather Perception
+* Weather Sensing
+* Weatherly Presence
+* Personal Weather
+
+#### Advanced
+* Air Manipulation for winds of every power-level
+* Cold Weather Manipulation
+* Cold Manipulation
+* Freezing
+* Hot Weather Manipulation
+* Burning
+* Heat Manipulation
+* Thermal Manipulation to affect the temperature
+* Cold Air Manipulation
+* Hot Air Manipulation
+* Atmospheric Adaptation
+* Weather Attacks
+* Weather Defense
+* Weather Generation
+* Weather Movement
+* Weather Ranged Weaponry
+
+#### Specialist
+* Atmosphere Manipulation
+* Flight, Gliding, and Levitation
+* Climate Manipulation
+* Ice Manipulation
+* Fire Manipulation
+* Lightning Manipulation
+* Electricity Manipulation
+* Lightning Calling
+* Thunder Manipulation
+* Storm Manipulation
+* Thunderstorm Creation
+* Vortex Manipulation
+* Hurricane Creation
+* Water Form Manipulation
+* Precipitation Manipulation
+* Rain Manipulation
+* Rain Generation
+* Snow Manipulation
+* Snow Generation
+* Vapor Manipulation
+* Cloud Manipulation
+* Fog Generation
+* Water Manipulation
+* Electronic Disruption
+* Weather Communication
+* Weather Empowerment
+* Weather Mode
+* Weather Negation
+* Weather Randomization
+* Weather Solidification
+* Weather Weaponry
+
+#### Junior Master
+* Aero-Telekinesis by controlling the air around objects
+* Tornado Manipulation
+* Tornado Creation
+* Lightning Bolt Projection of varying intensities
+* Create electric bursts and/or shock-blasts
+* Firestorm Creation
+* Ice Storm Creation
+* Vacuum Manipulation
+* Drought Creation
+* Flood Creation
+* Glacier Manipulation
+* Hail Generation
+* Hail Manipulation
+* Blizzard Creation
+* Ice Cloud Manipulation
+* Thundercloud Manipulation
+* Drowning
+* Tidal Wave Generation
+* Water Generation
+* Atmokinetic Combat
+
+#### Senior Master
+* Atmosphere Creation
+* Disaster Manipulation
+* Meteor Summoning
+* Northern Lights Manipulation
+* Aurora Generation
+* EM Spectrum Manipulation
+* Ionic Manipulation
+* Electromagnetic Electricity Manipulation for various electric effects
+* Ionized Gas Manipulation
+* Acid Rain Generation
+* Animal Rain Generation
+* Fire Rain Generation
+* Sub-Zero Rain
+* Toxic Rain Generation
+* Weather Constructs

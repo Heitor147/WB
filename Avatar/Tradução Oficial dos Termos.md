@@ -12,3 +12,4 @@ Tradução oficial dos nomes e termos:
 * Harshlands = Terras Áridas
 * Symbiotic Team = Equipe Simbiotica
 * Team Avatar = Equipe Avatar
+* Sub-skill = Subdobra
