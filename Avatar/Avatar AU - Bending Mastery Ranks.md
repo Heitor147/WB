@@ -881,8 +881,6 @@
 * Blood Arts
 * Bio-Blood Manipulation
 * Blood Energy Manipulation
-* Blood Magic
-* Blood Science
 * Blood Field Projection
 * Blood Transformation
 * Blood Memory
