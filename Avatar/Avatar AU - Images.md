@@ -150,16 +150,26 @@
 </div>
 
 <div class="image-page">
-  <div class="image-label">Anomaly:</div>
+  <div class="image-label">Anomalia:</div>
     <img src="../.offline-markdown-preview/remote-images/Anomaly.png" alt="Anomaly">
 </div>
 
 <div class="image-page">
-  <div class="image-label">Root Chakra:</div>
+  <div class="image-label">Chakra Raiz:</div>
     <img src="../.offline-markdown-preview/remote-images/RootChakra.png" alt="RootChakra">
 </div>
 
 <div class="image-page">
-  <div class="image-label">Sacral Chakra:</div>
+  <div class="image-label">Chakra Sacral:</div>
     <img src="../.offline-markdown-preview/remote-images/SacralChakra.png" alt="SacralChakra">
+</div>
+
+<div class="image-page">
+  <div class="image-label">Mapa:</div>
+    <img src="../.offline-markdown-preview/remote-images/Mapa.jpg" alt="Mapa">
+</div>
+
+<div class="image-page">
+  <div class="image-label">Mapa dos Sete Refúgios:</div>
+    <img src="../.offline-markdown-preview/remote-images/MapaSeteRefugios.jpg" alt="MapaSeteRefugios">
 </div>
