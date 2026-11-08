@@ -300,7 +300,7 @@
 * Tactile Hydrokinesis
 * Liquid Water Manipulation
 * Water Detection
-* Water Senses (Hydro Sense)
+* Water Senses (Hydro Sense); perceive the world through water, using any liquid source as an extension of the senses
 * Bubble Manipulation
 * Water Streams/Waves
 * Water Attacks
