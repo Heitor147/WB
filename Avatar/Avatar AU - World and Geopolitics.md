@@ -1,6 +1,14 @@
 ﻿# Avatar AU - World and Geopolitics
-- **Oceanic Area**: $1,725,150.71$ $\text{km}^2$
-- **Terrestrial Area**: $707,379.91$ $\text{km}^2$
+- **Oceanic Area**:
+  - **Pre-Cataclysm**
+    - Endless Ocean: $1,868,913.26$ $\text{km}^2$
+    - Known Ocean: $1,725,150.71$ $\text{km}^2$
+  - **Post-Cataclysm**
+    - Endless Ocean: $2,360,633.14$ $\text{km}^2$
+    - Known Ocean: $2,179,045.98$ $\text{km}^2$
+- **Terrestrial Area**: 
+  - **Pre-Cataclysm**: $707,379.91$ $\text{km}^2$
+  - **Post-Cataclysm**: $560,032.67$ $\text{km}^2$
 - All entities described here are or have been sovereign states, nation-states, countries, etc.
 
 ## Fire Nation
