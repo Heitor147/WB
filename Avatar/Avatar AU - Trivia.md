@@ -18,6 +18,7 @@
 
 ## Bending
 -   **Humiditybending**: A sub-bending of waterbending that extracts water from the air, far more common in the Southern Water Tribe than in the Northern one. The Southern style works with smaller volumes of water and suits environments without abundant water and ice, so Southern waterbenders learn this sub-bending to be able to extract water anywhere.
+-   **Bonebending**: There is a certain debate among bending scholars of whatever Bonebending is a distinct sub-skill or just a specialized application of Mineralbending. One faction argues that Bonebending is merely an application of Mineralbending, just as Bloodbending is an application of Waterbending. Another faction, which is historically dominant and supported by the White Lotus, is that Bonebending does indeed qualify as distinct from Mineralbending, Although bones are of mineral origin, they contain various other components and elements in their composition, making it significantly difficult for a mineralbender to manipulate it, the same principle applies to blood, which, despite being mostly composed of water, has several other components and elements in its composition, This prevents a waterbender from being able to bloodbend, requiring the development of a unique discipline. 
 
 ## Cosmology
 -   **Underworld and Spirit World**: The Underworld and the Spirit World are separate realms, but this is not common knowledge. The vast majority of people consider them the same place, and a certain portion treats the Underworld as a region of the Spirit World.
