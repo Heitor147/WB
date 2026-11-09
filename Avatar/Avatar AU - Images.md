@@ -168,6 +168,8 @@
   <div class="image-label">Mapa:</div>
     <img src="../.offline-markdown-preview/remote-images/Mapa.jpg" alt="Mapa">
 </div>
+  
+  - Legenda do Mapa: Nação do Fogo (Vermelho), Reino da Terra (Amarelo), Nômades do Ar (Branco), Tribo da Água (Azul), República Unida das Nações (Marrom)
 
 <div class="image-page">
   <div class="image-label">Mapa dos Sete Refúgios:</div>
