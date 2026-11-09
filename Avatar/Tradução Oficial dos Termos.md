@@ -13,3 +13,4 @@ Tradução oficial dos nomes e termos:
 * Symbiotic Team = Equipe Simbiotica
 * Team Avatar = Equipe Avatar
 * Sub-skill = Subdobra
+* Pro-bending = Dominação profissional
