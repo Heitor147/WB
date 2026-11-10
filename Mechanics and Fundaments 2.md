@@ -38,7 +38,7 @@
   - **Structural defense collapse**: The destruction of mature defense mechanisms leaves the ego unshielded against raw suppressed material and incoming stressors.
   - **Crisis-induced stress compounding**: The somatic and psychological trauma of experiencing a breakdown adds massive baseline stress, keeping the system near its breaking point.
   - **Failed integration loops**: Continued attempts to process incomplete, unanchored traumatic information deplete remaining cognitive and somatic reserves, triggering repeated discharge cycles.
-- **Cascade entry vectors**: The initial direction of crisis manifestation determines the visibility of distress and the speed of internal erosion:
+- **Cascade entry vectors/axes**: The initial direction of crisis manifestation determines the visibility of distress and the speed of internal erosion:
   - **Hot/Externalized vector**: Characterized by overt emotional explosions, motor agitation, or desperate environmental interventions. Highly visible to external observers, forcing immediate social or medical intervention, though rapidly expending motor energy.
   - **Cold/Hidden vector**: Characterized by affective numbness, catatonic freezing, or silent compliance. Lacks visible behavioral disruption, often misperceived as calmness or acceptance. Because somatic and cognitive stress is fully retained without motor discharge, it accelerates internal system exhaustion faster and carries higher lethality due to lack of external rescue.
 - **Nervous breakdown cascade**: A sequential chain of crises driven by neurochemical, metabolic, and autonomic system overload. The central nervous system shuts down basic operational functions to prevent biological failure.
