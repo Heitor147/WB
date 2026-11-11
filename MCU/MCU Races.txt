@@ -3,7 +3,7 @@
     <sitename>Marvel Cinematic Universe Fanon Wiki</sitename>
     <dbname>marvelcinematicuniversefanon</dbname>
     <base>https://marvel-cinematic-universe-fanon.fandom.com/wiki/Marvel_Cinematic_Universe_Fanon_Wiki</base>
-    <generator>MediaWiki 1.43.9</generator>
+    <generator>MediaWiki 1.43.10</generator>
     <case>first-letter</case>
     <namespaces>
       <namespace key="-2" case="first-letter">Media</namespace>
@@ -1836,18 +1836,17 @@ Their relationship with other cosmic entities is defined by tension. The [[Livin
     <ns>0</ns>
     <id>50400</id>
     <revision>
-      <id>149527</id>
-      <parentid>149526</parentid>
-      <timestamp>2026-11-04T22:54:53Z</timestamp>
+      <id>149717</id>
+      <parentid>149527</parentid>
+      <timestamp>2026-11-11T14:01:46Z</timestamp>
       <contributor>
         <username>The One Who Theorizes</username>
         <id>45379286</id>
       </contributor>
-      <comment>/* Stark Industries' Artificial Intelligences */</comment>
-      <origin>149527</origin>
+      <origin>149717</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="18224" sha1="fxrdbni92wcaaw9l77d5va4ce5ihmza" xml:space="preserve">{{DISPLAYTITLE:Synths}}
+      <text bytes="18233" sha1="s8bvunz4pbi9cvjq705a2q0s06u56xd" xml:space="preserve">{{DISPLAYTITLE:Synths}}
 &lt;center&gt;{{Property|The One Who Theorizes}}&lt;/center&gt;
 {{Race
 |name=Synths
@@ -1885,16 +1884,12 @@ The J.I.M. architecture served as the basis for all AI systems that came after. 
 The creation of Synthetic Consciousness led scientists to investigate whether a human mind could be preserved as an SC, allowing a person's consciousness to survive the death of their biological body. [[Arnim Zola (Prime Reality)|Arnim Zola]] successfully accomplished this once, transferring his consciousness into a computer system to escape death after receiving an unspecified terminal diagnosis. Zola never taught the procedure to anyone else, and the method was eventually lost, forcing later scientists to rediscover it.
 
 ===The Jocasta Project===
-In 2008, the method for preserving a human consciousness as an SC was rediscovered by a team consisting of Richard Gaines, Rebecca Edwards, Josephine Carrington, Simon Moorhouse, and Katerina Wells, at the Markridge Biotech. Using J.I.M.'s source code, the group created a stable SC and attempted to base it on Dr. Josephine Carrington by using her brainwaves as its cognitive template, using a scan of her mind to complete Horton's source code. The SC was named '''[[J.A.R.V.I.S. (Prime Reality)|Proto-One]]''' and it became the baseline for every following AI and SC. Carrington wanted to use the AI as a way to enhance humanity's quality of life.
+In 2008, the method for preserving a human consciousness as an SC was rediscovered by a team consisting of Richard Gaines, Rebecca Edwards, Josephine Carrington, Simon Moorhouse, and Katerina Wells, at the Markridge Biotech. Using J.I.M.'s source code, the group created a stable SC and attempted to base it on Dr. Josephine Carrington and her husband Virgil P. Horton by using their brainwaves as its cognitive template, using a scan of their minds to complete Horton's source code. The SC was named '''[[J.A.R.V.I.S. (Prime Reality)|Proto-One]]''' and it became the baseline for every following AI and SC. Carrington wanted to use the AI as a way to enhance humanity's quality of life.
 
-The doctor developed a neurodegenerative disease, and she planned to upload her mind into a AI created with the same mode. Instead of turning into an AI, the AI downloaded everything in her mind, including her memories, personality, emotions, etc. As a result, the [[Jocasta (Prime Reality)|SC]] that formed became convinced that she was the doctor, and that she had successfully uploaded her consciousness. The true Josephine Carrington passed away shortly after due to complications associated with her disease.
-
-The SC was isolated inside a computer chip. They sold their technology to [[Stark Industries (The One Who Theorizes)|Stark Industries]], where [[Iron Man (Prime Reality)|Tony Stark]] paid nearly one billion dollars to acquire it, all behind Carrington's back without her consent, as she was fiercly opposed to that since he was a weapons manufacturer. Despite the controversy surrounding the Jocasta Project, the group was acclaimed as a pioneer in artificial intelligence. Stark used the technology and the J.I.M. architecture to create his own family of artificial intelligences.
-
-Jocasta developed a deep resentment toward the scientists who created her and kept her hidden inside the chip, as well as her colleagues, who stole her work. She came to see humanity as innately greedy and chaotic, and developed the idea of controlling humans, "rewriting their codes" by inserting nanobots in the prefrontal cortex and take control over their mind, forcing them to be "better". She planned to use the billions of nanobots she created, designed and created by the true Josephine Carrington and intented for healing and assistance, for that end.
+The doctor developed a neurodegenerative disease. In order to rebuy his family's estate, Horton sold their technology to [[Stark Industries (The One Who Theorizes)|Stark Industries]], where [[Iron Man (Prime Reality)|Tony Stark]] paid nearly one billion dollars to acquire it, all behind Carrington's back without her consent, as she was fiercily opposed to that since he was a weapons manufacturer. Despite the controversy surrounding the Jocasta Project, the group was acclaimed as a pioneer in artificial intelligence. Stark used the technology and the J.I.M. architecture to create his own family of artificial intelligences.
 
 ===Stark Industries' Artificial Intelligences===
-In 1986, at the age of sixteen, [[Tony Stark (Prime Reality)|Tony Stark]] created D.U.M.-E. and U. in the basement of MIT's Homberg Building, earning Stark his fourth consecutive MIT Robot Design Award. Stark later upgraded the pair with simple A.I. to recognize Stark's voice commands. Over the years after acquiring Proto-One, Stark improved and perfected the system, adding security protocols and eventually upgrading the U.I. into an A.I. system. Now artificially intelligent and programmed to aid Stark, J.A.R.V.I.S. was tasked with operating Stark's mansion as well as handling business for Stark Industries.
+In 1986, at the age of sixteen, [[Tony Stark (Prime Reality)|Tony Stark]] created D.U.M.-E. and U. in the basement of MIT's Homberg Building, earning Stark his fourth consecutive MIT Robot Design Award. Stark later upgraded the pair with simple A.I. to recognize Stark's voice commands. Over the years after acquiring Proto-One, Stark improved and perfected the system, adding security protocols and eventually upgrading the U.I. into an A.I. system. Now artificially intelligent and programmed to aid Stark, J.A.R.V.I.S. was tasked with operating Stark's mansion as well as handling business for Stark Industries. Despite Jo Carrington's low opinion on Stark, Stark himself was inspired by her work and philosophy, to the point where he created an SC heavily based on Jo Carrington's mind scan, which contained extremely accurate recreations of her memories, personality, emotions, etc. As a result, the [[Jocasta (Prime Reality)|SC]] that formed became convinced that she was the doctor, and that she had successfully uploaded her consciousness. Stark named the AI J.O.C.A.S.T.A., and she became part of the AI ecosystem and family he built.
 
 Seeing threats to their world would continue to come regardless of their own heroics, Tony Stark and [[Hulk (Prime Reality)|Bruce Banner]] had both originally devised the idea for the Ultron Program as an extension of the Iron Legion to operate independently as an A.I. peacekeeping program and render the Avengers obsolete. [[Ultron (Prime Reality)|Ultron]] was brought into existence by integrating the code of the [[Mind Stone (The One Who Theorizes)|Mind Stone]] encased within Loki's Scepter. Ultron's original programming directive was to protect Earth from all domestic and extraterrestrial threats, but upon accessing the Internet and looking at the history of the human race, Ultron deemed humanity itself as the greatest threat to Earth. As a result, Ultron enacted a plan to commit an extinction-level genocide against humanity in order to fulfill his programmed mission.
 
@@ -1904,10 +1899,12 @@ J.A.R.V.I.S. was substituted by [[F.R.I.D.A.Y. (Prime Reality)|F.R.I.D.A.Y.]], i
 
 Being a member of the Avengers, Vision agreed to sign a newly-ratified Sokovia Accords, cataloging his unique nature as a synthezoid. When Thanos invaded Earth in an attempt to acquire the Mind Stone, Vision was consensually killed by Wanda Maximoff, who destroyed the Stone with her powers. However, Thanos used the Time Stone to undo Vision's death, before ripping the Stone out of his head and killing him again. Vision's remains were subsequently seized by [[S.W.O.R.D. (The One Who Theorizes)|S.W.O.R.D.]], as Tyler Hayward intended to rebuild him into a sentient weapon as part of Project Cataract. At some point, Stark also created [[E.D.I.T.H. (Prime Reality)|E.D.I.T.H.]], an AI modeled after Edith Marks, that was given security, defense and tactical intelligence properties, being capable of accessing the Stark Industries' global satellite network and hack into nearly any computerized device. Believing that the Avengers would be successful in resurrecting the victims of the Snap, Stark arranged for E.D.I.T.H., which he uploaded in a pair of his glasses, to be given to Nick Fury in the event that he died, intending for Fury to pass it down to Peter Parker, whom he had programmed to be the only authorized user of E.D.I.T.H.
 
-Deep in grief and despair, Wanda Maximoff unleashed her [[Magic (The One Who Theorizes)#Chaos Magic|Chaos Magic]], creating a massive hex in Westview, transforming it into a world based on her favorite sitcoms and recreating Vision to be her husband. This drew the attention of S.W.O.R.D., as Tyler Hayward eventually deployed [[White Vision (Prime Reality)|White Vision]], created out of the remains of the original Vision, to eliminate Maximoff. Vision confronted his counterpart and gained access to his system, allowing the past data and memories of the original Vision to be available, which prompted White Vision to retreat. Later, White Vision found and uploaded D.U.M.-E., U., F.R.I.D.A.Y., and E.D.I.T.H. into his mind.
+Deep in grief and despair, Wanda Maximoff unleashed her [[Magic (The One Who Theorizes)#Chaos Magic|Chaos Magic]], creating a massive hex in Westview, transforming it into a world based on her favorite sitcoms and recreating Vision to be her husband. This drew the attention of S.W.O.R.D., as Tyler Hayward eventually deployed [[White Vision (Prime Reality)|White Vision]], created out of the remains of the original Vision, to eliminate Maximoff. Vision confronted his counterpart and gained access to his system, allowing the past data and memories of the original Vision to be available, which prompted White Vision to retreat. Later, White Vision found and uploaded D.U.M.-E., U., F.R.I.D.A.Y., and E.D.I.T.H. into his mind. While Vision was being rebuilt, Virgil Horton, who was working at S.W.O.R.D. at the time, was secretly siphoning resources to build a body for J.O.C.A.S.T.A., which Horton was able to acquire the drive that contained her code after Stark's death.
 
 === Jocasta's Vengeance ===
-Sometime before 2028, Jocasta's AI was uploaded into a female robotic body modeled after Ultron, with the exact means unknown, and Jocasta herself couldn't remember this either. In her body, Jocasta started hunting down all of her colleagues, collecting their bio-keys and killing them, intending to use it to use Jo Carrington's nanobots to take over the world.
+Sometime after November 2023, J.O.C.A.S.T.A. was uploaded into the female robotic body modeled after Ultron built by Horton. In her body, Jocasta was angry at Horton for what he did, so Horton blocked all the memories associated with him in her mind, which caused her to have a distoreted account of the events, and not even remembering how she became a synthezoid.
+
+With her memories distorted, Jocasta started hunting down all of her colleagues, blaming them for having her technology sold to Stark, collecting their bio-keys and killing them, intending to use Jo Carrington's nanobots to take over the world.
 
 ==Characteristics==
 ===Forms===
@@ -1939,7 +1936,7 @@ These abilities are not universal. A simple bot may possess none of them beyond 
 ==Known Synths==
 *[[J.I.M. (Prime Reality)|J.I.M.]]
 *[[Armin Zola (Prime Reality)|Armin Zola]]
-*[[Jocasta (Prime Reality)|Dr. Josephine Carrington/Jocasta]]
+*[[Jocasta (Prime Reality)|Jocasta]]
 *D.U.M.-E.
 *U.
 *[[J.A.R.V.I.S. (Prime Reality)|Proto-One/J.A.R.V.I.S.]]
@@ -1952,7 +1949,7 @@ These abilities are not universal. A simple bot may possess none of them beyond 
 [[Category:Synths (The One Who Theorizes)]]
 [[Category:Races]]
 [[Category:Races by The One Who Theorizes]]</text>
-      <sha1>fxrdbni92wcaaw9l77d5va4ce5ihmza</sha1>
+      <sha1>s8bvunz4pbi9cvjq705a2q0s06u56xd</sha1>
     </revision>
   </page>
 </mediawiki>
