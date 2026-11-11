@@ -127,7 +127,7 @@
   * **Aftermath**
     * With Amon, Hiroshi Sato, and the Lieutenant defeated, and the truth about Amon's origins revealed, the Equalists were left without leaders, split into many factions, and many members abandoned the cause. The Crimson Lotus itself survived, but weakened. The militant branch of the revolution was greatly diminished and had caused heavy damage to Republic City, yet the Equalists forced a worldwide dialogue about the representation of non-benders. In the United Republic it led to the dissolution of the unelected Council and to democratic elections, in which Raiko, a non-bender, was elected by the non-bender majority. Even so, a remnant of militant Equalists chose to continue the resistance and went into hiding to avoid detection over the following six months.
 
-## Burgundy Lotus
+## Maroon Lotus
 -   **Type**: Secret society
 -   **Ideology**: Libertarian far-left
 -   **Political Spectrum**: Far-left (libertarian)
@@ -149,9 +149,9 @@
     -   **Fronts and Facades**: The Faceless, the identity under which the organization operates in Ellora.
 -   **History**
     -   **Survival after the Cataclysm**
-        -   The Burgundy Lotus survived the Cataclysm and has operated in secret ever since. Little is known about its activities outside Ellora or about operations unrelated to the Faceless.
+        -   The Maroon Lotus survived the Cataclysm and has operated in secret ever since. Little is known about its activities outside Ellora or about operations unrelated to the Faceless.
     -   **The Faceless**
-        -   In Ellora, the Burgundy Lotus exploits the growing resentment toward the Haven's bureaucratic and oppressive regime, particularly the compulsory service of benders in the Bending Brigade. It operates through the Faceless, a movement that includes both benders and non-benders.
+        -   In Ellora, the Maroon Lotus exploits the growing resentment toward the Haven's bureaucratic and oppressive regime, particularly the compulsory service of benders in the Bending Brigade. It operates through the Faceless, a movement that includes both benders and non-benders.
         -   In recent years, the Faceless have attacked Ellora and stolen various resources. Their objective is to gather what they need for an exodus to the Republic Forest.
         -   In 399 AG, the Faceless carried out at least four raids over the course of three weeks at various locations around Ellora, with Jae's squad attempting to thwart their operations with varying degrees of success. On one occasion, the Faceless targeted a grain mill along Ellora's outer wall, attempting to drain its grain supplies into large carts to smuggle them out of the haven. The raid was interrupted by Jae's squad, who engaged the bandits in combat while exchanging lighthearted banter with them. During the confrontation, the Faceless' leader, Zi, told Uki that the Bending Brigade viewed her as nothing more than muscle and that she was wasting her talents. Despite the squad's intervention, the bandits managed to escape with a substantial amount of grain.
         -   Following the raid, Uki, who had grown disillusioned with the Bending Brigade's ways, secretly joined the Faceless. While investigating her disappearance, Jae and the secret twin Avatars, Pavi and Nisha, discovered a map in her room marking the locations of previous raids and possible future targets. Unaware of her involvement with the group, they believed she had been investigating the Faceless and attempting to predict their next attack. During a subsequent raid at the western gate, the Faceless overpowered and restrained Min-Ho and Jin-Woo. Jae and the twins attempted to intervene, but the Faceless ultimately escaped with Uki, whom the three mistakenly believed had been kidnapped, and half a herd of camodillos.

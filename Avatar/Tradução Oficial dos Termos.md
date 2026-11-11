@@ -7,7 +7,7 @@ Tradução oficial dos nomes e termos:
 * The Denied = Os Renegados
 * The Equalists = Os Igualitários
 * Crimson Lotus = Lótus Carmesim
-* Burgundy Lotus = Lótus Bordô
+* Maroon Lotus = Lótus Bordô
 * Seismic Sense = Sentido Sísmico
 * Harshlands = Terras Áridas
 * Symbiotic Team = Equipe Simbiotica
