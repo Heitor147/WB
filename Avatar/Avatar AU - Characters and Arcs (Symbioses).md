@@ -5,6 +5,7 @@
 - **Born**: 86 AG, Fire Nation
 - **Marriage**: To Zuko, 110 AG
 - **Died**: 132 AG, Earth Kingdom
+- **Temperament**: Restless
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Homosexual Homoromantic
 - **Powers and Abilities**
@@ -31,6 +32,34 @@
   - By 113 AG, Zuko expressed to Matsuyo that he was increasingly worried about the succession to the Fire Nation's throne, since he is in a same-sex relationship and they cannot concieve a child naturally. Matsuyo suggests surrogacy or adoption, but Zuko rejects both: He sses surrogacy as cheating regardless if the other partner consented, and he fears a political opponent, such as Tsunako, might find out the child is adopted and use it to publically question and challenge their claim to the throne. Eventually, Matsuyo, along with Mai and Iroh, manage to convince him to chose for surrogacy, with Iroh himself bringing old reports showing that it is not uncommong for a Fire Lord to use surrogacy—with Sozin being the most recent exemple, as his only son Azulon was concieved through surrogacy since his wife was elderly and infertile—so upon finding a woman willing to do so, Zuko concieved his only daughter, Izumi, in the first attempt.
   - Izumi was born in 114 AG. The surrogate mother died during childbirth, Zuko and Matsuyo took the girl in and raised her. Izumi was very close to both of her dads. Zuko considered having another child, but evnetually gave up; he told Matsuyo he wouldn't want another woman to pass through that again, and also, he was afraid he wouldn't be able to love both children equally and would end up unintentionally favoring one over the other, a feeling Matsuyo understood and accepted.
   - Matsuyo passed away during his sleep in 132 AG, and his death was intensely mourned by Zuko and Izumi, with Zuko decreeing an official grief of 3 days in the entire Fire Nation. He was held in high regard by the Royal Family, as Iroh II mentioned how his mother and grandfather would always talk greatly about him, and how he wishes he could've known him. After his death, Matsuyo's self was preserved within the Phoenix Spirit and could be contacted by future Phoenix Monarchs.
+
+## Murata
+- **Real Name**: Sasaki Murata
+- **Role**: Phoenix Queen (2nd Phoenix Monarch cycle position — Fire Nation)
+- **Status**: Deceased
+- **Born**: 132 AG
+- **Died**: 202 AG 
+- **Temperament**: Passionate
+- **Gender Identity**: Cisgender Woman (Butch)
+- **Orientation**: Pansexual Panromantic
+- **Powers and Abilities**
+  - **Phoenix Monarch Physiology**
+    - **Firebending**
+      - **Combustionbending**
+      - **Heatbending**
+      - **Plasmabending**
+      - **Electricitybending**
+    - **Energybending**
+      - **Phoenix State**
+      - **Mediumship**
+- **History and Arcs**
+  - Sasaki Murata was born to the Sasaki, a middle-class business family in the Imperial City in 132 AG. From early on, Murata has shown signs of being a firebending prodigy, which lead to her father Miyake to place her to receive formal training, and after a few years, she was a extremely talented bender, able to generate and manipulate blue flames. In 148 AG, she was informed of her nature as the Phoenix Queen by the Fire Sages, which lead her to start her training under the tutelage and supervision of Crown Princess Izumi herself. Murata quickly mastered heatbending and electricitybending, however, she struggled to learn combustionbending due to the lack of a fittable teacher and couldn't learn plasmabending because knowledge of it was kept away.
+  - In 150 AG, Murata was involved in her first crisis before finishing her training completely. Even after Fire Lord Zuko’s reforms, the Fire Nation remains the world’s second-largest economy, sustained by a heavy industry that—dating back to the reign of Fire Lord Azulon—has impoverished rural areas through environmental pollution. A consortium of miners and industrial barons from the Earth and Fire Industries with ties to the Emerald Lotus decides to drill into the subsoil of a volcanic mountain range in search of rare ores, coal, and geothermal energy. Ignoring warnings from the Fire Sages—who regained their religious independence under the leadership of Grand Sage Shyu—they excavate directly beneath a temple complex built atop volcanic ley lines in the northeast. In the theology of Shaonism (Sarvatmana), volcanic peaks are ancient, powerful spirits whose wrath can destabilize the entire spiritual network of a region, as the planet’s chi flows through these subterranean ley lines. Deep-earth detonations rupture the rocky crust and obstruct the local flow of chi, causing a direct breach in Musubi-Ṛta. The result is a violent earthquake that tears through the province. The tremors shatter refineries, coal silos, and fuel pipelines within the extraction complex, while simultaneously opening volcanic fissures that spew magma and toxic gases. A monstrous conflagration engulfs both the industrial zone and the surrounding forests. To make matters worse, in Shaonism, fire is considered the physical presence of the god Shao on Earth; thus, contaminating flames with refuse, oil, or industrial waste constitutes a grave spiritual profanation (klesha). 
+  - The Fire Sages interpret the disaster as a direct manifestation of the deity’s profound dissatisfaction and wrath. Despite all of that, Murata finds it disturbanly uncanny as most Fire Nationals seem to be largely ignorant of the true nature and scale of the disaster. Izumi negates her requisition to investigate, however, behind her back, Grand Sage Shyu, backed by Zuko, gave her permission to do so with the condition she doesn't reveal her true status as the Phoenix Queen, and she was accompained by her bodyguards Okabe and Matsuda, both firebenders, forming the Phoenix Team. 
+  - Arriving there, Murata approched the workers and started to hear what they said; by doing that, she uncovered a corporative conspiracy to hide the disaster, and how the barons are willing to commit extreme actions to silence those who try to speak about it. Using vast sums of money, bribes for provincial officials, and hired thugs, the industrialists have sealed off the region. Surviving workers who attempt to escape to report the leaks and fissures are intimidated, arrested for "sabotage," or simply vanish into the smoke. Unable to simply blow up the industrialists' offices—which are reinforced with combustion-based shielding—she operates like an undercover detective, rescuing witnesses and gathering physical evidence of the illegal drilling. 
+  - Since Shaonism holds that dishonorable and corrupt acts tarnish and darken a person’s *chi*, she employs spiritual techniques taught by the Fire Sages; by observing the spiritual rot and the behavior of the suspects, she can discern who is lying or who has blood on their hands. 
+  - The local Fire Sages—adherents to the traditionalist path restored by the Great Sage Shyu—attempt to perform their priestly duties: they inhale sacred aromatic smoke to enter a trance, undertake a "spirit walk," and try to negotiate with the spirit of the volcano to appease it. But the spirit is absolutely furious and ignores the Sages entirely. The reason the spirit won't listen is simple: it is futile for priests to offer prayers in the spirit realm while the industrialists' machines continue to tear through the volcano’s crust, fueling toxic infernos in the physical world. Perceiving that humans have shattered the *Sarvatmana*—the pact of mutual respect—the spirit turns to direct retaliation, spewing forth lava and swarms of ash-demons (*gaki*) to crush the factories and anyone standing in their path. Realizing that the Sages are about to break through the blockade and alert Zuko—or the public—the businessmen’s mercenaries surround the temple complex (which is built directly atop a volcanic ley line) in order to silence the priests by force.
+  - At some point, Murata bonded with a runaway named Hidaka Tsubasa, a non-binary combustionbender, and since Murata couldn't do it, she recruited them to be her combustionbending teacher, specially because Tsubase employed moviments from standard firebending and earthbending to gain access to occult applications of combustionbending beyond the most common one—firing explosive beans from the forehead—. Tsubasa taught her how about the Third Eye Chakra, as the key to combustionbending is understanding that fire and heat are present everywhere and everytime. Murata struggles to learn it, and Obake correctly deduces that all seven chakras must be unlocked so she can unlock it. A few days later, the volcanic spirit decides to retaliate against a coastal city, triggering a volcanic eruption that threatens to destroy it. As Obake, Matsuda, and Tsubasa battle the debris and work to evacuate the city, Murata enters a state of meditation. During this, she recalls hearing directly from Iroh about how all the elements are interconnected—as well as Tsubasa’s own theory that the absence of heat is merely an illusion. Through this realization, Murata manages to unlock her Third Eye Chakra. Unable to enter the Phoenix State at will, she instead taps into the Chakra State; by harnessing this power, she is able to employ combustionbending to destroy nearly all the debris, while also using a lightningbending technique to redirect the heat away from the city.
 
 ## Rinchen
 - **Role**: Gale Master (1st Gale Master cycle position — Air Mandala)
@@ -59,6 +88,7 @@
 -   **Born**: 84 AG, Northern Water Tribe
 -   **Marriage**: 112 AG, to Taktuq
 -   **Died**: 145 AG, Northern Water Tribe
+-   **Temperament**: Decisive
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Achilean
 -   **Powers and Abilities**
@@ -94,6 +124,7 @@
 -   **Born**: 90 AG, Southern Water Tribe
 -   **Marriage**: 112 AG, to Atka
 -   **Died**: 149 AG, Northern Water Tribe
+-  **Temperament**: Centered
 -  **Gender Identity**: Cisgender Man
 -  **Orientation**: Homosexual Homoromantic
 -   **Powers and Abilities**
@@ -123,6 +154,7 @@
 -   **Status**: Alive
 -   **Born**: 108 AG, rural property in the Republic City's metropolitan area, United Republic of Nations
 -   **Died**: 150 AG, Earth Kingdom
+-   **Temperament**: Volatile
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Heterosexual Heteroromantic
 -   **Powers and Abilities**
@@ -152,6 +184,7 @@
 -   **Role**: Overlord of Land (2nd Overlord cycle position — Earth Kingdom)
 -   **Status**: Alive
 -   **Born**: 150 AG, Upper Ring of Ba Sing Se, into an old-money noble/bourgeois family
+-   **Temperament**: Disciplinated
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Demisexual Demiromantic (Achilean)
 -   **Powers and Abilities**

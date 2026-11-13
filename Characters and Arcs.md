@@ -6,6 +6,7 @@
 - **Power Classification**: 
 - **Status**: 
 - **Born**: 
+- **Marriage**: 
 - **Died**:
 - **Counterpart**: 
 - **Temperament**: 
