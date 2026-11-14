@@ -241,8 +241,10 @@
     <img src="../.offline-markdown-preview/remote-images/MapaSeteRefugios.jpg" alt="MapaSeteRefugios">
 </div>
 
+- Dimensões:
+
 <div class="image-page">
-  <div class="image-label">Conínuo:</div>
+  <div class="image-label">O Conínuo:</div>
     <img src="../.offline-markdown-preview/remote-images/Continuum.jpg" alt="Continuum">
 </div>
 
