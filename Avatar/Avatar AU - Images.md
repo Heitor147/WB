@@ -5,7 +5,7 @@
 }
 
 .image-page {
-  width: 210mm;
+  width: 220mm;
   height: 287mm;
   display: flex;
   flex-direction: column;
@@ -214,6 +214,8 @@
     <img src="../.offline-markdown-preview/remote-images/Nisha.png" alt="Nisha">
 </div>
 
+### Conceitos
+
 <div class="image-page">
   <div class="image-label">Anomalia:</div>
     <img src="../.offline-markdown-preview/remote-images/Anomaly.png" alt="Anomaly">
@@ -224,10 +226,14 @@
     <img src="../.offline-markdown-preview/remote-images/RootChakra.png" alt="RootChakra">
 </div>
 
+- Legenda: Porta do Chakra Raiz no Plano Cósmico
+
 <div class="image-page">
   <div class="image-label">Chakra Sacral:</div>
     <img src="../.offline-markdown-preview/remote-images/SacralChakra.png" alt="SacralChakra">
 </div>
+
+- Legenda: Porta do Chakra Sacral no Plano Cósmico
 
 <div class="image-page">
   <div class="image-label">Mapa:</div>
@@ -241,7 +247,8 @@
     <img src="../.offline-markdown-preview/remote-images/MapaSeteRefugios.jpg" alt="MapaSeteRefugios">
 </div>
 
-- Dimensões:
+
+### Dimensões
 
 <div class="image-page">
   <div class="image-label">O Conínuo:</div>
