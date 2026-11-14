@@ -222,6 +222,11 @@
 </div>
 
 <div class="image-page">
+  <div class="image-label">Chaskras:</div>
+    <img src="../.offline-markdown-preview/remote-images/Chakras.jpg" alt="Chakras">
+</div>
+
+<div class="image-page">
   <div class="image-label">Chakra Raiz:</div>
     <img src="../.offline-markdown-preview/remote-images/RootChakra.png" alt="RootChakra">
 </div>
