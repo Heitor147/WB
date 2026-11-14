@@ -14,3 +14,7 @@ Tradução oficial dos nomes e termos:
 * Team Avatar = Equipe Avatar
 * Sub-skill = Subdobra
 * Pro-bending = Dominação profissional
+* Heart Chakra = Chakra Cardíaco
+* Throat Chakra = Chakra Laríngeo
+* Third Eye Chakra = Chakra Frontal
+* Crown Chakra = Chakra Coronário
