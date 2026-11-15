@@ -1,0 +1,1109 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Avatar Wiki</sitename>
+    <dbname>avatar</dbname>
+    <base>https://avatar.fandom.com/wiki/Avatar_Wiki</base>
+    <generator>MediaWiki 1.43.9</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Avatar Wiki</namespace>
+      <namespace key="5" case="first-letter">Avatar Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="112" case="first-letter">Fanon</namespace>
+      <namespace key="113" case="first-letter">Fanon talk</namespace>
+      <namespace key="114" case="first-letter">Film</namespace>
+      <namespace key="115" case="first-letter">Film talk</namespace>
+      <namespace key="116" case="first-letter">Transcript</namespace>
+      <namespace key="117" case="first-letter">Transcript talk</namespace>
+      <namespace key="118" case="first-letter">Netflix</namespace>
+      <namespace key="119" case="first-letter">Netflix talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Turf Wars Part Two</title>
+    <ns>0</ns>
+    <id>1361360</id>
+    <revision>
+      <id>3007729</id>
+      <parentid>2990317</parentid>
+      <timestamp>2026-08-28T20:55:24Z</timestamp>
+      <contributor>
+        <username>DCbot</username>
+        <id>45287324</id>
+      </contributor>
+      <comment>/* Translations */ changing link</comment>
+      <origin>3007729</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="32231" sha1="0djit42paz2rablrdjrgd0jqszzj225" xml:space="preserve">{{Italic title}}
+{{Icons|real}}
+
+{{Quote||It's time to lay claim to our turf!|[[Tokuga]] to the [[Triple Threat Triad]].}}
+
+{{Publication infobox
+| style        = comic
+| image        = Turf Wars Part Two cover.png
+| name         = ''{{PAGENAME}}''
+| story        = [[Michael Dante DiMartino]]
+| art          = * [[Irene Koh]] &lt;small&gt;(line art)&lt;/small&gt;
+* [[Paul Reinwand]] &lt;small&gt;(layouts)&lt;/small&gt;
+* [[Heather Campbell]] &lt;small&gt;(cover)&lt;/small&gt;
+* [[Killian Ng]] &lt;small&gt;(cover)&lt;/small&gt;
+| color        = Killian Ng
+| lettering    = * Nate Piekos
+* Blambot
+| issue        = 49
+| publisher    = [[Dark Horse Comics]]
+| publishdate  = January 17, 2018&lt;ref name="DHC"&gt;{{Cite web |url=https://www.darkhorse.com/Books/29-496/The-Legend-of-Korra-Turf-Wars-Part-Two-TPB|title= ''Turf Wars Part Two'' TBP |date= |accessdate= January 3, 2018 |publisher= DHC}}&lt;/ref&gt;
+| ISBN         = 978-1-5067-0040-3
+| last         = ''[[Turf Wars Part One]]''
+| next         = * "[[Lost Pets]]"  &lt;small&gt;(issue order)&lt;/small&gt;
+* ''[[Turf Wars Part Three]]'' &lt;small&gt;(trilogy order)&lt;/small&gt;
+}}'''''Turf Wars Part Two''''' is the second installment of the ''[[Turf Wars]]'' trilogy. It was released in comic book stores on January 17, 2018,&lt;ref name="DHC"&gt;{{Cite web |url=https://www.darkhorse.com/Books/29-496/The-Legend-of-Korra-Turf-Wars-Part-Two-TPB|title= ''Turf Wars Part Two'' TBP |date= |accessdate= January 3, 2018 |publisher= DHC}}&lt;/ref&gt; and in mass-market retailers on January 31, 2018.&lt;ref name="Amazon Preview"&gt;{{Cite web |url=https://www.amazon.com/Legend-Korra-Turf-Wars-Part/dp/1506700403/ref=pd_bxgy_14_img_2?_encoding=UTF8&amp;pd_rd_i=1506700403&amp;pd_rd_r=VX166S2EGWMJEK5FCM5T&amp;pd_rd_w=6cyHZ&amp;pd_rd_wg=hTfJK&amp;psc=1&amp;refRID=VX166S2EGWMJEK5FCM5T#reader_1506700403|title= ''Turf Wars Part Two''|date=January 3, 2018 |accessdate= January 3, 2018 |publisher= Amazon}}&lt;/ref&gt;
+
+== Overview ==
+''Recovering from the fight and furious for revenge, Triple Threats member Tokuga solidifies his ties with the duplicitous Wonyong. ''
+
+''Meanwhile, when Republic City's housing crisis reaches its peak, Zhu Li sets her sights on the biggest public figure in the city—President Raiko—in a bid for the presidency! ''
+
+''With her friend's success, the future of the spirit portal, and the wellbeing of Republic City's citizens at stake, can Korra remain neutral and fulfill her duties as the Avatar?''
+
+== Synopsis ==
+[[Korra]], [[Tenzin]], and a couple more [[Airbending|airbenders]] are on [[Oogi]]'s back headed for the [[Spirit portal]], Korra determined to assure the [[Spirit World#Known spirits|spirits]] that she will be neutral after the fight one day earlier. However, as they fly through the portal, they find the [[Spirit World]] barren, with all the flowers that were previously growing in the field now dead. Korra is surprised to learn this, and Tenzin comforts her, saying that he knew the place was special to her and [[Asami Sato|Asami]]. Meanwhile, [[Jinora]] has started meditating, and [[Kai]] is wondering aloud who would be powerful enough to do this and why. Korra reasons it is the spirits trying to send a message to every human who comes through the portal, warning them to stay out of their world.
+
+[[File:Scorched spirit flowers.png|thumb|left|200px|The destroyed flower field around [[Republic City]]'s [[spirit portal]] is seen as a warning to humans to stay out of the [[Spirit World]].]]
+
+Ikki thinks that will not help, as the portal is still open, and tries touching one of the wilted flowers, something Korra tries to warn her against, but to no avail. A vine shoots up, ensnaring Ikki's arm; thinking quickly, Korra uses a firebending slice to free her. Other vines begin attacking the other airbenders, and Tenzin orders everyone back to Oogi. Kai is already ensnared but is saved by Jinora on her [[glider]], and the group escapes on Oogi.
+
+As they cross back into the physical world, they find the [[United Forces]] under the command of [[Iroh (United Forces general)|General Iroh]] setting up a perimeter around the portal, on [[President]] [[Raiko]]'s orders. Korra tries explaining that she was attempting to ease the tension between spirits and humans and that having the [[United Republic of Nations|United Republic]]'s military surrounding the portal would only anger the spirits more, prompting Iroh to explain that that was not what he intended. Tenzin tries convincing him to get the military to leave while offering the Air Nation's help protecting the portal instead, with Ikki mentioning that there is nobody better for the job. Iroh considers the offer but ultimately rejects it as he has his orders, and he suggests taking it up with Raiko instead. Annoyed, Korra leaves to talk to Raiko.
+
+[[File:Bolin and Mako report.png|thumb|right|200px|[[Bolin]] and [[Mako]] report on the events of the [[spirit portal]] crisis to [[Lin Beifong]].]]
+
+At the [[Republic City Police]] [[Police headquarters|headquarters]], [[Lin Beifong|Lin]] reads Mako and Bolin's report on [[Tokuga]]'s attack on the new spirit portal. Reaching the end, she inquires what the last part says, as she is not able to read the handwriting. Bolin explains that it says that Korra and Asami kiss, prompting Mako to reiterate that he only wanted his younger brother to finish the report and not write a romance novel. Bolin defends himself by stating that he found it to be pertinent information the [[Chief of Police|chief]] should know about. Lin scratches her chin, somewhat surprised, before she berates Bolin for his sloppy handwriting, mentioning it looks like a [[possum chicken]] scratch. Bolin apologizes, but Mako changes the subject, mentioning that Korra suspected that Tokuga was sent by [[Wonyong Keum]] to attack the airbenders. When Lin asks on what grounds the accusation was made, Mako simply responds by stating it was plausible and that they could bring the businessman in for questioning. He is interrupted by Lin, however, who states that she will not bring him in with no evidence, as he is Republic City's most powerful and well-connected land developer, making him hard to get to. As they leave, Bolin states that the lead could be a dead-end, but Mako, unconvinced by this, suggests visiting their [[Two Toed Ping|twelve-toed friend]].
+
+Confronting Ping in his cell, Mako tells him that the police are trying to track down Tokuga and that he might be helpful, though Ping answers that Tokuga changes the [[Triple Threat Triad]]'s hideout every few days, so he does not know its most recent location himself. Mako tells Ping that Tokuga is not coming to save him, so he has thus no reason to remain loyal to him. Mako offers to talk to Lin about getting better accommodation if Ping co-operates, but he replies that he is being completely honest, remarking that Tokuga is hardly sending him messages. After hearing these words, Bolin suggests that Tokuga is using children to relay messages between his men, just like Lightning Bolt Zolt used to do. Mako turns to Ping for confirmation and takes his reluctance to answer the question as an affirmative answer. The brothers leave, Mako complimenting Bolin's thinking and suggesting he might make it as a cop, to which Bolin replies that he is learning from the best.
+
+[[File:Raiko campaigning.png|thumb|left|200px|[[Raiko]] usurps [[Asami Sato|Asami]] and [[Zhu Li Moon|Zhu Li]]'s housing project as his own to gain votes from the homeless refugees.]]
+
+Elsewhere, under the supervision of [[Asami Sato|Asami]] and [[Zhu Li Moon|Zhu Li]], benders, hummingbird suits, and cranes are clearing a construction site and assembling the framework of a building for the new homes of the evacuees. Asami states that they should be able to rehouse the first group of people within a few months if everything goes to plan, to which Zhu Li expresses a hope that she can convince them to be patient until then. When the two women notice Raiko and [[Wenyan]] with a group of evacuees nearby, Zhu Li guesses that Raiko is trying to save his job. Addressing the evacuees, Raiko claims to have fast-tracked the construction project, and that he will be working around the clock to get everyone new homes as soon as possible. One evacuee asks how long this will take, and Raiko starts to say that it will not happen overnight before Wenyan cuts him off and makes a guarantee that it will be completed by the end of the month. This wins the evacuees over, and Wenyan unveils a poster of the finished building dubbed the "Raiko Residencies", further pleasing them.
+
+As Zhu Li and Asami approach the two men, Raiko introduces them to the evacuees, and Wenyan calls for a photo of the group. Zhu Li quietly tells Raiko to make Wenyan stop making impossible promises, while Asami criticizes his decision to name the project after himself when they brought the idea to him in the first place, but Raiko ignores them. He and Wenyan attempt to leave, only to be cut off by Korra and Tenzin landing in front of them on Oogi.
+
+[[File:Raiko addressing the refugees.png|thumb|right|200px|[[Raiko]] turns the refugees against [[Avatar]] [[Korra]] by placing all the blame for the destruction of their homes on her.]]
+
+Wenyan tells Korra to book an appointment to see Raiko in an attempt to head her off, but Korra bends a piece of metal over his mouth, gagging him as she walks past. She and Tenzin approach Raiko and tell him to withdraw the United Forces from the portal, but Raiko refuses. Trying to appeal to his goal of re-election, Korra warns Raiko that he could cause another spirit crisis and thus jeopardize his chances of winning, only for Raiko to reply that Korra's creation of the portal is what caused the current crisis in the first place. Korra defends herself by noting that she did not create the portal deliberately but was trying to protect Republic City from Kuvira's spirit energy cannon, to which Raiko retorts that her attempts also left the evacuees homeless. He turns to the evacuees and announces that despite claiming to have their best interests at heart, Korra took a vacation while they were trying to recover, turning them against the Avatar. He concludes to tell Korra that her recklessness and selfishness have left people's lives shattered, with him once again having to deal with the consequences. Asami and Tenzin spring to Korra's defense, Asami calling out Raiko for his cowardice and they both point out Korra's role in stopping Kuvira, but a downcast Korra decides to leave.
+
+As Korra, Asami, Zhu Li and Tenzin head over to Asami's on-site office, Asami remarks that someone should put Raiko in his place. She proposes that Tenzin run for president; as the son of [[Aang]], he could easily beat Raiko. Tenzin declines, stating that his main priority now is to lead the Air Nation, and he instead suggests that Zhu Li would be better suited to lead the United Republic. Zhu Li is taken by surprise by the idea, but Korra and Asami support the idea, the latter remarking that Zhu Li would have no trouble ruling a nation after working for Varrick. Zhu Li admits that the proposal is an interesting one, adding that she had never before considered the idea as she was preoccupied with the evacuee crisis. Tenzin refers to this as compassion, another point in her favor, and Korra adds that she would like to have a president she could work with, having become tired of constantly fighting with Raiko. Zhu Li agrees to consider the idea, and she and Tenzin leave to handle a shipment of supplies for the evacuees that is due to arrive soon. Asami calls her "President Moon" while saying goodbye, claiming that the title has a nice ring to it.
+
+Korra and Asami enter Asami's office, and Korra reveals what has happened to the Spirit World, saddening Asami. Sitting down on Asami's desk, Korra says that she had thought her life was changing for the better when she and Asami first walked through the portal, but with Raiko being uncooperative, the city remaining a mess and the public turning against her, she feels that nothing has changed. Asami assures her that one thing is different; moving close while resting both her hands on Korra's leg, she assures Korra that while there will always be problems to deal with, the two of them can overcome anything as long as they stick together. Momentarily overcome, Korra prepares to say something to Asami, but her nervousness wins out and she leaves, claiming that she wants to let Asami get on with her work. Asami sighs as she watches her go.
+
+Elsewhere, Mako and Bolin drive through the city, Bolin narrating their actions as they do so. After Mako tells him that they are not filming a mover in an attempt to make him stop, Bolin enthusiastically suggests that they do make one, even proposing "Good Cop, Bad Cop" as one of the possible names. Mako sarcastically asks if he would be the bad cop in that scenario, with Bolin replying that he is the "brooding, mysterious older brother", and not a good enough actor to play against type. Mako retorts that Bolin is the same, as his role as Nuktuk was little different than his real-life personality, to which Bolin argues that the role had a lot of range. He asks if Mako's behaving this way because he is upset that his two ex-girlfriends are now dating each other. Mako is taken aback by the question but claims that he thinks it is great that Korra and Asami are together, though Bolin is unconvinced.
+
+The discussion is interrupted when Mako sees [[Skoochy]], along with a group of other street kids, gathered in front of an apartment building. The kids take off running when they see the two cops, but Mako and Bolin manage to catch Skoochy, and question him about being involved with the Triple Threats. Skoochy continually denies it, until Bolin runs out of patience and shouts at him to stop lying and answer the questions. Mako tells his brother to calm down and persuades Skoochy to help them by relating his own involvement with the Triple Threats, and telling Skoochy that people could die if the police do not find Tokuga. Skoochy tells them that the Triple Threats are based in an abandoned warehouse at the docks, before running off. After he leaves, Bolin apologizes to Mako for getting angry and remarks that he had it backward on which of the brothers were the good cop and bad cop. Mako just says that they should find Tokuga, and that he will call Lin for backup.
+
+[[File:Jargala Omo.png|thumb|left|200px|[[Jargala Omo]] speaks to [[Asami Sato|Asami]].]]
+
+That evening, as Asami is working in her office at the construction site, she hears people sneaking past and looks out of the window, uttering a cautious greeting while reaching inside a drawer on her desk. Moments later, [[Jargala Omo]] and two of her henchmen enter the office, Jargala coming up to sit on the edge of the desk. After explaining to a questioning Asami that they are here to help her and referring to her as "sweetheart", Jargala looks at the blueprints for the housing project and remarks that it would be unfortunate if something happened to Asami before it could be completed. Asami warns Jargala not to threaten her or call her "sweetheart", prompting one of the henchmen to tell her to show Jargala respect, but Jargala assures him that Asami did not mean anything by it, remarking that the other woman has moxie.
+
+Asami asks what Jargala wants, and Jargala replies that she is offering her a chance to work with her, to which Asami responds that she is not looking for new business partners. Jargala tells her to think of it more of a professional courtesy, informing her that Tokuga and the Triple Threats are making a play for all the land on their side of the river, but that the [[Creeping Crystal Triad]] was willing to provide protection in exchange for monthly payments. Asami reiterates that she is not interested in the offer, before standing up, now wearing an [[electrified glove]]. Referring to the weapon as "cute", Jargala asks Asami if she knows how to use it, and Asami replies that she is happy to demonstrate. The leader of the Creeping Crystals decides to leave however, remarking that Asami is not thinking straight and that they will give her a couple of days to reconsider the offer. Once they are all gone, Asami sits down and breathes a sigh of relief.
+
+In a bar elsewhere in the city, members of the Triple Threats, including [[Shady Shin]], are playing a game of cards while discussing Tokuga's mutation. One of the players, a man named [[Zhen]], suggests that Tokuga got what was coming to him, stating that despite his claims that the triad would rule Republic City, the Triple Threats have done nothing but lose territory to the Creeping Crystals and nearly get destroyed by spirits since Tokuga became their leader. Shin says that he has heard Tokuga is planning a big score and that he will likely come through, but Zhen responds by accusing him of being naive, pointing out that while he could always be certain that the triad's previous leaders [[Lightning Bolt Zolt]] and [[Viper]] had his back, Tokuga has made no attempt to rescue Mushi and Ping since they were arrested. Other Triple Threats agree with Zhen, who asks what they even know about Tokuga, stating that he only joined the triad a few months ago, and no-one knows why he came to Republic City or who he might be running from. Shin replies that Viper vouched for Tokuga, a point which Zhen concedes, before remarking that Viper is now dead.
+
+[[File:Tokuga threatens Zhen.png|thumb|right|200px|[[Tokuga]] threatens [[Zhen]].]]
+
+At that moment, Tokuga enters the bar and asks if Zhen wants to follow Viper. A startled Zhen scrambles to his feet as Tokuga reaches for him, the triad leader grabbing him around the neck with his tentacle arm and slamming him down onto the card table, destroying it. Grabbing Zhen by the neck again, Tokuga tells the rest of the triad to get used to his new face, as he is not going anywhere. He claims that while the dragon eel spirit had tried to kill him, the attack has made him stronger, faster and smarter, referring to what has happened as "an awakening". He says that as a result of his newfound intelligence, he is no longer interested in "fighting with the Creeping Crystals over a few city blocks" or "serving as someone else's muscle" but wants to take control of Republic City for real, declaring that the Triple Threats will possess great financial and military power.
+
+While these events happen, Lin, Mako, Bolin, and the rest of the triad task force investigate the abandoned warehouse Skoocky had directed them to. As they head inside the warehouse, Shin asks Tokuga where they will obtain the financial and military power he referred to. Tokuga replies that he and Wonyong have arranged for the latter to finance the Triple Threats, and tells them of a weapons depot outside the city where the police are keeping all the vehicles and mecha-suits left over from the [[invasion of the United Republic of Nations]], stating that it is a whole army's worth of equipment just waiting to be used. He declares that the police, Raiko, and Korra will soon answer to him, moments before Lin breaks down a door and shouts for the occupants to freeze, only to discover herself at the entrance to a room filled with mannequins.
+
+[[File:Mako realizes the trap.png|thumb|left|200px|[[Mako]] realizes that the location he was directed toward was a trap set by the [[Triple Threat Triad]].]]
+
+Continuing his speech, Tokuga states that the old regime must die if the Triple Threats are to advance and that Lin and the task force will be the first to perish. Back at the warehouse, Mako sees that they have been led into a trap and yells at everyone to get out, as Tokuga declares that the Triple Threats will prove that they are a force to be feared and that Republic City will belong to them. Moments later, explosives go off in the warehouse, causing the task force to flee for their lives, but Mako uses his firebending to contain the explosions and prevent them from harming the others.
+
+Once the danger is over, Mako apologizes to Lin for the bad lead, but Lin assures him that he is not to blame; Tokuga was just one step ahead. She orders the task force to search the area for any clues about where Tokuga might be hiding, but Mako takes Bolin aside and tells him that they will not find anything in the warehouse, adding that there is one lead they have yet to investigate. Bolin asks if he means Wonyong, and begins to reiterate Lin's instructions, but Mako replies that he does not care about them after they were nearly killed by Tokuga. He states that if Wonyong knows something, he is their only chance of finding Tokuga. Elsewhere, Tokuga states that he must have the support of the rest of the Triple Threats if his plans are to succeed, with all of them agreeing to stand by him. Zhen also agrees, and Tokuga tells him to prove his commitment, stating that he has an important job for him.
+
+The next morning, Mako and Bolin travel to the offices of [[Keum Enterprises]] and try to visit him, but the receptionist insists that they must arrange an appointment. A pair of security guards come over to escort them out, but one of them asks if Wonyong is in trouble, explaining that he has not shown up for work for the past two days. Mako asks why they did not inform the police, to which the other guard replies that Wonyong is a private person who does not like to get involved with the authorities and that Wonyong's wife has not seen him either. The two brothers guess that Tokuga might be responsible for Wonyong's disappearance.
+
+[[File:Korra offers Asami help.png|thumb|right|200px|[[Korra]] offers to defend [[Asami Sato|Asami]] from the [[Creeping Crystal Triad]] by fighting [[Jargala Omo]] herself.]]
+
+Meanwhile, Korra visits the construction site to find security guards stationed around the area. One of them challenges Korra before Asami appears and waves her through. Entering Asami's office, Korra asks about the presence of the guards, with Asami replying that it is just a precaution. Korra asks if it was because of what happened to Mako and Bolin, but Asami, unaware of what had happened, explains about her encounter with the Creeping Crystals. After Korra is both alarmed and angered by this news, Asami assures her that she is fine, and asks Korra not to make a fuss over it. Upon learning that Jargala and the Creeping Crystals were responsible, Korra offers to visit Jargala and make her leave Asami alone, but Asami insists that she can handle the matter herself and does not need Korra's help. When Korra takes offense at this, Asami explains that she does not want Korra to have to be on "Avatar duty" every time she has a problem, but Korra replies that she is not acting out of duty, but because she cares about Asami more than she has about anyone. Asami assures her that nothing will happen to her, and the two share an embrace before Asami offers to take Korra out on a date that evening, proposing dinner at Fan's Dumplings followed by a romantic ride in a turtle duck boat.
+
+Later on in the day, it is revealed that the delivery of food supplies to the evacuee camp has been delayed, much to the anger of the evacuees. As Zhu Li tries to calm the situation, a worried Varrick remarks that the evacuees have already consumed his entire supply of "Varri-cakes", although he soon reveals himself to have saved one for himself. When the others give him looks, Varrick argues that he can hardly be expected to work on an empty stomach, before eating the cake. Ignoring her husband, Zhu Li bitterly suggests that Raiko, who had promised the food supplies would be quickly moved through customs, is holding things up just to spite her. Tenzin states that such a thing would be unconscionable even for Raiko, and Zhu Li comments on Raiko's hypocrisy in acting like he had the evacuees' best interests at heart earlier, remarking that the president only wanted to help people when it suited him.
+
+[[File:Varrick comforting Zhu Li.png|thumb|left|200px|[[Iknik Blackstone Varrick|Varrick]] supports [[Zhu Li Moon|his wife]]'s bid for [[president]] of the [[United Republic]] and relieves her fears about losing to [[Raiko]].]]
+
+Varrick declares that he cannot bear to see Zhu Li so upset, and offers to take her into the tent for a massage. Zhu Li is pleasantly surprised by the offer, but she becomes annoyed when Varrick makes it clear that he wants her to give him a massage, instead of the other way around. Varrick quickly apologizes and begins massaging Zhu Li's shoulders. As he does so, Zhu Li asks Varrick what he thinks about her running for the presidency. Varrick is taken by surprise but eagerly gives the idea his support. Zhu Li recalls her earlier conversation on the subject with Korra, Asami, and Tenzin, but admits that she doesn't think she could handle losing to Raiko. Varrick assures her that she will not lose, and Zhu Li says that she would have to deal with all the problems plaguing the United Republic if she won, something else she is not sure she can handle. Varrick declares that Zhu Li is the most "tenacious, brilliant, inspiring" woman he has known, that the people love her, and that Raiko would not stand a chance if she really wanted the presidency, convincing Zhu Li to run.
+
+[[File:Jargala didn't have Asami Sato.png|thumb|right|200px|[[Korra]], [[Mako]], and [[Bolin]] break into the [[Creeping Crystal Triad]]'s hideout.]]
+
+That evening, a smartly dressed Korra arrives at Fan's Dumplings to wait for Asami, but her girlfriend doesn't show up for over half an hour. Worried, Korra tries to call Asami from a payphone but gets no answer, and she then calls Mako and tells him what has happened. Korra, Mako and Bolin head to Asami's office, where they discover that it has been attacked, with Asami's security guards unconscious, and Asami nowhere to be seen. Remembering Asami's earlier confrontation with Jargala, Korra guesses that the Creeping Crystals have taken Asami. The three travel to the Creeping Crystals' hideout and force their way inside, but Jargala tells them that she does not have Asami, and permits them to search the hideout as proof.
+
+On Air Temple Island, Jinora and Ikki bemoan Raiko's occupation of the land around the spirit portal over dinner. Tenzin reassures them that Zhu Li has decided to run for president, and Pema expresses hope that Raiko will eventually withdraw the United Forces out of practicality, but Jinora insists that they must act now, or there will be less chance of the spirits returning. Meelo declares that all the airbenders should march on the portal, and Tenzin supports the idea, saying that a protest march led by the airbenders could rally the city against Raiko and put pressure on him to withdraw his troops. While Jinora and Ikki enthusiastically support the idea, Meelo quietly clarifies that he was hoping to have the airbenders attack the United Forces, but agrees with his father's idea.
+
+Back in the city, Korra, Mako and Bolin leave the Creeping Crystals' hideout, having failed to find Asami. Mako states that something is happening, as Wonyong and now Asami have both gone missing. With Korra previously unaware of Wonyong's disappearance, Mako tells her of his and Bolin's trip to Wonyong's office, and his theory that the Triple Threats kidnapped Wonyong. Hearing this, Korra suggests that the Triple Threats were the ones who took Asami. Mako questions why they would do such a thing, but the discussion is then interrupted by Lin calling for all police to head to the weapons depot, which is being attacked by the Triple Threats.
+
+[[File:Tokuga's attack.png|thumb|left|200px|[[Tokuga]] leading the [[Triple Threat Triad]] and an army of [[mecha suit]]s toward [[Republic City]].]]
+
+At the depot, the Triple Threats manage to take control of several tanks, mecha-suits and airships, allowing them to overpower and drive off the police. Standing on one of the tanks, Tokuga orders the Triple Threats to follow him, only to be confronted by Korra, Mako and Bolin, all three of whom react in shock to seeing Tokuga's mutated form for the first time. Tokuga tells Korra not to look so surprised, as she was the one who caused his mutation. Korra replies that she had tried to stop the dragon-eel spirit from doing what it had done, but Tokuga retorts that she should have tried harder and that she would soon learn that her actions had consequences.
+
+Mako then steps forward and tells Tokuga that he is the one who needs to answer for his actions, and then asks if he and the Triple Threats are trying to steal the weapons for Wonyong. Tokuga replies that Wonyong now works for him, and when asked for the property developer's location, he tells Mako to look up, saying that Wonyong has been above their heads the entire time. Mako and the others do so, and see a bound and gagged Wonyong standing in the doorway of one of the captured airships, with one of the Triple Threats standing guard over him. Mako orders Tokuga to release Wonyong and surrender, but Tokuga refuses, claiming that he has Korra, Mako and Bolin outnumbered and outmatched. Mako points out Tokuga's previous failures as proof that he will not win now, with Bolin adding that he is facing Team Avatar, but Tokuga smirks and replies that he is not facing the whole team, mockingly pointing out that they're missing a fourth member.
+
+[[File:Zhen threatens Asami.png|thumb|right|200px|[[Zhen]] threatens [[Asami Sato|Asami]]'s life if [[Korra]] does not listen to [[Tokuga]].]]
+
+Realizing that Tokuga is referring to Asami's disappearance, an enraged Korra charges at him while demanding to know where Asami is, only to be thrown to the floor by Tokuga's tentacle arm. Mako and Bolin move to assist her, but two of the mecha-suits shoot lightning at them, incapacitating the pair. Tokuga tells them to back off and allow him and the Triple Threats to leave, but Korra refuses, entering the Avatar State as she gets back to her feet. Unfazed, Tokuga warns Korra that Asami will die unless she obeys him, and points up at another airship, which has Asami standing in the doorway with her arms and legs bound, and Zhen standing over her. Upon seeing this, a now disheartened Korra leaves the Avatar State, blaming herself for what has happened. With no-one else in their way, Tokuga and the Triple Threats advance toward Republic City, Tokuga declaring that it is time to lay claim to their turf.
+
+== Production notes ==
+=== Transcript ===
+{{Main|Transcript:Turf Wars Part Two}}
+
+=== Translations ===
+{{Main|Translations in Avatar Legends comics#Turf Wars Part Two|Translations in Avatar Legends comics}}
+
+=== Character revelations ===
+* Wonyong Keum is Republic City's most powerful and well-connected land developer.
+* Jargala's last name is Omo.
+* [[Skoochy]] is still living on the streets and working as a messenger for the Triple Threat Triad.
+* Tokuga was responsible for Viper's death.
+
+=== Goofs ===
+* On page 12, Mako's belt buckle is missing.
+* On page 18, the seal of the United Republic is missing from Raiko's attire in the lower panel.
+* On page 62, the arrows on both Jinora's and Tenzin's hands are missing.
+
+=== Trivia ===
+* ''Turf Wars Part Two'' was the best-selling graphic novel of January 2018 by units in the United States.&lt;ref name="bestseller"&gt;{{Cite web|url=https://www.newsarama.com/38574-january-2018-comic-book-sales-charts.html|title=DC Leads January 2018 Comic Book Sales To Mixed Results|work=Newsarama|date=February 9, 2018|accessdate=February 20, 2018|author=Doran, Michael |publisher=Newsarama.com}}&lt;/ref&gt;
+* Jinora, Ikki, and [[Meelo]] are wearing their traditional airbender robes again, which they wore in the first three books of the series.
+* The dress Korra wears on her date is the same dress she wore to Varrick and Zhu Li's wedding.
+
+== References ==
+{{Reflist}}
+
+== See also ==
+* [[List of Avatar Legends comics|List of ''Avatar Legends'' comics]]
+* ''[[Turf Wars]]'' trilogy
+
+[[de:Revierkämpfe Band 2]]
+[[es:Guerras Territoriales Parte 2]]
+[[ru:Борьба за территорию, часть 2]]
+[[Category:A to Z]]
+[[Category:Comics]]
+[[Category:Graphic novels]]
+[[Category:Legend of Korra]]
+[[Category:Real world]]
+[[Category:Turf Wars]]</text>
+      <sha1>0djit42paz2rablrdjrgd0jqszzj225</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Turf Wars Part One</title>
+    <ns>0</ns>
+    <id>1358370</id>
+    <revision>
+      <id>3007728</id>
+      <parentid>2998415</parentid>
+      <timestamp>2026-08-28T20:55:06Z</timestamp>
+      <contributor>
+        <username>DCbot</username>
+        <id>45287324</id>
+      </contributor>
+      <comment>/* Translations */ changing link</comment>
+      <origin>3007728</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="30469" sha1="3tlr1q8rn4p5turg1460q97a7nw4sh0" xml:space="preserve">{{Italic title}}
+{{Icons|real}}
+
+{{Quote||I feel for you all. You've been through ''so much''. And I'm sure that you're tired, frustrated, and angry that your homes and neighborhoods have been destroyed. This is a time of great ''change'' for all of us in Republic City. But a wise man once told me that change can be good or bad, depending on your point of view. So maybe we could all look at this as a ''new beginning''. I promise to work my hardest to make sure everyone has a place to live soon. My hope is that the rebuilt Republic City will be full of ''new possibilities'' for all of us. Together, we can forge a bright future, living in ''balance'' with our planet, ''evolving'' into our best selves, and becoming who we truly want to be!|[[Korra]] speaking to the people of [[Republic City]].}}
+
+{{Publication infobox
+| style        = comic
+| image        = Turf Wars Part One cover.png
+| name         = ''{{PAGENAME}}''
+| story        = [[Michael Dante DiMartino]]
+| art          = * [[Irene Koh]] &lt;small&gt;(line art)&lt;/small&gt;
+* [[Heather Campbell]] &lt;small&gt;(cover)&lt;/small&gt;
+* [[Jane Bak]] &lt;small&gt;(cover)&lt;/small&gt;
+| color        = [[Killian Ng]]
+| lettering    = * Nate Piekos
+* Blambot
+| issue        = 48
+| publisher    = [[Dark Horse Comics]]
+| publishdate  = * July 26, 2017 &lt;small&gt;(comic book stores)&lt;/small&gt;
+* August 8, 2017 &lt;small&gt;(mass market)&lt;/small&gt;
+* April 26, 2026 - present &lt;small&gt;(WebToon release)&lt;/small&gt;
+| ISBN         = 978-1-5067-0015-1
+| last         = ''[[North and South Part Three]]'' &lt;small&gt;(issue order)&lt;/small&gt;
+| next         = ''[[Turf Wars Part Two]]''
+}}'''''Turf Wars Part One''''' is the first installment of the ''[[Turf Wars]]'' trilogy, released in comic book stores on July 26, 2017, and in mass market retailers on August 8.&lt;ref name="DHC"&gt;{{Cite web |url=https://x.com/DarkHorseComics/status/842768485331746816 |title=New on-sale date |accessdate=July 11, 2017 |publisher=Dark Horse Comics on X }}&lt;/ref&gt; It was available for early purchase at the San Diego Comic Con on July 20.&lt;ref name="LoKFacebook"&gt;{{Cite web |url=https://www.facebook.com/legendofkorra/posts/1812727422077176 |title= ''Turf Wars Part One'' San Diego Comic Con |date= July 22, 2017 |accessdate= July 22, 2017 |publisher= Facebook}}&lt;/ref&gt;
+
+== Overview ==
+''Relishing their newfound feelings for each other, Korra and Asami leave the Spirit World ... but find nothing in Republic City but political hijinks and human versus spirit conflict!''
+
+''A pompous developer plans to turn the new spirit portal into an amusement park, potentially severing an already tumultuous connection with the spirits. What's more, the triads have realigned and are in a brutal all-out brawl at the city's borders– where hundreds of evacuees have relocated!''
+
+''In order to get through it all, Korra and Asami vow to look out for each other– but first, they've got to get better at being a team and a couple!''
+
+== Synopsis ==
+[[Korra]] and [[Asami Sato]] enter the [[Spirit World]] through the [[Republic City]] [[spirit portal]], ending up in a meadow from which they admire the landscape before them. After welcoming Asami to the Spirit World, Korra reminds the former to remain close to her, given the unpredictability of the realm. Asami asks where they start their vacation as a dragon bird spirit flies toward them. The two begin their vacation and fly on the [[dragon bird spirit]] to a field of oversized greenery, before heading to a field of giant toadstools and subsequently to a lagoon.
+
+[[File:Rock spirit.png|thumb|left|200px|The [[rock spirit]] is mad because [[Korra]] and [[Asami Sato|Asami]] were climbing him and threw them far away.]]
+
+Eventually, the two stop before a large rock formation and decide to compete against one another in a climbing race to the top. Asami gains the upper hand and teases Korra about her lack of speed, to which the latter remarks that she is merely going easy on her. Suddenly, the outcrop begins to rumble and a giant [[rock spirit]] reveals itself, demanding to know who dared to climb upon his body. Korra begins to apologize but is interrupted by the spirit, who remarks that it should have been obvious that the culprits were "pesky humans". The spirit plucks them off his body by their collars, and Korra, having taken offense to the spirit's description as "pesky", reveals herself as the [[Avatar]], further displeasing the spirit who claims that the Avatar is even worse than a regular human. Stating that despite remaining complacent over the Avatar's decision to keep the two polar spirit portals open, the creation of a third portal is unacceptable, and the two realms should have been kept separate. The spirit ignores Korra's remarks that the formation of the third portal was an accident and flings the two away, ordering them to leave his realm forever.
+
+[[File:Korra and Asami kiss.png|thumb|right|200px|After talking about their feelings, [[Korra]] and [[Asami Sato|Asami]] share a kiss.]]
+
+In midair, Korra uses [[airbending]] to attempt to cushion her and Asami's fall, but the two land on the ground roughly despite her efforts. On the ground, Korra asks Asami if she is okay, relieved to see the latter sit up before Korra laments that the ordeal was a disaster, as she wanted their first getaway to be perfect but nearly got them killed instead. Asami dismisses Korra's apology, stating that they have gone through worse situations and that one disgruntled spirit should not ruin their trip, to which Korra agrees. Asami helps her up, pointing out that they lost all of their supplies and that they should probably be heading back to the city. Before they head back though, Asami says there is one more thing she wants to do on their vacation, and it makes Korra blush, right before they share a kiss and agree that it has been a wonderful few days.
+
+On their way back, Korra reminisces of the time Asami took her out to race car driving, saying that she is relieved to have gotten to know someone who could be just as intense as her. Asami states that the three years that Korra was gone were the longest of her life and that she almost told her about how much she had meant to her in one of her letters. Korra asks why she did not, causing Asami to express how scared she was that Korra would not feel the same way and never come back. The two talk about how they found out about their feelings for one another, and Korra recalls how Asami took care of her after she was poisoned. She says that she was confused during her recuperation, and that it was not an accident she only wrote to Asami, who replies that she is glad about that. They are interrupted by the dragon bird spirit that arrives, prompting Asami to ask how it keeps finding them. According to Korra, it can sense where she is, stating that not ''every'' spirit hates her.
+
+As they mount the spirit, Asami expresses her wish to stay longer, because they will barely have a moment's rest back in Republic City. Korra has an idea, and instead of flying back to the city, she instead asks the spirit to fly them to the [[Tree of Time]] so that they can visit Korra's parents. Asami is hesitant, but Korra assures her that her parents will be thrilled when they tell them about their relationship.
+
+[[File:Korra dismisses Tonraq's apology.png|thumb|left|200px|Disagreeing with [[Tonraq]]'s advice for extra precaution, [[Korra]] storms off with [[Asami Sato|Asami]], waving off her father's apology.]]
+
+As expected, [[Tonraq]] and [[Senna]] are excited to see their daughter again, not in the least because they expected their vacation to last longer than it did. He asks if the girls are alright, causing Korra to respond that they are fine and Senna invites the girls over to dinner. As they sit down to enjoy dinner, conversation starts out a little stiff, as Korra is still a bit hesitant, before she finally comes out to her parents and tells them about her newfound relationship with Asami. Tonraq and Senna are definitely excited and happy for them, but do council caution about telling everyone, with Tonraq saying it is best to keep her personal life private. Korra dismisses it, but Senna mentions how not everyone will be as understanding as they are. Tonraq tells her that she should not get ahead of herself, saying sometimes she gets too excited, causing Korra to call him narrow-minded. Asami decides that it is probably best for them to leave, which they immediately do. Tonraq still tried to apologize to his daughter, but she waves this off.
+
+On their way to the [[Spirit portal#South Pole|Southern portal]], Korra apologizes to Asami for the way her parents reacted. Asami does not mind and says that she understands their reasoning and explains why she was hesitant about meeting Korra's parents. Hearing that, Korra feels bad for having rushed Asami and comes to understand what her father has told her earlier but Asami tells her that she feels the same way about their relationship, telling Korra that what they have is special and rare, and that not everyone will agree with it. Both promise to have each other's back before they enter the portal.
+
+[[File:Jinora challenges Wonyong.png|thumb|right|200px|[[Jinora]] refuses to get off [[Wonyong Keum]]'s land, claiming it now belongs to the spirits.]]
+
+Back in Republic City, the pair notices the commotion and joins the airbenders, who have gathered together to protest around the portal. Upon seeing Korra and Asami, [[Jinora]] rushes over to them, informing them about a man showing up and demanding them to leave the portal. Korra asks who he is, as said person walks over to them and introduces himself as [[Wonyong Keum]]. He recognizes Asami and offers her his condolences, which she dismisses bluntly. He then moves on to tell them that he plans to turn the area around the spirit portal into a tourist attraction, saying that everyone should have the chance to experience the Spirit World. Not pleased with his intentions, Asami yells at him that people like him should not be allowed to be anywhere near the portal before they get interrupted by the [[dragon eel spirit]] who threatens Wonyong, calling him "another human who refuses to respect the sacred." He claims that a "piece of paper" does not give him the right to ravage and plunder the Spirit World.
+
+The spirit asks Korra to close the portal, insisting that the portal was never meant to be and that humans will only exploit it, after which Korra asks why the spirits were suddenly interested in human conflicts. The spirit tells her that now there is a portal to the Spirit World in the middle of a metropolis, the spirits must be protected. Korra understands, telling the spirit that everybody wants to keep the spirits safe but that the new spiritual energy will have a harmonious effect on the citizens of Republic City. The spirit concedes eventually, but also tells her that while he can not force her to close the portals, she is going to be held responsible for keeping the portal safe before leaving. Asami tells Korra that she will not have to protect it alone, and the airbenders support her. Still angry about them for trespassing, Wonyong shouts at the group to leave, making Korra go into the [[Avatar State]] and scare him and his construction workers away.
+
+[[File:Creeping Crystal Triad versus Triple Threats.png|thumb|left|200px|The [[Creeping Crystal Triad]] face the [[Triple Threat Triad]] in a battle for territory.]]
+
+Some time later that night, two opposing groups can be seen fighting against each other, one of them being the [[Triple Threat Triad]]. The opposing group, the [[Creeping Crystal Triad]], manages to outnumber them and gain the upper hand. Unknown to them, a man is watching the fight in secret, looking down from a ladder of a building. [[Two Toed Ping]], who tries to hold his ground along with the other Triple Threats, addresses him, suggesting to retreat, but he dismisses the idea quickly, before jumping down and coming out of his hiding spot. He smoothly deflects the attacks but is caught off-guard by a boulder which sends him on the ground.
+
+However, he quickly manages to recover and is confronted by three opponents. Their leader, [[Jargala Omo]], addresses him by his name and tells him that the Triple Threats better back down. The unknown, whose name is revealed to be [[Tokuga]], refuses and dodges their attacks before he [[Chi-blocking|chi-blocks]] them. When he is about to strike again, the sound of sirens interrupts him, making him look up to see a police car driving toward them, as well as an airship heading for them, from which [[Lin Beifong|Lin]] and her [[Metalbending|metalbenders]] jump down. Tokuga and Jargala order their respective triads to leave and the triads escape the scene. Lin catches a fleeing [[Viper]] while [[Bolin]] and [[Mako]] manage to get hold of Two Toed Ping, escorting him to the police car where he greets a fellow named Mushi.
+
+[[File:Two Toed Ping confesses.png|thumb|right|200px|By telling [[Two Toed Ping]] Mushi told [[Mako]] that he is the mastermind behind everything, [[Lin Beifong|Lin]] is able to trick him into revealing [[Tokuga]]'s name.]]
+
+On the way to the police's headquarters, Two Toed Ping makes small talk with Mako and Bolin during which the latter tells about his new job on the Triad Task Force as Mako's partner. Later, Ping is being questioned by Lin who asks about the name of the new leader of the Triple Threats. Mako enters the room, convincing Lin to trick Ping into telling them the truth by lying and saying that Ping's partner told him that he was the gang's leader, which works. Not happy with his slip-up and knowing that he is a dead man either way, Ping explains how the triads' turf got destroyed along with downtown. He further tells them about how Tokuga took advantage of the chaos and defeated Viper, thus becoming the new head of the Triple Threats, and how he went on to recruit new members of other triads. Figuring out his plan of taking over the turf of the Creeping Crystal Triad, Lin announces that Tokuga would now be their top priority.
+
+The next morning, [[Zhu Li Moon|Zhu Li]] announces to the volunteers their next plan in aiding the evacuees at the evacuation camp, with some members of the [[Air Nomads#Rebirth of a nation|Air Nation]] and [[Kya]] attending. Mid-speech, Korra and Asami enter the tent and are being greeted warmly by everyone. [[Tenzin]] tells them about the current condition and explains how it is thanks to Zhu Li's leadership that things are going well before he goes on about [[Raiko]]'s involvement, noting that he is preoccupied with his reelection as his popularity has dropped drastically after he surrendered the city to [[Kuvira]] a few days prior. Korra and Asami offer their help and Kya suggests that an appearance of Korra as the Avatar would lift the spirits of the evacuees. Korra agrees to the idea, asking Asami if she wants to join her, however the latter declines, saying she would rather talk with Zhu Li about some practicalities. Taking offense at this, Korra retorts which results in a minor argument between the two. The moment gets interrupted, however, by Tenzin who urges Korra on to meet the crowd and offers to join her, as Asami regretfully looks away with Kya in the back glancing at her pitifully.
+
+[[File:Korra holds a speech.png|thumb|left|200px|[[Korra]] holds an inspiring speech to the evacuees and talks about a bright future.]]
+
+As Korra and Tenzin are walking through the camp, soon a huge crowd of evacuees quickly surrounds Korra and she apologizes for everything, offering them her service. Several evacuees make requests, making her nervous under the pressure. Tenzin joins her side and suggests they head back, however Korra has an idea and [[Earthbending|earthbends]] a podium, holding an inspiring speech and promising the evacuees to make things up, upon which the crowd cheers. Tenzin and Korra return to the tent where Asami has started to work on plans for new housing developments. Curious about what she has in mind, Korra joins her while Tenzin and Kya watch the two, stating that they make a good team. Korra suggests showing the plans to Raiko in order to get money from the city to realize the housing plans.
+
+At President Raiko's campaign headquarters, he is discussing with a campaign manager about a poster depicting him taking down Kuvira's regime. He states that it is misleading, as Kuvira was defeated by the Avatar. The manager claims that people currently think that he is a coward who abandoned the city in its time of need and that they need to project an image of strength and fearlessness. Korra, Asami and Zhu Li then arrive at his campaign headquarters to ask him for funding for a housing project for the evacuees, but Raiko turns them down, telling them that the city is broke. Zhu Li and Asami offer money from [[Varrick Global Industries|Varrick Industries]] and [[Future Industries]] respectively to start the project. Raiko's campaign manager, [[Wenyan]], interferes and convinces Raiko to help by explaining that this would help his approval ratings. Convinced, the president agrees to help with the project, assuring them that he will find the necessary funds. As they are leaving, Korra addresses the subject of the spirit portal, suggesting they buy the land from Wonyong Keum and turn it into a spirit sanctuary with public parks. Raiko rejects the idea, however, reiterating that the city is broke, and orders them to leave, angering Korra. Before the situation can escalate, Asami leads the Avatar out of the room, saying that they will find another way to protect the portal.
+
+[[File:Kya and Korra.png|thumb|right|200px|[[Kya]] tells [[Korra]] and [[Asami Sato|Asami]] about her own "coming out" experience and each nation's view on same-gender relationships, noting that the [[Air Nomads]] were the most accepting out of all.]]
+
+Back at [[Air Temple Island]], Korra and Asami are enjoying the sunset. Kya joins them and compliments them for making a good couple, surprising them. When Asami asks her about how she knows, Kya admits that she had suspected as much since Tenzin had told her they went on a vacation together and mentions her first getaway with her first girlfriend. The two are surprised, causing Kya to state that she "doesn't exactly announce it to everyone [she] meet". Asking if they have told anyone else about their relationship, Asami answers that Korra's parents are very understanding about their relationship, though Korra adds that they were overly worried about what other people might say about it. Unsurprised, Kya tells them that it is [[Water Tribe]] tradition to keep personal things private and when asked by Korra how her father, Aang, reacted, Kya states that he was "nothing but supportive". She moves on to further explain each nation's views on same-gender relationships. She states that her father grew up in the air temples, where men and women did not hide who they loved. The Air Nomads were accepting of differences and embraced everyone, no matter their orientation. In the Fire Nation, for most its history, they were tolerant. But when Fire Lord Sozin took power, he decreed that same-sex relationships were criminal. Korra states that he was the worst. In the Earth Kingdom, even Avatar Kyoshi, who loved men and women, was unable to effect any kind of real progress. This is because the Earth Kingdom has been the slowest to accept change and the most militaristically repressive. Dejected, Korra expresses her fear of not finding acceptance, musing that her parents may have been right after all, though Asami retorts that things have changed and people are more accepting, at least in Republic City. Kya advises them that ultimately, the story is theres to tell and they will know when the time is right to share the news. The conversation gets interrupted by Mako and Bolin, who join them. Kya leaves the group, telling the couple that she is there for them if they ever want to talk. Reunited, the four friends catch up on each other's lives. Korra congratulates Bolin, who had joined the police force and told her about his first arrest. Bolin asks Korra have her and Asami's vacation went, prompting an awkward response from the two. The couple quietly debates whether or not they should share their news, as Mako notes the two are acting weird and Bolin wants to know the gossip. Just when they want to reveal their relationship to the brothers, Jinora's [[spiritual projection]] appears and informs them about the Triple Threats attacking the airbenders at the spirit portal.
+
+The team makes their way to the spirit portal where Jinora and the airbenders are fighting against members of the Triple Threats. While Korra, Asami and Bolin help the airbenders, Mako charges at Tokuga, who quickly subdues him due to his injury. Bolin comes to his brother's aid, rendering Tokuga harmless by slicing his hook swords with [[lavabending]]. Before he can arrest him, however, Tokuga uses smoke grenades to obscure his escape.
+
+[[File:Tokuga getting disfigured.png|thumb|left|200px|Consumed by vengeance, the [[dragon eel spirit]] flies through [[Tokuga]], consequently disfiguring him.]]
+
+The fight around the spirit portal intensifies when several spirits, led by the dragon eel spirit, emerge from the portal and start attacking the triad members. Outmatched, the triad members cower in fear while Korra tries to persuade the dragon eel spirit to call the spirits off. The spirit refuses, noting that she has failed to keep the spirit portal safe. Korra explains that attacking humans will only instill more fear and worsen the conflict between spirits and humans, though her reasoning falls on ears. While turning dark, being consumed by vengeance, the dragon eel spirit states that since it were the humans who started the conflict, one of them must suffer the consequences, and it promptly launches at Tokuga, who has been watching them from a distance. Flying after the spirit, Korra pleads for it to stop its attack, though she abandons her quest when she sees Asami getting overwhelmed by triad members. Leaving the spirit, she flies down and saves Asami. Tokuga attacks the dragon eel spirit, but his weapons are useless against the spirit. Enraged, the spirit flies through him, consequently disfiguring him. The triads retreat and the spirits return to the Spirit World.
+
+Regaining consciousness, Asami wakes up in Korra's arms and the two kiss passionately. The others join them, and Korra and Asami confirm their newfound relationship, much to everyone's happiness, although the news took Mako off guard. Bolin and Opal are excited, hoping to go on a double date. Mako is shocked, needing a moment to process it. Moving away from the topic, Bolin asks about the triad's attack, wondering why they attacked the portal instead of trying to take over the turf of the Creeping Crystal Triad. Korra answers that someone probably hired them to intimidate the airbenders into leaving, stating to have an idea who could have sent them.
+
+[[File:Tokuga attacks Wonyong.png|thumb|right|200px|Breaking into [[Keum Enterprises]]' headquarters, a furious [[Tokuga]] attacks Wonyong.]]
+
+Wonyong is sitting at his desk as one of his assistant is knocked to the ground by fire, having been attempting to stop the intruders. Wonyong demands to know who dares. It is then that a now-disfigured Tokuga and his crew break in. He tells him that the Avatar shown up the to portal. Scared, Wonyong asks that happened to him. A furious Tokuga tells him that the Avatar summoned a bunch of spirits and ordered one of them to attach him. He slams Wonyong against a wall, angrily stating that becoming a "freak" was not part of the deal. Wonyong offers to pay him more money, double. As Wonyong is having trouble breathing, Tokuga claims that he is not getting off that easily. He is now taking control of [[Keum Enterprises]] and all of its assets. He states that they all work for him now.
+== Production notes ==
+=== Transcript ===
+{{Main|Transcript:Turf Wars Part One}}
+
+=== Translations ===
+{{Main|Translations in Avatar Legends comics#Turf Wars Part One|Translations in Avatar Legends comics}}
+
+=== Series continuity ===
+* This story begins immediately after the last episode of ''[[The Legend of Korra]]'', "[[The Last Stand]]".
+* When Korra warns Asami about the Spirit World, she tells her that the ground might spontaneously drop out, which happened to her and Jinora in "[[A New Spiritual Age]]".
+* The dragon bird spirit that Korra befriended in "A New Spiritual Age" takes Korra and Asami to various locations during their trip.
+* Korra and Asami visit a field with oversized green foliage that Korra also visited with Jinora in "[[The Guide]]" and with [[Zaheer]] in "[[Beyond the Wilds]]".
+* When about to leave the Spirit World, Korra recalls the time Asami took her race car driving in "[[The Aftermath]]".
+* Korra recalls her [[mercury]] poisoning, which happened in "[[Venom of the Red Lotus]]", and the letter she wrote to Asami, which happened in "[[Korra Alone]]".
+* The rock spirit references Korra's decision to keep the two polar spirit portals open in "[[Light in the Dark]]" and her subsequent creation of a third spirit portal in "The Last Stand".
+* Korra mentions having asked the spirits for help in the battle against Kuvira, which she did in "[[Operation Beifong]]".
+* Mako has the spiky hairstyle he sported throughout the first three books of ''The Legend of Korra'', which was last seen in "Venom of the Red Lotus".
+* Mako's left arm is still in bandages due to the wounds sustained during the attack on the colossus in "[[The Last Stand]]".
+* Raiko's popularity dropped due to his surrender of Republic City to Kuvira in "[[Kuvira's Gambit]]."
+* During her speech to the evacuees, Korra tells them that "change can be good or bad, depending on your point of view", which is the same advice Tenzin gave her in "[[A Breath of Fresh Air]]".
+
+=== Character revelations ===
+* Bolin has joined the police force and is working alongside Mako.
+* Kya has had girlfriends.
+* Fire Lord [[Sozin]] made same-sex relationships illegal when he took the throne.
+* Avatar [[Kyoshi]] was bisexual.
+* Viper has been deposed by Tokuga as the Triple Threat Triad's new leader.
+* Asami and Wonyong Keum know each other due to the latter having done business with [[Hiroshi Sato]] eight years prior.
+
+=== Goofs ===
+* When Korra stepped through the spirit portal in "The Last Stand", her backpack is green, but when she emerged from the portal in the graphic novel, it is greyish-brown.
+* Korra's belt buckle continuously changes throughout the graphic novel.
+* Despite [[Ikki]] having grown her hair out in [[Book Four: Balance]] and possessing this longer style in ''[[Turf Wars Part Two]]'', her hair length reverts to the shorter style she had in the first three books of the series.
+* Korra asked Asami if she remembers "when we first met, and you took me racecar driving", though Korra first met Asami at the gala Tarrlok had thrown in her honor.
+* The color of the wingsuits' cuffs keeps changing from gray to yellow in the last few panels in the graphic novel.
+* Bolin and Mako's police officer gloves appear and disappear from one moment to another.
+* On page 19, Asami's thumb has Korra's skintone in the middle-right panel.
+* On page 23, the buttons on the left side of Wonyong's attire have vanished; they reappear on the following page.
+* On pages 27 and 74, Jinora is missing her glove and her hand tattoo.
+* On page 39, Pema's eyes are brown instead of green.
+* On page 42, Asami is suddenly wearing a green earring in her left ear, which she does not wear for the rest of the graphic novel.
+* On page 55, Kya's necklace disappeared in one panel.
+* On page 63, the seal of the United Republic of Nations is missing from Bolin's uniform.
+* On page 66, Asami is fighting a firebender in the upper panel but is nowhere to be seen in the center panel when the firebender and the other triad members run away.
+
+=== Trivia ===
+* The creation of the spirit portal in Republic City disrupted radio frequencies from working properly.
+* This is the first time in the run of either series that social views on same-sex couples are mentioned and explored.
+* Tokuga is the first known member of a bending triad to utilize chi-blocking, as well as the only human during Korra's time known to have been disfigured by a spirit.
+* The way the evacuees surround Korra and ask her superfluous questions is similar to how villagers approached [[Sokka]], believing him to be the Avatar, and asked him for advice.&lt;ref name="StA"&gt;{{Cite comic|StA}}&lt;/ref&gt;
+* On page 46, you can see the characters Kakashi, Sasuke, and Sakura from ''Naruto'' and Sailor Moon from ''Sailor Moon'' on the left front.&lt;ref name="askpromknight"&gt;{{Cite web|url=  https://ask.fm/PromKnight/answers/142138972486|title= Cross-over characters|author= Koh, Irene|date= May 2017|accessdate= October 1, 2017|publisher= Koh on her official profile on ask.fm}}&lt;/ref&gt;
+* Jinora fights a Triple Threat Triad firebender whose design is based on [[Irene Koh]]'s boyfriend.&lt;ref name="askpromknight" /&gt;
+* On April 6, 2020, [[Dark Horse Comics]] conducted a live reading of ''Turf Wars Part One'' on Twitch, with [[Janet Varney]] and [[Seychelle Gabriel]] voicing their respective characters.&lt;ref name="Dark Horse"&gt;{{Cite web|url=  https://www.twitch.tv/darkhorsecomics/video/585195645 |title= ''The Legend of Korra: Turf Wars'' Live Reading|author= [[Dark Horse Comics]]|date= April 6, 2020|accessdate= April 6, 2020|publisher= Twitch.com}}&lt;/ref&gt; A second live reading, with Varney and Gabriel joined by fellow ''Korra'' voice actors [[P. J. Byrne]], [[David Faustino]], and [[Mindy Sterling]], is due to take place on May 27.&lt;ref name="X"&gt;{{Cite web |url=https://twitter.com/DarkHorseComics/status/1264989856134029314 |title=''The Legend of Korra: Turf Wars'' second live reading |author=[[Dark Horse Comics]] |date=May 25, 2020 |accessdate=May 25, 2020 |publisher=X }}&lt;/ref&gt;
+
+== References ==
+{{Reflist}}
+
+== See also ==
+* [[List of Avatar Legends comics|List of ''Avatar Legends'' comics]]
+* ''[[Turf Wars]]'' trilogy
+
+[[de:Revierkämpfe Band 1]]
+[[es:Guerras Territoriales Parte 1]]
+[[pl:Wojna o wszystko, tom 1]]
+[[ru:Борьба за территорию, часть 1]]
+[[Category:Protected]]
+[[Category:A to Z]]
+[[Category:Comics]]
+[[Category:Graphic novels]]
+[[Category:Legend of Korra]]
+[[Category:Real world]]
+[[Category:Turf Wars]]</text>
+      <sha1>3tlr1q8rn4p5turg1460q97a7nw4sh0</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Turf Wars Part Three</title>
+    <ns>0</ns>
+    <id>1370019</id>
+    <revision>
+      <id>3007730</id>
+      <parentid>2993836</parentid>
+      <timestamp>2026-08-28T20:55:34Z</timestamp>
+      <contributor>
+        <username>DCbot</username>
+        <id>45287324</id>
+      </contributor>
+      <comment>/* Translations */ changing link</comment>
+      <origin>3007730</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="21181" sha1="n8p9jwstljhtbt16y06aej3q39m6nss" xml:space="preserve">{{Italic title}}
+{{Icons|real}}
+
+{{Quote||I stand before you humble and honored to serve as your next president, with no illusions about the challenges we face. If the events of the past several months are any indication, there are still dark times ahead. Our path is far from certain. Our republic and this city are unique in the world. There's no place else where so many disparate groups and traditions have come to live as one. But Republic City is only in its infancy-- And too often, our differences become a source of conflict. But it doesn't have to be that way. Next time you're walking down the street, look up. Say "Hello!" to that stranger passing you by. Imagine what it's like to walk in their shoes. If enough of us do that, we might someday find balance as a society, and with one another. But I realize that peace and harmony won't happen overnight. After all, the Avatar has been trying to achieve balance for millennia and there is still much work to be done.|President [[Zhu Li]]'s speech to [[Republic City]].}}
+
+{{Publication infobox
+| style        = comic
+| image       = Turf Wars Part Three cover.png
+| name        = ''{{PAGENAME}}''
+| story       = [[Michael Dante DiMartino]]
+| art         = * [[Irene Koh]] &lt;small&gt;(line art)&lt;/small&gt;
+* [[Heather Campbell]] &lt;small&gt;(cover)&lt;/small&gt;
+| color       = * [[Jane Bak]]
+* [[Killian Ng]]
+| issue       = 51
+| publisher   = [[Dark Horse Comics]]
+| publishdate = August 22, 2018
+| ISBN        = 978-1-5067-0185-1
+| last        = * "[[Lost Pets]]" &lt;small&gt;(issue order)&lt;/small&gt;
+* ''[[Turf Wars Part Two]]'' &lt;small&gt;(trilogy order)&lt;/small&gt;
+| next        = * ''[[Imbalance Part One]]'' &lt;small&gt;(issue order)&lt;/small&gt;
+* ''[[Ruins of the Empire Part One]]'' &lt;small&gt;(trilogy order)&lt;/small&gt;
+}}'''''Turf Wars Part Three''''' is the third and final installment of the ''[[Turf Wars]]'' trilogy. It was released early at a special Gallery Nucleus signing event on August 11, 2018, in comic book stores on August 22, 2018, and was released in mass market retailers on September 4, 2018.
+
+== Overview ==
+''When Asami is kidnapped, Korra sets out to the Spirit Wilds to find her. Now teeming with dark spirits influenced by the half spirit-half human Tokuga, the landscape is more dangerous than ever before. The two women must trust in each other and work together if they are to make it out alive. Their fate is revealed in this stunning, action-packed conclusion to The Legend of Korra: Turf Wars!''
+
+== Synopsis ==
+As the [[Creeping Crystal Triad]] clean up and repair their hideout following last night's confrontation with [[Team Avatar (Korra)|Team Avatar]], they discuss [[Tokuga]]'s mutation and the upcoming election, while [[Jargala Omo|Jargala]] plays pool nearby. They suddenly hear a loud rumbling from outside, and after Jargala storms over to the door, thinking that [[Korra]] has returned, the hideout is suddenly hit by a blast of flame. The attackers are revealed to be Tokuga and the [[Triple Threat Triad]], using the [[Mecha tank|tanks]] and [[Mecha suit]]s stolen from the depot the previous night. Tokuga claims the Creeping Crystals' turf for his own triad and tells Jargala to leave while she can. Jargala is persuaded by one of her men that they are outmatched and should retreat, but not before she warns Tokuga that the conflict is not over.
+
+At the [[Republic City]] [[spirit portal]], [[Iroh (United Forces general)|General Iroh]] is alerted by one of his men to the appearance of [[Tenzin]] and the Air Nation, who have arrived to protest the occupation of the crater around the portal by the [[United Forces]]. Iroh orders them to leave but assures Tenzin that he also wants to see a peaceful resolution to the crisis. He suggests that they return to [[Air Temple Island]] and wait for [[President]] [[Raiko]] to be distracted by another crisis and call off the United Forces, but Tenzin insists that the Air Nation will not leave until the United Forces do.
+
+[[File:Lin tells Korra of the hostages.png|thumb|left|200px|[[Lin Beifong]] tells [[Korra]] that they cannot attack [[Tokuga]] because he is keeping hostages.]]
+
+Elsewhere, the [[Republic City Police]] surround the area around the destroyed Creeping Crystals hideout, as Korra, [[Mako]], [[Bolin]], and [[Lin Beifong|Lin]] observe from the roof of a nearby building. Korra asks why they cannot go after Tokuga now, to which Lin explains that Tokuga is not letting anyone in the area leave their apartments, and threatening to destroy the neighborhood if the police attempt to move in. A frustrated Korra asks if this means she should sit here and do nothing, and Lin gently assures her that she knows about Korra's relationship with [[Asami Sato|Asami]], before promising that they will save her. Korra thanks her, but admits that the current situation feels different than the previous times she and Asami have been in tough spots.
+
+Asami is then revealed to be imprisoned within the now abandoned [[Earthen Fire Refinery]] alongside [[Wonyong Keum]]. The property developer tries to ask about Asami's well-being and make small-talk, but Asami ignores him and then tells him not to pretend to care about her, as his greed regarding the spirit portal was what led to her imprisonment. Wonyong justifies his actions against the Air Nation on the basis that he was simply defending his property against them, but Asami retorts that he hired criminals to try and threaten them. Wonyong responds by claiming that running a business sometimes requires unsavory partnerships and remarks that Asami likely learnt that from [[Hiroshi Sato|her father]]. Furious at the comparison, Asami tells Wonyong that her father eventually came to regret his involvement with the [[Anti-bending Revolution]] and sacrificed himself to save Republic City, before asking Wonyong what he would be willing to sacrifice.
+
+[[File:Tokuga strangles Wonyong.png|thumb|right|200px|[[Tokuga]] threatens to strangle [[Wonyong Keum|Wonyong]] so that [[Asami Sato|Asami]] agrees to help.]]
+
+Tokuga then enters the room where the two of them are imprisoned. Asami tells him to let her and Wonyong go if he has gotten everything he needs, but Tokuga replies that Korra has not suffered enough for causing his mutation. Asami tells him that Korra was trying to stop the dragon eel spirit, only for Tokuga to dismiss this as an attempt by Asami to defend her girlfriend. He explains to a surprised Asami that he found out about the relationship by watching her office, then adds that he also wants Asami to make something for him, presenting a blueprint that Asami recognizes as one of her father's designs. When asked how he acquired the blueprint, Tokuga answers that he found it in one of Wonyong's safes, with Wonyong explaining that Hiroshi had given him the blueprint years ago, while trying to persuade him to support the [[Equalists]]. Upon realizing that Hiroshi wanted him to help make illegal weapons, Wonyong walked out on their deal and disassociated himself from Future Industries. Asami recognizes the device on the blueprint as a gas dispersion pump intended for the Equalist mecha tanks, and Tokuga reveals that he plans to attach it to an airship and use it to attack Republic City with poison gas. Asami reluctantly agrees to help Tokuga when the triad leader threatens to strangle Wonyong to death with his tentacle arm.
+
+In his office, Raiko reads about [[Zhu Li Moon|Zhu Li]]'s decision to run for president and fears that the presidential race is now lost, as people will want a fresh face and a fresh start. [[Wenyan]] replies that Zhu Li is a former assistant with no campaign experience. Raiko responds that Zhu Li has been helping out the evacuees, to which Wenyan suggests that she is simply taking advantage of the evacuees' situation for her own benefit. Raiko then points out that Zhu Li helped to take down [[Kuvira]]'s colossus during the [[invasion of the United Republic of Nations]], an act which Wenyan spins as Zhu Li being irresponsible and foolish. He declares that he will spin things so that no-one votes for Zhu Li, before the [[council page]] enters the office with the news of the airbenders' occupation of the spirit portal. Seeing the crisis as an opportunity to change the narrative, Raiko and Wenyan head to the portal.
+
+[[File:Mako supports Korra.png|thumb|left|200px|[[Mako]] supports [[Korra]] in dating [[Asami Sato|Asami]].]]
+
+Back on the streets, Mako and Korra have an awkward conversation about the former's arm, before Korra expresses a belief that she could have avoided the current situation if she had stopped the dragon eel spirit from attacking Tokuga, recalling the gang leader's warning that her actions had consequences. Mako replies that Tokuga is unhinged and trying to get at her and reveals that he has a way to look for Asami without tipping Tokuga off, but that he cannot let Lin know about it. He also admits that he found it hard to deal with the fact that two of his exes have ended up together, but assures Korra that he thinks she and Asami are perfect for each other.
+
+Raiko arrives at the portal and warns the airbenders to leave, or he will force them out. He states that the land around the portal belongs to Wonyong, with Tenzin replying that he and the airbenders are bringing attention to the property developer's attempts to misuse it. Iroh again tells Tenzin to return to Air Temple Island, but Tenzin again refuses, to which Raiko responds by having United Forces waterbenders hose the airbenders with bent jets of water. The airbenders make no attempt to retaliate, and Iroh tells Raiko to let him call off the waterbenders. Raiko initially refuses but relents when the general points out that the airbenders are not fighting back. Soon afterward, Zhu Li, [[Iknik Blackstone Varrick|Varrick]], a camera crew and a large crowd of Republic City citizens force their way onto the land to protest the occupation of the portal, Zhu Li hoping to persuade Raiko to open a dialogue about the portal's future. Addressing the crowd, she declares that the portal is a symbol of harmony and peace and should be open to all, rather than be occupied by businessmen or politicians.
+
+[[File:Jargala displays jennamite.png|thumb|right|200px|[[Jargala Omo]] displays the properties of [[jennamite]] to [[Mako]], [[Korra]], and [[Bolin]].]]
+
+As the protest takes place, Korra, Mako, and Bolin track Jargala down to a dilapidated building in Republic City. After Mako explains that they want to make a deal, Korra asks Jargala if there are any underground tunnels or passageways in her old territory that could be used to move around undetected. Jargala replies that there are, but questions why she should tell her secrets to the Avatar and the police. Mako replies that he knows where Tokuga is hiding, guessing that Jargala would want to regain her former territory. Jargala asks if the trio wants to help her get revenge on Tokuga, but Korra replies that they just want to rescue Asami, and Jargala agrees to help them.
+
+Jargala leads the trio through a network of underground passages said to be as old as the city itself, to the Earthen Fire Refinery, Mako explaining that it is the only building with enough space for the Triple Threat Triad to store their stolen airships. They arrive just as Asami applies the finishing touches to the gas pump and launch their attack, overpowering the triads and forcing Tokuga to flee on one of the airships, taking Asami and Wonyong with him. Jargala stays behind to retake her gang's territory, as Korra, Mako, and Bolin head back to the portal, Korra predicting that Tokuga will return to the place where their conflict began.
+
+[[File:Asami explains her plan.png|thumb|left|200px|[[Asami Sato|Asami]] explains her plan of escape from [[Tokuga]]'s airship to [[Wonyong Keum|Wonyong]].]]
+
+Aboard the airship, Asami and Wonyong look down at the people assembled around the spirit portal, Wonyong concerned for their safety. Asami quietly tells him that they will be fine, but the two of them will not be if Tokuga releases the gas, admitting that she had not anticipated herself and Wonyong being bought on board the airship. Realizing the implications of this, an alarmed Wonyong asks Asami what she has done, earning the attention of [[Zhen]] and another Triple Threat stationed in the room. Asami manages to clear things up with the triads and whispers to Wonyong that she has a way for the two of them to escape, but he has to trust her. Wonyong agrees, and Asami instructs him to grab a pair of gas masks in a nearby emergency cabinet when she tells him to.
+
+As the crowd notices the airship, Tokuga, speaking through the airship's speaker system, declares himself the future leader of Republic City. He claims that he is stepping in because Raiko and Korra have both failed the city and that the new portal is a symbol of destruction, not peace. He then announces that he will restore Republic City's status as the most dominant power in the world and that Raiko and Korra are to answer to him. He orders Raiko to permanently withdraw the United Forces from Republic City, threatening to use his poison gas if the president refuses and warning that he will use Asami and Wonyong as hostages against any attack on his airship. Not wanting to back down after all the problems caused by his surrender to Kuvira, Raiko has Iroh comply with Tokuga's demands but orders him to secretly send planes to take the airship down, despite the risk this would pose to Asami and Wonyong. Korra, Mako, and Bolin arrive at the portal during this time, and after being warned of Raiko's plans by Iroh, Korra borrows [[Oogi]] from Tenzin to fly up to the airship.
+
+Back on the airship, Asami deliberately sets off the pump she had sabotaged, flooding the airship's interior with poison gas, and uses the chaos to subdue the Triple Threats on-board while Wonyong grabs the gas masks. Tokuga is unaffected by the gas due to his half-spirit physiology and overpowers Asami before ripping off her gas mask. Korra rescues Asami, and Tokuga uses his tentacle arm to shatter the airship's windows, causing the gas to descend down to the crater. Asami pilots the airship through the spirit portal to keep the gas from harming the civilians, having guessed that the spirits will be immune to it as Tokuga is, while Korra battles Tokuga. The triad leader manages to block Korra's chi with his tentacle arm, but before he can finish her off, Asami banks the airship to the right while yelling at Tokuga to not touch her girlfriend, sending Tokuga falling out of one of the broken windows. Tokuga manages to grab hold of the window frame with his tentacle, but then Wonyong appears and chops off the end of it with a fire ax while declaring that [[Keum Enterprises]] belongs to him, severing Tokuga's grip and causing him to fall away from the airship.
+
+[[File:Zhu Li saves Sachi.png|thumb|right|200px|[[Zhu Li Moon|Zhu Li]] rescues a toddler who was left behind during the [[spirit portal]] evacuation.]]
+
+Back on the Republic City side of the portal, Raiko and Wenyan flee, while Zhu Li coordinates the evacuation of civilians from the area as Varrick's camera crew films her. As the last of the civilians leave, Zhu Li sees a little girl named Sachi down with an injured leg as the poison gas approaches her and runs forward to rescue her. Tenzin and the airbenders use their bending to stop the gas from reaching them, and everyone else, allowing Zhu Li to return Sachi to her parents. Varrick goes up to hug his wife, declaring that she never ceases to amaze him, while quietly confirming that his film crew captured the rescue on camera. After learning that Raiko's escape was also caught on film, Varrick declares that he has himself a docu-mover.
+
+In the Spirit World, Bolin approaches the now-crashed airship as Korra, Asami, and Wonyong emerge from it. Korra tells Asami that she was right, recalling her words about how the couple could overcome anything as long as they were together, and they share a tender embrace. Moments later, the group are confronted by dark spirits, the [[dragon eel spirit]] among them. Korra tries to smooth things over with the spirits, suggesting that they work together for the sake of peace, but the dragon eel spirit replies that there will never be peace between humans and spirits as long as humans like Wonyong seek to exploit the Spirit World. Disheartened, Korra wonders if the spirits were right about the Republic City spirit portal not being meant to exist, but Asami tells her that the portal is too precious to close. Wonyong agrees with her words and offers to abandon his claim to the land around the portal. When the dragon eel spirit asks him why he would do this, Wonyong replies that he owes Korra and Asami for saving his life, and he does not want to cause further trouble in Republic City, but would rather help Korra bring about peace. Hearing these words, the spirits agree to allow the portal to remain, but the dragon eel spirit warns Korra that she will hear from the spirits again if things do not improve.
+
+[[File:Wonyong hopes for business with Asami in the future.png|thumb|left|200px|[[Wonyong Keum|Wonyong]] invites [[Asami Sato|Asami]] to do business with him in the future.]]
+
+After the spirits leave, Korra thanks Wonyong for helping to defuse the situation, while Asami apologizes for misjudging him. Wonyong suggests that their companies work together in the future, to which Asami tells him not to get ahead of himself, but that she will consider it. Mako then joins the group and reveals that Tokuga has disappeared from the area where he fell but has not gone back through the portal. Korra guesses that Tokuga will lay low for a while, but will return in the future, as Tokuga is shown hiding in the foliage of the Spirit World.
+
+Three weeks after the events at the spirit portal, Zhu Li's supporters are at the ballroom of the Four Elements Hotel to await the result of the election, which is due to be revealed that evening. At the party, Bolin greets Mako and reveals that he has quit the police force, now that the triad situation is under control. When Mako asks why he would leave when he loved being a cop, Bolin replies that while he enjoyed it, he does not want to be tied down.
+
+Elsewhere, [[Tonraq]] approaches Korra and asks how she and Asami are doing, causing Korra to remark that she did not think he wanted her to talk about her private life. Realizing that she is referring to their previous meeting at the South Pole, Tonraq begins to explain himself, but Korra tells him not to worry about it, and that she accepts that her people have their customs. Tonraq agrees but adds that he does not want them to dictate how he talks to his daughter, acknowledging that they can be emotionally stifling, and assuring Korra that he and Asami will always have his support. After exchanging a hug with her father, Korra sees Asami approaching her and asks if they can talk, but Asami replies that the election result is about to be announced.
+
+Zhu Li is revealed to have won the election, having gotten 68 percent of the vote. After being congratulated by Varrick, she makes a speech to the assembled guests, where she calls upon them to support one another and not let their differences divide them, and promises that she will continue working to help rehome the evacuees. She also reveals that Wonyong has donated the land around the spirit portal to the city, and she will grant it to the Air Nation. She closes out her speech by quoting the words Avatar [[Aang]] had heard when he received [[energybending]] from the last [[lion turtle]], stating that "though darkness thrives in the void, it always yields to purifying light."
+
+As Zhu Li recites her quotation, Korra takes Asami's hand and leads her out of the ballroom and onto a balcony overlooking the spirit portal. Asami asks why they are here, to which Korra replies that she can no longer keep her feelings to herself and confesses her love for Asami. Asami smiles and replies that she feels the same way, and the couple settles into a close embrace as they observe the new spirit portal.
+
+== Production notes ==
+=== Transcript ===
+{{Main|Transcript:Turf Wars Part Three}}
+
+=== Translations ===
+{{Main|Translations in Avatar Legends comics#Turf Wars Part Three|Translations in Avatar Legends comics}}
+
+=== Goofs ===
+* On page 50, Tokuga is drawn with a human right arm along with his tentacle arm in the bottom-right panel.
+* On page 68, the Republic City Four Elements is shown with the domed building and the park behind it to its right, whereas the domed building and the park were to the left of the hotel in the animated series.
+
+=== Trivia ===
+* The bartender in the Creeping Crystal Triad's hideout bears a resemblance to [[Michael Dante DiMartino]].
+
+== See also ==
+* [[List of Avatar Legends comics|List of ''Avatar Legends'' comics]]
+* ''[[Turf Wars]]'' trilogy
+
+[[de:Revierkämpfe Band 3]]
+[[es:Guerras Territoriales Parte 3]]
+[[ru:Борьба за территорию, часть 3]]
+[[Category:A to Z]]
+[[Category:Comics]]
+[[Category:Graphic novels]]
+[[Category:Legend of Korra]]
+[[Category:Real world]]
+[[Category:Turf Wars]]</text>
+      <sha1>n8p9jwstljhtbt16y06aej3q39m6nss</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Turf Wars</title>
+    <ns>0</ns>
+    <id>1353700</id>
+    <revision>
+      <id>2990314</id>
+      <parentid>2989769</parentid>
+      <timestamp>2026-04-28T00:34:25Z</timestamp>
+      <contributor>
+        <username>DCbot</username>
+        <id>45287324</id>
+      </contributor>
+      <comment>/* See also */ changing link</comment>
+      <origin>2990314</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="6303" sha1="or0wofjk7dq0m4nfukk6sregutqq4k2" xml:space="preserve">{{Italic title}}
+{{Icons|real}}
+
+{{Publication infobox
+| style       = comic
+| image       = &lt;gallery&gt;
+Turf Wars hardcover.png|Library
+Turf Wars omnibus.png|Omnibus
+&lt;/gallery&gt;
+| image hover = 
+| name        = ''{{PAGENAME}}''
+| story       = * [[Gene Luen Yang]]
+* [[Bryan Konietzko]]
+* [[Michael Dante DiMartino]]
+| art          = * [[Irene Koh]] &lt;small&gt;(line art)&lt;/small&gt;
+* [[Heather Campbell]] &lt;small&gt;(cover)&lt;/small&gt;
+* [[Jane Bak]] &lt;small&gt;(cover)&lt;/small&gt;
+| color        = [[Killian Ng]]
+| lettering    = * Nate Piekos
+* Blambot
+| issue       = 
+| publisher   = [[Dark Horse Comics]]
+| publishdate = * February 13, 2019 &lt;small&gt;(Library Edition)&lt;/small&gt;
+* November 16, 2022 &lt;small&gt;(Omnibus)&lt;/small&gt;
+* April 26, 2026 - present &lt;small&gt;(WebToon Release)&lt;/small&gt;
+| ISBN        = * 978-1-5067-0202-5 &lt;small&gt;(Library Edition)&lt;/small&gt;
+* 978-1-5067-3388-3 &lt;small&gt;(Omnibus)&lt;/small&gt;
+| last        = ''[[North and South]]'' &lt;small&gt;(issue order)&lt;/small&gt;
+| next        = * ''[[Imbalance]]'' &lt;small&gt;(issue order)&lt;/small&gt;
+* ''[[Ruins of the Empire]]'' &lt;small&gt;(trilogy &amp; chronological order)&lt;/small&gt;
+| gallery     = 
+}}'''''Turf Wars''''' is a graphic novel trilogy set in the [[Earth|world]] of ''[[Avatar Legends]]'', following the events of [[Book Four: Balance|Book Four]] of the television series ''[[The Legend of Korra]]''. The first graphic novel trilogy to be based on the second series, it is written by co-creator [[Michael Dante DiMartino]], with line art by [[Irene Koh]] and coloring by [[Jane Bak]] and [[Killian Ng]]. The series' other co-creator, [[Bryan Konietzko]], acts as a consultant for the novels.
+
+The first issue of the series was released on July 26, 2017,&lt;ref name="DHTwitter"&gt;{{Cite web |url=https://twitter.com/DarkHorseComics/status/842768485331746816 |title=''Turf Wars Part One'' release date |date=March 18, 2017 |accessdate=March 18, 2017 |publisher=[[Dark Horse Comics]] }}&lt;/ref&gt; but had been available for purchase at the San Diego Comic Con on July 20, 2017.&lt;ref name="LoKFacebook"&gt;{{Cite web |url=https://www.facebook.com/legendofkorra/posts/1812727422077176 |title=''Turf Wars Part One'' San Diego Comic Con |date=July 22, 2017 |accessdate=July 22, 2017 |publisher= Facebook }}&lt;/ref&gt; The second part of the series was released on January 31, 2018, while the third followed on August 22.&lt;ref name="amazon"&gt;{{Cite web |url=https://www.amazon.com/Legend-Korra-Turf-Wars-Three/dp/150670185X/ |title=''The Legend of Korra: Turf Wars Part Three'' |accessdate= April 25, 2018 |publisher=Amazon }}&lt;/ref&gt; The library edition was released in comic book stores on February 13, 2019 and in mass market retailers on February 26, 2019.&lt;ref name="PRH1"&gt;{{Cite web |url=https://www.penguinrandomhouse.com/books/586350/the-legend-of-korra-turf-wars-library-edition-by-michael-dante-dimartino/9781506702025 |title=''The Legend of Korra: Turf Wars Library Edition'' |accessdate= August 15, 2018 |publisher=Penguin Random House }}&lt;/ref&gt; A paperback omnibus edition of ''Turf Wars'' was released on November 16, 2022.&lt;ref name="DH"&gt;{{Cite web|url=https://www.darkhorse.com/Books/3009-691/The-Legend-of-Korra-Turf-Wars-Omnibus-TPB#prettyPhoto |title=''The Legend of Korra: Turf Wars'' Omnibus TPB |accessdate=December 12, 2022 |publisher=DarkHorse.com }}&lt;/ref&gt;
+
+The ''Turf Wars'' trilogy includes:
+* ''[[Turf Wars Part One]]''
+* ''[[Turf Wars Part Two]]''
+* ''[[Turf Wars Part Three]]''
+
+== Overview ==
+''After a refreshing sojourn in the Spirit World, Korra and Asami return to Republic City but find nothing but political hijinks and human vs. spirit conflict! Pompous developer Wonyong Keum plans to turn the new spirit portal into an amusement park, potentially severing an already tumultuous connection with the spirits. At the city's edge, Zhu Li enlists everyone she can to aid the thousands of hungry and homeless evacuees who have relocated there. Meanwhile, the Triple Threats ruthless new leader, Tokuga, is determined to unite the other triads under his rule, no matter the cost.''&lt;ref name="DarkHorse"&gt;{{Cite web |url=https://www.darkhorse.com/Books/29-499/The-Legend-of-Korra-Turf-Wars-Library-Edition-HC |title=''The Legend of Korra: Turf Wars'' Library Edition HC |accessdate=February 22, 2022 |publisher=DarkHorse.com }}&lt;/ref&gt;
+
+== Trivia ==
+* [[Mako]] has the spiky hairstyle he sported throughout the first three books of ''The Legend of Korra'', which was last seen in "[[Venom of the Red Lotus]]".&lt;ref name="Tumblr"&gt;{{Cite web |url=https://prom-knight.tumblr.com/post/154608454723/thisll-be-the-last-turf-wars-preview-i-post-in-a/# |title=''Turf Wars'' preview |date= December 17, 2016 |accessdate=February 16, 2017 |publisher=[[Irene Koh]] }}&lt;/ref&gt;
+* The graphic novel series was originally planned for a 2016 release instead of a 2017 one and would feature artwork from comic artist Brittney Williams instead of Irene Koh. Sometime during production, artists were shifted and the deadline was extended, but concept art from Williams featuring [[Korra]] and a release date of fall 2016 were distributed at a convention Williams attended.&lt;ref name="KpopStarz"&gt;{{Cite web |url=https://www.kpopstarz.com/articles/247915/20151012/the-legend-of-korra-comic-release-date.htm |title=''The Legend Of Korra'' Comic Release Date Confirmed For After ''Smoke And Shadow Part Three'' |date=October 12, 2015 |accessdate=June 28, 2017 |publisher=Kpop Starz }}&lt;/ref&gt;
+* [[Michael Dante DiMartino]] wanted [[Buttercup Raiko]] to play a part in her husband's re-election campaign, and she was the only character that he could not organically weave into the story.&lt;ref name="Hypable"&gt;{{Cite web |url=https://www.hypable.com/mike-dimartino-interview-warrior-genius-korra/|title=Interview: Michael Dante DiMartino on 'Korra' and climbing sequel mountain with ‘Warrior Genius'|date=January 19, 2018|accessdate=2022-03-10 |publisher=Hypable|author=Schick, Michal}}&lt;/ref&gt;
+
+== References ==
+{{Reflist}}
+
+== See also ==
+{{Imagelink}}
+
+* [[List of Avatar Legends comics|List of ''Avatar Legends'' comics]]
+* ''[[Ruins of the Empire]]''
+
+[[de:Revierkämpfe]]
+[[es:Guerras Territoriales]]
+[[fr:Guerres de Territoire]]
+[[ru:Борьба за территорию]]
+[[Category:A to Z]]
+[[Category:Comics]]
+[[Category:Graphic novels]]
+[[Category:Legend of Korra]]
+[[Category:Real world]]
+[[Category:Turf Wars]]</text>
+      <sha1>or0wofjk7dq0m4nfukk6sregutqq4k2</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Ruins of the Empire</title>
+    <ns>0</ns>
+    <id>1379536</id>
+    <revision>
+      <id>2990321</id>
+      <parentid>2985509</parentid>
+      <timestamp>2026-04-28T00:35:11Z</timestamp>
+      <contributor>
+        <username>DCbot</username>
+        <id>45287324</id>
+      </contributor>
+      <comment>changing link</comment>
+      <origin>2990321</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4899" sha1="j8udxdxz0rxo44el3u5ewqlax8l4o5x" xml:space="preserve">{{Italic title}}
+{{Icons|real}}
+
+{{Publication infobox
+| style       = comic
+| image       = &lt;gallery&gt;
+Ruins of the Empire hardcover.png|Library
+Ruins of the Empire omnibus.png|Omnibus
+&lt;/gallery&gt;
+| image hover = 
+| name        = ''{{PAGENAME}}''
+| story        = [[Michael Dante DiMartino]]
+| art          = [[Michelle Wong]] &lt;small&gt;(line art)&lt;/small&gt;
+| color        = * [[Killian Ng]]
+* [[Adele Matera]]
+| lettering    = * Rachel Deering
+* Ariana Maher
+| issue       = 
+| publisher   = [[Dark Horse Comics]]
+| publishdate = * September 22, 2020 &lt;small&gt;(Library Edition)&lt;/small&gt;
+* April 18, 2023 &lt;small&gt;(Ominibus Edition)&lt;/small&gt;
+| ISBN        = * 978-1-5067-0893-5 &lt;small&gt;(Library Edition)&lt;/small&gt;
+* 978-1-5067-3387-6 &lt;small&gt;(Ominibus Edition)&lt;/small&gt;
+| last         = * ''[[Imbalance]]'' &lt;small&gt;(issue order)&lt;/small&gt;
+* ''[[Turf Wars]]'' &lt;small&gt;(trilogy &amp; chronological order)&lt;/small&gt;
+| next         = * ''[[Katara and the Pirate's Silver]]'' &lt;small&gt;(issue order)&lt;/small&gt;
+* ''[[Mystery of Penquan Island]]'' &lt;small&gt;(chronological order)&lt;/small&gt;
+| gallery     = 
+}}'''''Ruins of the Empire''''' is a [[List of Avatar Legends comics#Graphic novel trilogies|graphic novel trilogy]] set in the [[Earth|world]] of ''[[Avatar Legends]]'', directly following the events of the ''[[Turf Wars]]'' trilogy. It is the second series based on ''[[The Legend of Korra]]'' and is written by franchise co-creator [[Michael Dante DiMartino]], with art by [[Michelle Wong]], [[Killian Ng]], and [[Adele Matera]]. The first issue was released on May 21, 2019,&lt;ref name="PRH"&gt;{{Cite web|url=https://www.penguinrandomhouse.com/books/599432/the-legend-of-korra-ruins-of-the-empire-part-one-by-written-by-michael-dante-dimartino-illustrated-by-michelle-wong-colored-by-vivian-ng/9781506708942 |title=The Legend of Korra: Ruins of the Empire Penguin Random House |date= September 9, 2018 |accessdate= September 9, 2018}}&lt;/ref&gt; with the second following later that year on November 12&lt;ref name="amazon"&gt;{{Cite web |url=https://www.amazon.com/Legend-Korra-Ruins-Empire-Part/dp/1506708951 |title=''The Legend of Korra: Ruins of the Empire Part Two'' |accessdate=2018-08-22 |publisher=Amazon }}&lt;/ref&gt; and the third was released February 25, 2020.&lt;ref name="PRH3"&gt;{{Cite web |url=https://www.penguinrandomhouse.com/books/622143/the-legend-of-korra-ruins-of-the-empire-part-three-by-written-by-michael-dante-dimartino-illustrated-by-michelle-wong-colored-by-vivian-ng/9781506708966/ |title=''The Legend of Korra: Ruins of the Empire Part Three'' |accessdate=July 16, 2019 |publisher=Penguin Random House }}&lt;/ref&gt; The library edition was released on September 22, 2020.&lt;ref name="PRH4"&gt;{{Cite web |url=https://www.penguinrandomhouse.com/books/653145/the-legend-of-korra-ruins-of-the-empire-library-edition-by-written-by-michael-dante-dimartino-illustrated-by-michelle-wong-colored-by-killian-ng/|title=''The Legend of Korra: Ruins of the Empire Library Edition'' |accessdate=February 17, 2020 |publisher=Penguin Random House }}&lt;/ref&gt;
+
+The ''Ruins of the Empire'' trilogy includes:
+* ''[[Ruins of the Empire Part One]]''
+* ''[[Ruins of the Empire Part Two]]''
+* ''[[Ruins of the Empire Part Three]]''
+
+== Overview ==
+''Korra must decide who to trust as the fate of the Earth Kingdom hangs in the balance! On the eve of its first elections, the Earth Kingdom finds its future endangered by its past. Even as Kuvira stands trial for her crimes, vestiges of her imperial ambitions threaten to undermine the nation's democratic hopes. But when Korra, Asami, Mako, and Bolin do not all see eye-to-eye as to the solution, drastic measures will be taken to halt a new march to war!''&lt;ref name="PRH" /&gt;
+
+== Trivia ==
+* ''Ruins of the Empire'' was the first comic book trilogy to be announced via a Penguin Random House listing; all previous trilogies or entries in trilogies were announced through a press release.
+* A paperback omnibus edition of ''Ruins of the Empire'' was released on April 18, 2023.&lt;ref name="PRH2"&gt;{{Cite web |url=https://www.penguinrandomhouse.com/books/720186/the-legend-of-korra-ruins-of-the-empire-omnibus-by-written-by-bryan-konietzko-and-michael-dante-dimartino-illustrated-by-michelle-wong-and-killian-ng/ |title=''The Legend of Korra: Ruins of the Empire'' Omnibus |accessdate=August 10, 2022 |publisher=Penguin Random House}}&lt;/ref&gt; It includes a foreword by Michelle Wong and and a "Process Sketchbook" at the end with illustrations by Wong and commentary by the editor, Rachel Roberts.&lt;ref name="REO"&gt;{{Cite comic|REO}}&lt;/ref&gt;
+
+== References ==
+{{Reflist}}
+
+== See also ==
+* [[List of Avatar Legends comics|List of ''Avatar Legends'' comics]]
+* ''[[Turf Wars]]''
+
+[[de:Ruins of the Empire]]
+[[es:Ruinas del Imperio]]
+[[ru:Руины империи]]
+[[Category:A to Z]]
+[[Category:Comics]]
+[[Category:Graphic novels]]
+[[Category:Legend of Korra]]
+[[Category:Real world]]
+[[Category:Ruins of the Empire]]</text>
+      <sha1>j8udxdxz0rxo44el3u5ewqlax8l4o5x</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Ruins of the Empire Part One</title>
+    <ns>0</ns>
+    <id>1379741</id>
+    <revision>
+      <id>3007732</id>
+      <parentid>2989783</parentid>
+      <timestamp>2026-08-28T20:55:54Z</timestamp>
+      <contributor>
+        <username>DCbot</username>
+        <id>45287324</id>
+      </contributor>
+      <comment>/* Translations */ changing link</comment>
+      <origin>3007732</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="19934" sha1="q7zvpd7l7rpwl3ibq74f6mggqjuj800" xml:space="preserve">{{Italic title}}
+{{Icons|real}}
+
+{{Quote||Kuvira is right. The Earth Empire has no real power. It never did, really. The world has never viewed us as a legitimate nation. But I'm going to change that. Mayor Rhee, I am officially declaring my candidacy for Governor of Gaoling! Here's my paperwork.|[[Guan]] to Mayor [[Rhee]].}}
+
+{{Publication infobox
+| style        = comic
+| image        = Ruins of the Empire Part One.png
+| name         = ''Ruins of the Empire Part One''
+| story        = [[Michael Dante DiMartino]]
+| art          = [[Michelle Wong]] &lt;small&gt;(line art)&lt;/small&gt;
+| color        = [[Killian Ng]]
+| lettering    = Rachel Deering
+| issue        = 54
+| publisher    = [[Dark Horse Comics]]
+| publishdate  = May 21, 2019&lt;ref name="PRH"&gt;{{Cite web |url=https://www.penguinrandomhouse.com/books/599432/the-legend-of-korra-ruins-of-the-empire-part-one-by-written-by-michael-dante-dimartino-illustrated-by-michelle-wong-colored-by-vivian-ng/|title= The Legend of Korra: Ruins of the Empire Part One |accessdate= October 4, 2018 |publisher= Penguin Random House}}&lt;/ref&gt;
+| ISBN         = 978-1-5067-0894-2
+| last         = * ''[[Imbalance Part Two]]'' &lt;small&gt;(issue order)&lt;/small&gt;
+* ''[[Turf Wars Part Three]]'' &lt;small&gt;(trilogy order)&lt;/small&gt;
+| next         = * ''[[Imbalance Part Three]]'' &lt;small&gt;(issue order)&lt;/small&gt;
+* ''[[Ruins of the Empire Part Two]]'' &lt;small&gt;(trilogy order)&lt;/small&gt;
+}}'''''Ruins of the Empire Part One''''' is the first installment of the ''[[Ruins of the Empire]]'' trilogy. It was released on May 21, 2019.&lt;ref name="PRH" /&gt;
+
+== Overview ==
+''Korra must decide who to trust as the fate of the Earth Kingdom hangs in the balance!''
+
+''On the eve of its first elections, the Earth Kingdom finds its future endangered by its past. Even as Kuvira stands trial for her crimes, vestiges of her imperial ambitions threaten to undermine the nation's democratic hopes. But when Korra, Asami, Mako, and Bolin don't all see eye-to-eye as to the solution, drastic measures will be taken to halt a new march to war!''&lt;ref name="PRH" /&gt;
+
+== Synopsis ==
+Three months before the present day, Commander [[Guan]], an officer in charge of an [[Earth Empire]] re-education camp in [[Gaoling]], is being attended to by a barber when he is approached by Doctor [[Sheng]], a scientist within the camp, with a report on the [[invasion of the United Republic of Nations]]. Guan initially assumes that [[Kuvira]] succeeded in her conquest, and becomes infuriated upon learning that she instead surrendered to [[Avatar]] [[Korra]], and has ordered her armed forces to surrender immediately. After furiously ordering his barber to leave, Guan ponders how Kuvira could betray her followers despite being on the cusp of victory, before ordering Sheng to continue her research. When Sheng takes these words as an indication that Guan and his followers will not surrender, Guan tells her that while there was little hope for their soldiers when they first came to the camp, she showed him otherwise, and that the two of them have turned their soldiers into a formidable fighting force. He states that while Kuvira's reign may be over, the Earth Empire will never die.
+
+In the present day, [[Bolin]], now serving as a personal assistant to President [[Zhu Li Moon]], is walking through a corridor of [[Republic City]]'s [[City Hall]] with her and [[Iknik Blackstone Varrick|Varrick]] while outlining her schedule for the afternoon, which largely relates to the [[Evacuee Crisis]] and the aftermath of [[Tokuga's insurrection]]. After Varrick briefly complains when Zhu Li's busy workload prevents him from taking her out on a dinner date until the end of the month, the three of them meet Korra, [[Asami Sato]], [[Earth Monarch|King]] [[Wu]], and [[Mako]], who are there for a speech of Wu's regarding his planned dissolution of the [[Earth Kingdom]] monarchy. Wu is initially nervous about the speech, owing to the size of the audience and his dislike of public speaking, but Mako calms him down by telling him to just be himself.
+
+[[File:Wu faints during press conference.png|thumb|left|200px|[[Earth Monarch|King]] [[Wu]] faints during a press conference after [[Republic City]] reporters flood him with questions.]]
+
+Giving his speech to a large crowd of both citizens and reporters, Wu informs them that the nation's first democratic election will take place in Gaoling in two weeks time, followed by elections in other states until the entire Earth Kingdom has transitioned to a democracy, a process he claims will be completed within a year. While Wu handles the scripted part of his speech well, he soon falters when pressed about the realism of his predicted timetable and opposition to his plans from certain states, and ends up launching into a song and dance on the subject. He collapses shortly after finishing his song, and Zhu Li hastily takes the stand to explain to the crowd that Gaoling's peaceful transition to democracy will encourage the other states to do the same.
+
+[[File:Kuvira on trial.png|thumb|right|200px|While on [[Kuvira's trial|trial]] for her crimes as leader of the [[Earth Empire]], [[Kuvira]] accepts that she has made mistakes but urges for her perceived achievements not to be forgotten.]]
+
+Following Wu's speech, Kuvira is led into [[Law and order in the World of Avatar#United Republic of Nations|a courtroom]] to stand [[Kuvira's trial|trial]] for her crimes as ruler of the Earth Empire. As this happens, she remarks to herself that the people in power want to humiliate her even after she has given up both her empire and freedom, and earned the hatred of those she once considered family. After the charges against her are read out and she is asked for her plea, Kuvira apologizes for her crimes, but claims the tribunal is deliberately focusing on them while ignoring her accomplishments in stabilizing and modernizing the Earth Kingdom after Queen [[Hou-Ting]]'s assassination. She ultimately enters a plea of not guilty.
+
+Kuvira's plea of innocence prompts [[Suyin Beifong]], who had attended the trial alongside most of her family, to confront her after she is led out of the courtroom. Kuvira tries to ignore her at first, but after Suyin tells the younger woman not to turn away from her, Kuvira replies that the Beifongs turned their backs on her long before she formed the Earth Empire, and that she was never truly part of the family. She then asks Suyin when she will forgive her for attacking [[Zaofu]] and nearly killing [[Baatar Jr.]], claiming to have apologized for both things numerous times. Suyin tells her that simply being sorry is not enough, and that she needs to take responsibility for what she is done, before turning around and leaving.
+
+After the trial, [[Team Avatar (Korra)|Team Avatar]], Zhu Li and Wu all attend a meeting within Zhu Li's office. Mako asks Bolin about his new job before it begins, with Bolin claiming that he is really enjoying his new job, and that politics is his true calling. Mako is not convinced, however, recalling that Bolin said the same about all his previous jobs, and jokingly suggesting that he dislikes commitment. Bolin replies that just because Mako has "found himself" does not mean everyone else has, before the meeting commences. Wu explains that he has recently learned about Guan and his followers, and is fearful that they will attempt to disrupt the election in Gaoling, which Team Avatar realize would hinder the entire democratic movement and give the Earth Empire a chance to regain power. Zhu Li suggests that Korra and Team Avatar go with Wu to maintain the peace, and agrees to send Bolin along when he requests to go with them. Bolin assures Mako that he is not planning on giving up his new job, but lets out a sigh once Wu and the rest of Team Avatar leave.
+
+As Mako and Wu walk away from the office, Korra holds Asami back and suggests they ask Kuvira what she knows about Guan. Asami - who did not attend Kuvira's trial - reluctantly agrees with the idea, but suggests that Korra should go on her own, saying that she does not want to be in the same room as Kuvira. Korra asks if this is why Asami did not attend the trial, with Asami replying that after Kuvira killed [[Hiroshi Sato|her father]], she did not need a reminder of her other crimes. Empathizing, Korra accepts her girlfriend's decision, earning her a kiss on the cheek from Asami in gratitude, before going off to see Kuvira on her own. Before her arrival, Kuvira recalls a memory from her childhood prior to being adopted by Suyin, where her parents blamed her for breaking a vase despite Kuvira's claims that she was not responsible. Kuvira's parents confiscated her toys and locked her in her room as punishment, after which Kuvira responded by breaking down the wall of the room with her [[earthbending|bending]] and running away.
+
+[[File:Korra asks Kuvira about Guan.png|thumb|left|200px|[[Korra]] visits [[Kuvira]] in prison to ask her about Commander [[Guan]].]]
+
+Seeing Korra in the present, Kuvira remarks that she had a feeling Korra would be her first visitor, and expresses surprise at the news that Guan and his troops never surrendered to the [[United Forces]]. She warns Korra that Guan is a cunning strategist who used to be in charge of her southern forces, and that he is likely plotting something if he has not surrendered. When asked how she would deal with Guan, Kuvira suggests that Korra bring along an ally who has his respect and can reason with him, with Korra soon realizing that Kuvira is referring to herself in this regard. Kuvira tells Korra that Guan will not listen to the Avatar, but she can convince him to give up if allowed to speak face-to-face with him. Korra refuses and leaves, and Kuvira tells her that she will inevitably need her help.
+
+In Gaoling, Guan mobilizes his troops and has them advance on Gaoling's capital. Team Avatar, Wu and Zhu Li learn of this, and take it as proof that Guan is planning to try and stop the election. With Zhu Li unwilling to deploy the United Forces and risk starting a war unless she has no other choice, and Wu wanting to resolve the issue peacefully, Korra tells the others about Kuvira's offer. All of them are less than happy with the idea, each of them having suffered because of Kuvira, but Korra reminds them that Kuvira was once their ally, having captained Suyin's guard and helped them fight the [[Red Lotus]], while also saving the life of [[Tonraq|Korra's father]]. Asami claims they cannot be certain whether Kuvira will be their friend or foe if they take her along, to which Korra recalls her interactions with Kuvira in the [[Spirit World]] and the prison, taking them as proof that Kuvira genuinely wants to redeem herself. Bolin comments that they can utilize Kuvira's ability to convince others to do things they're averse to, and after hearing Korra express a belief that her plan can work, the others agree to support her.
+
+Korra returns to the prison with papers for Kuvira's release, and takes the other woman into her custody. Stepping onto the [[Future Industries airship]] with Korra, Wu and the rest of Team Avatar, Kuvira tries to be friendly with the others, but Korra warns her not to step out of line or harm her friends, and the others treat her with hostility and distrust, with Asami trying to lock her inside a platinum cell. Kuvira assures Asami that if she intended to escape, she would have done so before getting on the [[airship]], and Korra promises Asami that she will lock Kuvira in the pod herself if she acts up. Asami relents, but warns that she will not take her eyes off Kuvira.
+
+The group then travels to Gaoling, but sees no sign of Guan, though Kuvira remains confident that he will show up. She and Korra convince the others to remove her shackles and let her change into more presentable clothes, Korra fearing that Guan may refuse to talk with them if Kuvira looks like a prisoner, before Korra and Wu leave to meet with [[Rhee]], the mayor of the capital, and see the preparations for the election. Shortly after arriving, they are dismayed to learn that the only candidates are a pair of elderly Chief Magistrates from the old Earth Kingdom bureaucracy, Wu admitting that he had hoped the elections would freshen up the political system rather than maintain the old status quo. As he and Korra talk about the matter, they are interrupted by the arrival of Guan's forces at the town hall.
+
+As these events transpire, a now smartly dressed Kuvira finishes her preparations on board the airship as Asami, Mako and Bolin stand guard over her. After Asami tells Kuvira not to get used to being unshackled, Kuvira remarks to the other woman that it must be hard being Korra's girlfriend, saying that she could be inventing machinery or running [[Future Industries]] back in Republic City instead of having to guard her. Asami replies that she chose to come and protect Korra from Kuvira, before warning the other woman that she will not drive a wedge between the couple. Kuvira replies that she is not trying to do so, but showing genuine admiration for the group's loyalty to Korra and each other, something she claims to have never experienced in her life. Bolin tells her that she had always pushed people away in the past, having heard from [[Opal]] that Kuvira rejected her attempts at friendship when the two of them were growing up. Kuvira tells him not to believe everything Opal tells him, saying that her childhood was very different from Opal's despite both of them being raised by Suyin. She insists that everyone is wrong about her, and that she is no longer the same person who once ruled the Earth Empire, but Asami replies that while she believes people can find redemption, they do not change overnight.
+
+At that moment, the conversation is interrupted by Korra telling Mako of Guan's arrival over the [[radio]], and the four head to the town hall in a jeep, arriving just as Korra reveals Kuvira's presence to Guan, the sight of their former leader taking Guan and his men by surprise. Bringing the jeep to a stop, Asami tells Kuvira that this is her chance to prove she has changed, with Kuvira replying that she will do so as she gets out. After being mocked by Guan for "doing the Avatar's bidding", Kuvira tells him that she was the one who asked to come to Gaoling to help resolve the situation, out of respect for Guan and everyone else who served the Earth Empire with honor. Guan tells her not to talk about honor after she disgraced the Earth Empire with her surrender, and Kuvira replies that while she regrets the Earth Empire's fall and is proud of all it has done to help the Earth Kingdom, its time is nevertheless over. Guan however claims the opposite, and asks why others should be allowed to enjoy the benefits of the Earth Empire's accomplishments, before suggesting that part of Kuvira regrets surrendering and wants to see what else the Earth Empire could do.
+
+[[File:Kuvira chokes Guan.png|thumb|right|200px|As [[Kuvira]] threatens to choke [[Guan]] to death if he refuses to surrender, Guan responds that he would rather die than betray the [[Earth Empire]]'s cause.]]
+
+Kuvira tells Guan that such a path will only end in death and destruction, and reminds him that the Earth Empire was defeated in Republic City. Guan replies that his faction still remains, but Kuvira retorts that they have no real power, only false hope that the Earth Empire has a future. She tries to appeal to his soldiers, telling them that they will be treated fairly if they surrender to Wu and Korra, but the soldiers affirm their loyalty to Guan. Kuvira then tries to settle things with a duel between her and Guan, but he refuses, saying that he is not foolish enough to fall for such a ploy, and that while she once inspired fear in her followers, she is nothing but a coward.
+
+With her diplomatic options exhausted, Kuvira attacks Guan with her [[metalbending|bending]] to try and force him to surrender. Korra and Guan's troops demand that she stop, but before the situation can escalate, Kuvira is suddenly shocked into unconsciousness through an unknown means. Asami reveals that she built remotely triggerable electrodes into Kuvira's belt as a precautionary measure. Korra has Mako and Bolin take Kuvira back to the airship, and warns Guan that she will not let him disrupt Gaoling's election.
+
+[[File:Guan declares his candidacy.png|thumb|left|200px|Commander [[Guan]] declares his candidacy for [[Politics in the World of Avatar|Governor]] of the [[State of Gaoling]].]]
+
+Guan however reveals that he has come to take part in the election rather than stop it, explaining that Kuvira was right about the Earth Empire having no real power, and that the other nations never considered it a legitimate nation. He declares that he will change this, before naming himself as a candidate in the election and submits his documents for candidacy to Mayor Rhee. Wu tries to protest this, but Rhee replies that as it is an open election, there is nothing stopping Guan from doing so and his paperwork seems to be in order. As Rhee and Wu double check the papers, before he and his army leave Guan tells Korra that the Earth Empire will soon have candidates for every state in the Earth Kingdom, and that no-one will be able to question their legitimacy once they are elected. Korra and Wu watch him and his troops take their leave, Wu unable to believe what has happened.
+
+Back on the airship, Kuvira awakens to find herself locked inside the platinum pod by Korra, to help her calm down and prevent her doing anything else reckless. She asks where Guan is, and Korra reveals Guan's plan to take over the Earth Kingdom through politics. Mako suggests that Wu call off the election for the time being to prevent Guan from winning, but the Earth King points out that if he wants to encourage democracy, he cannot cancel elections just because there is a candidate he does not like. Asami asks if they should just hope that another candidate wins, but Korra is doubtful that such an outcome will occur, having seen the lackluster candidates for herself. Kuvira suggests that they put up a candidate with enough popularity to beat Guan, with Asami agreeing to the idea, only for Wu to ask where they can find such a person a week before the election. Korra proposes [[Toph Beifong]], citing her reputation, her being from Gaoling, her dislike of the Earth Empire, and her potential for uniqueness as a governor. Wu supports the plan, but Bolin warns the others that Toph was not keen to get involved in world affairs the last time he saw her. Korra replies that they will just have to convince her otherwise.
+
+[[File:Sheng's brainwashing machine.png|thumb|right|200px|[[Sheng]] [[Brainwashing|brainwashes]] three [[Earth Kingdom]] citizens at the [[Earth Empire]]'s re-education camp and convinces them to vote for Commander [[Guan]].]]
+
+At the re-education camp, Guan tells Sheng that Kuvira is no longer the commanding and inspiring woman from before, blaming Korra's influence on how she has changed. Sheng suggests that they should recalibrate Kuvira's mind, but Guan replies that they have an election to prepare for, and asks about the candidates that she said had arrived. Sheng tells him that the candidates have been responding well to her messaging, and leads him into a room where three Earth Kingdom citizens have been bound to chairs, and are being brainwashed into supporting Guan.{{Clear}}
+
+== Production notes ==
+=== Transcript ===
+{{Main|Transcript:Ruins of the Empire Part One}}
+
+=== Translations ===
+{{Main|Translations in Avatar Legends comics#Ruins of the Empire Part One|Translations in Avatar Legends comics}}
+
+== References ==
+{{Reflist}}
+[[de:Die Ruinen des Imperiums Band 1]]
+[[ru:Руины империи, часть 1]]
+[[Category:A to Z]]
+[[Category:Comics]]
+[[Category:Graphic novels]]
+[[Category:Legend of Korra]]
+[[Category:Real world]]
+[[Category:Ruins of the Empire]]</text>
+      <sha1>q7zvpd7l7rpwl3ibq74f6mggqjuj800</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Ruins of the Empire Part Two</title>
+    <ns>0</ns>
+    <id>1382356</id>
+    <revision>
+      <id>3007734</id>
+      <parentid>2989782</parentid>
+      <timestamp>2026-08-28T20:56:09Z</timestamp>
+      <contributor>
+        <username>DCbot</username>
+        <id>45287324</id>
+      </contributor>
+      <comment>/* Translations */ changing link</comment>
+      <origin>3007734</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="32471" sha1="khm1oz30oqq2kbi17ha5y882vujhyfb" xml:space="preserve">{{Italic title}}
+{{Icons|real}}
+
+{{Quote||I got a good look at Dr. Sheng's setup. I'm sure there's a way to reverse-engineer it, but I won't be able to figure it out on my own. I'm going to need Baatar. Jr's help.|[[Kuvira]]}}
+
+{{Publication infobox
+| style        = comic
+| image        = Ruins of the Empire Part Two cover.png
+| name         = ''Ruins of the Empire Part Two''
+| story        = [[Michael Dante DiMartino]]
+| art          = [[Michelle Wong]] &lt;small&gt;(line art)&lt;/small&gt;
+| color        = [[Killian Ng]]
+| lettering    = Rachel Deering
+| issue        = 61
+| publisher    = [[Dark Horse Comics]]
+| publishdate  = November 12, 2019&lt;ref name="amazon"&gt;{{Cite web |url=https://www.amazon.com/Legend-Korra-Ruins-Empire-Part/dp/1506708951 |title=''The Legend of Korra: Ruins of the Empire Part Two'' |accessdate=2018-08-22 |publisher=Amazon }}&lt;/ref&gt;
+| last         = * "[[The Scarecrow]]"' &lt;small&gt;(issue order)&lt;/small&gt;
+* ''[[Ruins of the Empire Part One]]'' &lt;small&gt;(trilogy order)&lt;/small&gt;
+| ISBN         = 978-1-5067-0895-9
+| next         = ''[[Ruins of the Empire Part Three]]''
+}}'''''Ruins of the Empire Part Two''''' is the second installment of the ''[[Ruins of the Empire]]'' trilogy. It was originally scheduled for release on October 8, 2019,&lt;ref name="PRH"&gt;{{Cite web |url=https://www.penguinrandomhouse.com/books/610659/the-legend-of-korra-ruins-of-the-empire-part-two-by-written-by-michael-dante-dimartino-illustrated-by-michelle-wong-colored-by-vivian-ng/9781506708959/ |title=''The Legend of Korra: Ruins of the Empire Part Two'' |accessdate=February 7, 2019 |publisher=Penguin Random House }}&lt;/ref&gt; but this was later pushed back to November 12.&lt;ref name="amazon" /&gt;
+
+== Overview ==
+''What will it take to stop a war?''
+
+''King Wu's dreams of peacefully transitioning the Earth Kingdom into a democracy are in danger when Commander Guan throws his political hat in the ring, hoping to subvert the new system from the inside out. But playing fair was never part of his plan; Guan and Dr. Sheng are using terrifying new technology to cement Guan's win! In a desperate attempt to save the Earth Kingdom from falling back into the dark days of conquest and empire, Korra and Kuvira convince an old friend to return and take the former commander on in the polls. But will it be enough?''&lt;ref name="PRH" /&gt;
+
+== Synopsis ==
+[[File:Korra and Asami kiss outside Gaoling.png|thumb|left|200px|[[Korra]] and [[Asami Sato|Asami]] kiss each other goodbye.]]
+
+The [[Future Industries]] airship is shown resting at the [[Gaoling]] airfield, with [[Korra]], [[Asami Sato|Asami]], [[Mako]], and [[Bolin]] gathered around the bottom of the airship's gangway. Behind Korra, [[Wu]], wearing jungle attire and a large backpack, climbs onto the back of [[Naga]]'s saddle, realizing all too late that he is facing the wrong way. Asami informs the group that she has radioed [[Suyin Beifong|Suyin]] to let her know they are bringing [[Kuvira]] to [[Zaofu]] for safekeeping until the election is over and that she did not sound very happy about it. Korra figured that Suyin would be but notes that Asami does not have time to fly Kuvira all the way back to [[Republic City]]. Korra and Asami hug one another and share a kiss, with both women telling each other to stay safe.
+
+The captain of Wu's [[Royal Earthbender Guards]] approaches him after the king turns himself around on Naga's saddle. He asks whether Wu is sure he does not want to be accompanied though Wu declines, instructing him to stay with the guards and keep eyes on Kuvira. When the captain raises the treacherous nature of the [[Foggy Swamp|Foggy Bottom Swamp]], Wu tells him not to worry, as the Avatar will guide him, and he has plenty of bug spray. Korra says a final farewell to [[Team Avatar (Korra)|Team Avatar]], with Bolin telling Korra to greet Toph for him. As an [[Earth Empire|Earth Empire soldier]] looks on, another soldier is speaking into a radio and saying that it is time.
+
+Onboard the airship, Asami instructs the pilot to take off. Kuvira, now confined to her platinum pod, supposes that Asami will not let her out. Asami affirms her assumption, coldly noting that Kuvira it to remain confined until they reach Zaofu and that Suyin. Kuvira sarcastically proclaims that she will be trading one platinum prison for another. The pilot leaves the cockpit and informs Asami that the engines will not start, to Asami's own surprise, as there were no issues on the way. Kuvira grows tense, saying she has an idea why, and suggesting Asami let her out immediately. Mako asks why.
+
+[[File:Earth Empire soldiers attack.png|thumb|right|200px|[[Earth Empire]] soldiers smash through windows on metal coils.]]
+
+Suddenly, Earth Empire soldiers smash through the windows, swinging in on metal cables, Kuvira pointing out the reason for her suspicions. Mako blasts one of the soldiers with a fireball before he can land, while Bolin, devoid of earth to bend, dives for the room's table and hits a soldier with one of the chairs, and [[Pabu]] leaps off his shoulders with a screech. As Asami begins to fight an Earth Empire soldier, Kuvira pleas to be let free so she can help, but Asami refuses. The soldier shoots a cable at Asami that wraps around her, pinning her arms to her sides, and other soldiers wrap cables around the brothers, slamming their heads together and knocking them out. Asami, Mako, Bolin, Wu's guards, and the pilot are tied up with rope as Earth Empire soldiers stand guard. Asami sarcastically congratulates Kuvira on taking the perfect opportunity to escape, despite the latter assuring that this is not her doing. The airship's elevator doors open to reveal [[Guan]] and two Earth Empire soldiers. Kuvira points out his culpability to the group, while he triumphantly greets Kuvira with a smile.
+
+Korra, Wu, and Naga are then shown making their way through the Foggy Swamp. Korra informs the king that the swamp is a strange place, and Wu wants to just find [[Toph Beifong|Toph]] and get back to Gaoling. Korra says that she first has to find where Toph is, though Wu protests that Korra said she had already visited Toph. Korra responds that there are no clear directions to follow, and when Wu asks how they will find her, Korra walks toward a root and informs Wu about the energy flows that she can tap into and connect to Toph. Wu begins to sing and walk away so he can relieve himself, asking Naga for privacy when he sees that she is watching him.
+
+[[File:Wu and a vision of Hou-Ting.png|thumb|left|200px|[[Wu]] has a vision of former [[Earth Monarch|Earth Queen]] [[Hou-Ting]].]]
+
+Having finished, Wu steps back out from behind a tree but finds that Korra and Naga have inexplicably vanished, and he calls for Korra's aid. A voice tells him that the Avatar cannot help him and that he has lost his way. When the voice claims he is a weak king, and a disgrace to the throne, Wu finds himself before a vision of his late great-aunt, [[Earth Monarch|Earth Queen]] [[Hou-Ting]]. The spectral queen tells him that he entrusted him the Earth Kingdom and he has made a mess of it. Wu tells her that he is trying to change things and make the Earth Kingdom better. Hou-Ting responds that people do not care about change or progress, only stability. Wu raises that people should have the freedom to have a say in who leads them, though the vision tells him to stop fooling himself, and that he is only pushing for democracy because he is too scared to rule on his own. Wu objects, but Hou-Ting grows furious, telling him that he handed the Earth Kingdom over to Kuvira after she died and that he is ready to give away all his power again even after regaining the crown. Wu cowers and closes his eyes to then feel Korra's hand on his shoulder, telling him that he is all right. He tells Korra about his vision, and Korra apologizes, saying she should have told him beforehand that the swamp loves to mess with people's heads. Helping Wu onto Naga's saddle, Korra asks him to elaborate on their way to Toph, while Wu states that he will not ever go to the bathroom in the swamp again.
+
+Guan confronts Kuvira inside a tent in his camp, mocking her affiliation with Korra and asking her whether she is ready to serve the Earth Empire once again. Kuvira rejects his offer, telling him that she serves no-one, neither the Earth Empire nor the Avatar, and especially not him. Guan tells her that she has left him with no choice, and metalbends the tent wall to reveal Asami, Mako and Bolin bound, gagged, and hooked up to [[brainwashing]] machinery, with Dr. [[Sheng]] stood behind. Kuvira demands they be released as once, while Guan reminds her of the scientist and her close work with Kuvira's [[Baatar Jr.|former fiancé]].
+
+Kuvira questions what the machinery is for, and Guan tells her it is how the Earth Empire will regain power. Sheng recounts how after Baatar Jr. left to become her second-in-command, she began researching more effective methods to re-educate prisoners, and that she discovered how the [[Dai Li]] had maintained order in [[Ba Sing Se]] for centuries by using enhanced indoctrination techniques. Kuvira retorts that she means brainwashing, which Sheng affirms, though elaborates that the Dai Li's methods were unreliable and that she experimented with magnetic waves to alter the brain. She combined modern technology with ancient techniques to dramatically increase effectiveness.
+
+[[File:Kuvira disgusted at brainwashing.png|thumb|right|200px|[[Kuvira]] shares her disgust of [[brainwashing]].]]
+
+Guan notes that Sheng knows how to make a brainwashing stick, while the scientist tells Kuvira that before she could share her wonderful breakthrough, she surrendered. Kuvira tells Sheng that she would have shut her down, never having authorized such inhumane experiments. Sheng tells her not to act so naively, and that she demanded results from her followers and never cared how they achieved them. Kuvira protests, saying that she wanted those who had gone astray to be convinced by her strength and leadership, not by machinery. Guan tells her that she may change her opinion when she sees what he and Sheng have achieved in her absence.
+
+Kuvira protests as Dr. Sheng proceeds to initiate the procedure. Asami glares at Kuvira, while the latter tells her that she did not mean any of this to happen. Guan tells Sheng to begin, and she presses a button on the console, the machinery humming as it activates. Within seconds, Asami, Mako, and Bolin wince and close their eyes, letting out long, muffled groans of pain, to Kuvira's horror.
+
+In the Foggy Swamp, Korra, Wu, and Naga stand at the mouth of Toph's cave. Korra bends a flame in her hand to use as a torch, and she calls to Toph, who does not respond. Wu suggests she has moved on, but Korra tells him that she saw Toph through the vines. She asks Toph to come out once again as she is willing to wait as long as she needs, while Wu waits behind. To his left is a relief of a woman's face with closed eyes within the cave wall. The relief's eyes open, and Wu yelps in alarm, before an annoyed Toph emerges from the wall, having used her bending to hide within it. Korra grins and points to Toph, while the latter jokingly bemoans her "Avatar powers." Wu is relieved that Toph was not another vision, and Toph asks who he is. Korra introduces him as the king, and he bows to Toph in honor. Toph turns away and walks to the cooking fire, apologizing that she has never been a fan of the monarchy, which Wu understands. Toph bends her [[spark rocks]] to light the fire and hangs a kettle for her guests, asking what Korra wants. She responds asking if a friend cannot stop by to stay hello, but Toph asks for the real reason, knowing that she did not drag the Earth King out to the Foggy Swamp to enjoy her company. Toph and Korra sit down on the stone stools by the fire as Wu comes to join them. Korra asks if Toph has heard about Kuvira's surrender in Republic City, which Toph confirms, saying "good riddance." Wu raises that not ''everyone'' has surrendered.
+
+[[File:Mako Bolin Asami brainwashed.png|thumb|left|200px|[[Mako]], [[Asami Sato|Asami]], and [[Bolin]] are [[brainwashing|brainwashed]].]]
+
+In Guan's camp, Sheng addresses Asami, Mako, and Bolin, unbound and ungagged, with half-closed eyes and dull expressions. She tells them to obey Commander Guan, that the Avatar is no longer their friend, and that Korra is their enemy, which they repeat. The three stand up and remove their helmets as Guan points to the restrained Kuvira and orders Mako to put her in the chair. Asami begins to open the platinum cell and Mako readies handcuffs, Asami taunting her by saying that Kuvira is finally getting her wish to be let out. Asami and Bolin restrain her arms while Mako moves to her with handcuffs, but she yanks her wrists away before he can slip the cuffs onto her and kicks out within Asami and Bolin's grip, hitting Mako and knocking him backward. She crouches down and rushes forward, causing Asami and Bolin's heads to knock into slam into each other. Seeing this, Guan bends metal strips of his shoulder pads at Kuvira to try to subdue her, ordering her to stand down. Kuvira bends the strips away, telling him that she may have surrendered to the Avatar, but she will not surrender to him. She metalbends the wall onto Guan, pinning him against the floor as Dr. Sheng flees and Mako struggles to get up behind her. He bends fire at Kuvira, which she dodges. Kuvira apologizes to the brainwashed members of Team Avatar as she uses her metalbending to trap them in the tent.
+
+[[File:Mako trapped in metal.png|thumb|right|200px|[[Kuvira]] traps [[Mako]] in metal.]]
+
+Kuvira flees the tent and escapes into Guan's camp, where his soldiers soon take notice of her. Running forward, Kuvira bends small pillars of earth to propel herself into the air just as a mecha suit tries to incinerate her with its flamethrower. She punches the ground upon landing, earthbending a larger pillar of earth that launches the mecha suit toward a pair of soldiers running after her. Guan then emerges from the tent with a snarl but sees no sight of Kuvira, his soldiers informing him that they lost sight of her. Guan tells them that she cannot have gotten far, and commands them to search the area. Soldiers rush off to find Kuvira, with jeeps driving out of the camp into the surrounding area. One jeep peels off from the others and drives into a deserted part of the mountains. The driving soldier brings the jeep to a stop and removes her helmet to reveal her identity as Kuvira, breathing a sigh of relief at her successful escape.
+
+Back in Toph's cave, Korra asks her what she thinks of becoming a candidate, noting that "Governor Beifong" has a nice ring to it. Toph muses that Guan seems like a piece of work, and that she would love to put him in his place. Korra happily asks her if she will run, but Toph refuses, saying that [[Aang]], [[Sokka]], and [[Katara]] lived for politics, while she saw government as a giant pool of mud, where anyone who fell in was going to come out filthy. Korra pleads to Toph, saying that it makes her perfect for the job, as she tells it as it is and is incorruptible. Toph says she hates being around people, gesturing to the cave around them as emphasis and asks Korra why she thinks she wants to be of service to them. Korra asks if she does not want to make a positive change in her home [[State of Gaoling|state]], and Toph responds that she hated growing up there. Wu seems defeated, and walking toward the entrance, wonders if Hou-Ting was right after all.
+
+Inspired, Korra stops Wu and whispers into his ear. Toph asks what they are talking about, and Korra slyly claims she told Wu to ignore his swamp vision. Toph grows incredulous, saying that the swamp is very wise, and pulls Wu by the wrist back to the fire to sit and share his vision. Wu tells Toph about the Earth Queen and her doubting of his plan to democratize the Earth Kingdom. On Korra's prompting, he elaborates that Hou-Ting said that people do not want to change and that people would rather stick to what feels safe and secure to them rather than doing anything outside their comfort zone. Korra reminds Toph that she once told her that the swamp would teach one open to listening what they needed to learn, which Toph awkwardly acknowledges. Shoulders sagging at being defeated by her own words of wisdom, Toph gives in and agrees to run for governor. Wu gives her a hug, causing Korra to note that he is a hugger, prompting Toph to say that she gathered that.
+
+In the mountains, night falls on Guan's camp, which Kuvira observes through a pair of binoculars from behind some rocks. Lowering the binoculars, she looks toward a radio on the jeep's passenger seat before sitting down, her back resting against the rocks, her expression uncertain. She says to herself that Suyin was there for her once. Kuvira remembers her past, where an eight-year-old version of herself sits in the back of a cart pulled by ostrich-horses. Her father tells her that she refuses to listen and that she has no discipline and no remorse for what she did. He tells her that a master metalbender has agreed to take Kuvira off her parents' hands, and leaves her by the gates of Zaofu, telling her that she hopes she can knock some sense into her and it is for her own good. The gates of Zaofu open to reveal a younger Suyin Beifong, who walks to Kuvira and introduces herself, telling her that she will be safe. The young Kuvira takes Suyin's hand, and in the present day, Kuvira hopes that Suyin will be there for her again.
+
+[[File:Kuvira contacts Suyin.png|thumb|left|200px|[[Kuvira]] contacts [[Suyin Beifong|Suyin]] using a [[radio]].]]
+
+In the Beifong Estate in Zaofu, Suyin sits in front of a radio set, speaking with Kuvira. She asks her what is going on, and remembers that Asami said she was bringing her to Zaofu. Asking where she is, Kuvira tells her that she is still in Gaoling and that they never left. Suyin accuses Kuvira of having done something to Asami and the others, which Kuvira denies. She tells Suyin that Guan and his rebels attacked the ship before they got off the ground, and captured and brainwashed Asami, Mako, and Bolin. Suyin asks rhetorically if Kuvira expects her to believe that they have truly been brainwashed, though Kuvira urgently tells her that she is telling the truth. She notes that Korra and Wu are away trying to find Toph and that she is alone, noting that although Suyin has every reason to hate her, she has no-one else to turn to, ending with a final plea.
+
+Earth Empire soldiers and brainwashed Guan supporters stand outside Gaoling's town hall, rallying support for the Commander. Korra, Wu, and Toph ride into town on Naga, looking at the mass of supporters with concern. Korra hopes that they aren't too late, she and Wu noting that Guan has found many enthusiastic supporters. One Earth Empire soldier notifies another to alert the commander upon seeing Korra's party arrive.
+
+[[File:Toph and Rhee talk.png|thumb|right|200px|[[Rhee]] reads a scroll to [[Toph Beifong|Toph]].]]
+
+Inside the voting room of the town hall, Mayor [[Rhee]] and Toph sit down as he reads the contents of a scroll aloud to her. Toph cuts him short, simply asking where she has to sign. Rhee points out the spot to her, and Korra takes her wrist to guide her in signing, congratulating her on officially being a candidate for governor of Gaoling, which Toph unenthusiastically cheers. She asks the mayor to be frank about her chances, to which he tells her that usually he would be confident of her changes, but remarks on the overnight surge in support for Guan.
+
+When Korra, Toph, and Wu ride Naga through the streets, Pabu runs toward them. Korra queries why he is not with Bolin, and she is alerted by a jeep driving toward them with a disguised Kuvira. She orders Wu to stay put and informs Toph that she may need some backup. Kuvira tells Korra to come with her, and the Avatar refuses to follow one of Guan's lackeys. Kuvira denies being a lackey, removing her helmet to reveal her identity. Korra immediately turns hostile, walking to Kuvira while generating flames from her fists, asking where Asami, Mako, and Bolin are. Kuvira gets out of the jeep, holding up her hands in a gesture of peace, saying she will explain once they get off the road before they are spotted. Korra shoots flames from her fists to trap Kuvira in a ring of fire, though she swears that she did not harm them.
+
+Korra asks where they are, and why she is wearing an Earth Empire military uniform. Kuvira tells her that Guan and his soldiers attacked the airship after Korra left, and brainwashed the other members of Team Avatar. Korra tells Kuvira not to lie to her, but the metalbender says that she is not lying, and asks Toph to verify it. Toph confirms that Kuvira is telling the truth, to Korra's surprise. Wu asks how she can know, and Kuvira explains that Toph is a truth-seer.
+
+[[File:Toph discusses Guan's supporters.png|thumb|left|200px|[[Toph Beifong|Toph]] says something was suspicious about [[Guan]]'s supporters.]]
+
+Toph notes the suspicious nature of Guan's supporters repeating the slogan over again, comparing it to [[Long Feng]]. Korra asks who he was, and Wu tells her that he served Wu's great-great grandfather Earth King [[Kuei]], manipulating the king alongside the Dai Li so they could control Ba Sing Se and that Long Feng brainwashed anyone perceived to be a threat. Toph commends him on knowing his history and tells him to be glad he did not live through it. Korra raises what has happened to her friends, and Kuvira tells her that their minds are no longer their own, now following Guan's orders.
+
+Asami, Mako, and Bolin are shown hidden behind a set of earthbent walls near the Future Industries airship. Guan peers at the airship over the top of the walls with binoculars, asking Team Avatar about them saying Korra would meet them here in the afternoon. Bolin affirms that it was the plan, and Guan is alerted by a soldier's voice on the radio. The commander asks for good news, and the soldier tells him that the Avatar passed through town on her way to the airfield, but Kuvira intercepted her. Guan asks where they are now.
+
+Meanwhile, Wu proclaims that the situation is a disaster and that Guan would steal the election and brainwash the entire kingdom in the process. He despairs that it is all his fault and that he should have never asked Korra to come. Kuvira tells him that he could not have known this would happen, and Wu tells the group that he knows how he can make things right. He plans to call off the election, and Toph tells him that it is a great idea as she never wanted to run in the first place. Korra is unsure if this is the best strategy, but Wu confidently proclaims that it is perfect, as Guan is unable to steal the election if there is not one being held. Kuvira remarks that Wu is making a good point, and the king thanks her, excusing himself from the others and planning to return to the city hall and issue his decree to the mayor. Kuvira tells him not to, as none of them would get out of Gaoling without being brainwashed once Guan knew what they were up to. Korra asks what Kuvira would have them do, as Asami, Mako, and Bolin are in danger.
+
+Kuvira looks to the sky, telling them that they can regroup in Zaofu and get reinforcements there. Wu inquires about Zaofu, and Kuvira points to an approaching Metal Clan airship in the distance. She tells the group that she radioed Suyin, who agreed to pick them up after some convincing.
+
+[[File:Opal confronts Suyin.png|thumb|right|200px|[[Opal]] accuses [[Suyin Beifong|Suyin]] of acting naive toward [[Kuvira]].]]
+
+Aboard the airship, [[Opal]] says that she does not understand why her mother did not send Metal Clan soldiers to collect Kuvira, asking how Suyin could still have a soft spot for her after all the anguish she put the family through. Suyin curtly dismisses the point, telling her that it was important she do it herself and this is not the time to discuss it, and orders the pilot to bring them down as she walks away. The airship lands in front of the group, lowering its gangway and opening its backdoors to reveal Suyin, Opal, [[Wei and Wing|Wei, and Wing]] stood at the top. Kuvira warmly greets Suyin, though Toph interrupts the group's reunion as she feels the ground rumble, informing them that Guan's army has found them and they need to escape.
+
+[[File:Kuvira welcomes Suyin.png|thumb|left|200px|[[Kuvira]] warmly welcomes [[Suyin Beifong|Suyin]] in [[Gaoling]].]]
+
+Korra's party heads onto the airship, Toph leading them and warmly approached by her daughter and grandchildren, all of whom are happy to see her. Toph notes she wished it was under better circumstances. Suyin notices Korra hesitating to board the ship, and the Avatar tells her to go, as she is not leaving without Asami, Mako, and Bolin. Guan's forces arrive and head toward the ship. Kuvira tells Korra that they could possibly learn how to reverse Sheng's magnetic brainwashing process in Zaofu, but Korra is resolute that she will not abandon her friends to a madman. Kuvira accepts this, telling the Avatar that she will help to get her friends back, with Suyin and Toph offering to support Korra too. Toph tells Wu to wait in the ship, as things will begin to get ugly.
+
+On the ground, a jeep containing Asami, Mako, and Bolin parks at the center of Guan's army's formation. He tells the three that the Avatar is their enemy, and orders her to be brought to him. The brainwashed members accept the order, stepping out of the jeep and readying their respective weapons, a fire dagger, an electric glove, and a lava shuriken. Once ready, they advance to Korra and the others ahead of the rest of Guan's forces. Guan remarks that the fight should be fun to watch.
+
+Korra, Kuvira, and the Beifongs stand at the gangway, Wei cracking his knuckles and Wing flexing his arms, while Korra and Opal call out to their brainwashed partners, trying to get them to reason with the brainwashing. Kuvira tells them that reasoning with them is pointless, and Korra notes that they have to play defense. Toph notes that she can take them out easily, but Opal cautions her from doing so as she does not want them to be hurt.
+
+Korra plans for her and Opal to steer their brainwashed friends toward Suyin, Wing and Wei, so they can wrap them up with metal cables and take them to the ship, while Toph and Kuvira are to be ready in case Guan's soldiers make a move. Asami, Mako, and Bolin charge toward Korra, Mako firebending, and Bolin launching his lava shuriken. Korra deflects both attacks with airbending while moving to the left, Opal rushing to the right. The airbenders enact their plan to airbend curved blasts of wind at Mako, Asami, and Bolin, while Bolin bends rocks at Suyin, which she deflects, and Mako firebends at Wing, who blocks the attack with an earth barrier. As the air blasts reach the group, they are slammed into each other, and Suyin and the twins shoot out metal cables, wrapping them around the three and binding them together.
+
+[[File:Propelled Earth Empire troops.png|thumb|right|200px|Several [[Earth Empire]] soldiers are flung into the air by [[Suyin Beifong|Suyin]], [[Kuvira]], and [[Toph Beifong|Toph]].]]
+
+Suyin orders the brainwashed members of Team Avatar to be taken onto the ship, but Guan tells Korra's party that they will not be taking them anywhere, swiping down and causing the cables to snap. Guan calls his forces to move in, while Suyin and Kuvira rush next to Toph, already standing in the army's path. As one, the three women crouch down and punch the ground with both fists, causing large columns of earth to burst out from the ground beneath Guan's troops, sending several of them flying.
+
+Meanwhile, Opal fights with Bolin, telling him to stop as he propels rocks toward her. She deflects the first rock with her bending, but the second strikes her near her left shoulder, causing her to grunt in pain before collapsing unconscious. Wei and Wing are alerted by their sister's distress, while Wu's guards find him while dressed in Earth Empire uniforms, telling him to come with them. The brainwashed guards grab Wu, and he screams as Pabu jumps off his shoulder.
+
+On the ground, Asami lunges at Korra with her electric glove. Korra tells her to stop and dodges to the left before the glove can make contact, causing the nonbender to stumble forward, losing her balance. Seeing her chance, Korra bends earth cuffs around Asami's feet, telling her girlfriend to forgive her as she is trapped in her place. Korra bends a lump of stone around the glove, pulling it to the ground and forcing Asami to crouch with its weight. Asami orders to be let go, while Korra looks for Mako and Bolin, though becomes alarmed upon seeing what they are doing.
+
+[[File:Trapped Asami.png|thumb|left|200px|[[Korra]] traps [[Asami Sato|Asami]]'s hands and feet in earth.]]
+
+Suyin, Toph, and Kuvira are shown hiding behind a stone wall as Mako and a group of mecha suits blast at them with firebending and flamethrowers, as Wei and Wing carry an unconscious Opal back to the airship. Mako orders Bolin and another earthbender to bring down the earth wall, which allow the flames to pass through. Kuvira dives out of the way, and Suyin tackles her mother to the ground to protect her. As Korra jumps in to shield them from the flames with airbending, Suyin guides Toph toward the airship and orders Kuvira to grab Asami so the group can escape the enemy's superior numbers. Korra is uncertain, noting that the soldiers kidnapped Wu, and Mako and Bolin are still brainwashed but Suyin states that they will have to come back for them.
+
+Suyin gets Toph on board the airship as Kuvira leads Asami up the gangway behind her, Korra continuing to hold back the flames until she can retreat onto the airship at last, which takes off as Guan's soldiers continue to attack to no effect, flying away into the distance. Guan watches it leave, as the captain and another of Wu's guards approach him from behind, gripping the king with his arms. When they inform the commander that they captured the king, he notes that the day is not a total defeat.
+
+Aboard the Metal Clan airship, Korra locks Asami inside a platinum pod, as her brainwashed girlfriend glares at her. She apologizes for having to do this, and that she is sorry about what Guan did to her. Asami rebuffs Korra's statements, telling her not to pretend she cares, and that she is the enemy. Korra sadly tells her that she does not know what she is saying and that those are Guan's words.
+
+Elsewhere, Wing asks their mother aside if she wants them to restrain Kuvira. Suyin tells the twins to leave her be, and that she is not the flight risk, and Wei hopes that she is right. Toph and Opal rest on a bench nearby, the airbender's head laying in her grandmother's lap, while Korra approaches Kuvira, asking her about the possibility to counter the brainwashing. Kuvira tells her that she got a good look at Sheng's setup, but that she will need Baatar Jr.'s help to reverse-engineer the device.
+
+Back at the reeducation camp, Guan orders his forces to prepare a new subject. Mako and Bolin place a wired helmet on Wu's head and place a gag on his mouth as he gives off a muffled scream, binding his arms to his sides while sitting him down in a chair in preparation for his brainwashing. The pair stand to attention on either side of Wu as Dr. Sheng begins operating the machinery, Guan watching on and telling her to begin.
+
+== Production notes ==
+=== Transcript ===
+{{Main|Transcript:Ruins of the Empire Part Two}}
+
+=== Translations ===
+{{Main|Translations in Avatar Legends comics#Ruins of the Empire Part Two|Translations in Avatar Legends comics}}
+
+=== Goofs ===
+* When Wu is describing who Long Feng was for Korra, he refers to Kuei as his "great-great grandfather" while Kuei is actually just his "great grandfather" according to the already established family tree.
+* When Suyin pushes Toph out of the way of the flames and says "Get down, Mom!", the speech bubble mistakenly points toward Kuvira, not Suyin.
+
+== References ==
+{{Reflist}}
+
+[[de:Die Ruinen des Imperiums Band 2]]
+[[es:Ruinas del Imperio Parte 2]]
+[[ru:Руины империи, часть 2]]
+[[Category:A to Z]]
+[[Category:Comics]]
+[[Category:Graphic novels]]
+[[Category:Legend of Korra]]
+[[Category:Real world]]
+[[Category:Ruins of the Empire]]</text>
+      <sha1>khm1oz30oqq2kbi17ha5y882vujhyfb</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Ruins of the Empire Part Three</title>
+    <ns>0</ns>
+    <id>1384782</id>
+    <revision>
+      <id>2989781</id>
+      <parentid>2989775</parentid>
+      <timestamp>2026-04-27T21:45:38Z</timestamp>
+      <contributor>
+        <username>Dcasawang1</username>
+        <id>1040506</id>
+      </contributor>
+      <comment>[[Project:Revert policy|Undid]] revision 2989775 by [[Special:Contributions/BokerBigBanana|BokerBigBanana]] ([[Message Wall:BokerBigBanana|wall]])</comment>
+      <origin>2989781</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="18736" sha1="96hu132ahe9udmqti6pqj46frfus5m8" xml:space="preserve">{{Italic title}}
+{{Icons|real}}
+
+{{Quote||I confess to everything. I refused to turn over emergency powers and took over the Earth Kingdom because I thought I knew what was best for everyone. I was wrong. And though I wasn't fully aware of everything going on in the re-education camps, I should have been. I wanted so badly to wield power and change the world, I didn't concern myself with the consequences. I wish I could forget the terrible things I've done ... the people I've hurt ... but I can't. I just hope that by taking full responsibility for what I've done, I can begin to heal some of the pain I've caused. So, I am entering a new plea -- guilty.|[[Kuvira]]}}
+
+
+{{Publication infobox
+| style        = comic
+| image        = Ruins of the Empire Part Three cover.jpeg
+| name         = ''Ruins of the Empire Part Three''
+| story        = [[Michael Dante DiMartino]]
+| art          = [[Michelle Wong]]
+| color        = * [[Killian Ng]]
+* [[Adele Matera]]
+| lettering    = Ariana Maher
+| issue        = 62
+| publisher    = [[Dark Horse Comics]]
+| publishdate  = February 25, 2020&lt;ref name="PRH"&gt;{{Cite web |url=https://www.penguinrandomhouse.com/books/622143/the-legend-of-korra-ruins-of-the-empire-part-three-by-written-by-michael-dante-dimartino-illustrated-by-michelle-wong-colored-by-vivian-ng/9781506708966/ |title=''The Legend of Korra: Ruins of the Empire Part Three'' |accessdate=July 16, 2019 |publisher=Penguin Random House }}&lt;/ref&gt;
+| ISBN         = 978-1-5067-0896-6
+| last         = ''[[Ruins of the Empire Part Two]]''
+| next         = * ''[[Katara and the Pirate's Silver]]'' &lt;small&gt;(issue order)&lt;/small&gt;
+* ''[[Mystery of Penquan Island]]'' &lt;small&gt;(chronological order)&lt;/small&gt;
+}}'''''Ruins of the Empire Part Three''''' is the third and final installment of the ''[[Ruins of the Empire]]'' trilogy. It was released on February 25, 2020.&lt;ref name="PRH" /&gt;
+
+== Overview ==
+''Kuvira's true nature is revealed, and the Earth Kingdom will feel the consequences!''
+
+''Thanks to Commander Guan and Doctor Sheng's brainwashing technology, all hope for a fair election in the Earth Kingdom is lost. Korra works with Toph, Su, and Kuvira to plan a means to rescue not just the brainwashed Mako, Bolin, and Asami, but everyone else caught up in Guan's plan! With the Earth Empire potentially on the rise again, Kuvira pulls another trick from her sleeve ... but whose side is she truly on?''&lt;ref name="PRH" /&gt;
+
+== Synopsis ==
+[[Korra]], [[Kuvira]], and the Beifong family arrive in [[Zaofu]] following the confrontation with [[Guan]] in [[Gaoling]], bringing with them the brainwashed and captive [[Asami Sato]]. [[Suyin Beifong|Suyin]] has Asami and Kuvira confined to her estate, a restriction she reveals she has subjected to [[Baatar Jr.]] too. After Asami is shown her room, Korra promised that they will help her. Baatar Jr. confronts Kuvira, who admits that she had never expected to see him again. Baatar Jr. remarks that she would not have if Korra and her friends had not saved him during [[Invasion of the United Republic of Nations|her attempt to kill them]]. Kuvira tries to defend her actions by claiming that she was under a lot of pressure and that he would have done the same if he were in her position, but only succeeds in infuriating her former fiancée, who denies such a claim. He reminds Kuvira that he once loved her, before stating that she has not changed and walking away, ignoring Kuvira when she claims she needs his help. As Suyin has Kuvira shown to her quarters, Korra goes after Baatar Jr. and convinces him to listen to her, explaining that the future of the [[Earth Kingdom]] depends on it.
+
+[[File:Kuvira apologizes to Baatar Jr..png|thumb|left|200px|[[Kuvira]] attempts to apologize to [[Baatar Jr.]].]]
+
+Back in Gaoling, [[Rhee|Mayor Rhee]] is visited by the brainwashed [[Wu|King Wu]], who requests that the state's gubernatorial election take place that day. When Rhee protests that the voters will not know to show up, Wu replies that the voters are already there, revealing a large crowd of Guan's supporters to be waiting outside. Rhee insists that he be given a few days to inform the other precincts about the change, but relents after Wu to furiously accuses him of defying his king.
+
+[[File:Opal argues with Kuvira.png|thumb|right|200px|[[Opal]] argues with [[Kuvira]] during a meal in [[Zaofu]].]]
+
+As Korra, Kuvira and the Beifongs sit down to eat in Zaofu, Korra informs them that she has persuaded Baatar Jr. to work with Kuvira, but that he does not want to see her again once they are done, a term that Kuvira accedes to. [[Wei and Wing]] ask why the [[Metal Clan]] cannot simply attack Guan and his army, with Suyin explaining that the Earth Kingdom's democratic movement would be jeopardized if Zaofu was seen interfering with another state's election. [[Toph Beifong|Toph]] questions the continued existence of the democratic movement, now that Guan has brainwashed the majority of Gaoling's voters as well as Wu, with Kuvira adding that the latter will allow Guan to influence the entire Earth Kingdom. She remarks on the cleverness of such a plan, prompting [[Opal]] to ask if she regrets not using brainwashing to keep herself in power. Suyin puts a stop to the brewing argument and states that they must let the election play out, but Toph replies that she has effectively forfeited by fleeing Gaoling, meaning that Guan will almost certainly win. Baatar Jr. enters the room and claims otherwise, however, explaining that if he can figure out how to break Asami's brainwashing, the same procedure can be used to free the rest of Gaoling's citizens, after which Guan will lose his support. Kuvira voices her appreciation for his help, but Baatar Jr. states that they should get started, and he, Korra and Kuvira leave.
+
+[[File:Kuvira volunteers for the experiment.png|thumb|left|200px|[[Kuvira]] volunteers for the experiment to reverse [[brainwashing]].]]
+
+Later on in the day, Korra tries to reach out to Asami, but the other woman remains cold and hostile as a result of her brainwashing. With the help of Kuvira's memory and his own experiences working with Dr. Sheng, Baatar Jr. builds a near-perfect replica of the brainwashing machine and attempts to use it on Asami, but fails to free her mind due to not knowing the exact settings originally used to brainwash her. Kuvira suggests that he use an unaffected test subject, with Baatar Jr. agreeing that it could help him establish a baseline from which to make further adjustments. Korra volunteers herself, but Baatar Jr. refuses, explaining that the process could affect the test subject's memory and that he does not want to be responsible for damaging the Avatar's mind. Hearing this, Kuvira offers to be the test subject, much to the surprise of Korra and Baatar Jr. Suyin tries to dissuade Kuvira, but the former dictator replies that Guan and the remains of the Earth Empire are her mess to clear up, causing Baatar Jr. to wonder if Kuvira has changed more than he thought.
+
+[[File:Kuvira bickers with Opal.png|thumb|right|200px|In a memory of her childhood, [[Kuvira]] bickers with [[Opal]].]]
+
+Baatar Jr. hooks Kuvira up to the machinery and activates it. The procedure causes Kuvira to recall another memory of her childhood, from after she was taken in by the Beifong's. In the memory, a young Kuvira demands to be allowed to play with a young Opal's dollhouse and destroys it with her metalbending when Opal refuses. Opal calls out for Suyin, who comes in and asks Kuvira why she destroyed the dollhouse, with Kuvira replying that she does not know. Suyin urges Kuvira to learn to control her violent impulses, lest she hurt someone in the family the same way she hurt her mother, but Kuvira replies that Suyin cannot tell her what to do, and storms off. Opal asks if Suyin will punish Kuvira, but Suyin explains that they have to give Kuvira some slack after everything that's happened to her. Opal refuses to accept Kuvira as her sister and remarks that no-one wanted her, including her biological parents, causing a sad look to appear on Kuvira's face.
+
+As the memory ends, Kuvira learns that the test is over and that Baatar Jr. has gotten everything he needs from it. Asami is brought back in, and the brainwashing is successfully broken on her - though she retains no memory of what she did while under its effects. She and Korra share an emotional reunion, but the moment is interrupted when Wei, Wing and Opal come in and urge Suyin to turn on the radio, which is broadcasting the news of Guan's victory in the election.
+
+[[File:Kuvira admits her love for Baatar Jr..png|thumb|left|200px|[[Kuvira]] tells [[Baatar Jr.]] that her love for him was genuine.]]
+
+Korra calls [[President]] [[Zhu Li Moon]] to explain what has happened and request backup for dealing with Guan, but Zhu Li insists on handling the situation carefully out of concern for what might happen if Wu is discovered to have been brainwashed by Guan. She informs Korra that with the Earth Empire in a position to return thanks to Guan's control of Wu, she plans to discuss a solution with Suyin and the other world leaders, and orders Korra to bring Kuvira back to Republic City, claiming she is now more of a hindrance than a help. Korra agrees, intending to leave Zaofu with Kuvira first thing in the morning, and Kuvira remarks to Baatar Jr. that he will get his wish to never see her again. After he tells her to have a safe trip back, Kuvira assures him that it broke her heart to sacrifice him for the Earth Empire and that she loved him as well. Baatar Jr. replies in turn that it was nice to work with her again, and leaves as a pair of Zaofu guards arrive to lead Kuvira away.
+
+[[File:Korra comforts Asami.png|thumb|right|200px|[[Korra]] comforts [[Asami Sato|Asami]].]]
+
+As Korra and Asami prepare to go to bed later that night, Asami struggles to deal with what happened to her and asks Korra if she did or said anything she would come to regret while under Guan's influence. Saddened, Korra assures Asami that whatever happened then does not matter now, since Asami was not in control of herself, and asks that they put the matter behind them. Asami agrees, and Korra leads her toward the room's bed, but the couple is interrupted when Suyin comes in. Korra and Asami assume she has been talking with Zhu Li, but Suyin informs them that Kuvira has attacked her guards and fled Zaofu in a stolen plane. Asami guesses that Kuvira has seized her opportunity to escape justice, but Korra doubts this after everything Kuvira has done to help the two of them, the news of which comes as a surprise to Asami. Remembering how Kuvira assaulted Guan when he refused to surrender during their first confrontation, Korra deduces that she has returned to Gaoling, rather than wait for the crisis to be solved diplomatically.
+
+In Gaoling, Guan has Rhee dismissed from his position, claiming to no longer need him, before finding that Kuvira has sneaked into his office. Kuvira claims to want to rejoin the Earth Empire, citing Guan's earlier point at how others should not be able to reap the benefits of its accomplishments, and stating that his path is the only one left for her to follow, as she has lost everyone she considered family in her quest for power. She offers to join him under one condition. Guan becomes furious, thinking she will ask him to step down for her due to the risks and sacrifices he made. She asks Guan and Dr. Sheng to use their brainwashing technology to make her forget how she almost killed her mother, as well as her life with the Beifongs and her memories of those she has hurt, in spite of how this would put her under Guan's control. When Guan points this out, Kuvira replies that it would not be the first time she has surrendered and that he would have to brainwash her anyway to ensure he could trust her. She states that he will have her complete obedience, and she will have a guilt-free conscience.
+
+[[File:Kuvira attacks Guan and Sheng.png|thumb|left|200px|[[Kuvira]] attacks [[Guan]] and Dr. [[Sheng]].]]
+
+Elsewhere, Korra, Asami, Suyin, Toph and Opal fly to Gaoling on the back of [[Juicy]], where they find the stolen plane but no sign of Kuvira. Opal claims that Kuvira has once again betrayed Suyin after taking advantage of her goodwill, and accuses her mother of always giving Kuvira the benefit of the doubt when Suyin does not agree. Meanwhile, Kuvira is taken to Guan's camp, where she is restrained in a chair and hooked up to the brainwashing machine. Before Guan and Dr. Sheng can brainwash her, however, Kuvira - who is still able to move her hands - uses her metalbending to jam the other two brainwashing helmets on their heads, as well as free herself from the chair. She reveals that she plans to use the knowledge of the brainwashing machine that she picked up from Baatar Jr. to brainwash Guan and Dr. Sheng into surrendering and confessing their crimes, but is suddenly attacked by the still-brainwashed [[Mako]] and [[Bolin]], who had been put on standby by Guan in anticipation of Kuvira's treachery.
+
+[[File:Asami attacks Sheng.png|thumb|right|200px|[[Asami Sato|Asami]] attacks Dr. [[Sheng]] using an [[electrical glove]].]]
+
+Kuvira is forced to flee, whereupon she is spotted by the group on Juicy, who come to her aid; Korra subdues Mako and Bolin with airbending, the Beifongs deal with the rest of Guan's forces, and Asami electrocutes Dr. Sheng with her [[electrical glove]] in retaliation for her brainwashing. Guan tries to escape in a jeep but is intercepted by Kuvira and the two of them battle. Kuvira emerges the victor, and Guan verbally surrenders, but Kuvira states that it is too late for him to do so. Advancing on Guan while levitating blades of jagged metal, Kuvira vows to make sure he can never rise again, but Suyin stops her from killing him, explaining that it will not solve anything or bring her peace. Kuvira agrees, but nevertheless tells Guan that he has been beaten, and the Earth Empire has been stopped for good.
+
+[[File:Wu announces future changes for the Earth Kingdom.png|thumb|left|200px|[[Earth Monarch|King]] [[Wu]] announces future changes for the [[Earth Kingdom]].]]
+
+The next morning, Korra and Asami undo the brainwashing on Mako, Bolin and Wu, restoring them to their old selves, and begin doing the same for the rest of Gaoling's citizens. The newly reinstated Rhee thanks Korra for her help in stopping Guan, to which Korra replies that Kuvira deserves credit for taking matters into her own hands, though she makes clear that she will nevertheless take her back to Republic City. After hearing Rhee question if they should continue with the election after all that has happened, Wu gives another speech to the people of Republic City later on, where he admits that he was so eager for change that he pressed on with the Gaoling election despite objections. Henceforth, he will not force his will upon the people as Guan did, but allow the states of the Earth Kingdom to proceed with the elections at their own pace, and continue to rule throughout the Earth Kingdom's transition to democracy.
+
+[[File:Kuvira pleads guilty.png|thumb|right|200px|[[Kuvira]] pleads guilty.]]
+
+[[Kuvira's trial]] resumes with her return to Republic City, and [[Iknik Blackstone Varrick|Varrick]] is called upon to testify about her use of spirit vine weaponry, and his role in developing it. Kuvira cuts him off, prompting the judge to warn her not to intimidate the witness, but Kuvira replies that there is no need for Varrick to testify, as she intends to confess to everything. She admits that she had [[Formation of the Earth Empire|usurped Wu]] because she wrongly thought she knew what was best for the Earth Kingdom, that she should have known about Guan and Dr. Sheng's brainwashing experiments, and that she was so eager to wield power and change the world that she did not care for the consequences. Admitting that she cannot forget her crimes or the people she has hurt, she nevertheless expresses the hope that she can heal some of the pain she has caused by taking responsibility for what she has done, before entering a plea of guilty.
+
+As Team Avatar meets in the courthouse corridors following the trial's conclusion, Bolin reveals that he intends to carry on as Zhu Li's assistant, explaining that while he does not consider politics his true calling, he is fine with an unexciting job after everything he has been through. Kuvira is then bought out, and Korra remarks that she really redeemed herself, before the rest of Team Avatar express their gratitude to her for helping them out, though Asami warns that it will take a very long time to forgive [[Hiroshi Sato|her father's]] death at Kuvira's hand. Suyin and the Beifongs then approach Kuvira, and Suyin apologizes for being a poor mentor and mother figure to Kuvira, believing that she could have guided the younger woman onto a more appropriate path. Kuvira replies that Suyin has no need to apologize; she took Kuvira in and supported her even when she was at her worst, and that Kuvira is the one who was in the wrong for not appreciating how good a mother Suyin was to her. With that, Suyin steps forward to hug Kuvira, signifying their reconciliation.
+
+[[File:Suyin tells Kuvira she will be a part of her family.png|thumb|left|200px|[[Suyin Beifong|Suyin]] assures [[Kuvira]] that she will always be a member of the [[Beifong family]].]]
+
+As they break apart, Kuvira admits that she wishes she and Suyin had more time to spend together, to which Suyin reveals that Zhu Li and the tribunal have agreed to release Kuvira into her custody, meaning that she will be allowed to serve her sentence while under house arrest in Zaofu as long as she does not attempt to escape, as thanks for her help in stopping Guan. When Kuvira asks how the rest of the Beifong's - in particular Baatar Jr. - feel about this, Opal admits that they were all skeptical when Suyin first proposed the idea, but they came around, and Baatar Jr. will likely do the same. She assures Kuvira that while she might not have been born a Beifong, she will always be part of the family, and they all leave together.{{Clear}}
+
+== Production notes ==
+=== Transcript ===
+{{Main|Transcript:Ruins of the Empire Part Three}}
+
+=== Goofs ===
+In "[[Enemy at the Gates]]", it was revealed that there is a maglev rail line linking Zaofu to the wider Earth Kingdom rail network. However, in this issue the rail line is missing.
+
+== References ==
+{{Reflist}}
+
+[[de:Die Ruinen des Imperiums Band 3]]
+[[ru:Руины империи, часть 3]]
+[[Category:A to Z]]
+[[Category:Comics]]
+[[Category:Graphic novels]]
+[[Category:Legend of Korra]]
+[[Category:Real world]]
+[[Category:Ruins of the Empire]]</text>
+      <sha1>96hu132ahe9udmqti6pqj46frfus5m8</sha1>
+    </revision>
+  </page>
+</mediawiki>

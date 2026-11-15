@@ -1,0 +1,1634 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Avatar Wiki</sitename>
+    <dbname>avatar</dbname>
+    <base>https://avatar.fandom.com/wiki/Avatar_Wiki</base>
+    <generator>MediaWiki 1.43.9</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Avatar Wiki</namespace>
+      <namespace key="5" case="first-letter">Avatar Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="112" case="first-letter">Fanon</namespace>
+      <namespace key="113" case="first-letter">Fanon talk</namespace>
+      <namespace key="114" case="first-letter">Film</namespace>
+      <namespace key="115" case="first-letter">Film talk</namespace>
+      <namespace key="116" case="first-letter">Transcript</namespace>
+      <namespace key="117" case="first-letter">Transcript talk</namespace>
+      <namespace key="118" case="first-letter">Netflix</namespace>
+      <namespace key="119" case="first-letter">Netflix talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Transcript:On the Horizon</title>
+    <ns>116</ns>
+    <id>1426160</id>
+    <revision>
+      <id>3049332</id>
+      <parentid>3046701</parentid>
+      <timestamp>2026-10-27T14:24:31Z</timestamp>
+      <contributor>
+        <username>Dcasawang1</username>
+        <id>1040506</id>
+      </contributor>
+      <comment>Cleanup</comment>
+      <origin>3049332</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="28918" sha1="4rj2eqpuar1smczpt6w0sxwwdk15jtg" xml:space="preserve">{{Icons|real}}
+
+{{TOC|float=left}}{{Clear}}
+
+{| class="wikitable" width="100%" ! 
+|style="width: 5%"|
+|''The episode opens to a shot of the dark, early morning sky with an aurora in the background. The camera then pans down to reveal a desert landscape decorated with hourglass-shaped rock forms of varying thickness, with crystals coming out of sand mounds further forward. A figure can be seen riding a cat monkey in the background. Then, a group of crystal beetles are seen scuttling out from under a rock. They fly off the ground, as one beetle further behind the rest scuttles out to join them. The scene then transitions to a close-up of the cat monkey and the child riding it. We then follow the crystal beetle group as they fly over a tortoise-gecko, and the beetle behind as it gets knocked out of the sky by the tortoise and watches, chittering sadly, as the rest of the beetles fly off. The child from before then approaches the beetle, wearing a pale green poncho, with a salmon-pink shirt with a wide belt, loose-fitting pants, goggles, a mask, and golden wristbands. She offers her hand to the beetle, and it gets on. She takes off her goggles as she speaks.''
+|-
+!Pavi
+|Hello, friend! You look like a... Professor Lee Huang the Third! [''She brings the beetle closer to her ear.''] Oh, Sang! That's lovely! My name's Pavi, and this here is Geet! [''She points to the cat monkey clinging to the wall. Geet meows, and gets down.''] Come on, Geet, let's introduce him to the family!
+|-
+|
+|''Pavi earthbends herself into the air, landing on Geet's back. They then ride into the gates of Ellora. The camera pans over the haven, and sand winds blowing over to reveal the entire octagon-mandala landscape as the title card appears.''
+|-
+|}
+
+{| class="wikitable" width="100%" ! 
+|style="width: 7.5%"|
+|''Cut to the outer walls of Ellora, where whistling can be heard. The camera closes in on the whistling guardsman.''
+|-
+!Min-Ho
+|Ugh, it's been decades! Could you just learn one more song?
+|-
+|
+|''The first guard, Jin-Woo, shrugs, then gets knocked over by Jae, who the camera follows.''
+|-
+!Jae
+|I don't know, that tune's pretty catchy!
+|-
+!Min-Ho
+|You're not helping, Jae!
+|-
+|
+|''The camera continues following Jae, as he air scooters on his [[air skimmer]] to a checkpoint at the wall, and picks up a checklist.''
+|-
+!Jae
+|Wall integrity, dense. Storm gutters, clean. Checklist, checked.
+|-
+|
+|''He puts back the checklist, and continues to hover. The camera pans up to Ellora, then cuts back to him, now on the ground.''
+|-
+!Jae
+|What's up, big guy?
+|-
+!Shepherd Kid
+|See you at the festival, Jae!
+|-
+|
+|''Cut to Pavi picking a light pink berry off a plant in the ground, sniffing it, munching on it, and spitting it out. The camera then goes back to Jae hovering in a street, where people greet him.''
+|-
+!Man 1
+|Hey, Jae!
+|-
+!Jae
+|Hey, everyone!
+|-
+!Woman 1
+|What's up, Jae?
+|-
+!Man 2
+|How's it going, Jae?
+|-
+|
+|''We then cut to a street where a woman can be seen holding two sticks of mochi at a stand.''
+|-
+!Jae
+|Save some mochi for me, Lulu!
+|-
+!Lulu
+|[''She blushes, and speaks after Jae is gone.''] I'll save five sticks just for you! Love you!
+|-
+|
+|''Cut to a baby giggling while being fed by its parent. The camera pans up to show Pavi and Geet looking down at them. Close up on Pavi's face, it looks anguished. Geet walks up to her, purrs, and chomps her. Pavi looks disappointed.''
+|-
+!Pavi
+|Geet, no chompies!
+|-
+|
+|''Geet meows dejectedly. We then cut back to an aerial shot of Ellora, as more people encounter Jae.''
+|-
+!Citizen 1
+|Is that Jae?
+|-
+!Citizen 2
+|Up for a game of Pai Sho, Jae?
+|-
+!Jae
+|I thought you were sick of losing!
+|-
+!Kid
+|What's up, Jae?
+|-
+|
+|''The camera then pans down to two kids with masks waving banners, one with their mask down waving fire, and the other with their mask up waving water. Jae scoots past them as they giggle. We then see a contrasting shot of the top of a building, where Pavi is walking slowly with arms outstretched, and the ground, where Jae is hovering effortlessly. Cut to a firebender and earthbender talking.''
+|-
+!Uki
+|I'm telling you, that rattle-raven almost bit a chunk out of my ear!
+|-
+!Lan
+|Well, you did try to take his dead rat.
+|-
+|
+|''Jae hovers up to them, and gets off.''
+|-
+!Jae
+|Hey, Uki! Hey, Lan.
+|-
+!Lan
+|Oh. Hi, Jae!
+|-
+!Uki
+|Hi, Jae!
+|-
+|
+|''A waterbender runs up to Jae, and hugs him from behind, smiling. The camera focuses on them.''
+|-
+!Daemin
+|Jae, my friend!
+|-
+!Jae
+|Daemin! What did we say about surprise hugs, buddy?
+|-
+!Daemin
+|[''His face falls.''] Only on my birthday...
+|-
+|
+|''Cut back to the whole group, with Daemin letting go of Jae. Uki's arm is on Lan's shoulder.''
+|-
+!Uki
+|Let's head to the festival and grab some lotus fritters. [''She says this as she, Lan and Daemin start to leave.'']
+|-
+!Jae
+|We could do something even more fun. Patrolling for danger!
+|-
+|
+|''The three stop in their tracks, sigh, and turn to Jae, looking disappointed.''
+|-
+!Jae
+|Come on, guys. As squad leader, you gotta listen to me.
+|-
+!Lan
+|[''scoffs and turns to Uki, holding her hand in front of her mouth''] He did it! Jae played the squad leader card!
+|-
+!Daemin
+|I think I'd like to see this so-called "card".
+|-
+|
+|''Jae sighs, right as part of the wall holding up water cracks, and water gushes out and hits the ground. He looks up at it, surprised.''
+|-
+!Man
+|Watch out!
+|-
+|
+|''The group runs towards the wall, past Pavi, who watches on in equal surprise. We then see rocks about to fall on a woman, and cut back to Jae as he air blasts them away just in time, as Uki picks up the woman and carries her out. Daemin bends the water back up into its channel, and Lan earthbends a segment of rock to replace the one that broke. The crowd cheers. Jae and Lan look on proudly, as Daemin and Uki enter, with Daemin blowing a kiss and putting his hand on Jae's shoulder.''
+|-
+!Jae
+|Great job, squad!
+|-
+!Uki
+|Now we definitely deserve lotus fritters!
+|-
+!Jae
+|Nope! Back to the bending compound!
+|-
+|
+|''Uki bends over, sighing. Lan pats her on the back.''
+|-
+!Jae
+|Ah! Squad Leader card!
+|-
+|
+|''Jae walks on as the crowd chatters, turns around, and locks eyes with Pavi. Her eyes widen, and she turns behind the wall. The camera lingers on her.''
+|-
+!Daemin
+|Hey, squad leader, lead already!
+|-
+!Jae
+|Yeah, yeah, let's go.
+|-
+|
+|''They walk off. Cut to Geet outside of a building, looking through a trash bin, as it clangs and he falls onto a barrel, knocking it over and making lots of noise. Pavi walks over.''
+|-
+!Pavi
+|Geet, we've talked about this. Stealth! You have cat-monkey-like reflexes! Use them!
+|-
+|
+|''The camera turns to Geet with a leaf on his head and rocks on his snout, who meows softly as it falls off. Pavi steps up to him, and cleans off the rocks.''
+|-
+!Pavi
+|Of course I forgive you. Did you find anything good in there? [''walks over to the trash bin and opens it''] Ugh, mudpies, nothing!
+|-
+|
+|''Her stomach rumbles as the door to the building opens, and a woman walks out. She seems surprised as she sees a cat monkey behind the bin, and a hand dragging back its tail. She smiles.''
+|-
+!Agam
+|It's too bad that customer didn't want these fresh, delicious kachoris. I guess I'm just gonna have to throw them out!
+|-
+|
+|''She leaves the kachoris on top of the bin, and walks back inside as Pavi gasps and Geet meows. Pavi takes the kachoris after she leaves, and gets on Geet's back. They then jump down from there onto a wall, and get down to the ground. The camera cuts to the tall rocks of the canyon, then pans down to show a large chiseled boulder dome covered in greenery at the top. Pavi earthbends segments of the dome away as if opening a door.''
+|-
+!Pavi
+|Welcome home, Sang! Meet the family.
+|-
+|
+|''Sang flies out of where he was nestled as she speaks, and comes across a group of pebbles with faces drawn on them. He continues flying around the cave into a hole in a small log. Pavi sets her prosthetic down on the same table where the log is. She takes out the box of kachoris, sets it onto the table, and gasps in pleasant surprise. She then starts passing them around to the rock group.''
+|-
+!Pavi
+|You, and you, and... you're allergic! And you.
+|-
+|
+|''She then passes one to Geet, and eats one herself, as Sang buzzes around the cave.''
+|-
+!Pavi
+|Sang, what's wrong?
+|-
+|
+|''Sang hits a wall, then flies back to the rock group, perching on one of them.''
+|-
+!Pavi
+|I know, this isn't your real home. [''She turns to Geet.''] Sang needs his family, Geet. You know that family's the most important thing.
+|-
+|
+|''Sang lands on Geet's snout. Geet meows.''
+|-
+!Pavi
+|Okay, Sang, let's go find your mom and dad.
+|-
+|
+|''Sang lands on Pavi's open hands, chittering happily. Cut to the walls of Ellora, where Pavi is searching through greenery. She takes out a rock situated in one of the holes in the wall, where two creatures walk up and squeak at her, frustrated.''
+|-
+!Pavi
+|Sorry! Your hole is lovely! [''turns around as she hears footsteps.''] The Brigade! We gotta hide!
+|-
+|
+|''She ducks behind the shrubs, while Geet climbs to the top of the wall. The Brigade marches past them, and the camera follows suit, as they go down the stairs and their leading man knocks on someone's door.''
+|-
+!Bountan
+|This is Commander Bountan. Open up!
+|-
+!Malika
+|No! I won't let you take him.
+|-
+!Bountan
+|I know this is hard, but the law states every bender must join the Brigade. Our haven needs-
+|-
+!Malika
+|I don't care what the haven needs. He's my son.
+|-
+!Ulan
+|Oh man, it's the Human Hurricane! The Warrior of the Wind! Master of the Tornado Fist!
+|-
+!Karthik
+|Captain Karthik is fine.
+|-
+|
+|''Ulan kneels down to where his toes touch the ground, one fist on the earth.''
+|-
+!Malika
+|Ulan, stop! You're not ready.
+|-
+|
+|''She picks him up off the ground. The camera zooms out to Pavi looking on at the scene, distressed.''
+|-
+!Karthik
+|Malika, what's Ellora's motto?
+|-
+!Malika
+|[''Sharp exhale.''] "For the survival of Ellora."
+|-
+!Karthik
+|Exactly. Your son isn't making the biggest sacrifice, Malika. You are.
+|-
+!Malika
+|Me? I'm just his mother.
+|-
+|
+|''The camera zooms out and focuses in on Pavi as Karthik is speaking. Her mouth is slightly open, resembling surprise.''
+|-
+!Karthik
+|With the Brigade's ranks shrinking each year, there's no greater gift a mother can give than this. It's because of families like yours our haven stands strong. You are not losing a child, Malika. [''He kneels as he says this.''] Ellora is gaining a hero... thanks to you.
+|-
+|
+|''Tears prick at Malika's eyes. She kneels down to Karthik as he stands up. They both close their eyes, heads tilted down. Malika then turns to Ulan, placing her hands on his shoulders.''
+|-
+!Malika
+|Listen to your captain, keep your uniform clean, and make sure you eat breakfast. I know you'll make me proud.
+|-
+|
+|''The camera zooms out, as we see Pavi duck back under the wall while the Brigade leaves the way they came, with Ulan alongside them. Pavi turns the other way, and speaks to Sang on her shoulder.''
+|-
+!Pavi
+|Trust me, the last thing we want is to be noticed by anyone in the Brigade.
+|-
+|
+|''Sang chitters, Pavi covers him up with her cloak. She turns away from him, looking ahead as the camera lingers on her face, then cuts to black.''
+|-
+|
+|''Cut back to an aerial shot of Ellora, then to the Brigade's benders training. The earthbenders are running, the airbenders are practicing forms, and two firebenders are sparring on top of pillars in a way reminiscent of an Agni Kai. We then see a different group of airbenders running as Jae speaks.''
+|-
+!Jae
+|There must be something that hasn't been assigned! We'll even do cleaning duty!
+|-
+!Uki
+|No, we won't!
+|-
+!Lan
+|Boo!
+|-
+!Daemin
+|Stop talking, Jae!
+|-
+!Checklist holder
+|Everything's covered for the festival. If you finished your checks, you're off duty. [''She leaves.'']
+|-
+!Jae
+|Why is no one else in the Brigade taking today seriously?
+|-
+!Karthik
+|What's so special about today?
+|-
+!Jae
+|Captain Karthik!
+|-
+|
+|''The camera shows Karthik as he walks over.''
+|-
+!Jae
+|Well... I mean... Today is... [''The camera shifts to a mural of Korra as they look up to see it.''] Ellora needs to be prepared, because long ago our ancestors weren't, and the Avatar let us down.
+|-
+!Karthik
+|[''He chuckles.''] Trust me, Jae, the Avatar is not a threat today. [''Jae looks away, uncertain.''] In other words, go get some fritters. That's an order.
+|-
+!Uki
+|Yes! [''She fist pumps up.'']
+|-
+!Daemin
+|Alright! [''He fist pumps forwards.'']
+|-
+|
+|''Lan claps without speaking. The three run off, leaving Jae at the mural. He sighs, puts his hands on his hips, and looks back up at it. The camera cuts to a view of the mural, zooming in on it as Jae speaks.''
+|-
+!Jae
+|I'm glad you're gone. [''The camera cuts to a full shot of Ellora.''] You can't hurt us anymore.
+|-
+|
+|''Cut back to Pavi, in the higher area, at the window of a building. She sticks her hand in a container, then walks away. She looks towards the sun, then turns to see a girl picking crystal beetles off a plant.''
+|-
+!Amow
+|Come here, you little rascals! [''Pavi makes a face of surprise, then goes back behind the building.''] I got ya! [''Amow giggles, and puts them in her satchel.''] You're gonna help me buy a new scooter!
+|-
+|
+|''Amow turns a corner, as Geet meows.''
+|-
+!Pavi
+|Geet, we found Sang's family! [''She starts running after Amow.''] Come on! We gotta follow that kid!
+|-
+|
+|''Cut to the center square, as we zoom in on a stage in the middle. Two kids get food from a vendor, one of them starts snacking on it. The camera pans up and zooms in on Pavi and Geet. It follows them as they move forward, Pavi looking down from where she is. Geet stops as he and Pavi see the crowd, where some kids and a caricature of Avatar Korra can be seen on the stage. Geet meows unhappily.''
+|-
+!Pavi
+|I know this is risky, but we'll be in and out. Sneaky like toad-mice. Promise!
+|-
+!Kid playing Korra
+|[''We zoom in on them as they speak.''] Rawr, I'm Avatar Korra, here to wreak havoc on your lives!
+|-
+|
+|''The crowd boos.''
+|-
+!Fang
+|You can burn our home, destroy our city, but you cannot break our spirit! [''They move out of the way as four kids on stage dressed in appropriate elemental colors hit the kid playing Korra with sticks representing the elements when called.''] Earth! Water! Air! Fire! [''The elemental kids continue hitting the kid playing Korra.'']
+|-
+!Kid playing Korra
+|Oh no! I am vanquished! [''They fall over.'']
+|-
+|
+|''The crowd cheers.''
+|-
+!Crowdperson
+|Hit her again! [''The air kid hits her again as the crowd cheers.'']
+|-
+|
+|''The camera briefly cuts back to Pavi, who looks upset.''
+|-
+!Amow
+|Get your anti-Avatar charms right here!
+|-
+|
+|''The camera zooms in on Amow selling the crystal beetles, then on Sang on Pavi's shoulder, then on beetles in jars around peoples' necks.''
+|-
+!Pavi
+|She's selling your family?! Everyone knows you can't put a price on a bug!
+|-
+|
+|''Sang scuttles back under Pavi's hood, as she then moves, and the camera cuts back to the stage.''
+|-
+!Fang
+|So the Avatar's cruel reign over humanity finally ended. Yet the Cataclysm left our world in ruins! [''Two kids are moving cardboard flames back and forth. Fang's face then covers the screen, and we see the seven kids representing the havens behind them once they move back.''] Our ancestors banded together and created... the Seven Havens. Out from the rubble and chaos, we became our own heroes. Each haven found its own unique way to let humanity thrive once more!
+|-
+!Kid wearing pink
+|And Ellora's the best one! [''The crowd cheers'']
+|-
+!Fang
+|Does an Elloran cower from a storm?
+|-
+!Crowd
+|Never!
+|-
+!Man
+|A little bit.
+|-
+!Fang
+|Against all odds, who built the haven of wind and sand?
+|-
+!Crowd
+|We did!
+|-
+!Fang
+|What do we say?!
+|-
+!Crowd
+|For the survival of Ellora!
+|-
+|
+|''Cut to Uki, Lan and Daemin outside a wall, where the crowd from before can still be heard.''
+|-
+!Uki
+|I bet I could've taken Avatar Korra on. No apocalypse would've gone down on my watch!
+|-
+!Daemin
+|[''As he speaks, a kid running in front of them trips, and Lan helps him up.''] I wonder if the Avatar was just cranky. You know? Like, maybe she just needed her morning chai.
+|-
+!Lan
+|Aw, Daemin. You remind me of a hamster-puppy.
+|-
+!Daemin
+|[''He poses, holding his face in his hands, and smiles while sparkling.''] That's the nicest thing anyone's ever said about me!
+|-
+|
+|''Uki and Lan laugh at this comment. The camera pans over to Jae, who's standing near them, further away from the wall.''
+|-
+!Jae
+|Hey, we shouldn't make light of someone who caused so much destruction. Can you imagine living in a world where the Avatar is in charge?
+|-
+!Lan
+|I'd rather not. This play is already giving me nightmares.
+|-
+!Daemin
+|Lan, it's okay. They're just actors. It's not real.
+|-
+|
+|''Jae turns away while Daemin speaks, disinterested. Cut to Amow at the square. Pavi runs on screen, pulling Amow's satchel.''
+|-
+!Amow
+|Hey!
+|-
+!Pavi
+|You can't sell those beetles! They're Sang's brothers and sisters!
+|-
+!Amow
+|[''She pushes Pavi off, taking her satchel back.''] Who's Sang? And who's gonna stop me, the bug police?
+|-
+|
+|''Amow walks off. Pavi runs after her. They start pulling Amow's satchel towards themselves, tug-of-war style. Pavi's normal leg is in front of her prosthetic.''
+|-
+!Pavi
+|Let go of them! They deserve to be free with their family... and not some tacky jewelry!
+|-
+!Amow
+|Who you calling tacky, Goggle Girl? I look small, but I bite really hard. Let go of my bag!
+|-
+|
+|''Sang flies off of Pavi's shoulder, and bites Amow on the nose. Amow takes one hand off of the bag, Pavi pulls the bag towards herself, but doesn't manage to move her feet back, making herself and Amow fall over, and sending the bag flying into the air. The glass bottles in the bag break, and the beetles go flying everywhere. The crowd panics, as beetles start biting people. Uki, Lan and Jae rush onto the scene.''
+|-
+!Lan
+|Everything's under control!
+|-
+!Uki
+|It's okay, everyone!
+|-
+!Jae
+|Everyone, please stay calm! There's no need to pa-
+|-
+|
+|''Cut to Pavi, worried, desperately trying to pick up the beetles.''
+|-
+!Amow
+|Get your bug spray! Going fast!
+|-
+|
+|''Cut to Jae airbending a beetle off of a man’s back, as Pavi runs past him, and he recognizes her.''
+|-
+!Jae
+|[''to himself''] She looks familiar…
+|-
+|
+|''Cut back to Pavi, who’s in a crowd.''
+|-
+!Pavi
+|Sang… where did you go? [''The camera pans over to show Sang on the ground, on his back.''] Sang?
+|-
+|
+|''We then see a man about to step on Sang, as Pavi raises her right hand perpendicular to her left, in a move reminiscent of airbending. The camera zooms out to show Jae looking on, stunned. Pavi brings her hand down in a curved motion, earthbending the tile Sang is on towards her, just in time. She picks up the tile, and Jae gasps. She lifts the tile up into the sky, as Sang flies off.''
+|-
+!Pavi
+|See you at the family reunion, Sang!
+|-
+!Jae
+|She’s not part of the Brigade… [''He gasps.''] That's an unregistered bender! [''The crowd starts pushing into him.''] Hey! L-little earthbender!
+|-
+|
+|''As Jae is calling out to her, Pavi can be seen waving, gasping in horror once she hears him. Geet picks her up with his tail and sets her onto his back, as they run through a path in the crowd, past Amow, who makes a disgruntled face when she sees them. Jae runs after them.''
+|-
+!Jae
+|Hey! Come back!
+|-
+!Amow
+|[''She sighs.''] Better her than me.
+|-
+|
+|''We then see Pavi on Geet's back with her goggles on, as she looks behind her, and Geet rushes ahead, past a carriage, on top of a building to avoid some goat dogs, and then back on the ground. Jae follows behind, on his air skimmer. He goes around a person holding a wheelbarrow cart jumps over the goat dogs, and propels himself forward by blasting air behind him. The camera then shows a shot of the canyon outside Ellora, where the wind is howling, and guards are turning the doors shut. Pavi manages to leave the haven before the doors close.''
+|-
+!Jae
+|W-wait up, little earthbender!
+|-
+|
+|''He leaves the haven, and the doors shut.''
+|-
+!Jin-Woo
+|Check it out! Jae just chased that girl out into the Harshlands!
+|-
+!Min-Ho
+|Is that a thing now? Instead of helping people, are we supposed to drive them to their doom?
+|-
+!Jin-Woo
+|Ugh. I hate when they change up protocol.
+|-
+|
+|''Cut back to Pavi as she rides into the camera, and the screen cuts to black.''
+|-
+|
+|''We open again in the Harshlands, as the chase continues while the wind pushes against them. Jae gets blown off his air skimmer by a harsh burst of wind, Pavi continuing to move. He gets back up, putting his air skimmer away and airbending a shield around himself, continuing the chase on foot. The camera cuts to Pavi, who's shielding her eyes from the wind with an arm as she glances back. The wind continues howling.''
+|-
+!Pavi
+|Ugh! [''She and Geet are sideswept by the wind. Geet stops moving.''] We need to find shelter! 
+|-
+|
+|''The camera zooms out to show a broken dome further ahead. She looks back and sees Jae behind her. She keeps moving, and Geet jumps down the hole, lands smoothly, and runs to hide behind a stone wall with a slightly ripped image of Korra on it. Jae looks down, takes out his air skimmer, and jumps, landing smoothly.''
+|-
+!Jae
+|Little earthbender? That sandstorm's getting worse! I need to get you back to Ellora, where it's safe! [''Pavi runs across the screen as he speaks.''] That's a very special ability you have. Did you know that there are fewer benders born every year?
+|-
+|
+|''The camera pans up to show a trail of paw prints, leading to Geet's tail, which he tucks behind the wall after Jae's seen it. Jae hovers down, and continues talking.''
+|-
+!Jae
+|I won't tell a soul about you, I promise. Let's just go home. [''Pavi ducks behind the plaque as he speaks.''] I understand how hard it can be to trust people, especially if you've just met them. I'm Jae! My favorite meal is kimchi-jjigae, I-I can juggle, I don't know how to whistle, um, I don't like scratchy scarves, um... But most importantly, I don't make promises I can't keep. We go back to Ellora, and you'll walk one way, and I'll walk the other. That's it.
+|-
+|
+|''As he is speaking, Pavi raises her head, and her facial expressions shift in uncertainty. She turns her head away, and comes out from her hiding place on Geet's back once he's finished talking. Jae gets down on one knee, toes touching the ground, holds out his hand, and gives her a challenging smile. She gets off Geet's back, walks up to him, and stretches her hand out, but the winds break through the dome before she can take it. Jae is flung back, hitting a stone column, and falling to the ground.''
+|-
+!Pavi
+|Geet, take cover! [''He meows.''] I know this is a bad idea!
+|-
+|
+|''They run in opposite directions. Jae struggles, trapped under a boulder. A metal disc and a rock fall next to Pavi as she makes her way over to him, and starts earthbending away the rocks. She pants and grunts as the rocks get swept up by the wind, and start flying past her. One of them hits her.''
+|-
+!Jae
+|Little earthbender!
+|-
+|
+|''Jae struggles. Pavi gets back up, shielding her face - now littered with cuts - with both arms. A metal disc gets blown off its hinges, flying towards her.''
+|-
+!Jae
+|Look out!
+|-
+|
+|''Pavi turns around and sees the disc. She looks back at Jae, trapped under the rock. We see her eyes, then her arms as she swings them behind her head, the screen cuts to black, and she airbends the disc away. This moment is played repeatedly.''
+|-
+!Jae
+|You can airbend?! The Avatar...
+|-
+|
+|''Pavi pants, turns around, and earthbends a rock pillar next to Jae, pushing the boulder trapping him up and freeing him. He starts throwing air blasts at the tornado. Pavi stares for a few seconds, then joins him. She falls over at one point, then gets back up. They both send a combined air blast at the tornado, pushing it up away from them. They both pant from the effort, then Pavi collapses. Geet bounds over to her, turns to look at Jae, and meows at him. Jae puts a hand on her forehead, and smiles.''
+|-
+!Jae
+|She'll be okay. She's just exhausted. [''He sighs.''] I need to take her somewhere she can get help.
+|-
+|
+|''Jae picks Pavi up, and carries her on his back, with Geet following behind him. Cut back to Ellora, where Karthik is walking in the bending compound.''
+|-
+!Karthik
+|Jae? I thought I ordered you to enjoy the festival.
+|-
+|
+|''Jae runs up to Karthik, taking a breather once he reaches him.''
+|-
+!Jae
+|I have a question, and... and I don't trust anyone else to answer it.
+|-
+!Karthik
+|[''He continues walking, and Jae follows.''] I'm listening.
+|-
+!Jae
+|The Avatar is the only being who can bend multiple elements, right?
+|-
+!Karthik
+|[''He stops walking, and turns around.''] Yes, multiple bending is a gift solely reserved for the Avatar. Jae, why are you asking me about ancient history?
+|-
+!Jae
+|Urgh! Like everyone else, I believed that if the Avatar came back, there would be bloodshed and destruction. But now... I don't know. If I tell you what I saw, you'll lock me up and throw away the key.
+|-
+!Karthik
+|What did you see?
+|-
+|
+|''Jae's face twists in discomfort. He tenses up. Karthik bends down, and places his hands on Jae's shoulders.''
+|-
+!Karthik
+|Jae, you can trust me.
+|-
+|
+|''The camera slowly zooms in on Jae's face.''
+|-
+!Jae
+|I have to show you something.
+|-
+|
+|''Cut to Geet, meowing. The camera pans over to show Pavi lying down in the medical ward. Karthik pushes back the door to the room. Geet snarls at him. We then get a close up of Pavi, as Karthik gasps and backs away in shock, closing the door. He then turns back to Jae.''
+|-
+!Karthik
+|Where did you find this girl?
+|-
+!Jae
+|[''He stammers.''] I saw her at the festival! Why? Do you know who she is?
+|-
+!Karthik
+|Tell me exactly how you met her.
+|-
+|
+|''As Karthik is speaking, Pavi wakes up, and she overhears the rest of the conversation. She hugs Geet as Jae is speaking.''
+|-
+!Jae
+|I chased her out into the Harshlands and we got lost in the Old World ruins. A tornado touched down and... [''Pavi makes a shushing gesture to Geet.''] ...she saved us by bending earth... and air. 
+|-
+|
+|''Pavi leaves the ward she is in without closing the door, and gets on Geet's back.''
+|-
+!Karthik
+|You're sure that's what you saw?
+|-
+!Jae
+|Sir, you can trust me just like I trust you.
+|-
+|
+|''Karthik looks away from Jae, and we cut back to Pavi and Geet as they escape the compound, passing a couple of shadows along the way.''
+|-
+!Pavi
+|[''She points to the left.''] Geet, this way!
+|-
+|
+|''Geet moves left, up a set of stairs, and ends up outside. We get an aerial shot of a compound with someone in the center, as Pavi rides on while Karthik continues talking off screen.''
+|-
+!Karthik
+|Humanity is not ready for the Avatar's return. [''We hear a wooshing sound, and see a flash of orange.''] And yet... [''Someone firebends again.''] it's the one thing this world needs the most.
+|-
+|
+|''Pavi gets off Geet's back and walks on as someone continues firebending. Jae and Karthik keep talking out of sight.''
+|-
+!Jae
+|Sir, I don't understand. The Avatar was humanity's greatest curse. [''Pavi gasps.'']
+|-
+!Karthik
+|Not always.
+|-
+|
+|''We then see a young girl, her face mostly obscured, bending water, fire, air and earth at a stone sculpture. Her earthbending cracks it in half. Pavi gasps again, her eyes widening. The camera cuts back to Jae and Karthik.''
+|-
+!Karthik
+|You made a mistake. There's no way you could have found the Avatar.
+|-
+!Jae
+|Why not? How else can you explain what I saw?
+|-
+|
+|''The camera briefly cuts back to Pavi, then Karthik turns back to Jae.''
+|-
+!Karthik
+|You can't have found the Avatar because...
+|-
+|
+|''The camera cuts back to the compound, where the girl from before is breathing from the exercise, her back to Pavi.''
+|-
+!Karthik
+|I already have.
+|-
+|
+|''She turns around, keeps breathing for a few moments, until she turns around completely, her face in the exact center of the screen, surprised. Pavi's face is in the same position, and she gasps once again. The camera zooms out to show the two standing opposite each other. The credits roll.''
+|}
+
+== Cast ==
+{{Transcript navigation|previous=The Last Stand|next=}}
+{|
+| style="vertical-align:top; width:50%;" |
+=== Main ===
+* [[Jae]]
+* [[Karthik]]
+* [[Pavi]]
+* [[Geet]]
+
+=== Minor ===
+* [[Agam]]
+* [[Amow]]
+* [[Bountan]]
+* [[Daemin]]
+* [[Fang (Elloran)|Fang]]
+* [[Jin-Woo]]
+* [[Lan]]
+* [[Lulu]]
+* [[Malika]]
+* [[Min-Ho]]
+* [[Nisha]]
+* [[Sang]]
+* [[Uki]]
+* [[Ulan]]
+|}
+
+== Locations ==
+* [[Ellora]]
+** [[Bending Compound]]
+** [[Pavi's cave]]
+* [[Harshlands]]
+** [[Korra Market]]
+
+== See also ==
+* "[[On the Horizon]]"
+
+{{DEFAULTSORT:{{PAGENAME}}}}
+[[Category:A to Z]]
+[[Category:Book One: Survival transcripts]]
+[[Category:Real world]]
+[[Category:Avatar: Seven Havens episode transcripts]]</text>
+      <sha1>4rj2eqpuar1smczpt6w0sxwwdk15jtg</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Transcript:The Order</title>
+    <ns>116</ns>
+    <id>1426535</id>
+    <revision>
+      <id>3050152</id>
+      <parentid>3049992</parentid>
+      <timestamp>2026-10-28T22:28:34Z</timestamp>
+      <contributor>
+        <username>Dcasawang1</username>
+        <id>1040506</id>
+      </contributor>
+      <comment>+ location</comment>
+      <origin>3050152</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="25070" sha1="0fjxnoptfqkb3moi92nt9qotkv6yhka" xml:space="preserve">{{Icons|real}}
+
+{{TOC|float=left}}{{Clear}}
+
+{| class="wikitable" width="100%" !
+|style="width: 5%"|
+|''A title card reading "Previously on Seven Havens" appears, followed by a recap of the previous episodes. Pavi and Nisha stand facing each other in the garden of the Bending Compound.''
+|-
+!Pavi
+|Why... Why do you look like... me?
+|-
+!Nisha
+|Uh, if anyone looks like someone, ''you'' look like me.
+|-
+!Jae
+|Like everyone else, I believed that if the Avatar came back, there would be bloodshed and destruction, but now... I don't know.
+|-
+|
+|''The city's alarm sounds as Karthik looks out of a window.''
+|-
+!Karthik
+|By the Havens.
+|-
+|
+|''A massive storm sweeps over Ellora's walls. Red energy spreads across the city, and Pavi and Nisha are struck by the Anomaly.''
+|-
+|}
+
+{| class="wikitable" width="100%" !
+|style="width: 5%"|
+|''The opening sequence begins. Silhouettes of Pavi and Nisha bend each of the four elements in turn as their symbols appear behind them.''
+|-
+!Jae
+|[''Narrating.''] Fire. Air. Water. Earth. Long ago, the Avatar, master of all four elements, brought forth the Cataclysm. [''A map of the world is shown cracking apart.''] Out of the devastation, the world built the Seven Havens. [''Seven lights appear across the globe.''] Now the Avatar has returned, but for the first time, there are two. [''Pavi and Nisha stand on two rocks, facing a towering storm.''] Most fear they'll destroy the world again, but I believe they will save it.
+|-
+|
+|''The title card appears, followed by the chapter card: "Book One: Survival. Chapter Three: The Order".''
+|-
+|}
+
+{| class="wikitable" width="100%" !
+|style="width: 5%"|
+|''Morning at the Bending Compound. Inside Nisha's room, Nisha sleeps on her bed, curled up against Ruhi. A gentle melody plays. Nisha moans, then suddenly sits up with a flame in her hand.''
+|-
+!Nisha
+|Who goes it?!
+|-
+|
+|''The music stops. Pavi is lying upside down on the other end of the bed, her legs up against the wall, holding a kalimba.''
+|-
+!Pavi
+|Good morning. [''Geet meows.''] It's just me and my kalimba.
+|-
+|
+|''Pavi plays a few notes. Nisha sighs in relief, extinguishes the flame, and yawns as she stretches.''
+|-
+!Nisha
+|What are you doing with that?
+|-
+!Pavi
+|My mind's been racing since the storm, after that scary energy thing zapped us. [''She scratches her head.''] There's been this song in the back of my mind. Like a fuzzy memory. I think I've heard it before. It goes like... [''She sings and plays.''] ♪ Oh little one, where'd you take my heart? ♪
+|-
+|
+|''The kalimba lets out a discordant sound. Nisha winces.''
+|-
+!Nisha
+|That's... lovely?
+|-
+!Pavi
+|Thanks. I do a lot of concerts for my friends back home.
+|-
+!Nisha
+|Friends? I thought you were pretty much on your own, like me.
+|-
+!Pavi
+|I have loads of friends. You can't be totally alone.
+|-
+!Nisha
+|Wait, did you... did you sleep on the ground?
+|-
+|
+|''A shot of the room shows Pavi's bedroll on the floor, with Geet sprawled out beside it.''
+|-
+!Pavi
+|Of course! It's the best! [''She lies face down on the bedroll.''] All the smells, the bugs, the weird mold. Not as great as my home. I miss the musk.
+|-
+!Nisha
+|Yeah, I know, but this is your home now.
+|-
+!Pavi
+|['Lying down.''] Home? Huh. I guess you're right.
+|-
+|
+|''Cut to the streets of Ellora, where residents are cleaning up the damage left by the storm. A child helps a woman lift a broken door back into place.''
+|-
+!Elloran kid
+|How long will it take to fix our home?
+|-
+!Elloran woman
+|I don't know, sweetie.
+|-
+|
+|''Jae walks toward the council building, passing a cluster of red crystals. Inside, he runs up a staircase, panting, and finds Karthik waiting for him.''
+|-
+!Karthik
+|Sleep well?
+|-
+!Jae
+|[''Exhales.''] I don't think I'll ever sleep well again.
+|-
+!Karthik
+|Join the club.
+|-
+!Jae
+|Are Pavi and Nisha okay? I couldn't see what happened.
+|-
+!Karthik
+|You're worried about the Avatars?
+|-
+!Jae
+|I-I don't... That's not what I said. [''He leans closer and whispers.''] Law 47, Section One of the Elloran Code states you must report any suspicious activity relating to the Avatar to the council. The people need to know the truth, right?
+|-
+!Karthik
+|You know why people ''think'' they should know the truth? They believe it'll keep them safe. [''Scoffs.''] Funny. Usually the opposite is true. Do you trust me, Jae?
+|-
+!Jae
+|Of course, sir.
+|-
+!Karthik
+|Here's my advice: Forget what you saw. [''He places his hands on Jae's shoulders.''] You've got friends, someone you love, a life that you're comfortable with. Go back to it.
+|-
+!Jae
+|I have a duty to Ellora. I need to tell the council what I know.
+|-
+!Karthik
+|So be it. First door on your left. Councilman Vinh's a bit hard of hearing, so you'll need to speak up.
+|-
+|
+|''Jae starts walking toward the door, and Karthik follows him.''
+|-
+!Karthik
+|There will be consequences, of course. I'll probably be imprisoned, the girls will be exiled, left to fend for themselves in the Harshlands. [''He leans in close to Jae.''] Or worse.
+|-
+|
+|''Jae gasps. Cut to the council chamber, where Chancellor Kayoko sits at the head of the council's table. Karthik, Jae, Daemin, Lan, Uki, and other members of the Bending Brigade stand before them.''
+|-
+!Kayoko
+|Ellora has weathered many storms, but nothing like what we faced recently. We do not know much about the strange energy that attacked us, but I do know our haven stands strong this day [''An elderly councilman in a blue hood, Vinh, cups his ear.''] thanks to the incredible bravery of our Bending Brigade. Captain Karthik, with Commander Bountan injured, our home needs you more than ever.
+|-
+|
+|''Jae coughs nervously.''
+|-
+!Kayoko
+|Speak freely, Jae. Your thoughts are valued by the council.
+|-
+!Jae
+|Um... [''Karthik glances at him.''] The commander is... devoted to protecting Ellora.
+|-
+!Kayoko
+|Captain Karthik, do you swear to protect Ellora and keep true to the tenets of our haven?
+|-
+!Karthik
+|I serve at the will of the council.
+|-
+!Kayoko
+|The brigade is yours to lead. Keep us safe, Commander.
+|-
+|
+|''The room applauds, and the Brigade members bow.''
+|-
+!Kayoko
+|Very well. Thank you all for your service. Report to Tala to assist with haven repairs.
+|-
+|
+|''Cut to a balcony overlooking the city, where Karthik and Kayoko stand together, each holding a cup.''
+|-
+!Kayoko
+|''Commander'' Karthik.
+|-
+!Karthik
+|[''Laughs.''] Stop it. You were the one destined for titles and banquets, not me.
+|-
+!Kayoko
+|[''Laughs.''] True. How you even got to captain is a mystery. Did you ever make it on time to a class?
+|-
+!Karthik
+|Once. At least. [''His expression turns serious.''] Kayoko, this energy Anomaly... we need reinforcements. Let's reach out to the other havens for more benders.
+|-
+!Kayoko
+|And expose the haven's weaknesses? [''She crosses her arms.''] The council would never do that. You'll have to rely on the benders you have.
+|-
+!Karthik
+|Asking for help isn't weak. Please? They'll listen to you, Chancellor.
+|-
+!Kayoko
+|We're Ellorans, Karthik. We know how to take care of ourselves. [''She turns to leave.''] May the winds always bend to you... Commander.
+|-
+|
+|''Kayoko walks away, leaving Karthik alone on the balcony. Cut to one of the city's damaged gates, which is surrounded by scaffolding. Camodillos carry construction materials as Brigade members work on the repairs. Tala hoists a beam over her shoulder.''
+|-
+!Tala
+|[''Grunts.''] Grab those! The council wants this gate repaired immediately.
+|-
+|
+|''Datu arrives carrying a large tray of kachoris as Jae, Daemin, Lan, and Uki take a break.''
+|-
+!Datu
+|Is the hardest working crew in all of Ellora ready for... [''Daemin drums on the scaffolding.''] Pa-pa! ...Kachoris! [''He laughs.''] Fresh from Agam's snack shop.
+|-
+!Daemin
+|[''Taking a bite.''] Mm! This is divine! Mmm!
+|-
+!Datu
+|A little thank you for working a double shift. [''He looks up at the gate.''] Hmm, I'll sleep a lot easier once the gate is repaired.
+|-
+!Uki
+|[''Sitting on the scaffolding above them.''] Yeah, uh... [''She chuckles.''] Not much this fancy new gate can do since that zappy thing came from underneath us.
+|-
+!Daemin
+|[''Shrugging.''] But it'll make people think they're safe. And isn't that nice?
+|-
+|
+|''The others walk off, leaving Jae and Datu alone. Jae stares into the distance, holding an uneaten kachori, until Datu nudges him.''
+|-
+!Jae
+|Huh? Wh-what?
+|-
+!Datu
+|You seemed distracted earlier. Are you okay?
+|-
+!Jae
+|Datu? I need to tell you something.
+|-
+|
+|''Cut to a shot of the two from above the scaffolding.''
+|-
+!Datu
+|You know you can tell me anything.
+|-
+!Jae
+|It's about the Avatar. I-
+|-
+!Datu
+|Oh, the festival, right? [''In a mocking voice.''] "Remember when the Avatar destroyed the world, yadda, yadda, ya... Eat lotus fritters." [''He notices Jae's expression.''] Whoa, whoa, whoa, wait. Don't tell me you actually had fun.
+|-
+!Jae
+|No, no, it's... What if the Avatar did come back? And she... ''or he'' wasn't horrible? What would you do?
+|-
+!Datu
+|[''Scoffs.''] I'd protect my haven and kick the Avatar out into the Harshlands. [''He crosses his arms.''] They're the reason we live like this: isolated and afraid.
+|-
+|
+|''Jae looks away, troubled. Nearby, a camodillo growls and stamps restlessly. Uki rushes over to calm it.''
+|-
+!Uki
+|Oh! Easy there! [''She strokes the animal's side.''] They've all been agitated ever since the storm. You're okay. We're here to protect you.
+|-
+|
+|''Jae watches her, deep in thought. Cut to a corridor inside the Bending Compound, where Jae spots Karthik, Shilpa, and Hamka walking together. He gasps and hides as they disappear through a passage in the wall. Jae approaches the spot and pushes against the wall. It gives way with a rumble, revealing a dark staircase. He descends it into a long tunnel.''
+|-
+!Jae
+|What is this place?
+|-
+|
+|''He walks down the tunnel and comes face to face with Shilpa and Hamka.''
+|-
+!Jae
+|Hi! [''Shilpa and Hamka gasp.''] Is this your secret basement?
+|-
+!Shilpa
+|[''Pointing at him as Hamka conjures a flame.''] You shouldn't be here!
+|-
+|
+|''Jae whimpers. Hamka and Shilpa attack him with firebending and earthbending.''
+|-
+!Jae
+|[''Dodging.''] Wa-wait, Shilpa! We're coworkers!
+|-
+|
+|''Jae shields himself inside a sphere of air, then sends a gust down the tunnel, blowing dust over the two benders. They cough.''
+|-
+!Jae
+|Sorry, sorry. I'm ''so'' sorry! This is all a big misunderstanding.
+|-
+!Hamka
+|Get back here!
+|-
+|
+|''Jae flees down the tunnel on his air skimmer, with Hamka and Shilpa in pursuit. He loses control and crash-lands in a cloud of dust, rolling to a stop at Karthik's feet. He looks up at him, upside down.''
+|-
+!Jae
+|[''Sheepishly.''] Hi.
+|-
+|
+|''Karthik scoffs. Shilpa and Hamka catch up and stand beside him.''
+|-
+!Karthik
+|I told you to walk away. I suppose I should be proud I trained such an annoyingly persistent bender.
+|-
+!Jae
+|[''Getting up.''] The Avatar saved me, and now you want me to, what, lie forever and forget I saw any of that?
+|-
+!Hamka
+|[''Conjuring a flame in his hand.''] We can burn those memories out!
+|-
+|
+|''Karthik and Shilpa stare at Hamka, who grunts and extinguishes the flame.''
+|-
+!Karthik
+|Alright, Jae. What do you propose?
+|-
+!Jae
+|I'm confused, I'm scared, I can't sleep, and I hate telling lies. It makes my ears itch. [''He turns away.''] Part of me wishes I'd never followed you down here. But another part wants to help those girls.
+|-
+!Karthik
+|What do you know of the Order of the White Lotus?
+|-
+!Jae
+|Uh- Uh, I've heard stories. A freaky underground cult that worships the Avatars... [''He realizes where he is and points at the three of them.''] Oh! [''Gasps.'']
+|-
+!Karthik
+|[''Chuckles.''] It's best if you come with me.
+|-
+|
+|''Karthik leads Jae further into the tunnel. Shilpa turns to Hamka.''
+|-
+!Shilpa
+|We're not a cult, are we?
+|-
+!Hamka
+|Hmm.
+|-
+|
+|''Cut to a chamber with five portraits of White Lotus masters hanging on the wall. Karthik and Jae stand before them.''
+|-
+!Karthik
+|For ages, the White Lotus has been working from the shadows to protect and train the Avatar. After the Cataclysm two centuries ago, our numbers dwindled to almost nothing. [''He sighs deeply.''] It's not easy. Especially when the whole world is against the Avatar. [''He holds out a white lotus tile in his palm.''] We need the Avatars to mend our broken world, but right now, they need us to teach them, to protect their secret, to help them. [''He closes his fist around the tile.''] No one can know. Not your squad, not your loved ones.
+|-
+!Jae
+|Are you trying to scare me off?
+|-
+!Karthik
+|[''Placing a hand on Jae's shoulder.''] Is it working? I meant it earlier. You've got a good life, Jae. Think on it. And in the meantime, you are welcome to observe. Just don't get in Hamka's way.
+|-
+|
+|''Cut to the streets of Ellora, where a camodillo with glowing red eyes growls and kicks up dust as its trainer struggles to hold it back.''
+|-
+!Camodillo trainer
+|Easy, easy, girl! What's gotten into you?
+|-
+|
+|''Cut to an underground training area lit by glowing green crystals, with a large pool of water and a training dummy at its center. Nisha stands with her hands on her hips while Pavi crouches on the ground, talking to something on the floor.''
+|-
+!Pavi
+|[''Whispering.''] Yeah, you won't believe that he said that. [''She laughs.'']
+|-
+|
+|''Nearby, Jae stands awkwardly beside Shilpa, who is busy with her abacus.''
+|-
+!Jae
+|Uh... [''Chuckles nervously.''] So... Is there, like, a chore chart, or-
+|-
+!Shilpa
+|Shush!
+|-
+!Jae
+|No? Okay.
+|-
+|
+|''Karthik approaches the twins.''
+|-
+!Karthik
+|While you both were born natural earthbenders, as Avatars, you must master all the elements. Nisha, show your sister what you know.
+|-
+|
+|''Nisha takes a deep breath and steps into the training circle. She launches a series of earthbending and airbending attacks at the training dummy.''
+|-
+!Jae
+|Try breathing out with the movement instead of against it.
+|-
+!Nisha
+|[''Sending a gust of air past Jae.''] I know how to breathe!
+|-
+|
+|''Nisha unleashes a powerful combination of attacks, smashing the dummy. Jae cheers with his fist in the air while Shilpa and Hamka stare at him.''
+|-
+!Jae
+|[''Laughs.''] Woo! [''He notices the others staring and lowers his arm.''] Uh... [''Clears throat.'']
+|-
+|
+|''Pavi covers her mouth, horrified.''
+|-
+!Karthik
+|Well done, Nisha! Now then, Pavi?
+|-
+!Pavi
+|[''Sitting cross-legged on the floor.''] Oh, me? Do that? Nah, I'm- I'm not a... [''She acts out a fight, screaming and throwing herself to the ground.''] Ah! My eye! [''She sits back up.''] ...kinda kid.
+|-
+!Karthik
+|Don't worry. It's just practice.
+|-
+|
+|''Nisha grabs Pavi's arm and tries to pull her into the circle.''
+|-
+!Pavi
+|Let go of me! I'm not gonna fight anyone! Even for pretend.
+|-
+!Nisha
+|We are the Avatars. We have to know how to fight.
+|-
+!Pavi
+|Why? Fighting only leads to more fighting. What's the point?
+|-
+|
+|''Nisha groans in frustration. Jae steps between the twins.''
+|-
+!Jae
+|Hey, it's okay. If she doesn't wanna fight, she doesn't wanna fight.
+|-
+!Nisha
+|Who asked you?!
+|-
+!Pavi
+|I just want to get to know my sister. I don't care about being the Avatar.
+|-
+!Nisha
+|[''Crossing her arms.''] Oh, so then you don't care about me?
+|-
+!Pavi
+|I didn't say that!
+|-
+!Nisha
+|You might as well!
+|-
+!Jae
+|Now, girls, let's not get upset.
+|-
+!Pavi and Nisha
+|We're not upset!
+|-
+!Nisha
+|And I don't care about you either. [''She points at Pavi.''] Who wants to hang out with a weirdo mold-missing musk lover?
+|-
+|
+|''Pavi's eyes fill with tears, and she begins to sob.''
+|-
+!Jae
+|Let's take a break.
+|-
+!Pavi
+|I should've never come here.
+|-
+!Nisha
+|Then just leave! Go back to all your cool friends!
+|-
+!Pavi
+|Fine! Maybe I will!
+|-
+|
+|''Pavi storms out of the training area, panting. Karthik turns to Nisha.''
+|-
+!Karthik
+|[''Sighs.''] Nisha, go apologize.
+|-
+!Nisha
+|But-
+|-
+!Karthik
+|[''Pointing toward the exit.''] Get your sister now!
+|-
+|
+|''Nisha groans and runs after Pavi. Hamka and Shilpa step up beside Karthik.''
+|-
+!Hamka
+|What are we supposed to do with them?
+|-
+!Shilpa
+|[''Calculating on her abacus.''] Nisha's style has always been chaotic, but the other one, she's approximately... 986 days and four hours behind in training.
+|-
+!Hamka
+|If she won't fight, what good is she?
+|-
+!Karthik
+|We teach her. This is an opportunity. There have never been two Avatars at once. Together, they are the key to fighting this Anomaly. [''He clenches his fist.''] I know it.
+|-
+|
+|''Jae groans.''
+|-
+!Karthik
+|Jae?
+|-
+!Jae
+|How am I supposed to help them when they won't listen to me? It's just... [''He grabs his hair.''] Gah! This is so much responsibility! And risk! I am not cut out for this.
+|-
+!Karthik
+|I know this is bigger than anything you've taken on in the brigade. Responsibility is scary. It's a lot for people to need you. But all I'm asking for now is for you to be Jae. A bender with heart.
+|-
+|
+|''Jae smiles slightly, then looks up as Nisha's voice echoes through the chamber.''
+|-
+!Nisha
+|She left!
+|-
+|}
+
+{| class="wikitable" width="100%" !
+|style="width: 7.5%"|
+|''Nisha runs back into the training area, panting.''
+|-
+!Nisha
+|Pavi's gone. She left! I turned a corner and saw her slip out a window with Geet! [''She sobs.'']
+|-
+!Karthik
+|[''Kneeling and putting an arm around her.''] It's okay. She can't have gone far.
+|-
+!Jae
+|Let me find her.
+|-
+!Hamka
+|[''Scoffs.''] Send us, not the kid.
+|-
+!Jae
+|Commander, please, I think I can get through to her if you let me. I've done it before.
+|-
+|
+|''Nisha sobs as Karthik considers it, then nods. Jae leaves.''
+|-
+!Shilpa
+|[''Calculating on her abacus.''] He gets 7.85 minutes.
+|-
+!Hamka
+|Yeah, then we follow him to make sure he doesn't talk.
+|-
+!Karthik
+|No. I trust him.
+|-
+|
+|''Nisha sniffles. Cut to the entrance of the Bending Compound, where Jae walks out to find Nisha waiting for him on Ruhi's back.''
+|-
+!Nisha
+|So, where are we going first?
+|-
+!Jae
+|Are you allowed to be here?
+|-
+!Nisha
+|[''Scoffs.''] Karthik was right. You're all about the rules.
+|-
+!Jae
+|Really? Wha-what else did he say about me?
+|-
+|
+|''Cut to the rooftops, where Geet purrs as the two head into the city. Cut to Jae and Nisha walking through the streets.''
+|-
+!Jae
+|I chased her through here a couple days ago. I wonder if she lives nearby.
+|-
+|
+|''A camodillo growls nearby. Jae and Nisha gasp as the animal charges through a market, scattering a vendor's goods while people scream and run.''
+|-
+!Jae
+|Watch out!
+|-
+|
+|''The camodillo stops in front of them, growling. Jae slowly approaches with his hand raised.''
+|-
+!Jae
+|Hey, hey. All friends here. Hey. [''The camodillo growls. Jae notices that its eyes are glowing red.''] Its eyes. Something's wrong.
+|-
+|
+|''The camodillo charges at them. Jae blows it back with a gust of air.''
+|-
+!Nisha
+|Whoa, you gotta teach me that.
+|-
+|
+|''The camodillo keeps rampaging through the street. Pavi arrives on Geet's back and gasps when she sees the animal. Jae and Nisha try to restrain it with airbending and earthbending, but it breaks free, roaring.''
+|-
+!Jae
+|Let me handle this.
+|-
+|
+|''Jae sighs, then whips up a powerful gust of wind. The camodillo curls into a ball and rolls through a row of wooden poles before uncurling and roaring at them, its eyes glowing red. Pavi jumps down from Geet and steps in front of Jae.''
+|-
+!Pavi
+|We have to stop scaring it. Please, just let me try something.
+|-
+|
+|''Pavi takes out her kalimba and starts playing as she slowly walks toward the camodillo. It growls at her.''
+|-
+!Pavi
+|It's okay. You're scared. Like me, right? [''She sings.''] ♪ Oh little one, where'd you take my heart? ♪
+|-
+|
+|''The camodillo calms down and lowers its head. Pavi places her hand on its snout as it lets out a breath. Nisha listens, wide-eyed, and joins her sister in singing.''
+|-
+!Pavi and Nisha
+|♪ Oh little one, where'd you take my heart? Did you hide it in the moon? Did you sink it in the sea? Is it stuck inside your pocket? Keep it close as close can be. ♪
+|-
+|
+|''A memory flashes before the twins: a woman sitting beneath a tree in warm sunlight, singing to two small children in her arms.''
+|-
+!Saumya
+|♪ Someday you'll return to me. ♪
+|-
+|
+|''Tears stream down the twins' faces as they look at each other.''
+|-
+!Pavi and Nisha
+|Mom?
+|-
+!Nisha
+|That song.
+|-
+!Pavi
+|I remember.
+|-
+!Nisha
+|[''Pointing at Pavi's hair.''] She wore her hair just like yours.
+|-
+!Pavi
+|[''Touching her hair.''] I can teach you. If you want. [''She looks down.''] I'm sorry about before.
+|-
+!Nisha
+|Me too. Could I meet your friends?
+|-
+|
+|''The twins hold hands. Cut to Pavi's cave, where Pavi opens the entrance and leads Nisha and Jae inside.''
+|-
+!Pavi
+|There you are! [''She walks up to a table with several rocks on it, each with a face drawn on it.''] Luster and Mica, this is my sister.
+|-
+!Nisha
+|Huh? [''She realizes that the rocks are Pavi's friends and waves at them.''] Oh! ''These'' are your friends!
+|-
+!Pavi
+|It's not much, but it's home. Or it was. [''Sighs.''] I like sleeping on the ground, talking to bugs, playing my kalimba. I want to stay with you, but I don't wanna stop being me.
+|-
+!Nisha
+|And I wanna know the real you. Rock friends and all.
+|-
+|
+|''Jae smiles and sighs, then accidentally bumps into one of the rocks.''
+|-
+!Jae
+|[''Gasps.''] Sorry! Sorry.
+|-
+!Pavi
+|Your guards... I mean, guardians. What if I'm not what they expect an Avatar to be like?
+|-
+!Nisha
+|[''Placing her hands on Pavi's shoulders.''] Karthik's been there for me. He'll be there for you too. I know it.
+|-
+!Jae
+|[''Kneeling beside Pavi.''] Responsibility can be scary. It's a lot for people to need you. But all you need to be right now is Pavi. That's plenty. And you won't have to do it alone, 'cause I'll be right there with you. And so will Nisha, right?
+|-
+!Nisha
+|Yup, and we can be the kind of Avatars we wanna be.
+|-
+!Nisha
+|Pack your bags.
+|-
+!Pavi
+|[''Raising two of the rocks in the air.''] It's moving day!
+|-
+|
+|''Cut to the streets of Ellora. Jae pulls a squeaking wooden cart carrying Pavi, Nisha, and the rock friends.''
+|-
+!Datu
+|Jae!
+|-
+!Jae
+|Datu! What are you doing here?
+|-
+!Datu
+|Hey, I've been looking all over for you and... [''He notices the twins in the cart.''] Oh, hi! Who are these little ones?
+|-
+!Jae
+|Uh, they're friends. Family! Family friends. [''Laughs nervously.'']
+|-
+|
+|''Datu reaches out to pat Nisha's head.''
+|-
+!Nisha
+|[''Whispering.''] Touch the hair, lose your hand.
+|-
+|
+|''Datu yelps and pulls his hand back, then laughs.''
+|-
+!Jae
+|Little rascal! Anyway, I've gotta run. Important brigade business. See you later, okay?
+|-
+|
+|''Datu waves as Jae pulls the cart away. Jae whimpers nervously. Cut to the training area beneath the Bending Compound, where Pavi stands before Karthik.''
+|-
+!Pavi
+|Commander Karthik, I'm really sorry for leaving. [''She holds up two of the rocks.''] I brought some friends back. I'll introduce you later. And I want to ask you for a favor. I thought my parents were gone, but then I found Nisha. So... maybe our mom and dad are still out there too? Do you think you can help us find them?
+|-
+!Karthik
+|[''Placing his hand on his chest.''] I give you my word.
+|-
+!Pavi
+|Also...
+|-
+!Nisha
+|We want Jae to teach us.
+|-
+!Jae
+|I'm ready. I won't let you down.
+|-
+!Karthik
+|Welcome to the Order.
+|-
+|
+|''Jae clenches his fist and smiles. Behind them, Hamka grunts and groans as he hands Shilpa a coin.''
+|-
+!Hamka
+|There goes my sweets fund.
+|-
+!Shilpa
+|Always bet on airbenders doing the right thing.
+|-
+!Pavi
+|Oh! Can you teach me how to use your air skimmer?
+|-
+!Jae
+|Well... I dunno, it's pretty advanced.
+|-
+!Pavi
+|Yeah, we're the Avatars.
+|-
+!Nisha
+|I think we can handle it.
+|-
+|
+|''Jae and Karthik exchange a look. Cut to Pavi riding the air skimmer over the pool, laughing and cheering as Jae runs after her.''
+|-
+!Jae
+|Wait! You girls are gonna be the death of me.
+|-
+!Nisha
+|Relax, wind boy, we got this.
+|-
+|
+|''Pavi loses control and crashes into the water with a laugh.''
+|-
+!Pavi
+|Oof!
+|-
+|
+|''Karthik sighs and rubs his forehead as Shilpa and Hamka look on.''
+|-
+!Nisha
+|Okay, we've got some stuff to learn, but Ellora now has two Avatars. We can take care of whatever comes our way!
+|-
+|
+|''Cut to the outskirts of Ellora at night. Three figures stand on a rock formation overlooking the city's lights, silhouetted against the full moon. The camera closes in on one of them, revealing a white, horned mask. The credits roll.''
+|}
+
+== Cast ==
+{{Transcript navigation|previous=Into the Storm|next=The Faceless}}
+{|
+| style="vertical-align:top; width:50%;" |
+=== Main ===
+* [[Geet]]
+* [[Jae]]
+* [[Karthik]]
+* [[Nisha]]
+* [[Pavi]]
+* [[Ruhi]]
+
+=== Minor ===
+* [[Daemin]]
+* [[Datu]]
+* [[Hamka]]
+* [[Kayoko]]
+* [[Lan]]
+* [[Saumya]]
+* [[Shilpa]]
+* [[Tala]]
+* [[Uki]]
+|}
+
+== Locations ==
+* [[Ellora]]
+** [[Bending Compound]]
+** [[Elloran Council building]]
+** [[Pavi's cave]]
+** [[White Lotus temple]]
+
+== See also ==
+* "[[The Order]]"
+
+{{DEFAULTSORT:Order, The}}
+
+[[Category:A to Z]]
+[[Category:Avatar: Seven Havens episode transcripts]]
+[[Category:Book One: Survival transcripts]]
+[[Category:Real world]]</text>
+      <sha1>0fjxnoptfqkb3moi92nt9qotkv6yhka</sha1>
+    </revision>
+  </page>
+</mediawiki>

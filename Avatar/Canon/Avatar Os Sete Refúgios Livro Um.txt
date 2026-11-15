@@ -1,0 +1,2056 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Avatar Wiki</sitename>
+    <dbname>avatar</dbname>
+    <base>https://avatar.fandom.com/wiki/Avatar_Wiki</base>
+    <generator>MediaWiki 1.43.9</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Avatar Wiki</namespace>
+      <namespace key="5" case="first-letter">Avatar Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="112" case="first-letter">Fanon</namespace>
+      <namespace key="113" case="first-letter">Fanon talk</namespace>
+      <namespace key="114" case="first-letter">Film</namespace>
+      <namespace key="115" case="first-letter">Film talk</namespace>
+      <namespace key="116" case="first-letter">Transcript</namespace>
+      <namespace key="117" case="first-letter">Transcript talk</namespace>
+      <namespace key="118" case="first-letter">Netflix</namespace>
+      <namespace key="119" case="first-letter">Netflix talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Book One: Survival</title>
+    <ns>0</ns>
+    <id>1425688</id>
+    <revision>
+      <id>3050751</id>
+      <parentid>3050707</parentid>
+      <timestamp>2026-10-30T20:35:36Z</timestamp>
+      <contributor>
+        <ip>47.55.237.207</ip>
+      </contributor>
+      <origin>3050751</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="10878" sha1="a26v0cd6azn2b97z2v9fiaugmlxmen8" xml:space="preserve">{{Icons|real}}
+:''This article is about the first book of ''[[Avatar: Seven Havens]]''. For other similar uses, see [[Season One (disambiguation)]].''
+
+{{Season infobox
+| image        = Avatar Seven Havens poster.png
+| series       = ''[[Avatar: Seven Havens]]''
+| name         = {{Avatarian|s uh r - v eye v uh l -|Survival}}&lt;ref name="BC"&gt;{{Cite web |url=https://bleedingcool.com/tv/avatar-seven-havens-book-one-survival-episode-titles-revealed/ |title=Avatar: Seven Havens: Book One: "Survival" Episode Titles Revealed |date=September 28, 2026 |accessdate=September 28, 2026 |publisher=BleedingCool }}&lt;/ref&gt;&lt;br /&gt;Book One: Survival
+| other names  = 
+| created by   = * [[Michael Dante DiMartino]]
+* [[Bryan Konietzko]]
+| written by   = * [[Chad Quandt]]
+* Grant Jossi
+* [[Jennifer Cho Suhr]]
+* [[Lauren Bradley]]
+* [[M. Willis]]
+* [[Peter H. Lee]]
+* [[Sehaj Sethi]]
+| directed by  = * [[Alexandra Chiu]]&lt;ref name="LinkedinChiu"&gt;{{Cite web |url=https://www.linkedin.com/in/alexandra-c-7036616a/ |title=Alexandra C. |accessdate=September 16, 2025 |publisher=LinkedIn }}&lt;/ref&gt;
+* [[Jasmine Goggins]]
+* [[Jen Bennett]]
+* [[Kenji Ono]]
+* Michael Chang
+| art by       = 
+| coloring by  = 
+| lettering by = 
+| music by     = * [[Jeremy Zuckerman]]
+| episodes     = 13&lt;ref name="Variety"&gt;{{Cite web |url=https://variety.com/2025/tv/news/avatar-last-airbender-seven-havens-animated-series-nickelodeon-1236313495/ |title='Avatar' Sequel Series 'Seven Havens' Ordered at Nickelodeon, Set After 'Legend of Korra' |date=February 20, 2025 |accessdate=July 14, 2025 |author=Otterson, Joe |publisher=Variety }}&lt;/ref&gt;
+| books        = 
+| volumes      = 
+| chapters     = 
+| publisher    = 
+| produced by  = * [[Ethan Spaulding]]
+* Sehaj Sethi
+* Chad Quandt
+| company      = 
+| running time = 
+| rated        = 
+| channel      = [[Paramount Global#Paramount+|Paramount+]]
+| original run = October 9, 2026 - October 30, 2026
+| status       = Released
+| preceded by  = [[Book Four: Balance]]
+| followed by  = Book Two &lt;small&gt;(untitled)&lt;/small&gt;&lt;ref name="Variety2"&gt;{{Cite web |url=https://variety.com/2026/tv/news/avatar-seven-havens-release-three-episodes-per-week-1236857256/  |title=‘Avatar: Seven Havens’ to Release Three Episodes Per Week as ‘Last Airbender’ Sequel Series Drops New Trailer |accessdate=September 11, 2026 |date=September 10, 2026 |publisher=Variety }}&lt;/ref&gt;
+}}'''Book One: Survival''' ({{Avatarian|s uh r - v eye v uh l -|Survival}}) is the first book of ''[[Avatar: Seven Havens]]'', created by [[Michael Dante DiMartino]] and [[Bryan Konietzko]]. The season was released on [[Paramount Global#Paramount+|Paramount+]] and consists of thirteen [[List of Avatar: Seven Havens episodes|episodes]] released in four batches, beginning with "[[On the Horizon]]", "[[Into the Storm]]", and "[[The Order]]" on October 9, 2026, and concluding on October 30.&lt;ref name="BC" /&gt;&lt;ref name="Variety2" /&gt;
+
+== Overview ==
+''Set in a world shattered by a devastating Cataclysm, ''Avatar: Seven Havens'' follows Pavi, a young earthbender who discovers she's the new Avatar after Korra, only to find that in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, Pavi and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse.''&lt;ref name="Polygon"&gt;{{Cite web |url=https://www.polygon.com/avatar-seven-havens-episode-titles-exclusive-reveal/ |title=We've got the reveal of Avatar: Seven Havens' episode titles |author=Jake Kleinman |date=September 28, 2026 |publisher=Polygon |accessdate=September 28, 2026 }}&lt;/ref&gt; 
+
+== Cast ==
+=== Starring ===
+* [[Saheli Khan]] — [[Pavi]]
+* [[Aishu Devan]] — [[Nisha]]
+* [[Major Curda]] — [[Jae]]
+* [[Akshay Khanna]] — [[Karthik]]
+* [[Sakina Jaffrey]] — [[Agam]]
+
+=== Also starring ===
+* [[Dee Bradley Baker]] — [[Geet]] / [[Ruhi]]
+* [[Darren Barnet]] — [[Daemin]]
+* [[Eric Bauza]] — [[Jin-Woo]] / Pich / [[Kosal]] / [[Kuzon (envoy)|Kuzon]] / [[Pudding guy]]
+* [[Melody Butiu]] — [[Malika]]
+* [[Tobit Raphael Capati]] — [[Ulan]]
+* [[Nia Castro]] — [[Amow]]
+* [[Yung-I Chang]] — [[Min-Ho]]
+* Brycen Hall — Ping
+* [[Xanthe Huynh]] — [[Lan]]
+* [[Clyde Kusatsu]] — Commander [[Bountan]]
+* Sarah Anne — [[Fang (Elloran)|Fang]]
+* [[Kimberly Woods]] — [[Uki]] / [[Lulu]]
+* [[Anjali Bhimani]] — [[Tala]] / [[Saumya]]
+* [[Zehra Fazal]] — [[Shilpa]]
+* [[Andrew Kishino]] — [[Hamka]]
+* [[Topher Ngo]] — [[Datu]]
+* [[Jennifer Sun Bell]] — [[Kayoko]]
+* Tiana Camacho — [[Ahnah]]
+* Osric Chao — [[Molin]]
+* Robbie Daymond — [[Kallik (Uki's father)|Kallik]]
+* [[Dianne Doan]] — [[Zi]]
+* Gary Farmer — [[Toklo]]
+* [[Tania Gunadi]] — [[Tanushree]]
+* June Angela — Dr. [[Jia]]
+* Sean T. Krishnan — [[Varun]] / [[Champa]] / [[Pramodh]]
+* Will Choi — [[Ikaika]]
+* [[Cia Court]] — [[Korra]]
+* Sunkrish Bala — [[Rehan]]
+* [[Jennie Kwan]] — [[Yeshe]]
+* Caleb Yen — [[Nobuo]]
+
+== Released episodes ==
+{| style="border: 1px solid #611e03" cellpadding="0" cellspacing="0"
+|-
+| {{Episode box
+| series   = 4
+| number   = 101
+| name     = On the Horizon
+| image    = On the Horizon.png
+| airdate  = October 9, 2026
+| writer   = [[Sehaj Sethi]]
+| director = [[Kenji Ono]]
+| summary  = During a festival celebrating the Avatar's demise, an orphan girl struggles to stay hidden until she meets a dutiful airbender.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 102
+| name     = Into the Storm
+| image    = Into the Storm.png
+| airdate  = October 9, 2026
+| writer   = [[Chad Quandt]]
+| director = [[Jen Bennett]]
+| summary  = When a massive storm strikes Ellora, Team Avatar unites to save their home and encounters a strange entity.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 103
+| name     = The Order
+| image    = The Order.png
+| airdate  = October 9, 2026
+| writer   = [[M. Willis]]
+| director = [[Jasmine Goggins]]
+| summary  = Being the Avatar brings immense responsibility. Pavi feels overwhelmed and misses her friends. Jae discovers a secret organization and faces a life-altering decision.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 104
+| name     = The Faceless
+| image    = Faceless.png
+| airdate  = October 16, 2026
+| writer   = [[Lauren Bradley]]
+| director = [[Kenji Ono]]
+| summary  = Team Avatar looks for a missing bender, leading them into a dangerous confrontation with a team of bandits.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 105
+| name     = The One Left Behind
+| image    = Nisha and Pavi investigating Karthik.png
+| airdate  = October 16, 2026
+| writer   = [[Jennifer Cho Suhr]]
+| director = [[Kenji Ono]]
+| summary  = While Jae and Karthik investigate rumors that endanger the girls, Pavi and Nisha sneak into Karthik's office to look for answers about their parents.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 106
+| name     = Night of the Afflicted
+| image    = Surrounded by the Afflicted.png
+| airdate  = October 16, 2026
+| writer   = [[Peter H. Lee]]
+| director = [[Jen Bennett]]
+| summary  = Karthik, Nisha, and Pavi must quell a mass panic amongst the Afflicted in the hospital. Meanwhile, Jae deals with unrest in the Bending Brigade.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 107
+| name     = What Lies Beneath
+| image    = Team Avatar looking at what lies beneath.png
+| airdate  = October 23, 2026
+| writer   = [[M. Willis]]
+| director = [[Jasmine Goggins]]
+| summary  = Who wants to meditate when there's a mystery to solve? Team Avatar follows a hunch down to the Old World Ruins beneath Ellora. They discover a strange Old World facility and an old friend.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 108
+| name     = The Envoys: Part One
+| image    = State dinner at Ellora.png
+| airdate  = October 23, 2026
+| writer   = Grant Jossi
+| director = [[Jen Bennett]], Michael Chang
+| summary  = Ellora hosts Envoys from other Havens with hopes to receive aid from their estranged neighbors. Nisha takes a Trial to determine her future as an Avatar, while Pavi looks for clues about her past.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 109
+| name     = The Envoys: Part Two
+| image    = Agam confronts Kayoko.png
+| airdate  = October 23, 2026
+| writer   = [[Lauren Bradley]]
+| director = [[Jasmine Goggins]]
+| summary  = When the Haven Envoys are attacked, Nisha reveals herself as the world's protector, the Avatar. Meanwhile, Pavi desperately fights an Anomaly beneath Ellora.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 110
+| name     = Ghosts and Spirits
+| image    = Ghosts and Spirits.png
+| airdate  = October 30, 2026
+| writer   = [[Jennifer Cho Suhr]]
+| director = [[Kenji Ono]]
+| summary  = With Ellora under lockdown, Pavi steals away to the Eastern Outskirts and finally discovers her old home. Meanwhile, out in the Harshlands, Nisha makes a new spirit friend, who leads her to unlock a memory she wishes she could forget.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 111
+| name     = Battle of the Ruins
+| image    = Battle of the Ruins.png
+| airdate  = October 30, 2026
+| writer   = [[Peter H. Lee]]
+| director = Michael Chang
+| summary  = Pavi and Nisha find shelter with the Faceless, but their future with the bandits is quickly left in doubt. Jae discovers Kayoko's disastrous plan and must reach the girls before it's too late!}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 112
+| name     = The Dome
+| image    = Facing the dome.png
+| airdate  = October 30, 2026
+| writer   = [[Sehaj Sethi]]
+| director = [[Jasmine Goggins]]
+| summary  = The battle for Ellora begins! Jae frees the White Lotus while Pavi and Nisha work to keep the dangerous Energy Dome from destroying the Haven.}}
+|-
+| {{Episode box
+| series   = 4
+| number   = 113
+| name     = The Root Chakra
+| image    = The Root Chakra.png
+| airdate  = October 30, 2026
+| writer   = [[Chad Quandt]]
+| director = [[Kenji Ono]], [[Alexandra Chiu]]
+| summary  = The fight for Ellora reaches its momentous conclusion, but powerful revelations from the past threaten to tear Pavi and Nisha apart.}}
+|}
+
+== Trivia ==
+* Book One: Survival's premiere date of October 9, 2026 was the original release date for ''[[Avatar Aang: The Last Airbender]]'' before the latter was pushed forward to July 25.&lt;ref name="Variety3"&gt;{{Cite web |url=https://variety.com/2025/film/news/legend-of-aang-the-last-airbender-release-date-october-2026-1236400411/ |title=‘The Legend Of Aang: The Last Airbender’ Pushed to October 2026 and 'Teenage Mutant Ninja Turtles: Mutant Mayhem' Sequel Delayed to September 2027 |author=Jazz Tangcay |date=May 16, 2025 |publisher=Variety |accessdate=September 17, 2026 }}&lt;/ref&gt;
+
+== References ==
+{{Reflist}}
+
+[[es:Libro Uno: Supervivencia]]
+[[ru:Книга 1: Выживание]]
+[[Category:A to Z]]
+[[Category:Book One: Survival|*]]
+[[Category:Real world]]
+[[Category:Recent releases]]</text>
+      <sha1>a26v0cd6azn2b97z2v9fiaugmlxmen8</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>On the Horizon</title>
+    <ns>0</ns>
+    <id>1425802</id>
+    <revision>
+      <id>3049324</id>
+      <parentid>3049256</parentid>
+      <timestamp>2026-10-27T14:17:43Z</timestamp>
+      <contributor>
+        <username>Dcasawang1</username>
+        <id>1040506</id>
+      </contributor>
+      <comment>+ link</comment>
+      <origin>3049324</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="15872" sha1="3cufnei2qc4ugfbc93nqnfcbnsv1hue" xml:space="preserve">{{Icons|real}}
+
+{{Quote|ellora|You can't have found the Avatar because… I already have.|[[Karthik]] to [[Jae]].}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|ah n / dh uh / h uh r eye z uh n -|On the Horizon}}&lt;ref name="BC"&gt;{{Cite web |url=https://bleedingcool.com/tv/avatar-seven-havens-book-one-survival-episode-titles-revealed/ |title=Avatar: Seven Havens: Book One: "Survival" Episode Titles Revealed |date=September 28, 2026 |accessdate=October 8, 2026 |publisher=BleedingCool }}&lt;/ref&gt;&lt;br /&gt;"On the Horizon"
+| image    = On the Horizon.png
+| book     = Survival
+| episode  = 1
+| date     =
+| writer   = [[Sehaj Sethi]]
+| director = [[Kenji Ono]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 101
+| prev     = "[[The Last Stand]]"
+| next     = "[[Into the Storm]]"
+}}"'''On the Horizon'''" is the first [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the first episode overall of the series. It was released on October 9, 2026, alongside "[[Into the Storm]]" and "[[The Order]]".&lt;ref name="BC" /&gt;
+
+== Overview ==
+''During a festival celebrating the Avatar's demise, an orphan girl struggles to stay hidden until she meets a dutiful airbender''.&lt;ref name="IMDb"&gt;{{Cite web |url=https://www.imdb.com/title/tt35859384/?ref_=nm_knf_epp_sm_1 |title="Avatar: Seven Havens" On the Horizon (TV Episode 2026) |accessdate=October 8, 2026 |publisher=IMDb }}&lt;/ref&gt;
+
+== Summary ==
+[[File:On the Horizon.png|thumb|left|200px|[[Pavi]] traveling through the [[Harshlands]] with her [[cat monkey]], [[Geet]], on her way to [[Ellora]].]]
+
+A young girl named [[Pavi]] travels through the desolate Harshlands with her [[cat monkey]], [[Geet]]. On her way to the city of [[Ellora]], she encounters a small [[crystal beetle]] that got separated from its family. After suggesting an unusually long name for the creature, Pavi decides to call him [[Sang]]. Introducing herself and Geet, she takes the beetle with her as she continues toward Ellora.
+
+Meanwhile, within the fortified city, members of the [[Bending Brigade]] are preparing for the annual [[anti-Avatar festival]]. Among them is [[Jae]], who travels on his [[air skimmer]], inspecting the city's defenses and storm gutters while greeting residents along the way. He passes by [[Lulu]], a [[mochi]] seller, and asks her to save some food for him, leaving her flustered. Jae subsequently meets his fellow Brigade members, [[Uki]], [[Lan]], and [[Daemin]], who are eager to attend the festival and eat [[Cuisine in the World of Avatar#Ellora|lotus fritters]]. However, Jae reminds them that they are still on duty and insists that they continue their patrol. As the squad prepares to move on, a section of the city's aqueduct bursts, causing water to spill out. They swiftly respond to the incident by using their bending abilities to repair the damaged canal and restore the flow. Once the repairs are completed, Jae prepares to resume patrolling, while his companions again suggest taking a break to enjoy the festivities.
+
+Having witnessed the incident, Pavi begins searching through discarded items for something to eat. An elderly woman named [[Agam]] notices her and Geet hiding nearby and leaves a box of kachoris where they can find it. After Agam walks away, Pavi retrieves the box and departs with Geet. She subsequently exits the city and returns to [[Pavi's cave|her cave]], bringing Sang with her. She introduces the crystal beetle to [[Pavi's rock friends|her rock friends]] living there, but Sang remains unhappy. Pavi realizes that he misses his family and decides to search for them, telling Geet that family is the most important thing. She leaves the cave with her companions to begin the search.
+
+[[File:Bending Brigade visits Malika.png|thumb|right|200px|The [[Bending Brigade]] visits [[Malika]]'s home to recruit her son [[Ulan]].]]
+
+Elsewhere in Ellora, senior members of the Bending Brigade arrive at the home of a woman named [[Malika]], whose son, [[Ulan]], possesses bending abilities. Commander [[Bountan]] informs Malika that Elloran law requires all benders to join the Brigade, but she refuses to allow her son to leave. Captain [[Karthik]], who has accompanied Bountan, intervenes and reminds Malika of Ellora's guiding principles. He explains that the Brigade's numbers have been declining and that the city needs additional benders to maintain its defenses. He speaks to Malika about her son's ability to protect the people of Ellora and the importance of her contribution to the city's survival. Following their conversation, Malika agrees to let Ulan accompany the Brigade, and the boy leaves with its members.
+
+Jae and his squad continue their patrol, looking for additional tasks to complete before the festival begins. However, they discover that the necessary preparations have already been finished. As Jae argues with his companions about their duties, Captain Karthik approaches the group. Jae raises his concerns about the Avatar and the destruction caused by the [[Cataclysm]], arguing that their ancestors were unprepared when the Avatar failed humanity, but Karthik assures him that the Avatar poses no immediate threat to Ellora. He instructs the four Brigade members to end their patrol and enjoy the festival. Jae accepts the order, and the group departs to join the celebrations.
+
+[[File:Korra theater play.png|thumb|left|200px|A play is performed during the [[anti-Avatar festival]] to celebrate the demise of [[Avatar]] [[Korra]].]]
+
+Meanwhile, Pavi discovers that Sang's family has been captured by a young merchant named [[Amow]], who intends to sell the crystal beetles. She follows her with Geet, arriving as the anti-Avatar festival is underway. Among the festivities is a theatrical performance depicting [[Avatar]] [[Korra]] as a monstrous figure attacking humanity. Performers representing the [[Bending arts|four elements]] confront and defeat her, drawing cheers from the assembled spectators. The performance also recounts the devastation of the Cataclysm and the subsequent establishment of the [[Seven Havens]], which were founded by survivors seeking refuge in the transformed world. Ellora is presented as the haven of wind and sand, and the crowd joins in repeating the city's motto. Watching the performance, Jae and his companions discuss the Avatar, with Uki boasting that she could have defeated Korra herself.
+
+While searching for Sang's family, Pavi finds Amow selling the captured crystal beetles. She approaches and demands that she release them; Amow refuses and mocks her appearance. Pavi argues that the beetles belong with their family rather than being sold, and the confrontation escalates as she attempts to take the bag containing them. During the struggle, Sang bites Amow on the nose, sending the bag flying and shattering the jars, which releases the beetles into the panicking crowd. Amid the commotion, Pavi uses [[earthbending]] to save Sang from being stepped on, allowing him to reunite with his family.
+
+[[File:Jae looking at Pavi.png|thumb|right|200px|[[Jae]] introduces himself to [[Pavi]].]]
+
+Having noticed Pavi's earthbending nearby, Jae approaches Pavi, but she flees before he can apprehend her. The pursuit leads them through the festival and eventually out of Ellora. As they move farther from the city, the weather deteriorates and a sandstorm begins to sweep across the landscape. Pavi continues running despite Jae's attempts to call her back, eventually seeking shelter among the [[Korra Market|ruins]] of the Old World, with Jae following her. He tries to persuade her to return to Ellora with him before the storm worsens. When Pavi refuses to approach Jae, he explains that bending abilities have become increasingly rare, with fewer benders being born each year. He promises not to reveal her abilities to anyone if she agrees to accompany him back to the city. As Pavi continues keeping her distance, Jae introduces himself, sharing several personal details in an attempt to strike a conversation. He tells her that he never makes promises he cannot keep and assures Pavi that they can go their separate ways once they reach Ellora.
+
+Before the two can leave the ruins, the storm intensifies and a powerful tornado forms nearby. The violent winds lift Pavi and Jae off the ground, sending them flying in different directions. Jae gets trapped beneath fallen rocks, and Pavi attempts to free him using her earthbending while struggling against the wind. As she tries to reach him, a massive structure is carried toward them by the tornado. To protect herself and Jae, Pavi suddenly uses [[airbending]]. Jae is astonished; having watched her bend both earth and air, he realizes that she might be the Avatar. Pavi frees him and, mimicking Jae’s airbending moves, dispels the tornado alongside him.
+
+[[File:Jae recovers Pavi from the Harshlands.png|thumb|left|200px|[[Jae]] prepares to carry an unconscious [[Pavi]] back to [[Ellora]].]]
+
+Pavi subsequently loses consciousness, and Jae rushes to her to check whether she is still alive. After confirming that she is breathing, he carries her back to Ellora, bringing her to the Brigade's infirmary. He seeks out Captain Karthik and asks him whether the Avatar is truly the only person capable of bending more than one element. Karthik confirms it and questions Jae's sudden interest in the subject. Jae explains that he has always believed that the Avatar's return would bring further destruction to the world, but that he has encountered something that he cannot explain.
+
+After Karthik assures him that they can speak privately, Jae reveals the unconscious Pavi. The captain reacts with alarm upon seeing the girl and immediately asks where Jae found her. Jae recounts their encounter at the festival, his pursuit of Pavi into the Harshlands, and their experience with the tornado. He explains that Pavi initially used earthbending before unexpectedly producing airbending to save them from the flying debris. Karthik questions the certainty of what he witnessed, to which Jae insists that he saw the girl bend both elements.
+
+[[File:Pavi and Nisha meet.png|thumb|right|200px|[[Pavi]] meets [[Nisha]].]]
+
+During their conversation, Karthik speaks about the Avatar's former role in the world and acknowledges that humanity is not prepared for their return. He nevertheless suggests that the world may need the Avatar again. Despite Jae's account, Karthik insists that Pavi cannot possibly be the Avatar and tells him that he must have been mistaken. Jae protests, pointing out that no one other than the Avatar should be able to bend two elements, prompting Karthik to reveal that he has already found the Avatar.
+
+While both members are occupied with their conversation, Pavi regains consciousness and quietly leaves the infirmary. She wanders through the [[Bending Compound|Brigade Compound]] until she encounters another young girl practicing her bending abilities, but with all four elements. As Pavi approaches, she discovers that the girl, [[Nisha]], looks exactly like her. The two girls stop and stare at one another.
+
+== Credits ==
+* '''Written by:'''
+** [[Sehaj Sethi]]
+
+* '''Directed by:'''
+** [[Kenji Ono]]
+
+* '''Starring:'''
+** [[Major Curda]] - [[Jae]]
+** [[Sakina Jaffrey]] - [[Agam]]
+** [[Saheli Khan]] - [[Pavi]]
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring:'''
+** [[Dee Bradley Baker]] - [[Geet]]
+** [[Darren Barnet]] - [[Daemin]]
+** [[Eric Bauza]]:
+*** [[Jin-Woo]]
+*** Pich
+** [[Melody Butiu]] - [[Malika]]
+** [[Tobit Raphael Capati]] - [[Ulan]]
+** [[Nia Castro]] - [[Amow]]
+** [[Yung-I Chang]] - [[Min-Ho]]
+** Brycen Hall - Ping
+** [[Xanthe Huynh]] - [[Lan]]
+** [[Clyde Kusatsu]] - Commander [[Bountan]]
+** Sarah Anne - [[Fang (Elloran)|Fang]]
+** [[Kimberly Woods]]:
+*** [[Uki]]
+*** [[Lulu]]
+* '''Additional voices''': 
+** Darren Barnet - Crowd / Airbenders / Firebenders
+** Eric Bauza - One guy in the crowd / Crowd / Airbenders / Firebenders
+** Melody Butiu - Airbenders / Crowd
+** Tobit Raphael Capati - Kid / Earth kid / Kids / Crowd
+** Nia Castro - Air kid / Kids
+** Yung-I Chan - Citizen / Elloran / Kids / Crowd
+** Xanthe Huynh - Fire kid / Elloran kid / Kids / Crowd
+** Clyde Kusatsu - Crowd / Airbenders / Firebenders
+** Sarah Anne - Water kid / Kids
+** Kimberly Woods - Captain / Crowd / Airbenders / Firebenders
+
+== Production notes ==
+=== Transcript ===
+{{Main|Transcript:On the Horizon}}
+
+=== Translations ===
+{{Main|Translations in Avatar: Seven Havens#.22On_the_Horizon.22|Translations in Avatar: Seven Havens}}
+
+=== Series continuity ===
+* The episode takes place roughly 225 years after "[[The Last Stand]]", placing it in 399 [[History of the World of Avatar#Dates|AG]].&lt;ref name="Polygon"&gt;{{Cite web |url=https://www.polygon.com/avatar-seven-havens-team-reveals-the-sequels-timeline-after-korra-and-much-more/ |title=Avatar: Seven Havens team reveals the sequel's timeline after Korra and more |accessdate=September 9, 2026 |publisher=Polygon }}&lt;/ref&gt;
+
+=== Character revelations ===
+* Pavi, an earthbender accompanied by a cat monkey companion named Geet, lives alone on the outskirts of Ellora.
+* A cataclysm left the world in ruins, and from the destruction, humanity formed the Seven Havens. The world attributes the apocalypse to the now feared Avatar Korra.
+* Jae, an airbender is a squad leader to waterbender Daemin, firebender Uki, and earthbender Lan, in an organization called the Bending Brigade, an Elloran force dedicated to protecting the city. Bountan, a firebender, is a commander and Karthik, an airbender, is a captain.
+* It is Elloran law that all benders must join the Bending Brigade, including children. Ulan is recruited.
+* Pavi is discovered to be the Avatar by Jae after he witnesses her bend both earth and air. Nisha, another child who is identical to her, was also discovered to be the Avatar by Captain Karthik.
+
+=== Goofs ===
+* In the audio description, Karthik is referred to as "Karlik".
+* The number {{Avatarian|942|942}} – "942" – seen on a door, is horizontally mirrored.
+
+=== Trivia ===
+* "On the Horizon" is the first episode in the ''[[Avatar Legends]]'' animated franchise to begin with a cold open.
+* When writing the opening moments of the episode, [[Sehaj Sethi]] decided against using dialogue to introduce audiences to the series' setting and protagonist, instead choosing to have the episode's inciting incident being Pavi's act of saving Sang, both to reflect her overarching character through a comparatively minor act, as well as to give director [[Kenji Ono]] and his team the opportunity to better depict such concepts visually.&lt;ref name="BtE-173"&gt;{{Cite podcast|BtE|173}}&lt;/ref&gt;
+* According to Sethi, Pavi's rock friend that is allergic to the kachori is specifically gluten free.&lt;ref name="NYCC-2026"&gt;{{Cite web |url=https://www.youtube.com/watch?v=ReZKGkacazw |title=Avatar: Seven Havens {{!}} New York Comic Con 2026 Panel |author=Avatar Legends |date=October 9, 2026 |publisher=YouTube |accessdate=October 12, 2026 }}&lt;/ref&gt;
+* In the initial storyboards, the actor portraying Korra during the festival was flogged to a greater extent than in the final episode.&lt;ref name="BtE-173" /&gt;
+* The conflict of Ellora conscripting its bending citizenry for the Brigade in the face of declining birth rates of benders was intended by Sethi to show how there were no easy answers for the issue to the audience, to the point that Sethi and series co-creator [[Bryan Konietzko]] had a heated argument over the topic.&lt;ref name="BtE-173" /&gt;
+* The poster of Korra seen in the Old World market was using the Avatar's likeness to advertise energy drinks.&lt;ref name="BtE-173" /&gt;
+
+== References ==
+{{Reflist}}
+
+[[es:En el Horizonte]]
+[[ru:На_горизонте]]
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>3cufnei2qc4ugfbc93nqnfcbnsv1hue</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Into the Storm</title>
+    <ns>0</ns>
+    <id>1425808</id>
+    <revision>
+      <id>3048813</id>
+      <parentid>3047038</parentid>
+      <timestamp>2026-10-25T15:50:23Z</timestamp>
+      <contributor>
+        <username>Matik7</username>
+        <id>3465513</id>
+      </contributor>
+      <comment>+PL</comment>
+      <origin>3048813</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="15190" sha1="eerntfwpgfp2jcdjcyzpc1a3302ohbc" xml:space="preserve">{{Icons|real}}
+:''This article is about the episode of ''[[Avatar: Seven Havens]]''. For the episode of ''[[Avatar: The Last Airbender]]'', see "[[The Storm]]". For other similar uses, see [[Storm (disambiguation)]].''
+
+{{Quote|ellora|For now, can we start with me just being your, um, friend?"&lt;br /&gt;"Better idea. Do you wanna be my sister?|[[Pavi]] and [[Nisha]] deciding to stay together as sisters.}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|i n t oo / dh uh / s t aw r m -|Into the Storm}}&lt;ref name="BC"&gt;{{Cite web |url=https://bleedingcool.com/tv/avatar-seven-havens-book-one-survival-episode-titles-revealed/ |title=Avatar: Seven Havens: Book One: "Survival" Episode Titles Revealed |date=September 28, 2026 |accessdate=October 8, 2026 |publisher=BleedingCool }}&lt;/ref&gt;&lt;br /&gt;"Into the Storm"
+| image    = Into the Storm.png
+| book     = Survival
+| episode  = 2
+| date     =
+| writer   = [[Chad Quandt]]
+| director = [[Jen Bennett]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 102
+| prev     = "[[On the Horizon]]"
+| next     = "[[The Order]]"
+}}"'''Into the Storm'''" is the second [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the second of the overall series. It was released October 9, 2026, alongside "[[On the Horizon]]" and "[[The Order]]".&lt;ref name="BC" /&gt;
+
+== Overview ==
+''When a massive storm strikes Ellora, Team Avatar unites to save their home and encounters a strange entity''.&lt;ref name="IMDb"&gt;{{Cite web |url=https://www.imdb.com/title/tt35871339/?ref_=nm_knf_epp_sm_2 |title="Avatar: Seven Havens" Into the Storm (TV Episode 2026) |accessdate=October 8, 2026 |publisher=IMDb }}&lt;/ref&gt;
+
+== Summary ==
+[[File:Bending Brigade cadet training.png|thumb|left|200px|A disguised [[Nisha]] cleaning up during a daily [[earthbending training|earthbending training]] session.]]
+
+In the center of [[Ellora]], a group of young cadets practices [[earthbending]] at the [[Bending Brigade]] [[Bending Compound|Compound]], launching rocks at training dummies. A young girl named [[Nisha]] crawls behind them, as she collects the scattered stones to clean up the training grounds. When one of the cadets fails to launch a rock at his target, Nisha secretly bends it herself, striking the dummy and knocking off its head. Having observed the training session from a distance, Captain [[Karthik]] dismisses the cadets, telling them to enjoy the [[anti-Avatar festival]]. After the cadets leave, he reprimands Nisha for using her [[Bending arts|bending abilities]] where others might see her. Nisha asks whether she can attend the festival as well, but Karthik refuses, insisting that she must remain at the compound for her own safety. She protests that, as the [[Avatar]], she should be helping people rather than remaining hidden, but Karthik remains adamant and leaves for the festival.
+
+Left alone at the compound, Nisha watches the festivities from a balcony alongside her [[cat monkey]], [[Ruhi]]. Subsequently making her way into the garden, she begins practicing her bending abilities against a statue, eventually destroying it by using [[firebending]], [[waterbending]], [[airbending]], and earthbending in succession. Unbeknownst to her, [[Pavi]], who had awakened in the compound after being rescued from the [[Harshlands]] by [[Jae]], has been watching her. When Nisha notices Pavi, both girls stare at each other in surprise, questioning why they look identical. They begin to consider the possibility that they might be twins, while Pavi points out that she witnessed Nisha bending all four elements.
+
+[[File:Nisha and Pavi demonstrate their firebending to each other.png|thumb|right|200px|[[Nisha]] and [[Pavi]] demonstrate their [[firebending]] to each other, revealing both as identical sisters and two [[Avatar]]s.]]
+
+Nisha questions Pavi about her abilities, to which she initially attempts to deny being the Avatar. Promising to keep her secret, Nisha explains that Karthik found her three years ago and has since been secretly training her. She further reveals that she has no recollection of her life prior to meeting the captain. Pavi admits that she likewise cannot remember her early childhood, leading the girls to conclude that they are twin sisters who were separated when they were younger. As they continue talking, Nisha asks Pavi to demonstrate her bending abilities. Pavi initially agrees to use only earthbending, but eventually matches Nisha's firebending after she demonstrates it. The experience triggers a shared memory of the two girls as younger children, playing together by passing a ball of water between them using waterbending.
+
+Nisha notices that Pavi is missing her left leg and asks her about it; she explains that she was born that way. The sisters subsequently begin playing tag around the garden, afterward lying on the ground together and discussing how they could both be the Avatar, as they are traditionally a single individual. Their conversation is interrupted when Karthik and Jae arrive, having discovered that Pavi is no longer in the infirmary. Both members are confronted with the unexpected discovery that Nisha has an identical twin, who can also bend multiple elements.
+
+Inside the compound, Karthik offers Pavi a cup of [[tea]], asking her to demonstrate her abilities. Pavi bends the cup and then the tea inside it, confirming that she possesses control over more than one element. Karthik acknowledges that both girls appear to be Avatars, while Jae struggles to understand how the Avatar could have returned, let alone as two separate individuals. When Pavi remarks that the previous Avatar was responsible for destroying the [[Earth|world]], Karthik explains that much of the world's history has been lost since the [[Cataclysm]], but that the disaster is widely attributed to Avatar [[Korra]]. Nevertheless, he believes that the Avatar can help humanity, showing the girls a scroll depicting previous Avatars, including [[Aang]], [[Roku]], and [[Kyoshi]]. Karthik explains that, as far as he knows, there has never been an instance of twin Avatars.
+
+[[File:Karthik invites Pavi.png|thumb|left|200px|Captain [[Karthik]] attempts to convince [[Pavi]] to train alongside [[Nisha]] as the [[Avatar]]s.]]
+
+Karthik subsequently offers to train Pavi alongside Nisha, suggesting that they work together to develop their abilities. However, Pavi is reluctant to accept, insisting that Nisha is already capable of fulfilling the Avatar's responsibilities without her. Overwhelmed by the prospect of becoming involved in the affairs of Ellora, she attempts to leave the compound and return to her previous life. Before she can depart, alarms begin sounding throughout the city, warning that a powerful storm is approaching. The inhabitants of Ellora prepare for its arrival as earthbenders stationed along the city's inner walls use their abilities to slide the enormous gates into place, sealing the settlement against the approaching winds.
+
+Karthik immediately begins organizing the Bending Brigade's response, ordering its members to take their positions and reinforce the city's defenses. Before allowing Jae to rejoin his squad, he makes him promise not to reveal the existence of the two Avatars. Karthik also instructs Nisha and Pavi to remain inside the compound, where they will be protected from the storm. Nisha follows him and repeatedly asks to be allowed to help defend the city, but he refuses, ordering her to stay behind. Despite his instructions, Nisha eventually mounts Ruhi and rides into the storm, determined to assist the people of Ellora, while Pavi initially remains behind.
+
+As the storm reaches the city, powerful winds sweep through Ellora, accompanied by heavy rain and frequent lightning strikes. Members of the Bending Brigade are deployed throughout the settlement, using their bending abilities to reinforce structures, protect residents, and prevent further damage. During the storm, a tower is struck by lightning, causing it to collapse toward a group of people below. Nisha arrives and uses her bending abilities to barely halt the falling structure, preventing it from crushing the residents. However, another lightning strike damages a nearby wall, sending Nisha falling to the ground amid the destruction.
+
+[[File:Ulan.png|thumb|right|200px|[[Ulan]] admits to [[Pavi]] that he is afraid but still wants to protect the residents of [[Ellora]].]]
+
+Meanwhile, Pavi attempts to leave Ellora through the city's defenses and return to the Harshlands. As she makes her way toward the outer wall, she notices [[Ulan]], the young waterbender whom the Bending Brigade had recently recruited, using waterbending to extinguish a fire. Despite appearing frightened by the storm, he admits that he wants to help the surrounding residents. After witnessing his actions and those of other young benders participating in the defense, Pavi abandons her attempt to flee and heads back into Ellora to find Nisha.
+
+The storm continues to intensify as a massive, dark cloud advances toward the settlement. Along the city's perimeter, Brigade earthbenders struggle to keep the gates secured against the increasing force of the winds. Jae reunites with [[Daemin]], [[Lan]], and [[Uki]], joining the efforts to reinforce the defenses. Waterbenders draw ice from their casks and use it to strengthen sections of the wall, but the fortifications begin breaking apart under the storm's pressure. Despite the combined efforts of the Brigade, the Ellora’s defenses are gradually overwhelmed, as the storm continues spreading destruction throughout the city.
+
+Amid the chaos, an unusual red energy begins spreading across the ground, gathering in the center of the settlement. As the energy intensifies, a [[Anomaly|mysterious entity]] emerges, taking the form of a floating, diamond-shaped object surrounded by crackling red lightning. It rises above the ground and begins [[Anomaly's attacks on Ellora#First attack|moving through Ellora]], releasing powerful bursts of energy as it advances. Commander [[Bountan]] encounters the entity and attempts to flee, but quickly gets cornered and struck by one of its attacks. The entity subsequently continues toward Nisha, who attempts to defend herself using firebending, to little effect.
+
+[[File:Attack of the Anomaly.png|thumb|left|200px|[[Nisha]] and [[Pavi]] confront the [[Anomaly|mysterious entity]].]]
+
+Pavi arrives and joins Nisha in confronting the entity. Working together, the sisters use earthbending to raise a large stone barrier in its path, apparently stopping its advance. However, the entity penetrates the obstruction and releases a powerful blast of energy that strikes both girls. The attack transports them into a strange environment filled with red sand, where they experience a series of fragmented visions connected to their forgotten childhood. Among the images they witness are a child falling into an unidentified place and a city being destroyed. The visions offer glimpses of events from their past, although the sisters are unable to grasp their full meaning or the circumstances surrounding their separation.
+
+When Pavi and Nisha regain consciousness, they find themselves back in Ellora, with the entity having disappeared, leaving behind dark, scorched patterns resembling its distinctive shape on the ground. Now gone, the storm rapidly subsides, and the enormous clouds surrounding the settlement begin to disperse. As the weather clears, the city's gates are lowered and the inhabitants emerge to survey the damage left behind. Numerous structures have been damaged or destroyed, and the Brigade begins assessing the destruction.
+
+[[File:Karthik praises Pavi and Nisha.png|thumb|right|200px|[[Karthik]] praises [[Nisha]] and [[Pavi]] for the [[Anomaly]]'s disappearance.]]
+
+Karthik eventually finds Pavi and Nisha together and thanks them for confronting the Anomaly, before instructing them to return to the compound. Elsewhere, Bountan is discovered in a severely disturbed state following his encounter with the mysterious entity. Apparently unable to recover from the experience, he repeatedly warns that something is approaching. 
+
+Before returning to the compound, Nisha asks Pavi whether she will remain with her and share the responsibilities of being the Avatar, to which Pavi agrees. She also wishes to be Nisha's friend, to which Nisha responds that they are sisters, and the two embrace as Pavi begins to cry. Afterward, they mount their respective cat monkeys and race back together to the compound, leaving the damaged city behind them.
+
+== Credits ==
+* '''Written by:'''
+** [[Chad Quandt]]
+
+* '''Directed by:'''
+** [[Jen Bennett]]
+
+* '''Starring:'''
+** [[Major Curda]] - [[Jae]]
+** [[Saheli Khan]] - [[Pavi]]{{#tag:ref|Also credited separately as Young Pavi.|group = nb}}
+** [[Aishu Devan]] - [[Nisha]]{{#tag:ref|Also credited separately as Young Nisha.|group = nb}}
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring:'''
+** [[Dee Bradley Baker]]:
+*** [[Geet]]
+*** [[Ruhi]]
+** [[Darren Barnet]] - [[Daemin]]
+** [[Tobit Raphael Capati]] - [[Ulan]]
+** [[Xanthe Huynh]] - [[Lan]]
+** [[Clyde Kusatsu]] - Commander [[Bountan]]
+** Sarah Anne - [[Fang (Elloran)|Fang]]
+
+* '''Additional voices:'''
+** Darren Barnet - Ellorans / Bending cadets
+** Tobit Raphael Capati - Bending cadet #1 / Bending cadets
+** Major Curda - Elloran #2 / Ellorans / Bending cadets
+** Zehra Fazal - Bending cadet #3 / Bending cadet #4 / Masked Elloran woman
+** Xanthe Huynh - Elloran #1 / Ellorans / Bending cadets
+** Akshay Khanna - Ellorans / Bending cadets
+** Clyde Kusatsu - Ellorans / Bending cadets
+** Sarah Anne - Bending cadet #5 / Elloran girl
+** [[Kimberly Woods]] - Lucky cadet / Bending cadet #2 / Bending cadets
+
+== Production notes ==
+=== Translations ===
+{{Main|Translations in Avatar: Seven Havens#.22Into_the_Storm.22|Translations in Avatar: Seven Havens}}
+
+=== Character revelations ===
+* Three years ago, Pavi, through an unknown incident, was separated from Nisha and left to fend for herself in the Harshlands. Nisha, around the same time, was found by Captain Karthik. Under the guise of being the latter's nonbending assistant, she was put under training and protection of the White Lotus.
+* Pavi and Nisha discover they have memories of their childhood together.
+
+=== Goofs ===
+* [[Lulu]]'s shop can be seen twice during the episode. However, its door is changed in comparison to the first episode: It is missing the [[Avatarian]] writing ({{Avatarian|526|526}} – 526).
+* When Karthik is talking to Pavi and Nisha after the defeat of the Anomaly, the line-art of Pavi's cloak can be seen to extend through her broach.
+
+=== Trivia ===
+* On episode 174 of ''[[Avatar: Braving the Elements]]'', [[Janet Varney]] wrote episode recaps for both [[Saheli Khan]] and [[Aishu Devan]] to read in the voices of their respective characters.&lt;ref name="BtE-174"&gt;{{Cite podcast|BtE|174}}&lt;/ref&gt;
+
+== Notes ==
+&lt;references group="nb" /&gt;
+
+== References ==
+{{Reflist}}
+
+[[es:Hacia la Tormenta]]
+[[pl:Pośród burz]]
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>eerntfwpgfp2jcdjcyzpc1a3302ohbc</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>The Order</title>
+    <ns>0</ns>
+    <id>1425809</id>
+    <revision>
+      <id>3049974</id>
+      <parentid>3049835</parentid>
+      <timestamp>2026-10-28T14:21:09Z</timestamp>
+      <contributor>
+        <username>Dcasawang1</username>
+        <id>1040506</id>
+      </contributor>
+      <origin>3049974</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="20369" sha1="r1ltuui4c4dndm6xl3gws2ihzm7or07" xml:space="preserve">{{Icons|real}}
+:''This article is about the episode. For the titular organization, see [[Order of the White Lotus]].''
+{{Images}}
+
+{{Quote|ellora|Responsibility is scary. It's a lot for people to need you.|[[Karthik]] to [[Jae]].}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|dh uh / aw r d uh r -|The Order}}&lt;ref name="BC"&gt;{{Cite web |url=https://bleedingcool.com/tv/avatar-seven-havens-book-one-survival-episode-titles-revealed/ |title=Avatar: Seven Havens: Book One: "Survival" Episode Titles Revealed |date=September 28, 2026 |accessdate=October 8, 2026 |publisher=BleedingCool }}&lt;/ref&gt;&lt;br /&gt;"The Order"
+| image    = The Order.png
+| book     = Survival
+| episode  = 3
+| date     =
+| writer   = [[M. Willis]]
+| director = [[Jasmine Goggins]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 103
+| prev     = "[[Into the Storm]]"
+| next     = "[[The Faceless]]"
+}}"'''The Order'''" is the third [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the third of the overall series. It was released on October 9, 2026, alongside "[[On the Horizon]]" and "[[Into the Storm]]".&lt;ref name="BC" /&gt;
+
+== Overview ==
+''Being the Avatar brings immense responsibility. Pavi feels overwhelmed and misses her friends. Jae discovers a secret organization and faces a life-altering decision.''&lt;ref name="IMDb"&gt;{{Cite web |url=https://www.imdb.com/title/tt35871340/?ref_=ttep_ep_3 |title="Avatar: Seven Havens" The Order (TV Episode 2026) |accessdate=October 8, 2026 |publisher=IMDb }}&lt;/ref&gt;
+
+== Summary ==
+Following the [[Anomaly]]'s [[Anomaly's attacks on Ellora#First attack|attack]] on [[Ellora]], [[Pavi]] and [[Nisha]] begin adjusting to their new lives together at the [[Bending Brigade]] [[Bending Compound|Compound]]. Early one morning, Nisha is awakened by the sound of Pavi playing her [[kalimba]]. Pavi explains that, ever since their encounter with the Anomaly during the previous day's storm, a [[Return to Me|song]] has been lingering in her memory, although she cannot recall where she first heard it. She attempts to reproduce the melody on her instrument and sing a few words, but struggles to remember the rest. When Nisha asks about her music, Pavi explains that she frequently performs for her friends back home. Nisha is surprised to learn that her sister has friends, having assumed that Pavi had lived alone. Pavi also reveals that she slept on the floor rather than in a bed, describing how much she enjoys the smells, insects, and mold of her former shelter. Although Nisha tells her that the compound is now her home, Pavi admits that she misses her previous surroundings.
+
+Elsewhere in Ellora, the inhabitants begin repairing the extensive damage caused by the storm. Numerous buildings and sections of the city's defenses have been damaged, leaving residents uncertain about when their homes will be restored. [[Jae]] meets with [[Karthik]] and asks whether Pavi and Nisha survived their encounter with the Anomaly unharmed. Karthik questions Jae's sudden concern for the Avatars, prompting the young airbender to remind him that Elloran law requires citizens to report any suspicious activity involving the [[Avatar]] to the city [[Elloran Council|council]]. Although Jae believes the authorities should be informed of the girls' existence, Karthik advises him to forget what he witnessed and return to his ordinary life. Nevertheless, Jae insists that he has a responsibility to Ellora and must inform the council. Karthik relents, but warns that revealing the truth could result in his imprisonment and the sisters' exile into the [[Harshlands]], or potentially even more severe consequences.
+
+[[File:Bending Brigade.png|thumb|left|200px|Captain [[Karthik]] and [[Jae's squad]] report to an [[Elloran Council]] meeting.]]
+
+During a subsequent meeting of the Elloran council, Chancellor [[Kayoko]] addresses the destruction caused by the storm and the mysterious energy that attacked the city. She praises the Bending Brigade for its efforts to defend Ellora and announces that, with Commander [[Bountan]] incapacitated following the attack, Karthik is needed to lead the organization. When Jae is invited to speak before the council, he hesitates but ultimately praises Bountan's dedication to protecting the haven rather than revealing the existence of the two Avatars. Karthik is then formally appointed Commander of the Bending Brigade, pledging to serve at the council's will and uphold the principles of Ellora. Following the ceremony, the assembled Brigade members are dismissed to assist with repairs throughout the city.
+
+After the meeting, Karthik speaks privately with Kayoko, with whom he shares a longstanding acquaintance. Their conversation briefly turns to their earlier years and Karthik's unexpected rise through the Brigade's ranks. He then raises concerns about the Anomaly, explaining that Ellora requires additional benders to defend itself against another possible attack. Karthik proposes contacting the other [[Seven Havens|havens]] to request reinforcements, but Kayoko rejects the suggestion, arguing that doing so would expose Ellora's weaknesses to outsiders. Despite Karthik's insistence that seeking assistance would not diminish the city's strength, she maintains that the council would never approve such a request and instructs him to rely on the benders already available to him.
+
+Meanwhile, members of the Bending Brigade continue working to restore the city's damaged defenses, employing [[camodillo]]s to [[Transportation in the World of Avatar|transport]] construction materials. At one of the damaged gates, Jae and his squad are assisting with repairs when [[Datu]] arrives carrying a supply of [[kachori]]s from [[Agam's Bakery]]. He distributes the pastries among the workers as a gesture of appreciation for their extended shifts. While the others enjoy the food, the group discusses the importance of repairing the gates. When Datu remarks that he will sleep more easily once the gate is repaired, [[Uki]] points out that the new fortifications would have done little to prevent the Anomaly's attack, since the mysterious entity had emerged from beneath the city rather than approaching from outside its walls. She nevertheless suggests that restoring the defenses will help reassure Ellora's inhabitants.
+
+[[File:Jae and Datu talk.png|thumb|right|200px|An unsure [[Jae]] discusses with [[Datu]] on the possibility of the [[Avatar]]'s return post the [[Cataclysm]].]]
+
+Noticing that Jae has been unusually distracted, Datu asks whether something is troubling him. Jae attempts to explain what he has learned about the Avatar, but initially struggles to find the words. Instead, he asks Datu what he would do if the Avatar returned and turned out not to be the destructive figure described in Elloran history. Datu responds that he would protect the haven by driving the Avatar into the Harshlands, blaming the Avatar for the Cataclysm and the isolation in which the surviving population now lives. Jae does not reveal the truth about Pavi and Nisha. Next to them, a camodillo becomes increasingly agitated, but Uki manages to soothe the creature, observing that [[Fauna in the World of Avatar|animals]] have been behaving unusually since the storm.
+
+Jae subsequently follows Karthik into a concealed area beneath the compound, discovering a hidden underground facility. His unexpected arrival alarms its occupants, including [[Shilpa]] and [[Hamka]], who attempt to stop him from entering. Jae tries to explain that he is a fellow Brigade member and has entered by mistake, but the confrontation escalates into a brief struggle, and Jae flees on his [[air skimmer]] before crash-landing in front of Karthik. The commander reminds Jae that he had previously advised him to forget about the Avatars and walk away. Jae protests that Pavi saved his life and that he cannot simply pretend he never discovered her identity, so Karthik asks him what he intends to do.
+
+[[File:Karthik showing Jae the Order.png|thumb|left|200px|[[Karthik]] introduces the [[Order of the White Lotus]] to [[Jae]].]]
+
+Jae admits that the discovery of the Avatars has left him frightened, confused, and unable to sleep. Although he dislikes keeping secrets and wishes he had never followed Karthik into the underground facility, he also wants to help the two girls. Karthik then asks whether he has heard of the [[Order of the White Lotus]]. Jae recalls stories describing the organization as a secretive group devoted to the Avatar, prompting Karthik to explain its actual purpose. For generations, the White Lotus worked to protect and train successive Avatars, but its membership declined dramatically following the Cataclysm approximately two centuries earlier. Despite the widespread hostility toward the Avatar, the remaining members have continued their activities in secret, preparing to assist the Avatar's eventual return.
+
+Karthik explains that the organization now intends to protect and train both Pavi and Nisha, believing that their abilities may be essential to confronting the Anomaly and addressing the damage inflicted upon the [[Earth|world]]. However, their identities must remain concealed from everyone outside the Order, including Jae's fellow Brigade members and loved ones. Karthik offers Jae the opportunity to observe the girls' training while considering whether he wishes to become involved, but emphasizes the responsibilities and secrecy that membership would entail. Jae is subsequently introduced to the Order's training facilities and its members, who assist with the Avatars' instruction.
+
+[[File:White Lotus temple.png|thumb|right|200px|The White Lotus members escort [[Pavi]], [[Nisha]], and [[Jae]] to an [[White Lotus temple|underground training field]].]]
+
+The training begins with an explanation that, although both sisters were born with an affinity for [[earthbending]], they must eventually master all four [[Bending arts|bending arts]] to fulfill their responsibilities as Avatars. Nisha is instructed to demonstrate her abilities for Pavi, performing a series of bending movements under the supervision of the instructors. During the demonstration, Jae advises her about coordinating her breathing with her movements, although she insists that she already knows how to breathe properly, much to Jae's frustration. After Nisha completes her exercise, the instructors turn their attention to Pavi and ask her to attempt a similar demonstration.
+
+Pavi is reluctant to participate, particularly when she discovers that the training involves combat. She refuses to fight, even as part of a practice exercise, explaining that she does not want to hurt anyone. Nisha argues that, as Avatars, they must learn how to defend themselves and confront their enemies, but Pavi questions the usefulness of fighting when violence can lead to further conflict. Jae intervenes and suggests that Pavi should not be forced to participate if she is uncomfortable. His remarks provoke an argument between the sisters, with Pavi explaining that she came to the compound because she wanted to know Nisha rather than become involved in the Avatar's responsibilities. Nisha interprets her reluctance as a rejection of their shared identity, and the disagreement escalates as both girls exchange increasingly hurtful remarks.
+
+During the argument, Nisha mocks Pavi's attachment to her former home and her unusual habits, including her fondness for mold and the smells of the Harshlands. Pavi responds that she should never have come to the compound, while Nisha tells her to leave and return to her other friends. Pavi departs, bringing the training session to an abrupt end. Karthik instructs Nisha to apologize and retrieve her sister, while Shilpa and Hamka discuss the difficulties of training two Avatars with different levels of experience. Shilpa observes that Pavi is 986 days and four hours behind Nisha in her training and questions how she can be useful if she refuses to fight. Karthik maintains that Pavi can be taught and that the unprecedented existence of two Avatars presents an opportunity to confront the Anomaly.
+
+[[File:Karthik comforts Nisha.png|thumb|left|200px|[[Nisha]] feels guilty for pushing [[Pavi]] away, as [[Karthik]] comforts her.]]
+
+Jae, meanwhile, expresses doubts about whether he is capable of assisting the girls, particularly after witnessing their disagreement. Karthik acknowledges that the responsibility is greater than anything Jae has previously undertaken in the Brigade, but encourages him to approach the task in his own way. Their conversation is interrupted when Nisha returns and announces that Pavi has disappeared. She explains that she saw her sister escaping through a window with [[Geet]]. Although some members of the Order suggest pursuing her themselves, Jae volunteers to search for Pavi, explaining that he has previously managed to communicate with her. Karthik agrees to let him go, despite objections from the others, and Nisha accompanies him into the city.
+
+As Jae and Nisha search Ellora, the airbender wonders whether her [[Pavi's cave|former shelter]] might be nearby, while Nisha questions his familiarity with the location and his tendency to follow regulations. Their search is interrupted by screams from nearby residents as an agitated camodillo begins rampaging through the streets. Jae approaches the creature and attempts to reassure it, but notices that its eyes have turned an unusual red color. As the animal continues growling and moving aggressively, Nisha attempts to restrain it using her bending abilities. Despite their efforts, the camodillo remains distressed, and the disturbance continues as people attempt to move away from its path.
+
+[[File:Pavi calming a camodillo.png|thumb|right|200px|[[Pavi]] calms the frightened [[camodillo]] with her [[Songs in the World of Avatar|song]].]]
+
+Pavi arrives during the confrontation and asks Jae and Nisha to stop frightening the animal. She approaches the camodillo and takes out her kalimba, beginning to play the melody that had been lingering in her memory since the encounter with the Anomaly. As she plays, she speaks gently to the creature, acknowledging that it is frightened. She then begins singing the song, gradually recalling additional verses as the camodillo calms down. Nisha recognizes the melody and joins her sister in singing, prompting both girls to experience another memory of their early childhood. They remember their mother singing the same song to them and recall details of her appearance, including the way she wore her hair. Following the encounter, the sisters apologize to one another, and Nisha offers to teach Pavi how to style her hair in the same manner as their mother.
+
+Pavi subsequently brings Nisha and Jae to her former shelter, where she introduces her sister to her [[Pavi's rock friends|rock friends]]. Pavi explains that she enjoys sleeping on the ground, talking to insects, and playing her kalimba, and that she does not want to abandon these habits simply because she has become an Avatar. Although she wants to remain with Nisha, she also wants her sister to understand her as she is, including her attachment to her old home and companions. Nisha agrees, expressing her own desire to learn more about Pavi and accepting her unusual friendships.
+
+Their conversation turns to the expectations placed upon them by the Order. Pavi worries that Karthik and the other instructors may be disappointed if she does not behave like the Avatar they expect, but Nisha reassures her that Karthik has always supported her and will do the same for Pavi. Jae also encourages her, explaining that she does not need to become someone else simply because people depend upon her. He tells her that she can begin by being herself, while Nisha promises that they will face their responsibilities together and decide what kind of Avatars they wish to become. Reassured, Pavi agrees to return to the compound, and the group begins gathering her belongings and preparing to move her companions to her new home.
+
+While transporting Pavi's belongings through Ellora, the group encounters Datu, who has been searching for Jae. When Datu notices the two girls accompanying him, Jae nervously introduces them as family friends without revealing their identities. Datu briefly interacts with the group before departing, explaining that he must attend to important Brigade business. Jae, Nisha, and Pavi then continue toward the compound, bringing Pavi's possessions with them in a small wheeled cart.
+
+Upon returning, Pavi apologizes to Karthik for leaving without permission and explains that she has brought several friends whom she intends to introduce later. She then asks him for a favor, explaining that she had previously believed her parents were dead, but discovering Nisha has made her reconsider that assumption. Pavi suggests that their mother and father might still be alive somewhere in the world and asks whether the Order can help them search for their family. Karthik promises to assist them. The sisters also request that Jae become one of their instructors, having developed trust in him through their experiences together. Jae accepts the responsibility, and Karthik formally welcomes him into the Order of the White Lotus.
+
+Following Jae's acceptance, the sisters ask him to teach them how to operate his air skimmer. Jae initially hesitates, explaining that the device requires considerable skill to use, but Pavi and Nisha insist that, as Avatars, they should be capable of learning. They enthusiastically attempt to operate the skimmer, with Jae struggling to keep up with their actions as they begin practicing. Although the girls quickly discover that they still have much to learn, Nisha expresses confidence that Ellora's two Avatars will be able to face whatever challenges arise.
+
+Elsewhere, three mysterious masked figures prepare to infiltrate Ellora.
+
+== Credits ==
+* '''Written by:'''
+** [[M. Willis]]
+
+* '''Directed by:'''
+** [[Jasmine Goggins]]
+
+* '''Starring:'''
+** [[Major Curda]] - [[Jae]]
+** [[Saheli Khan]] - [[Pavi]]
+** [[Aishu Devan]] - [[Nisha]]
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring:'''
+** [[Dee Bradley Baker]]:
+*** [[Ruhi]]
+*** [[Camodillo]]
+** [[Darren Barnet]] - [[Daemin]]
+** [[Anjali Bhimani]]:
+*** [[Tala]]
+*** [[Saumya]]
+** [[Zehra Fazal]] - [[Shilpa]]
+** [[Xanthe Huynh]] - [[Lan]]
+** [[Andrew Kishino]] - [[Hamka]]
+** [[Topher Ngo]] - [[Datu]]
+** [[Jennifer Sun Bell]] - [[Kayoko]]
+** [[Kimberly Woods]] - [[Uki]]
+
+* '''Additional voices:'''
+** Brycen Hall - Elloran kid
+** Zehra Fazal - Elloran woman / Elloran citizen #2 / Elloran citizens
+** Xanthe Huynh - Elloran citizens
+** Andrew Kishino - Camodillo trainer /  Elloran citizen #1 / Elloran citizens
+** Kimberly Woods - Elloran citizens
+
+== Production notes ==
+=== Transcript ===
+{{Main|Transcript:The Order}}
+
+=== Translations ===
+{{Main|Translations in Avatar: Seven Havens#.22The_Order.22|Translations in Avatar: Seven Havens}}
+
+=== Series continuity ===
+* The Order of the White Lotus remains active, continuing to protect Nisha and now Pavi, just as it once protected Avatar Korra. However, after 225 years, the organization has returned to operating in secrecy.
+
+=== Character revelations ===
+* Jae discovers that Karthik, along with Shilpa and Hamka, are members of the Order of the White Lotus.
+
+=== Goofs ===
+* In the shot showing the old [[Order of the White Lotus]] portraits, [[Avatarian]] writing is visible on the wall next to the chestbox ({{Avatarian|s ee l|seal}} – "seal") accompanied by the latin characters "(SEA".
+
+=== Trivia ===
+* This is the first episode of ''Avatar: Seven Havens'' to feature its [[Opening sequence#Avatar: Seven Havens|opening sequence]].
+* Jae asking Shilpa if there was a chore chart was improvised by [[Major Curda]], Jae's voice actor, after they were directed to do so by production staff.&lt;ref name="BtE-175"&gt;{{Cite podcast|BtE|175}}&lt;/ref&gt;
+* On episode 175 of ''[[Avatar: Braving the Elements]]'', [[Janet Varney]] wrote an episode recap [[Major Curda]] to read in the voice of Jae.&lt;ref name="BtE-175" /&gt;
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Order, The}}
+[[es:La Orden]]
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>r1ltuui4c4dndm6xl3gws2ihzm7or07</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Night of the Afflicted</title>
+    <ns>0</ns>
+    <id>1426122</id>
+    <revision>
+      <id>3049848</id>
+      <parentid>3049683</parentid>
+      <timestamp>2026-10-28T00:46:20Z</timestamp>
+      <contributor>
+        <username>Omnibender</username>
+        <id>732150</id>
+      </contributor>
+      <origin>3049848</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="13554" sha1="7o84r4qqu9vvsuu6w4aazd6fr0sp9ly" xml:space="preserve">{{Icons|real}}
+:''This article is about the episode. For the titular illness, see [[Affliction]].''
+{{UC}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|n eye t - / u v / dh uh / uh f l i k t uh d|Night of the Afflicted}}&lt;ref name="BC"&gt;{{Cite web |url=https://bleedingcool.com/tv/avatar-seven-havens-book-one-survival-episodes-4-6-titles-revealed/ |title=Avatar: Seven Havens: Book One: Survival Episodes 4-6 Titles Revealed |date=September 29, 2026 |accessdate=October 14, 2026 |publisher=BleedingCool }}&lt;/ref&gt;&lt;br /&gt;"Night of the Afflicted"
+| image    = Surrounded by the Afflicted.png
+| book     = Survival
+| episode  = 6
+| date     =
+| writer   = Peter H. Lee
+| director = [[Jen Bennett]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 106
+| prev     = "[[The One Left Behind]]"
+| next     = "[[What Lies Beneath]]"
+}}"'''Night of the Afflicted'''" is the sixth [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the sixth episode overall of the series. It released on October 16, 2026, alongside "[[The Faceless]]" and "[[The One Left Behind]]".&lt;ref name="BC" /&gt;
+
+== Overview ==
+''Karthik, Nisha, and Pavi must quell a mass panic amongst the Afflicted in the hospital. Meanwhile, Jae deals with unrest in the Bending Brigade''.&lt;ref name="IMDb"&gt;{{Cite web |url=https://www.imdb.com/title/tt35871343/ |title="Avatar: Seven Havens" Night of the Afflicted (TV Episode 2026) |accessdate=October 13, 2026 |publisher=IMDb }}&lt;/ref&gt;
+
+== Summary ==
+During another night of repairs, [[Jae]] and [[Jae's squad|his team]] work to contain the mysterious crystals left behind by the [[Anomaly]], with [[Tala]] assisting in their efforts. Having spent several days working to the point of exhaustion, as [[Varun]] points out, the [[Bending Brigade|Brigade]] members are increasingly strained, while Varun also expresses his concern about the continued disappearance of [[Bending arts|benders]] abducted by the [[Faceless]]. While working on one of the crystals, an exhausted [[Lan]] accidentally strikes it, dislodging a section that falls toward Tala. Although she narrowly avoids being crushed, several fragments strike her arm, causing her to become [[Affliction|Afflicted]] and lose her balance. Jae manages to catch her before she falls and, upon noticing her injury, instructs [[Daemin]] to take her to the [[Ellora hospital|hospital]] while the others continue working. Varun, however, questions how they can possibly finish the repairs when the crystals continue to grow.
+
+Meanwhile, [[Nisha]] and [[Pavi]] continue their training, during which Pavi experiences severe [[Disability in the World of Avatar|pain in her leg]]. When Nisha attempts to help, Pavi dismisses her concerns, claiming that she is merely practicing her "spinning top stance". Nisha reassures her sister that there is nothing wrong with struggling and that she will eventually catch up, but Pavi expresses doubts about her abilities, fearing that their parents were right to consider her a "dud". In an attempt to cheer her up, Nisha playfully suggests that Pavi could instead become the "[[Avatar]]'s assistant". Shortly afterward, [[Karthik]] finds the twins, and Nisha informs him that Pavi has been experiencing leg pain for the past week. When Karthik suggests that she consult a doctor, Pavi's reaction makes it apparent that she has never sought [[Healthcare in the World of Avatar|medical]] attention. Nisha offers to accompany her for moral support, but Pavi initially refuses, insisting that she is "not a scaredy [[cat monkey]]", much to [[Geet]]'s offense. Nevertheless, she eventually agrees to visit the hospital.
+
+At the hospital, Pavi is examined by Dr. [[Jia]], who provides her with a crutch while preparing a new prosthetic leg. Jia explains that Pavi is experiencing "phantom limb pain", a condition that can occur following the loss of a limb. This revelation confuses both sisters, as Pavi has always believed that she was born without her leg, while Nisha is astonished that her sister could have forgotten losing it. Jia clarifies that Pavi lost her limb within the past few years and suggests that her inability to recall the incident might be the result of her mind suppressing the traumatic memory. While at the hospital, Karthik goes to check on patients suffering from the Affliction with Dr. [[Champa]] who was just as baffled. Once inside, Karthik sees Commander [[Bountan]], saddened that he had not visited sooner, he asks for advice about what to do but Bountan offers no answers. Nisha and Pavi come inside, their presence causing widespread panic when one of the Afflicted recognizes Nisha as the Avatar, leading several patients to attempt to attack the twins out of fear. Karthik defends the girls, and Bountan subsequently rallies the Afflicted to follow him out of the ward. Karthik decides to stop the patients before they hurt themselves or someone else.
+
+The girls offer to help, but Nisha questions how Pavi could possibly help when she can barely stand. Karthik insists that both of them stay out of harm's way, prompting Pavi to retort that having one leg does not mean she cannot do things, as she did everything by herself when she was alone. She subsequently hops off after Karthik, while Nisha follows her and reminds her of Jia's warning against hopping.
+
+Meanwhile, at [[Agam]]'s [[Agam's Bakery|Bakery]], the Brigade members vent about being overworked and about the Faceless kidnapping benders, with Lan blaming herself for Tala's injury. Overhearing their conversation, Agam suggests that they take their grievances to Chancellor [[Kayoko]]. Although Jae objects that doing so would be a huge breach of protocol, Varun rallies the others to confront the chancellor, and Lan apologizes to Jae before joining them, leaving Daemin behind to eat the leftovers.
+
+In the meantime, Bountan and the Afflicted search for the Avatar and, in their confusion, arrive at the hospital's generator room. Upon seeing a red light on the wall resembling the Anomaly, Bountan declares that "the demon beast" has found them and attacks it with his [[firebending]], setting the room ablaze. At the same time, Karthik and the girls continue searching for the Afflicted. Noticing that Pavi is struggling to keep up, Nisha offers to support her, but Pavi stubbornly refuses, shortly before the power goes out.
+
+Using small flames as light, Karthik gives the girls permission to openly bend in self-defense, as they must seal the doors of the Afflicted Ward before the patients escape into the main hospital. Hearing a noise, Karthik tells Pavi to wait while he and Nisha check around a corner, where they find Tala, who attacks Nisha with her firebending upon recognizing her as the Avatar. Karthik and Nisha subdue her. Left alone, Pavi struggles with the pain of her "ghost leg" until she is spotted by a frightened [[Molin]]. Noticing that his red eyes resemble those of the [[camodillo]] she had calmed before, she realizes that he is afraid rather than angry and asks him why, to which Molin answers that it is because she is the Avatar. Pavi points out that the Avatar has two legs, while she only has one, and uses her [[earthbending]] to create an enclosed shelter in the wall where Molin can hide, making him feel safe. When Nisha and Karthik find her, Pavi explains the situation, leading Karthik to theorize that fear may not only be a symptom of the Affliction, but also its cause. Their conversation is interrupted when the generator explodes.
+
+Soon after, more Afflicted find the group and attack them, and Karthik orders the girls to return to the ward, expecting the patients to follow them there. Nisha again tries to help her sister, but Pavi refuses until she falls. Working together, the twins seal the Afflicted inside the ward, but Bountan arrives shortly afterward and attacks the group with his firebending, declaring that Ellora will not fall to the Avatar. He subsequently makes his way to the main hall of the hospital, frightening the patients and staff there.
+
+As the crystals continue to grow across the city, the Brigade members gather before Chancellor Kayoko and demand to know what she will do to protect them. Kayoko tries to defuse the situation by stating that everyone must make sacrifices to keep the haven safe, but the benders reject her words and begin chanting for the safety of the benders. Jae intervenes, acknowledging the hardships and sacrifices of the Brigade, but reminds them that the chancellor is their ally and asks to speak with her.
+
+On a balcony overlooking Ellora, Jae tells Kayoko that the benders are dedicated to the haven's safety, but that he has already lost two friends, Tala and [[Uki]], and cannot bear to lose any more. When Kayoko insists that Ellorans have always survived adversity, Jae argues that they have never faced a threat like the Anomaly. Kayoko replies that she has already told Karthik that reaching out to the other havens is impossible, but Jae tells her that Karthik trusts that she wants to protect Ellora no matter the cost, and that what their home needs is help, before asking her what she intends to do.
+
+At the hospital, Karthik and the girls find Bountan in the main hall. Realizing that Bountan is scared, the twins urge Karthik to make him feel safe. Karthik approaches his old friend and, after avoiding his attacks, reminds him of everything they have survived together, including firestorms in the Tong Desert and the siege at Crescent Bay. Bountan briefly recognizes Karthik, but warns him that the spirit world has unleashed its wrath and that it is too late. The Anomaly [[Anomaly's attacks on Ellora|manifests]] in the hall, spreading its red energy among the patients and overpowering Karthik, who notes that it can sense their fear.
+
+Seeing that Karthik is in danger, Pavi asks Nisha for help, and the twins run toward the Anomaly despite Karthik's protests. Together, they [[Energybending|energybend]] the Anomaly, during which they see a vision of [[Saumya|their mother]] and [[Pramodh|father]] preparing to cross the [[Harshlands]], estimating that the journey will take two weeks and expressing doubts about whether they are doing the right thing. Pavi calls out to her parents before the vision fades and the Anomaly dissipates, leaving behind red crystals. Karthik rushes to the exhausted sisters and asks them how they learned to energybend, though neither of them knows what the term means.
+
+Later, while lying together in a hospital bed, Pavi apologizes to Nisha for being a "blunderhead", explaining that she only wanted to prove that she can take care of herself. Nisha replies that she wants to help whenever she sees her sister hurting, and Pavi promises to ask for help when she needs it, but asks Nisha not to feel sad for her. Pavi confides her fear that the [[Order of the White Lotus|White Lotus]] might decide that she is not good enough to train with her sister and expel her, which Nisha dismisses, reminding her that they defeated the Anomaly together and performed energybending. Pavi remarks that the Anomaly hurts other people but shows them memories of their parents, and the sisters wonder whether Pavi lost her leg when they were separated from each other and from their parents, resolving to find out what happened to them. Jia subsequently fits Pavi with a new prosthetic leg, which Pavi happily tests.
+
+Meanwhile, Kayoko uses a [[radio]] transmitter to send a message to all the havens, identifying Ellora and stating that the haven needs their help.
+
+== Credits ==
+* '''Written by:'''
+** [[Peter H. Lee]]
+
+* '''Directed by:'''
+** [[Jen Bennett]]
+
+* '''Starring:'''
+** [[Major Curda]] - [[Jae]]
+** [[Aishu Devan]] - [[Nisha]]
+** [[Sakina Jaffrey]] - [[Agam]]
+** [[Saheli Khan]] - [[Pavi]]
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring:'''
+** June Angela - Dr. [[Jia]]
+** [[Dee Bradley Baker]]:
+*** [[Geet]]
+*** [[Ruhi]]
+*** [[Camodillo]]
+** [[Darren Barnet]] - [[Daemin]]
+** [[Anjali Bhimani]]:
+*** [[Tala]]
+*** [[Saumya]]
+** Osric Chau - [[Molin]]
+** [[Xanthe Huynh]] - [[Lan]]
+** Sean T. Krishnan: 
+*** [[Varun]]
+*** Dr. [[Champa]]
+*** [[Pramodh]]
+** [[Clyde Kusatsu]] - Commander [[Bountan]]
+** [[Jennifer Sun Bell]] - [[Kayoko]]
+
+* '''Additional voices'''
+** June Angela - Hospital staff / Patients
+** Anjali Bhimani - Nurse #1 / Patients / Benders / Hospital staff
+** Osric Chau - Child patient #1 / Brigade / Patients / Hospital staff
+** Major Curda - Child patient #2 / Male bender / Benders / Patients / Hospital staff / Brigade
+** [[Zehra Fazal]] - Afflicted patient / Nurse #2 / Female patient #3 / Brigade / Patients / Hospital staff
+** Erika Ishii - Female patient #4 / Elloran daughter / Brigade / Patients / Hospital staff
+** Sean T. Krishnan - Brigade / Benders / Patients / Hospital staff
+** Clyde Kusatsu - Patients
+** Jennifer Sun Bell - Female patient #1 / Elloran mom / Patients / Benders / Brigade / Hospital staff
+
+== Production notes ==
+=== Translations ===
+{{Main|Translations in Avatar: Seven Havens#.22Night_of_the_Afflicted.22|Translations in Avatar: Seven Havens}}
+
+=== Character revelations ===
+* Pavi discovers she was not born with a missing leg as she previously assumed, but lost it due to an unknown incident.
+
+=== Trivia ===
+* This episode marks the first time [[energybending]] is referred to by name in an ''Avatar Legends'' TV show.
+
+== References ==
+{{Reflist}}
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>7o84r4qqu9vvsuu6w4aazd6fr0sp9ly</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>The Faceless</title>
+    <ns>0</ns>
+    <id>1426120</id>
+    <revision>
+      <id>3049207</id>
+      <parentid>3049158</parentid>
+      <timestamp>2026-10-26T23:31:14Z</timestamp>
+      <contributor>
+        <username>HammerOfThor</username>
+        <id>4772526</id>
+      </contributor>
+      <comment>Name correction</comment>
+      <origin>3049207</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="20626" sha1="hiz32s3aqipdkoz5cwrb3b7pvghjtgu" xml:space="preserve">{{Icons|real}}
+:''This article is about the episode. For the titular group, see [[Faceless]].''
+
+{{Quote|ellora|I promise I won't let you lose your family too.|[[Pavi]] to [[Toklo]].}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|dh uh / f ey s$ l uh s|The Faceless}}&lt;ref name="BC"&gt;{{Cite web |url=https://bleedingcool.com/tv/avatar-seven-havens-book-one-survival-episodes-4-6-titles-revealed/ |title=Avatar: Seven Havens: Book One: Survival Episodes 4-6 Titles Revealed |date=September 29, 2026 |accessdate=October 14, 2026 |publisher=BleedingCool }}&lt;/ref&gt;&lt;br /&gt;"The Faceless"
+| image    = Faceless.png
+| book     = Survival
+| episode  = 4
+| date     = 
+| writer   = [[Lauren Bradley]]
+| director = [[Kenji Ono]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 104
+| prev     = "[[The Order]]"
+| next     = "[[The One Left Behind]]"
+}}"'''The Faceless'''" is the fourth [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the fourth episode overall of the series. It released on October 16, 2026, alongside "[[The One Left Behind]]" and "[[Night of the Afflicted]]".&lt;ref name="BC" /&gt;
+
+== Overview ==
+''Team Avatar looks for a missing bender, leading them into a dangerous confrontation with a team of bandits''.&lt;ref name="IMDb"&gt;{{Cite web |url=https://www.imdb.com/title/tt35871341/?ref_=tt_cst_epp_sm_4 |title="Avatar: Seven Havens" The Afflicted (TV Episode 2026) |accessdate=October 13, 2026 |publisher=IMDb }}&lt;/ref&gt;
+
+== Summary ==
+At night, a group of masked figures are in the process of stealing grain from [[Ellora]]'s mill. Meanwhile, [[Jae's squad]] prepares to ambush the thieves in an attempt to put a stop to their activities.
+
+[[File:The Faceless.png|thumb|left|200px|The [[Faceless]] raid [[Ellora]]'s mill to steal [[Cuisine in the World of Avatar|grain]].]]
+
+The masked figures continue loading carts with grain while fending off members of the [[Bending Brigade]]. [[Daemin]] [[Waterbending|waterbends]] rings of ice around two of the bandits, binding their arms to their sides. As another attempts to escape with a cart full of grain, [[Lan]] [[Earthbending|raises a section of earth]] in its path, causing the cart to tip over. A masked [[Firebending|firebender]] melts the ice restraints, freeing her two allies, before launching a blast of fire at Daemin that knocks him backward onto the ground. Another bandit picks up a [[Weaponry in the World of Avatar|blade]] and begins swinging it at [[Jae]], who dodges the attacks before blowing his opponent into the air and against a wall, causing the thief to fall to the ground. [[Uki]], meanwhile, engages another firebender in combat but is violently thrown against a large pipe by a blast of fire. She falls to the ground as fragments of the pipe collapse on top of her. Lan confronts a masked [[Airbending|airbender]] and manages to land a solid hit before the bandit creates a cloud of dust to escape. As Uki struggles to free herself from the debris, [[Zi|the firebender]] remarks that it is a shame the Brigade sees her as little more than muscle, claiming that her talents are being wasted. Under the cover of the dust cloud, the remaining bandits flee the mill.
+
+Jae disperses the dust cloud, but it is too late to stop the thieves. Exhausted and defeated, Uki apologizes to her squad leader for failing to stop them. Equally dejected, Jae reassures her that it is fine, pointing out that they at least prevented the bandits from completely emptying the mill. Lan notes that this is the fourth raid in three weeks and questions why the thieves need to steal such large quantities of supplies. Jae responds that they must stop the bandits before they take something irreplaceable.
+
+The following morning, Jae sits down to eat in the [[Bending Compound]]'s cafeteria but is interrupted by the arrival of [[Karthik]], [[Pavi]], and [[Nisha]]. He awkwardly greets them while attempting to maintain the impression that the twins are merely cadets he barely knows. The girls laugh in response before Nisha runs off with Pavi riding on her back. Sighing, Karthik comments on the twins' chaotic behavior and places them under Jae's supervision for the day. Nisha continues hopping around with Pavi on her back until they crash into something, sending dishes clattering to the ground. The [[Avatar]]s approach Jae's [[Cuisine in the World of Avatar|food]] tray and begin helping themselves to his buns. Karthik instructs them to assist Jae with his duties and stay out of trouble, emphasizing that he is placing his trust in all three of them and warning them not to disappoint him.
+
+After Karthik leaves, Jae promptly snatches the buns back from the girls, who respond with pouting expressions and crossed arms. He suggests that they be more considerate toward Karthik, given the responsibility of overseeing the Brigade. As Jae prepares to take a bite of a bun, Pavi begins whining for it, eventually persuading him to give each twin one. Nisha suggests that Karthik should allow them to help him more, explaining that she has been training all day while Pavi searches through records. Jae asks whether they have discovered anything more about their parents. Pavi explains that despite examining a large amount of paperwork, she has yet to find any records of a family resembling theirs. Growing despondent, she wonders whether people can simply disappear from official records. Hoping to cheer her up, Nisha reminds Pavi that they still have their mother's lullaby. Encouraged, Pavi takes out her [[kalimba]] and begins playing the [[Songs in the World of Avatar|song]].
+
+As Pavi begins singing, Daemin approaches from behind and finishes a line of the lullaby. Accompanying him, Lan greets the twins and asks whether they are Karthik's nieces. Pavi confirms the story, claiming that they come from the strange, circus-performing side of his family. Nisha adds that family reunions are difficult because of all the [[Fauna in the World of Avatar|lion bear]] attacks. Across the table, Jae grows visibly nervous that the twins' true identities might be discovered. Seemingly convinced by their explanation, Daemin and Lan join the others at the table. Pavi asks Daemin how he knows the lullaby, and he explains that he learned it from hearing Uki sing it frequently in the barracks. Noticing Uki's absence, Jae worries that she might be sleeping through morning drills again. He stands up and instructs the twins to accompany him.
+
+[[File:Jae, Pavi, and Nisha visit Agam's Bakery.png|thumb|right|200px|[[Jae]], [[Pavi]], and [[Nisha]] visit [[Agam's Bakery]] while they search for [[Uki]].]]
+
+The three enter [[Agam's Bakery]], where the owner greets them and remarks on how unusual it is to see Pavi inside the shop rather than lurking behind it. [[Agam]] also expresses surprise upon learning that Pavi has a sister. She offers the girls free samples, which they eagerly begin eating. As they do so, Agam asks Jae what she can do for them. He inquires whether she has seen Uki that morning, and Agam explains that Uki had visited to collect a large order of spring rolls for her family. Wondering whether Uki is in trouble, Agam asks Jae about her absence, and he replies that he hopes she is merely late for work. Agam raises her voice, insisting that the Brigade should be concentrating on catching the bandits rather than worrying about Uki's tardiness. Taken aback, Jae reassures her that they are doing their best, mentioning that his squad nearly caught the thieves several weeks earlier. Pleased to hear this, Agam points to a nearly empty tiered serving stand and explains that the raids have made it increasingly difficult to obtain the ingredients she needs for her baking. Jae promises that they will catch the thieves and asks Agam to send Uki to the Bending Compound if she sees her again. Agam agrees and sends the group away with spare spring rolls, much to the twins' delight.
+
+Outside the bakery, Jae suggests visiting Uki's family home, wondering whether she might simply have forgotten to inform him that she was taking a day off. Nisha remains unconvinced, finding the situation suspicious. As they walk, Pavi playfully repeats the phrase "portable sports" to herself. Adopting an intense expression, Nisha assures Jae that she will be able to make Uki's family talk. Jae disapproves, reminding her that they are merely going to ask whether anyone has seen Uki. Nisha begins speculating about the circumstances of her disappearance, imagining several increasingly outlandish possibilities. Jae attempts to reassure her, explaining that Uki's family are good people and that they should not alarm them without reason. Nisha tells Pavi to focus, reminding her that, as the Avatars, they have a responsibility to help people and find the missing bender. Jae once again tries to calm Nisha, expressing his hope that the situation is simply a misunderstanding. Nisha dismisses both of them as being too soft for the streets, prompting an offended Pavi to remind her sister that she is the one who actually grew up on them.
+
+As Jae knocks on the door of Uki's family home, Pavi continues dancing and repeating "portable sports" to herself, prompting Nisha to nudge her and tell her to behave less strangely. Uki's mother, [[Ahnah]], answers the door with a baby strapped to her back, warmly embraces Jae, and invites the group inside. She introduces them to the numerous family members gathered in the house and offers them blubber tagine. Although her guests decline, Ahnah insists on preparing some for them. Jae asks whether Uki has visited that day, and Ahnah explains that she has not yet arrived but should be coming soon to deliver the spring rolls. Pavi begins pointing out that Uki has already left the bakery, but Jae quickly interrupts her by clearing his throat. Nisha resumes her suspicious questioning, asking whether Uki has mentioned anything unusual or made any enemies. Meanwhile, Pavi becomes distracted and chases a young boy carrying a bowl of food above his head. Jae attempts to soften Nisha's questions by asking whether anything has been troubling Uki recently. [[Kallik (Uki's father)|Kallik]] explains that Uki had been complaining about her exhaustion from fighting off the Faceless raids and appeared increasingly concerned about Ellora's dwindling supplies. Growing worried, he asks whether they should be concerned about her absence.
+
+[[File:Uki's parents.png|thumb|left|200px|[[Ahnah]] and [[Kallik (Uki's father)|Kallik]] worry about [[Uki]], their missing daughter.]]
+
+[[Toklo]], Uki's grandfather, joins the conversation, complaining that the Brigade has already demanded too much of his granddaughter and suggesting that she is taking a well-deserved day off. He reminisces about how Uki used to sneak away from training to play with [[camodillo]]s when she was younger. Meanwhile, Pavi eats from a bowl on the floor before explaining that they are searching for Uki because she knows a song that might help them find their parents. She climbs onto Toklo's chair and plays the lullaby on her kalimba, asking whether he recognizes it. Although Toklo appears to enjoy the melody, he admits that he is unfamiliar with it. Nisha describes the situation as a case of a missing bender, alarming Ahnah and the other family members. Toklo remarks that he would be pleased if Uki had finally decided to leave the Brigade, but Ahnah disagrees, worrying about the consequences if rumors spread that Uki had deserted the organization. Pavi reassures Toklo that they are not trying to get his granddaughter into trouble, while he reiterates his belief that Uki simply needs a break. Ahnah suggests that Jae and the twins search Uki's old room for clues. Before leaving, Pavi promises Toklo that she will not allow him to lose his family as she lost hers.
+
+They take in the messy state of Uki's old room. Jae points out a packed bag and wonders whether she was planning to leave or needed to escape from something. Nisha discovers a board featuring a map of Ellora with specific locations circled. Jae notices that the spots correspond to places where their squad has served. He concludes that the board is proof that Uki is proud of their work, but Nisha is skeptical. Meanwhile, Pavi lies on Uki's bed, continuing to repeat "portable sports". This prompts Nisha to reconsider the phrase, and upon examining the writing again, she realizes that it actually says "possible spots". Jae realizes that the red marks indicate the locations of all the Faceless raids. Nisha suggests that Uki had been investigating the Faceless and figured out the possible locations they would target. She suspects that Uki might have picked up their trail outside Agam's shop and followed them. Jae points out that there are a couple of red spots that have not been hit yet, including the camodillo barns and the Western Gate. He urges the twins to find Karthik, worried that the Faceless are planning to attack the Western Gate and determined to put a stop to it.
+
+At the Western Gate, three members of the Faceless work to open the gate. Jae finds two guards who have been tied up and begins freeing them. However, the Faceless notice him and confront him.
+
+Elsewhere, Nisha and Pavi ride their cat monkeys on their way to find Karthik. Nisha questions why the Faceless would target the camodillo barn, since the only things there to steal are animals. Pavi explains that camodillos are interesting creatures because they are strong and difficult to catch. Nisha reasons that the Faceless would need a way to transport everything they have been stealing from Ellora. Pavi agrees that camodillos would be ideal for that purpose, although they would need a way to get them out of the city. Nisha realizes that the gate is not the target, but rather a means of getting the actual target out of Ellora. Pavi suggests that Uki must have figured this out, given her extensive knowledge of camodillos. Nisha decides that they need to reach the barn to help her. Pavi wonders whether they should stick to the original plan and find Karthik so that the Brigade knows what is happening. However, Nisha disagrees, arguing that there is no time and that finding Uki would be the best way to help everyone. Pavi agrees to follow her sister.
+
+Back at the Western Gate, Jae defends himself against the Faceless while attempting to close the gate. As he does so, a masked firebender shoots a blast of flame in his direction.
+
+At the camodillo barn, the twins discover that the animals are already gone. They notice the herd moving rapidly down a street in the distance. Riding their cat monkeys, they leap from building to building, closing in on the herd. Nisha says that they need to redirect the animals because they are moving too quickly. Pavi agrees and reminds her sister to do so discreetly. Nisha earthbends a curved wall to redirect the herd.
+
+Meanwhile, Jae uses airbending to defend himself against the Faceless. Although he manages to fend off several attacks, he is eventually knocked to the ground by a blast of fire.
+
+[[File:Jae, Pavi, and Nisha fight the Faceless.png|thumb|right|200px|[[Jae]], [[Pavi]], and [[Nisha]] defend [[Ellora]] from the [[Faceless]] during a raid at the Western Gate.]]
+
+As Nisha and Pavi approach the Western Gate, still chasing the camodillo herd, Pavi notices that Jae has yet to close the gate. [[Molin]], an Elloran guard, watches as the twins earthbend an enclosure around the rolling herd. One camodillo rolls out of the enclosure and is about to strike an oblivious Pavi. In a moment of panic, Nisha uses airbending to redirect the animal and save her sister. Molin is shocked to realize that the girl has used two different bending arts.
+
+Still riding their cat monkeys, the twins make their way up the wall to help Jae. As they come to his aid, he scolds them for failing to get Karthik. In response, Nisha admonishes Jae for his failure to close the gate. Pavi tells him to cheer up because they are there to help. Together, the three fight off a masked firebender, knocking her to the ground. Jae panics when he sees the camodillo herd rapidly approaching the open gate, threatening to escape Ellora. The three work to close the gate but are unable to seal it in time. Jae exclaims that they are too late as the remaining members of the Faceless flee over the wall. As the Faceless ride away, Jae spots Uki tied up on the back of their wagon. He jumps over the wall and attempts to rescue her, but a blast of fire knocks him to the ground. Pavi and Nisha rush to his side.
+
+[[File:Kidnapped Uki.png|thumb|left|200px|[[Uki]] is taken by the [[Faceless]] during a raid.]]
+
+In Karthik's office, the commander lectures the young Avatars for disobeying Jae's orders, getting involved in a stampede, and putting themselves in danger. The girls attempt to argue, but he tells them that they are now indefinitely confined to the Bending Compound. Nisha argues that they saved half the herd, but he retorts that they used bending in public. She insists that they were helping, but he tells her that they can help by staying hidden. Karthik's scolding causes Nisha to cry, and Pavi and Jae attempt to comfort her. Jae reminds her that Karthik is angriest when he is worried. He whispers that Nisha did what he would have done. Nisha smiles and asks Jae if he means it. Jae nods before Karthik calls him aside for a conversation. Nisha remarks that it is now Jae's turn to be in trouble, and the girls leave the room. Karthik tells Jae that he needs more time before he can care for the girls on his own. Jae pleads for a second chance, explaining that he has formed a connection with them. Karthik assures Jae that he is not being punished, but with the added stress of Uki's kidnapping, he needs support from a more experienced [[Order of the White Lotus|White Lotus]] member. Jae is shocked when Daemin enters the room. He teases Daemin for never revealing his membership in the secret society, but Daemin reminds him that secrecy is the whole point of a secret society. Karthik tells Jae that Daemin will help him teach the girls before dismissing him.
+
+As Daemin, Jae, and the girls walk down a hallway, Nisha remarks that something about the day still feels wrong. Jae sighs and admits that he failed Uki. Pavi takes his hand and promises that they will get her back. With her other hand, she takes Nisha's hand and promises that they will find their parents.
+
+In the streets, Ellorans work to clean up the aftermath of the stampede. As [[Datu]] helps with the cleanup, he is approached by a panicked Molin. With his eyes briefly flickering red, Molin tells Datu that he has seen the Avatar.
+
+== Credits ==
+* '''Written by:'''
+** [[Lauren Bradley]]
+
+* '''Directed by:'''
+** [[Kenji Ono]]
+
+* '''Starring:'''
+** [[Major Curda]] - [[Jae]]
+** [[Aishu Devan]] - [[Nisha]]
+** [[Sakina Jaffrey]] - [[Agam]]
+** [[Saheli Khan]] - [[Pavi]]
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring:'''
+** [[Dee Bradley Baker]]:
+*** [[Geet]]
+*** [[Ruhi]]
+*** [[Camodillo]]
+** [[Darren Barnet]] - [[Daemin]]
+** [[Eric Bauza]]:
+*** [[Jin-Woo]]
+*** Pich
+*** [[Kosal]]
+** Tiana Camacho - [[Ahnah]]
+** [[Yung-I Chang]] - [[Min-Ho]]
+** Osric Chau - [[Molin]]
+** Robbie Daymond - [[Kallik (Uki's father)|Kallik]]
+** [[Dianne Doan]] - [[Zi]]
+** Gary Farmer - [[Toklo]]
+** [[Xanthe Huynh]] - [[Lan]]
+** [[Topher Ngo]] - [[Datu]]
+** [[Kimberly Woods]] - [[Uki]]
+
+* '''Additional voices:'''
+** Darren Barnet - Faceless bandits
+** Yung-I Chang - Shopkeep / Uki's family
+** Osric Chau - Kid with bowl
+** Robbie Daymond - Elloran #1
+** Dianne Doan - Faceless bandits
+** Xanthe Huynh - Faceless / Faceless bandits / Uki's family
+** Sakina Jaffrey - Uki's family
+** Topher Ngo - Elloran man / Uki's family
+** Kimberly Woods - Faceless bandits
+
+== Production notes ==
+=== Translations ===
+{{Main|Translations in Avatar: Seven Havens#.22The_Faceless.22|Translations in Avatar: Seven Havens}}
+
+=== Character revelations ===
+* Daemin is revealed to be a member of the Order of the White Lotus. 
+
+=== Goofs ===
+* When [[Agam]] turns her head while talking to [[Jae]], the layering of her head-wrapping is mirrored.
+
+=== Trivia ===
+* On episode 176 of ''[[Avatar: Braving the Elements]]'', [[Janet Varney]] wrote an episode recap for [[Kimberly Woods]] to read in the voice of [[Uki]].&lt;ref name="BtE-176"&gt;{{Cite podcast|BtE|176}}&lt;/ref&gt;
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Faceless, The}}
+
+[[es:Sin Rostro (episodio)]]
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>hiz32s3aqipdkoz5cwrb3b7pvghjtgu</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>The One Left Behind</title>
+    <ns>0</ns>
+    <id>1426121</id>
+    <revision>
+      <id>3049854</id>
+      <parentid>3049672</parentid>
+      <timestamp>2026-10-28T01:00:49Z</timestamp>
+      <contributor>
+        <username>Omnibender</username>
+        <id>732150</id>
+      </contributor>
+      <origin>3049854</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="13922" sha1="mrhjsu86zn2zj4d15h8q8x1fe1sm7r5" xml:space="preserve">{{Icons|real}}
+{{UC}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|dh uh / w u n - / l e f t / b i h eye n d|The One Left Behind}}&lt;ref name="BC"&gt;{{Cite web |url=https://bleedingcool.com/tv/avatar-seven-havens-book-one-survival-episodes-4-6-titles-revealed/ |title=Avatar: Seven Havens: Book One: Survival Episodes 4-6 Titles Revealed |date=September 29, 2026 |accessdate=October 14, 2026 |publisher=BleedingCool }}&lt;/ref&gt;&lt;br /&gt;"The One Left Behind"
+| image    = Nisha and Pavi investigating Karthik.png
+| book     = Survival
+| episode  = 5
+| date     = 
+| writer   = [[Jennifer Cho Suhr]]
+| director = [[Kenji Ono]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 105
+| prev     = "[[The Faceless]]"
+| next     = "[[Night of the Afflicted]]"
+}}"'''The One Left Behind'''" is the fifth [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the fifth episode overall of the series. It released on October 16, 2026, alongside "[[The Faceless]]" and "[[Night of the Afflicted]]".&lt;ref name="BC" /&gt;
+
+== Overview ==
+''While Jae and Karthik investigate rumors that endanger the girls, Pavi and Nisha sneak into Karthik's office to look for answers about their parents''.&lt;ref name="IMDb"&gt;{{Cite web |url=https://www.imdb.com/title/tt35871342/?ref_=tt_cst_epp_sm_3 |title="Avatar: Seven Havens" The One Left Behind (TV Episode 2026) |accessdate=October 13, 2026 |publisher=IMDb }}&lt;/ref&gt;
+
+== Summary ==
+As [[Datu]] is speaking to other guards, [[Jae]] approaches and informs him that he has had no luck in locating [[Uki]]. Datu and guards remain silent and, after Jae asks about his body odor, Datu pulls him aside and tells the airbender that he has heard rumors about a bending cadet being seen bending multiple elements, fearing the [[Avatar]] has returned. Jae tries to laugh it off, but Datu is too afraid of the possibility. When Jae notices blue ink on Datu's hands, the guard simply states it is his personal writing. As Jae teases him, they notice people are gathering and find graffiti stating the Avatar is among them.
+
+Later, as [[Karthik]] is sipping [[chai]] in his office, [[Shilpa]] and [[Hamka]] enter with [[Pavi]], [[Nisha]], [[Geet]], and [[Ruhi]] in tow. As they inform the commander that the girls were trying to sneak out through the sewers, Nisha says they were simply getting snacks from [[Agam's Bakery]], but Pavi inadvertently reveals that they were really looking for information on their mother and father. After a gentle scolding from Karthik, the sisters say they are getting stir crazy. Karthik tells the girls they need to lie low until the rumors of the Avatar in [[Ellora]] have died down and tells them to vent their frustration during training. Much to Nisha's joy and Pavi's dismay. Suddenly, Jae and [[Daemin]] burst in to warn Karthik that [[Kayoko]] is on her way to speak with him and the commander shoves the girls and their [[Cat monkey|Cat monkeys]] into a closet just as Kayoko arrives. She expresses her concern about the Avatar returning rumors and Karthik eases her stress. She reveals that she will address the haven later and asks Karthik to back her up. Karthik agrees and Kayoko leaves. He lets the sisters and cat monkeys out of the closet. Jae walks over to hand Uki's record to Karthik, thanking the commander for the information. Noticing this, Pavi becomes intrigued.
+
+In the catacombs, Hamka works on the sisters' firebending skills. While Nisha excels, Pavi does not fight back. After the firebender leaves, Pavi tells Nisha about the records and that finding Nisha's could lead them to their parents. While Nisha is uninterested, stating Karthik told her how he found her on the streets, Pavi presses for details and again repeats that it can help find their parents. When Hamka returns, the girls trap him in a maze of earth and escape.
+
+As Jae and Daemin walk the streets, the citizens look at them with suspicion. After finding an alleyway filled with leaflets describing the possible identity of the Avatar, Daemin gets blue ink on his face and Jae, remembering Datu's hands, goes off on his own.
+
+At the [[Bending Compound]], [[Tala]] complains to [[Lan]] and [[Ulan]] about the rumors and the  [[Faceless]] as Pavi and Nisha hide under their table. As the girls discuss what their parents could be doing, Hamka and Shilpa arrive looking for them. To cover their escape, Pavi bends everyone's bowls and plates to fly into their faces and Lan initiates a food fight. As the girls flee, Hamka eats everything in order to not let the food go to waste as Shilpa takes count of what is lost. As chaos unfolds, the girls reach the commander's office.
+
+As Jae reaches Datu's apartment, he finds it empty and notices a journal. Jae fights the urge to invade his boyfriend's privacy, but gives in to curiosity and is disheartened to learn that Datu thinks that the council and the [[Bending Brigade|Brigade]] are lying and must be exposed. Soon, a horn sounds and Jae remembers the address. He arrives and, standing beside Daemin, listens as Kayoko addresses the rumors of the Avatar's return; insisting they are false. The public does not believe her as [[Molin]], in a fit of rage, takes Kayoko hostage, his eyes glowing red. Jae and Daemin arrive to help as Datu tries to stop him, protesting that this was not the plan, but Molin does not listen.
+
+Back in Karthik's office, the girls find nothing as Nisha insists there is nothing for the commander to hide as she inadvertently moves part of a vase. Pavi sorts the rest and the girls stumble upon a secret room.
+
+Back at the plaza, Kayoko does what she can to talk Molin down, but he stands his ground. Jae starts talking to Molin, mentioning his cousin Binh and asking what hurting the chancellor would solve. As Molin begins to describe the Avatar, Karthik takes the air out of his lungs as Daemin restrains the guard. After Molin is taken away, Kayoko again addresses the crowd, stating anyone harboring the Avatar will be severely punished and the crowd cheers. As the gathering ends, Jae confronts Datu about his writing and the guard insists he was just venting. The two hug as Datu admits that he is scared, and Jae promises him that everything will be okay.
+
+Back in the office, the girls look around the room and, as Pavi is amazed by its contents, Nisha finds a bracelet and has a flashback of Karthik finding her in the [[Harshlands]] while she was wearing it. Pavi notices that the bracelet matches her brooch. Pavi plays with a radio and drops it when she turns it on. The sisters hear Karthik and Kayoko coming and close the door, but inadvertently kick the radio into the main office. Karthik gives Kayoko a list of every bender for the last half century and tries to calm her nerves. The girls listen in the other room and stumble across a note saying the Avatar has been found, and are surprised that only one is mentioned. Outside, the commander suggests contacting the other havens, but Kayoko states it is prohibited. She sees the radio and asks the commander whether he has already contacted the other havens. Karthik insists it is broken and, while she turns a knob, it falls off. She apologizes and leaves. 
+
+Karthik reprimands the girls for nearly being discovered as Nisha accuses the commander of lying. After showing him the bracelet, Karthik reveals that Pavi and Nisha's parents were the ones who contacted him about her being the Avatar and that he found her alone. When asked why Pavi was not mentioned, Karthik insists he had no idea she had a twin and states that he only lied to prevent Nisha from developing abandonment issues. Nisha thinks their parents are dead, but Pavi thinks they could be alive. Hamka and Shilpa arrive and inform the commander of the food fight, leaving furious when the girls are not punished.
+
+Karthik arrives at the cafeteria to find the mess. He begins cleaning and sees Jae eating ice cream. Jae composes himself, but Karthik asks for ice cream as well. When Jae asks why he used force to silence Molin, Karthik states that it had to be done to prevent Pavi and Nisha from being exposed. The commander reminds Jae that, as a member of the [[Order of the White Lotus]], he must make hard decisions to protect the girls. Jae insists he can and they continue eating.
+
+On the roof of the Bending Compound, Pavi wonders whether their parents believed her leg meant she was not the Avatar, prompting Nisha to vent her anger at their parents by blasting a statue with her firebending. Nisha states that she is glad they gave her up, as Pavi puts the bracelet back on her wrist and reaffirms that she will always be there for Nisha. Meanwhile, Karthik gets the radio working and answers a call from [[Akasha]], another haven, informing them that word of the Avatar's return is spreading.
+
+== Credits ==
+* '''Written by:'''
+** [[Jennifer Cho Suhr]]
+
+* '''Directed by:'''
+** [[Kenji Ono]]
+
+* '''Starring:'''
+** [[Major Curda]] - [[Jae]]
+** [[Aishu Devan]] - [[Nisha]]{{#tag:ref|Also credited separately as Young Nisha.|group = nb}}
+** [[Saheli Khan]] - [[Pavi]]
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring:'''
+** [[Dee Bradley Baker]]:
+*** [[Geet]]
+*** [[Ruhi]]
+** [[Darren Barnet]] - [[Daemin]]
+** [[Anjali Bhimani]] - [[Tala]]
+** [[Tobit Raphael Capati]] - [[Ulan]]
+** Osric Chau - [[Molin]]
+** [[Zehra Fazal]] - [[Shilpa]]
+** [[Tania Gunadi]] - [[Tanushree]]
+** [[Xanthe Huynh]] - [[Lan]]
+** [[Andrew Kishino]] - [[Hamka]]
+** [[Topher Ngo]] - [[Datu]]
+** [[Jennifer Sun Bell]] - [[Kayoko]]
+
+* '''Additional voices'''
+** Darren Barnet - Ellorans
+** Anjali Bhimani - Old woman / Cafeteria firebenders / Crowd / Benders
+** Tobit Raphael Capati - Cafeteria airbender #2 / Crowd
+** Osric Chau - Cafeteria earthbender / Crowd
+** Major Curda - Crowd / Ellorans
+** Zehra Fazal - Townsperson #2 / Ellorans / Crowd / Benders
+** Tania Gunadi - Crowd
+** Xanthe Huynh - Cafeteria cadet / Ellorans / Crowd / Benders
+** Andrew Kishino - Townsperson #1 / Cafeteria airbender #1 / Ellorans / Crowd / Benders
+** Akshay Khanna - Ellorans
+** Topher Ngo - Crowd / Benders
+** Jennifer Sun Bell - Ellorans / Crowd / Benders
+
+== Production notes ==
+=== Translations ===
+{{Main|Translations in Avatar: Seven Havens#.22The_One_Left_Behind.22|Translations in Avatar: Seven Havens}}
+
+=== Character revelations ===
+* Karthik reveals how he really found Nisha three years ago, after receiving a letter from her and Pavi's parents.
+* Karthik is in contact with another haven, [[Akasha]].&lt;ref name="BtE-177"&gt;{{Cite podcast|BtE|177}}&lt;/ref&gt;
+
+=== Series continuity ===
+* Karthik uses an [[airbending]] technique to suffocate [[Molin]], which was first shown in ''[[The Legend of Korra]]'' when [[Zaheer]] asphyxiated and killed [[Earth Monarch|Earth Queen]] [[Hou-Ting]].&lt;ref name="LLQ"&gt;{{Cite episode|2|310}}&lt;/ref&gt;
+* When Pavi and Nisha enter the secret room in Karthik's office, the following items can be seen:
+** A wooden [[hog monkey]], and a wooden hand drum, a set of [[Avatar relics|relics]] used to identify the Avatar.
+** [[Sokka]]'s [[Sokka's weapons#Club|club]] from ''[[Avatar: The Last Airbender]]''.&lt;ref name="BtE-177" /&gt;
+** A [[Map of the World of Avatar|map]] of the world prior to the [[Cataclysm]].
+** A replica of the [[Zuko|Blue Spirit]] mask.&lt;ref name="BtE-177" /&gt;
+** [[Iknik Blackstone Varrick|Varrick]]'s "airbender finder" device that appeared in "[[The Terror Within]]".
+** Two [[Air Nomads|Air Nomad]] necklaces similar to one that [[Gyatso]] wore.
+** A [[Kyoshi Warriors|Kyoshi Warrior]] [[War fans|fan]].
+** Wooden dolls of [[Korra]] and [[Asami Sato]].
+** An Old World [[tea]] pot.
+
+=== Trivia ===
+* On episode 177 of ''[[Avatar: Braving the Elements]]'', [[Janet Varney]] wrote an episode recap for [[Dante Basco]] to read in the voice of [[Zuko]].&lt;ref name="BtE-177" /&gt;
+* While reading the script and preparing for the episode, director [[Kenji Ono]] initially misconstrued the relationship between Kayoko and Karthik and had them kiss at the end of their last scene. [[Michael Dante DiMartino]] clarified to him that they are not together, and the moment was scrapped.&lt;ref name="BtE-177" /&gt;
+* The wooden dolls of Korra and Asami in Karthik's secret room were inspired by the affection given to the figurines the character Maximus keeps of his family in the movie [[IMDb:tt0172495|''Gladiator'']]. The hand-carved woodworking of the dolls, as well as how worn and chipped the paint was on both, were design choices described by art director [[William Niu]] as indicators of how well-loved the objects were by their previous owners.&lt;ref name="BtE-177" /&gt;
+** Pavi having the two dolls kiss was also described by Niu as a tribute to Korra and Asami's romantic relationship from the previous series.&lt;ref name="BtE-177" /&gt;
+** The genesis for the moment came from storyboard artist Li Cree based on her own love of the franchise, and was not a detail found in the episode's script; the moment was kept in subsequent revisions after DiMartino gave his approval.&lt;ref name="X-Cree-1"&gt;{{Cite web |url=https://x.com/38___sr/status/2111116961967136971 |title=my greatest achievement on this show |date=October 16, 2026 |accessdate=October 20, 2026 |author=@38___sr |publisher=X }}&lt;/ref&gt;&lt;ref name="X-Cree-2"&gt;{{Cite web |url=https://x.com/38___sr/status/2111494148914364870 |title=happy that my team encouraged it and went for it. i remember the day production came back with notes from mike and i started tearing up when he said "let's keep it" and for the last two years i waited with baited breath hoping it would make it to screen |date=October 17, 2026 |accessdate=October 20, 2026 |author=@38___sr |publisher=X }}&lt;/ref&gt;
+
+== Notes ==
+&lt;references group="nb" /&gt;
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:One Left Behind, The}}
+
+[[es:Quien Quedó Atrás]]
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>mrhjsu86zn2zj4d15h8q8x1fe1sm7r5</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>What Lies Beneath</title>
+    <ns>0</ns>
+    <id>1426382</id>
+    <revision>
+      <id>3050183</id>
+      <parentid>3050182</parentid>
+      <timestamp>2026-10-29T01:28:54Z</timestamp>
+      <contributor>
+        <username>Dcasawang1</username>
+        <id>1040506</id>
+      </contributor>
+      <origin>3050183</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="10296" sha1="dabk2p6b8i8q87v1c4uxd3qju468eb7" xml:space="preserve">{{Icons|real}}
+{{Images}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|w u t - / l eye z - / b i n ee th -|What Lies Beneath}}&lt;ref name="BC"&gt;{{Cite web |url=https://bleedingcool.com/tv/avatar-seven-havens-book-one-survival-episodes-7-9-titles-revealed/ |title=Avatar: Seven Havens: Book One: Survival Episodes 7-9 Titles Revealed |date=September 30, 2026 |accessdate=October 18, 2026 |publisher=BleedingCool }}&lt;/ref&gt;&lt;br /&gt;"What Lies Beneath"
+| image    = Team Avatar looking at what lies beneath.png
+| book     = Survival
+| episode  = 7
+| date     = October 23, 2026
+| writer   = [[M. Willis]]
+| director = [[Jasmine Goggins]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 107
+| prev     = "[[Night of the Afflicted]]"
+| next     = "[[The Envoys: Part One]]"
+}}"'''What Lies Beneath'''" is the seventh [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the seventh episode overall of the series. It released on October 23, 2026, alongside "[[The Envoys: Part One]]" and "[[The Envoys: Part Two]]".
+
+== Overview ==
+''Who wants to meditate when there's a mystery to solve? Team Avatar follows a hunch down to the Old World Ruins beneath Ellora. They discover a strange Old World facility and an old friend.''&lt;ref name="AppleTV"&gt;{{Cite web |url=https://tv.apple.com/us/episode/what-lies-beneath/umc.cmc.2e7s5fpmrlyrv5yat0ktzw9wp?showId=umc.cmc.16mkqjqs4b86cifd5m8smy4mh|title=What Lies Beneath - Avatar: Seven Heavens|accessdate=October 23, 2026 |publisher=AppleTV}}&lt;/ref&gt;
+
+== Summary ==
+Several weeks after the [[Anomaly]]'s [[Anomaly's attacks on Ellora#Second attack|attack]] on the [[Elloran hospital|hospital]], members of the [[Bending Brigade]] work to contain the crystals it left behind, while the hospital staff tend to the [[Affliction|Afflicted]]. Watching the repairs, Chancellor [[Kayoko]] laments that not a single envoy has answered her call for help. [[Karthik]] reassures her that crossing the [[Harshlands]] is never easy and that the envoys will arrive soon, but Kayoko remains doubtful, wondering what will become of Ellora if he is wrong.
+
+In the catacombs, [[Jae]] teaches [[Pavi]] and [[Nisha]] to meditate, explaining that the Avatar serves as the bridge between the [[Earth|Physical World]] and the [[Spirit World]], and that centering their spiritual core is an essential part of their training. However, the twins quickly grow restless, and when Jae takes a deep breath, he sneezes on a pile of dry hay, scattering it as the girls laugh. Frustrated, Jae warns them that they will never unlock their memories if they do not take their training seriously, and leaves to fetch singing bowls to help them focus. Once he is gone, Pavi suggests that they try connecting with the Anomaly again by touching one of the crystals at the hospital, hoping to see their parents. Although Nisha is initially reluctant, Pavi wins her over by pointing out that they would be doing "heroic Avatar stuff". The sisters ride off on [[Geet]] and [[Ruhi]], and after running into Jae and telling him their plan, he reluctantly follows them.
+
+At the hospital, Pavi approaches the crystals while Nisha hesitates. Jae arrives and uses his airbending to pull Pavi away, but not before she touches a crystal and experiences a brief vision of Nisha screaming as she is carried away. Shaken, Pavi tells the others that the vision made her feel broken. Moments later, the group notices a crack in the ground beneath the crystals. Pressing her face to the ground, Pavi senses something powerful below them, and although Nisha is skeptical, Jae explains that a rare sect of earthbenders can [[Seismic sense|sense things underground]]. The twins and their cat monkeys jump into the opening, and after weighing his options, Jae follows them. Venturing deep beneath the city, the group discovers a facility from before the [[Cataclysm]]. Geet inadvertently activates a mechanism that dims the lights and starts a [[mover]], which shows Avatar [[Korra]] being celebrated by the public. While Jae takes notes on their discovery and insists that they return to report it to Karthik, the twins run off to explore further.
+
+The girls stumble upon a locker room, where they find an action figure of Korra and posters featuring Avatars [[Aang]], [[Kyoshi]], and [[Kuruk]]. Realizing that the world once loved the Avatars, Nisha wonders how Korra went from being adored to destroying humanity. Jae catches up with them and insists they leave, but ends up stuck in a [[pro-bending]] helmet as the twins laugh. Sensing something nearby, Pavi slips away, and Nisha follows her. When Jae finally pulls the helmet off, he finds himself alone and glimpses a figure rushing past him. Following it, he discovers the hideout of the [[Faceless]], where he is ambushed by an assailant who turns out to be [[Uki]]. Overjoyed, Jae tries to bring her home, but Uki reveals that her kidnapping was staged and that she has joined the Faceless.
+
+Meanwhile, Pavi comes across a locked door with a red light glowing behind it. Unable to open it, she uses waterbending to freeze its hinges and breaks it down, leaving Geet behind as she approaches the source of the light. Pleading with the Anomaly to show her what happened to her parents, she is struck by a bolt of energy and finds herself on [[Air Temple Island]], from where she sees Korra flying toward [[Republic City]]. Nisha soon finds Pavi floating in a trance and joins her in the vision, in which the sisters watch Korra, her eyes glowing, seemingly destroy the city and bring about the Cataclysm. Pavi realizes that the memory is not only Korra's but theirs, as they are her reincarnation, and fears that they are no different from her. Nisha insists that Korra's actions were her own choices, not theirs. After the vision ends, Nisha scolds Pavi for confronting the Anomaly without her, admitting that she cannot lose her too, while Pavi explains that she only wanted to see their parents. Hearing a noise, the twins go to investigate, unaware that the Anomaly is beginning to stir.
+
+Elsewhere, Uki explains to Jae that she staged her kidnapping because openly leaving the Brigade would have made her and her family pariahs. She reveals that she never chose to join the Brigade, having dreamed of becoming a farmer or a camodillo herder before her firebending manifested and all her other choices were taken away. Although Jae insists that serving Ellora is an honor, Uki replies that not everyone is like him. Refusing to leave without her, Jae tries to bring her back to Ellora, but they are interrupted by a group of Faceless who have captured Pavi and Nisha.
+
+The three captives are led through the hideout, where Pavi tells Uki that her grandfather misses her and that she promised to find her. When Pavi accuses the Faceless of being a "squad of crime", [[Kosal]] attacks the twins, but Uki stops him. The prisoners are brought before [[Zi]], who mocks Ellora for forcing children into the Brigade and insists that the Faceless live freer than any Elloran. Noticing the brooch and bracelet the twins are wearing, Zi identifies them as a "mother's set", a pair of matching jewelry made so that a mother and her daughter can always remain together, and uses firebending to reveal the artisan's sigil engraved on them, a tree. Zi decides that the girls can be reeducated, but declares that Jae knows too much to be allowed to leave. Before she can harm him, the Anomaly erupts into the hideout, and the Faceless scatter. Uki guides Jae and the twins to an escape tunnel, and before they part, Pavi plays her mother's lullaby on her kalimba. Uki recognizes it as "Return to Me", a song commonly sung in the Eastern Outskirts, and asks Pavi to tell her grandfather that she is safe. Jae makes one final plea for Uki to come home, but she tells him that he belongs in the Brigade while she does not, and asks him not to look for her again. As the group continues through the tunnel, Zi ambushes them and overpowers Jae, but the twins subdue her. Believing that she is the Faceless Queen, Jae places her under arrest in the name of Ellora.
+
+The group emerges at the ruins of [[Korra Market]], where Nisha concludes that everything said about Korra was true. Agreeing with her sister, Pavi decides that she wants nothing more to do with the Anomaly if it is connected to Korra. However, as Nisha suggests putting the matter behind them, Pavi reveals that she still intends to search for their parents, as the sigil and Uki's clue have narrowed down their search to the Eastern Outskirts. Nisha angrily objects to putting them in danger again, but Pavi insists that she needs to know what happened to their parents.
+
+Meanwhile, in the Harshlands, the envoys from [[New Ba Sing Se]] and [[Akasha]] converge on their way to Ellora. [[Ikaika]] mocks [[Kuzon (envoy)|Kuzon]] and his companions for leaving their "crumbling haven", while Kuzon retorts that a "gearhead brat" like him could only come from Akasha. Ikaika admits that he came out of curiosity, remarking that whatever led Kayoko to send her call must be important.
+
+== Credits ==
+* '''Written by:'''
+** [[M. Willis]]
+
+* '''Directed by:'''
+** [[Jasmine Goggins]]
+
+* '''Starring:'''
+** [[Major Curda]] - [[Jae]]
+** [[Saheli Khan]] - [[Pavi]]
+** [[Aishu Devan]] - [[Nisha]]
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring:'''
+** [[Dee Bradley Baker]]:
+*** [[Geet]]
+*** [[Ruhi]]
+*** [[Flying bison|Air bison]]
+** [[Eric Bauza]]:
+*** [[Kuzon (envoy)|Kuzon]]
+*** Pich
+*** [[Kosal]]
+** Will Choi - [[Ikaika]]
+** [[Cia Court]] - [[Korra]]
+** [[Dianne Doan]] - [[Zi]]
+** Sean T. Krishnan - [[Varun]]
+** [[Jennifer Sun Bell]] - [[Kayoko]]
+** [[Kimberly Woods]] - [[Uki]]
+
+* '''Additional voices'''
+** Akshay Khanna - Faceless bandits
+** Cia Court - Faceless bandits
+** Sean T. Krishnan - Faceless bender
+
+== Production notes ==
+=== Translations ===
+{{Main|Translations in Avatar: Seven Havens#.22What_Lies_Beneath.22|Translations in Avatar: Seven Havens}}
+
+=== Character revelations ===
+* Jae is allergic to dray hay.
+* Uki faked her kidnapping and joined the [[Faceless]].
+
+== References ==
+{{Reflist}}
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>dabk2p6b8i8q87v1c4uxd3qju468eb7</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>The Envoys: Part One</title>
+    <ns>0</ns>
+    <id>1426383</id>
+    <revision>
+      <id>3050247</id>
+      <parentid>3050205</parentid>
+      <timestamp>2026-10-29T18:28:22Z</timestamp>
+      <contributor>
+        <username>Dcasawang1</username>
+        <id>1040506</id>
+      </contributor>
+      <comment>+ link</comment>
+      <origin>3050247</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="10614" sha1="6xn156s0zcaw866k04mu8drpp6g5926" xml:space="preserve">{{Icons|real}}
+{{Images}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|dh uh / e n v oy z - : / p ah r t / w u n -|The Envoys: Part One}}&lt;ref name="BC"&gt;{{Cite web |url=https://bleedingcool.com/tv/avatar-seven-havens-book-one-survival-episodes-7-9-titles-revealed/ |title=Avatar: Seven Havens: Book One: Survival Episodes 7-9 Titles Revealed |date=September 30, 2026 |accessdate=October 18, 2026 |publisher=BleedingCool }}&lt;/ref&gt;&lt;br /&gt;"The Envoys: Part One"
+| image    = State dinner at Ellora.png
+| book     = Survival
+| episode  = 8
+| date     = October 23, 2026
+| writer   = Grant Jossi
+| director = * [[Jen Bennett]]
+* Michael Chang
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 108
+| prev     = "[[What Lies Beneath]]"
+| next     = "[[The Envoys: Part Two]]"
+}}"'''The Envoys: Part One'''" is the eighth [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the eighth episode overall of the series. It released on October 23, 2026, alongside "[[What Lies Beneath]]" and "[[The Envoys: Part Two]]".&lt;ref name="BC" /&gt;
+
+== Overview ==
+''Ellora hosts Envoys from other Havens with hopes to receive aid from their estranged neighbors. Nisha takes a Trial to determine her future as an Avatar, while Pavi looks for clues about her past.''&lt;ref name="AppleTV"&gt;{{Cite web |url=https://tv.apple.com/us/episode/the-envoys-part-one/umc.cmc.6q954oigrzp3cv3yuqffref7r|title=The Envoys: Part One - Avatar: Seven Heavens|accessdate=October 23, 2026 |publisher=AppleTV}}&lt;/ref&gt;
+
+== Summary ==
+As Chancellor [[Kayoko]] and [[Karthik]] make their way through the [[Elloran Council building|council building]], they review the final preparations for the summit with the envoys of the other [[Seven Havens|havens]], including Kayoko's decision to hire [[Agam]] to cater the event. Optimistic that they might finally be able to save [[Ellora]], the two agree to go on a date once the summit is over. They visit the cell of [[Zi]], whom they believe to be the [[Faceless]] Queen, and demand to know where the rest of the rebels are hiding. When Zi mocks the chancellor's attempt to negotiate, Kayoko threatens that she will never see her people or the sun again unless she cooperates, declaring that she will do whatever it takes for the survival of Ellora. Unfazed, Zi remarks after they leave that she is not the one they need to worry about.
+
+Outside, crowds gather as Ellora welcomes the arriving delegations from [[New Ba Sing Se]], [[Akasha]], and [[Feather Mountain]], while [[Pavi]] and [[Nisha]] watch from the rafters. Frustrated, Nisha complains that, as the [[Avatar]], she should be helping to bring the envoys together instead of hiding. Pavi teases her and [[Airbending|airbends]] a paper [[Flying bison|flying bison]] toward her, but Nisha fails to catch it, and the paper animal causes a passing [[Pudding guy|pudding cook]] to drop his [[Cuisine in the World of Avatar|pudding]].
+
+During the reception, [[Jae]] is approached by [[Yeshe]], the Empress of Feather Mountain, who is hiding from her overprotective guards. The two bond over feeling out of place at the [[Summit in Ellora|summit]] until her guards find her and lead her away. Soon afterward, Karthik finds a [[Order of the White Lotus|White Lotus]] [[Pai Sho|tile]] in his drink and leaves to meet with [[Nobuo]], [[Tanushree]], and [[Rehan]], the Head Lotuses of Akasha and New Ba Sing Se. The three reprimand him for cutting off communication with them while rumors of the Avatar's return spread, and decide that it is time for Nisha to face the Trial. Although Karthik insists that she is making good progress, Nobuo suspects that he is hiding something.
+
+Overhearing the conversation, the twins argue over their priorities. Nisha sees the Trial as an opportunity to prove that they can be different from [[Korra]], while Pavi, wanting no attention as the Avatar, sees the summit as the perfect moment to slip away and search for the maker of her brooch and Nisha's bracelet, hoping that they will lead her to their parents. Nisha dismisses the search as a "wild [[tortoise goose]] chase", declaring that their parents abandoned her, and asks Pavi whether she would really choose strangers over her. Insisting that their parents are not strangers and that she is not choosing, Pavi leaves with [[Geet]]. When the Head Lotuses insist that the Trial must take place during the summit, Karthik protests that Nisha is only nine years old, but Nisha suddenly arrives and declares that she is ready.
+
+At the state dinner, Agam serves the guests as Kayoko asks Jae about Karthik's whereabouts while the squad leader covers for his commander's absence. Kayoko addresses the envoys, admitting that Ellora will fall without their help and asking them for benders. The representatives of New Ba Sing Se and Akasha reply that benders are scarce in their own havens, but offer to send some in exchange for food, as New Ba Sing Se is suffering the worst famine in its history. Kayoko explains that Ellora cannot feed both its own people and theirs, while Yeshe states that she cannot order the benders of Feather Mountain to cross the [[Harshlands]] at their own risk.
+
+Meanwhile, Pavi arrives at a jewelry store, where she encounters [[Amow]], who claims to work there with her grandmother. Amow takes her to the back room to search through the store's records. Elsewhere, [[Daemin]] stands guard outside Zi's cell. When Zi threatens him, Daemin remains unfazed, remarking that she does not seem cruel for cruelty's sake, which surprises her.
+
+Beneath the [[Bending Compound]], at the [[White Lotus temple]], Karthik is relieved that Pavi has left, as the Head Lotuses do not yet need to know about her. Tanushree warns him to stop coaching Nisha, explaining that the White Lotus cannot risk another Avatar going rogue. For the first test, Karthik asks Nisha to bend a whirlwind around him without disturbing a feather in his hand, and she succeeds better than expected.
+
+At the jewelry store, Pavi finds the sigil from her brooch in the records, which state that it belongs to a pair of metalworkers living beside a [[Fauna in the World of Avatar|bristlethorn tree]] in the Eastern Outskirts, named [[Saumya]] and [[Pramodh]]. Recognizing her parents' names, Pavi realizes that Karthik was not sent to a random location to find Nisha, but to their family's home.
+
+In the second test, Tanushree challenges Nisha to land a single blow on her with [[earthbending]]. Although earthbending is her best element, Nisha is easily evaded and knocked down while Tanushree mocks her wonky stance. When Tanushree taunts her after the test, Nisha loses her temper and attacks again, only to be thrown back. For the third test, Nobuo asks Nisha to create a fire and hold it as a small ball while concentrating on the feelings that fuel it. As she recalls her parents' abandonment and her argument with Pavi, Nisha loses control and the flame erupts. Rehan declares that there is no need for his test, deeming Nisha too volatile and fearing that she could become another Korra. Despite Karthik's protests that she passed his test, the Head Lotuses decide to move Nisha out of Ellora, away from what they consider "unhelpful attachments". Karthik warns them that they will push her to become exactly what they fear, as a devastated Nisha flees.
+
+At the dinner, tensions flare as the envoys argue over their demands. Jae interrupts them, arguing that while the havens have always handled their problems alone, Ellorans know that no single person can stand against the storm, and that only by uniting as a squad, a brigade, and a haven have they survived. Kayoko builds on his words, insisting that the havens can be more than the sum of their parts together. Moved by their appeal, Yeshe offers to ask her people to volunteer, while [[Ikaika]] and [[Kuzon (envoy)|Kuzon]] agree to stand with Ellora, although they still expect something in return. As Kayoko announces that the havens will work together, Jae spots [[Uki]] among the kitchen staff and follows her, only to be cornered by members of the Faceless disguised as cooks. When the pudding cook stumbles into the confrontation, Jae uses the distraction to escape with his airbending.
+
+On a rooftop, Nisha cries to [[Ruhi]] that all she has ever wanted is to be a good Avatar, admitting that she wishes Pavi were with her. Meanwhile, Zi tells Daemin that he is the first person she has met who is not afraid of her and asks him out to dinner. Before he can respond, he is knocked unconscious by another member of the Faceless, who frees Zi and locks Daemin in her cell. At the jewelry store, as Pavi prepares to thank Amow's grandmother, Amow confesses that she has no grandmother and was robbing the store, and flees as the owner returns, leaving Pavi to escape on her own.
+
+Jae sounds the haven's siren, interrupting the celebration. Hearing it, Nisha resolves that it does not matter what the White Lotus thinks, as Ellora needs her. In the hall, the disguised Faceless subdue the guards and take control, as Kayoko demands to know the meaning of the intrusion. Zi enters, revealing that she was freed by her queen, and the true leader of the Faceless steps forward: Agam, who asks the guests whether they enjoyed their dinner before announcing that it is time to talk.
+
+== Credits ==
+* '''Written by:'''
+** Grant Jossi
+
+* '''Directed by:'''
+** [[Jen Bennett]]
+** Michael Chang
+
+* '''Starring:'''
+** [[Major Curda]] - [[Jae]]
+** [[Aishu Devan]] - [[Nisha]]
+** [[Sakina Jaffrey]] - [[Agam]]
+** [[Saheli Khan]] - [[Pavi]]
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring:'''
+** [[Dee Bradley Baker]]:
+*** [[Geet]]
+*** [[Ruhi]]
+** Sunkrish Bala - [[Rehan]]
+** [[Darren Barnet]] - [[Daemin]]
+** [[Eric Bauza]]:
+*** [[Kuzon (envoy)|Kuzon]]
+*** [[Pudding guy]]
+** [[Nia Castro]] - [[Amow]]
+** Will Choi - [[Ikaika]]
+** [[Dianne Doan]] - [[Zi]]
+** [[Tania Gunadi]] - [[Tanushree]]
+** [[Jennie Kwan]] - [[Yeshe]]
+** [[Jennifer Sun Bell]] - [[Kayoko]]
+** [[Kimberly Woods]] - [[Uki]]
+** Caleb Yen - [[Nobuo]]
+
+* '''Additional voices:'''
+** Sunkrish Bala - Yeshe's guard
+** Kimberly Woods - Jewelry store owner
+
+== Production notes ==
+=== Series continuity ===
+* The White Lotus' decision to separate Nisha from Karthik mirrors the Southern [[Council of Elders]]' decision to separate [[Aang]] from [[Gyatso]].&lt;ref name="S"&gt;{{Cite episode|1|112}}&lt;/ref&gt;
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Envoys: Part One}}
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>6xn156s0zcaw866k04mu8drpp6g5926</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>The Envoys: Part Two</title>
+    <ns>0</ns>
+    <id>1426384</id>
+    <revision>
+      <id>3050570</id>
+      <parentid>3050231</parentid>
+      <timestamp>2026-10-30T14:22:40Z</timestamp>
+      <contributor>
+        <username>BokerBigBanana</username>
+        <id>39869459</id>
+      </contributor>
+      <comment>While true, the trivia is not relevant to the episode.</comment>
+      <origin>3050570</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="10718" sha1="nnxlwu72tqm6z7aokfd175z8svjhcq2" xml:space="preserve">{{Icons|real}}
+{{Images}}
+
+{{Quote|ellora|Ellora's mine to protect because… I'm the Avatar!|[[Nisha]] publicly reveals herself as the [[Avatar]].}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|dh uh / e n v oy z - : / p ah r t / t oo|The Envoys: Part Two}}&lt;ref name="BC"&gt;{{Cite web |url=https://bleedingcool.com/tv/avatar-seven-havens-book-one-survival-episodes-7-9-titles-revealed/ |title=Avatar: Seven Havens: Book One: Survival Episodes 7-9 Titles Revealed |date=September 30, 2026 |accessdate=October 18, 2026 |publisher=BleedingCool }}&lt;/ref&gt;&lt;br /&gt;"The Envoys: Part Two"
+| image    = Agam confronts Kayoko.png
+| book     = Survival
+| episode  = 9
+| date     = October 23, 2026
+| writer   = [[Lauren Bradley]]
+| director = [[Jasmine Goggins]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 109
+| prev     = "[[The Envoys: Part One]]"
+| next     = "[[Ghosts and Spirits]]"
+}}"'''The Envoys: Part Two'''" is the ninth [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the ninth episode overall of the series. It released on October 23, 2026, alongside "[[What Lies Beneath]]" and "[[The Envoys: Part One]]".
+
+== Overview ==
+''When the Haven Envoys are attacked, Nisha reveals herself as the world's protector, the Avatar. Meanwhile, Pavi desperately fights an Anomaly beneath Ellora.''&lt;ref name="AppleTV"&gt;{{Cite web |url=https://tv.apple.com/us/episode/the-envoys-part-two/umc.cmc.5un0lg1dt8znfagho74dhc81k|title=The Envoys: Part Two - Avatar: Seven Heavens|accessdate=October 23, 2026 |publisher=AppleTV}}&lt;/ref&gt;
+
+== Summary ==
+Racing toward the [[Summit in Ellora|Elloran summit]] on [[Geet]] after hearing the siren, [[Pavi]] senses that something has gone wrong. Inside the hall of the [[Elloran Council building|council building]], Chancellor [[Kayoko]] confronts [[Agam]], who has revealed herself as the leader of the [[Faceless]], remarking that she must be either bold or mad to [[Faceless attack on the Elloran summit|attack]] them surrounded by [[Ellora]]'s strongest benders. When the chancellor's [[Elloran guard|guards]] attack, they are quickly overpowered, and Agam insists that she has not come to fight. Sarcastically thanking [[Jae]] for heralding her arrival, she welcomes the envoys to Ellora, telling them that their [[Seven Havens|havens]] will want to hear what she has to say. When [[Kuzon (envoy)|Kuzon]] protests, the Faceless swiftly silence him.
+
+Kayoko demands to know what more the Faceless want after taking so much from Ellora. Agam explains that her [[Agam's Bakery|snack shop]] once belonged to her father, a man with awful jokes but the best [[kachori]] recipe in the [[Harshlands]], who only wanted to feed people. When the [[Bending Brigade]] discovered that he was a bender, he was conscripted against his will and died in service, prompting Agam to flee the haven, unable to live in a place that prided itself on his loss. When Kayoko insists that her father's sacrifice meant something, Agam retorts that it only meant another generation of benders being forced into a life they did not want. She reveals several new recruits who have joined the Faceless, among them [[Uki]]. Confronted by Jae, Uki explains that they joined the Faceless because they want a life free from danger, in which they can choose their own destiny.
+
+Agam announces that, thanks to the [[Flora in the World of Avatar|grain]], [[Cuisine in the World of Avatar|food]], and herd [[Fauna in the World of Avatar|animals]] they have taken from Ellora, the Faceless are ready to cross the Harshlands to [[Seven Havens#Republic Forest|Republic Forest]], a lost haven that they believe to be free from the deadly storms, where benders and nonbenders can live without fear. Although the envoys dismiss it as a fairy tale, Agam invites any bender who has had enough of a crumbling system to join them, while warning everyone else to stay out of her way.
+
+Kayoko declares that Ellora's remaining benders are loyal to the haven, and that anyone who joins the Faceless will be considered a traitor and arrested. Her threat backfires, as [[Varun]] and several other members of the Brigade, tired of being treated as tools of the council, defect to the Faceless. When Kayoko orders her forces to arrest everyone, Agam warns that they will only embarrass themselves if they try to stop her.
+
+Determined to prove herself after failing the Trial, [[Nisha]] drops into the hall through its glass dome and confronts Agam, who mocks the haven for sending a child as its bravest defender. Agam effortlessly evades Nisha's attacks while critiquing her sloppy form and advising her to remain as calm as a stone. Watching from the roof, Pavi wonders how to help her sister without being seen. When Nisha resorts to [[earthbending]], Agam reveals that she is also a bender, like her father, and traps Nisha in the ground, telling her that this is not her fight. Breaking free, Nisha insists that Ellora is hers to protect, and in front of the entire summit, she reveals herself as the [[Avatar]] by [[Firebending|bending fire]].
+
+The revelation is met with horror. As the crowd panics, Agam and the Faceless use the chaos to withdraw, with Agam remarking that the little Avatar is in for the fight of her life. Kayoko confronts [[Karthik]], realizing that he hid the truth about his ward from her. Before Karthik can explain that much of what they have been taught about the Avatar is only half-truths, the [[Anomaly]] [[Anomaly's attacks on Ellora#Fourth attack|erupts into the hall]]. Karthik urges Nisha to [[Energybending|energybend]] it as she did before, but she is overwhelmed by the entity. Deciding that it no longer matters if anyone sees her, Pavi rushes in to help her sister and, though terrified, draws the Anomaly's attention and lures it away from the hall.
+
+With the Anomaly gone, Kayoko blames Nisha for the disasters that have struck Ellora, accusing her of returning to destroy the world, and orders her forces to stop the Avatar by any means necessary. Karthik, [[Shilpa]], and [[Hamka]] step forward to defend Nisha, revealing themselves as members of the [[Order of the White Lotus]]. As the guards and the Brigade close in, Nisha apologizes to Karthik, admitting that she only wanted to make him proud, and Karthik assures her that she always has. While Shilpa and Hamka are eventually overpowered, Karthik holds off the attackers alone and forces Nisha out of the hall, sealing the entrance behind her. Declaring that there is no space for traitors in Ellora, Kayoko orders his arrest, and Jae tackles Karthik from behind and restrains him. When asked where the Avatar has gone, Karthik replies that he has no idea, but that they will never find her.
+
+Meanwhile, Pavi leads the Anomaly into the tunnels beneath the city on Geet's back, unsuccessfully attempting to slow it down with her earthbending. Finally confronting the entity, she is touched by it once more, and rather than seeing a memory, she finds herself floating through a starry spiritual plane. Crossing a bridge of light, she comes across seven circular doors, the first of which is red. When she touches it, the Anomaly calms, and Pavi loses consciousness.
+
+Back in the hall, Jae begs Kayoko for forgiveness, claiming that Karthik took advantage of his loyalty to the Brigade to draw him into the White Lotus, and declares that his loyalty is to Ellora. When Karthik accuses him of betraying the Order, Jae retorts that it was Karthik who betrayed Ellora, scratching his ear as he does so. Kayoko pardons him, remarking that she knows all too well how persuasive Karthik can be, and vows to find the Avatar, even if she has to tear down every brick in the haven and track down her friends, family, and allies. She orders [[Datu]] to search the Brigade compound, with Jae, whom she appoints as the new [[Military ranks in the World of Avatar#Commander 4|commander]] of the Brigade, guiding him to the remaining dissenters.
+
+As the [[Affliction|Afflicted]] are cared for, the envoys confront Kayoko, accusing her of hiding the scourge of humanity within her haven and suggesting that the Avatar's presence explains the disasters that have plagued Ellora. Although Kayoko insists that she knew nothing about the girl, the envoys withdraw their aid, with [[Ikaika]] pointing out that Kuzon has become Afflicted. Before leaving, [[Yeshe]] apologizes, explaining that she must think of her own people, but tells Kayoko that Feather Mountain will make space for forgiveness once she has regained control of her haven.
+
+Left alone with Jae, Kayoko resolves that Ellorans will survive no matter the cost. She orders a curfew, the lockdown of the haven, the arrest of any bender who refuses to serve, and the capture of the Avatar. As the order to close the gates spreads through the city, a hooded Nisha rides through the streets on [[Ruhi]] as the gates of Ellora close.
+
+== Credits ==
+* '''Written by:'''
+** [[Lauren Bradley]]
+
+* '''Directed by:'''
+** [[Jasmine Goggins]]
+
+* '''Starring:'''
+** [[Major Curda]] - [[Jae]]
+** [[Aishu Devan]] - [[Nisha]]
+** [[Sakina Jaffrey]] - [[Agam]]
+** [[Saheli Khan]] - [[Pavi]]
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring:'''
+** [[Dee Bradley Baker]]:
+*** [[Geet]]
+*** [[Ruhi]]
+** Sunkrish Bala - [[Rehan]]
+** [[Eric Bauza]]:
+*** [[Jin-Woo]]
+*** [[Kuzon (envoy)|Kuzon]]
+*** [[Kosal]]
+*** [[Pudding guy]]
+** Will Choi - [[Ikaika]]
+** [[Dianne Doan]] - [[Zi]]
+** [[Zehra Fazal]] - [[Shilpa]]
+** [[Xanthe Huynh]] - [[Lan]]
+** [[Andrew Kishino]] - [[Hamka]]
+** Sean T. Krishnan - [[Varun]]
+** [[Jennie Kwan]] - [[Yeshe]]
+** [[Topher Ngo]] - [[Datu]]
+** [[Jennifer Sun Bell]] - [[Kayoko]]
+** [[Kimberly Woods]] - [[Uki]]
+** Caleb Yen - [[Nobuo]]
+
+* '''Additional voices'''
+** Sunkrish Bala - Brigade airbender / Brigade waterbender #2 / Brigade earthbender #2 / Benders / Ellorans / Crowd / Guards
+** Eric Bauza -  Mustache guard
+** Will Choi - Benders / Ellorans / Crowd / Guards
+** Zehra Fazal - Afflicted woman / Benders / Ellorans / Crowd / Guards
+** Xanthe Huynh - Brigade earthbender #1 / Benders / Ellorans / Crowd / Guards
+** Andrew Kishino - Guard / Brigade waterbender #1 / Benders / Ellorans / Crowd / Guards / Faceless
+** Sean T. Krishnan - Elloran / Ellorans / Benders / Crowd / Guards / Faceless
+** Jennie Kwan - Benders / Ellorans / Crowd / Guards
+** Topher Ngo - Faceless
+** Jennifer Sun Bell - Benders / Ellorans / Crowd / Guards
+** Kimberly Woods - Brigade firebender / Benders / Ellorans / Crowd / Guards
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Envoys: Part Two}}
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>nnxlwu72tqm6z7aokfd175z8svjhcq2</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>The Dome</title>
+    <ns>0</ns>
+    <id>1426558</id>
+    <revision>
+      <id>3050742</id>
+      <parentid>3050739</parentid>
+      <timestamp>2026-10-30T20:16:51Z</timestamp>
+      <contributor>
+        <username>Dinosaurs20</username>
+        <id>38491076</id>
+      </contributor>
+      <origin>3050742</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="10506" sha1="0xobg5ct8ddxyb1h7b6c2qzmoxq6xyu" xml:space="preserve">{{Icons|real}}
+{{Images}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|ð ə / d oʊ m|The Dome}}&lt;ref name="Instagram"&gt;{{Cite web |url=https://www.instagram.com/p/Dd9SiT1lA7e/?img_index=1 |title=Water is the element of change. Here's your exclusive look at the titles of episodes ten through thirteen from Avatar: Seven Havens, Book One: Survival 📖 |date=October 1, 2026 |accessdate=October 28, 2026 |publisher=Instagram }}&lt;/ref&gt;&lt;br /&gt;"The Dome"
+| image    =  Facing the dome.png 
+| book     = Survival
+| episode  = 12
+| date     = October 30, 2026
+| writer   = [[Sehaj Sethi]]
+| director = [[Jasmine Goggins]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 112
+| prev     = "[[Battle of the Ruins]]"
+| next     = "[[The Root Chakra]]"
+}}"'''The Dome'''" is the twelth [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the twelth episode overall of the series. It released on October 30, 2026, alongside "[[Ghosts and Spirits]]", "[[Battle of the Ruins]]", and "[[The Root Chakra]]".
+
+== Overview ==
+''The battle for Ellora begins! Jae frees the White Lotus while Pavi and Nisha work to keep the dangerous Energy Dome from destroying the Haven.''&lt;ref name="JW"&gt;{{Cite web |url=https://www.justwatch.com/in/tv-show/avatar-seven-havens/season-1 |title=Avatar: Seven Havens - Book One: Survival |publisher=JustWatch |accessdate=October 28, 2026 }}&lt;/ref&gt;
+
+== Summary ==
+Years earlier, in the [[Harshlands]], a young [[Karthik]] of the [[Bending Brigade]] trains with a young [[Kayoko]], then the [[Elloran Council|council]]'s apprentice. When Karthik asks why a future councilor wants basic training, Kayoko explains that if she is going to be on the council, she needs to know how to protect it, refusing to become one of those councilors who are cut off from their people. Karthik easily throws her with a move known as the "Bandit Slip", teasing that it is too advanced for someone who deals with district planning, though Kayoko vows that they will see about that.
+
+In the present, [[Pavi]] and [[Nisha]] wake up in a shelter with [[Geet]] and [[Ruhi]], recalling how they were pulled into a memory of their parents while fighting the [[Anomaly]]. Pavi points out that Nisha seemed afraid, as if she already knew what they would see. Nisha confesses that when she was alone in the Harshlands, she touched an Anomaly crystal and saw something that she never wants to see again, and that she would do anything to keep Pavi from seeing it too. Pavi protests that it concerns their parents, but before they can discuss it further, they realize that the dome of red energy is advancing toward [[Ellora]]. As Kayoko orders the citizens to shelter in their homes, vowing that Ellora will outlast this threat as it has outlasted all others, Nisha insists that they cannot simply hide and must get everyone out of the [[Seven Havens|haven]]. Though Pavi points out that no one will listen to the [[Avatar]] and her sister, she quickly comes up with a plan.
+
+Meanwhile, in the tunnels beneath the city, [[Lan]] is on patrol with [[Ulan]], who asks her whether everything the Brigade does is truly for the survival of Ellora. Ulan laments that the Brigade is meant to stand for bravery, loyalty, honesty, and compassion, but has instead become a group of scary bullies. [[Jae]] suddenly grabs Lan and asks whether she would be interested in breaking a few rules, warning her that they could get into a lot of trouble. Surprised that "Mr. Squeaky Clean" has become a rebel, Lan learns that Jae has done so because Ellora is now led by fear rather than its ideals, and she agrees to help him.
+
+Disguised as an old man, with fake earth eyebrows and an earth beard made by Pavi, Nisha joins her sister in warning the citizens to leave the haven, but no one listens to them. Realizing that they are the only ones who have ever managed to confront the Anomaly, the twins decide that it is up to them to stop the dome.
+
+In the new prison beneath the haven, a [[Elloran guard|guard]] taunts the captive members of the [[Faceless]] and the [[Order of the White Lotus|White Lotus]], prompting [[Uki]] to challenge him to a proper fight. Karthik apologizes to Uki for Kayoko's drastic actions against the Faceless, and, while acknowledging their differences, insists that the people of the haven are innocent and that they must escape to help them. Although [[Zi]] argues that they owe the Ellorans nothing, Karthik wakes [[Agam]], who declares that it is "show time". Using objects hidden in her clothing, she signals Jae, who [[Airbending|airbends]] his way into the prison and breaks the prisoners free. As they escape, [[Daemin]] thanks Lan for saving them, and the two embrace. Karthik tells Jae that he made the right decision, while Daemin admits that he always knew Jae had not turned on them. As the group fights the guards, one of them manages to alert the others.
+
+At the edge of the haven, the twins face the advancing dome. Pavi suggests that since the dome is like "the granddaddy of the anomalies", they could fight it with energybending, as they have done before. Nisha warns that connecting with it will pull them back into the memory, but Pavi insists that they can handle it together and might finally learn what happened to their parents. Desperate to keep her sister from being haunted by what she knows, Nisha begs Pavi to trust her, and after reminding her of their twin promise, she tells Pavi to step back before energybending the dome alone.
+
+As Nisha manages to slow the dome, Kayoko and her generals watch from a command post, debating how to stop it. When she learns that the prisoners have escaped, led by a rogue airbender, Kayoko orders [[Datu]] to deal with them. She announces to the citizens that the Avatar has returned to the haven and is pulling the dangerous energy toward them from the western wall, urging them to help keep their home safe. Incited by her words, an angry mob armed with pitchforks storms toward the wall, and despite insisting that they are only trying to help, Pavi is forced to hold them back with her [[earthbending]] while Nisha continues to struggle against the dome.
+
+In the tunnels, the escapees head toward an exit near the [[Elloran hospital]], only to be stopped by Datu and other soldiers. Datu tells Jae that he wanted so badly to believe that he had changed, but that he no longer knows who he is. Jae admits that he hated lying to him, but insists that he has changed, as he will no longer blindly accept what he is told, and that what Datu and Kayoko are doing is wrong. As their relationship comes to an end, Datu orders their arrest, and a battle breaks out in the tunnels. Ulan decides to help the escapees by fighting the guards, while Jae eventually subdues Datu with his [[airbending]]. Datu admits that he still cares about him and asks him not to do anything stupid, to which Jae replies that it is far too late for that.
+
+Emerging from the tunnels, Karthik urges the others to find the twins. He asks Agam to help them, explaining that the Avatar is meant to protect not only Ellora but the entire [[Earth|world]], and that right now she needs their help. Agam agrees, reminding Zi that freedom of choice is all she has ever wanted. While Uki also chooses to help the Avatar and her home, Zi decides to leave the city with the rest of the Faceless. The group fights its way through the mob and the guards to reach the wall, where Nisha, struggling to hold back the dome, reassures herself that she has all the strength she needs inside of her.
+
+Kayoko soon arrives with her guards, and Karthik stands down, insisting that he only wants to talk to her. Kayoko sarcastically remarks that he has added jailbreaking to his list of dubious talents, but Karthik admits that she has no reason to trust him and that he hates having taken advantage of their relationship, especially since she still means the world to him. Asking her to let him fix what he broke, he invites her to help the Avatar and save Ellora together, and Kayoko appears to accept, "like old times". However, as Karthik takes her hand, Kayoko flips him over her shoulder with the "Bandit Slip", and her guards pin him to the ground.
+
+After overpowering Pavi, Kayoko runs to Nisha and pulls her away from the dome, causing the energy to surge once more and throwing both of them back. Tendrils of energy seize the twins and drag them toward the dome, while Karthik orders everyone to fall back and save as many people as possible. Karthik and Jae rush toward the sisters, but are unable to reach them in time, and the twins are swallowed by the dome. They awaken in a dark void, unsure of where they are, when a figure appears before them, declaring, "Finally. I found you." When the figure comes closer, Pavi and Nisha realize it is their mother, [[Saumya]].
+
+== Credits ==
+* '''Written by''':
+** [[Sehaj Sethi]]
+
+* '''Directed by''':
+** [[Jasmine Goggins]]
+
+* '''Starring''':
+** [[Major Curda]] - [[Jae]]
+** [[Aishu Devan]] - [[Nisha]] / Young Nisha
+** [[Sakina Jaffrey]] - [[Agam]]
+** [[Saheli Khan]] - [[Pavi]] / Young Pavi
+** [[Akshay Khanna]] - [[Karthik]] / Young Karthik
+
+* '''Also starring''':
+** [[Dee Bradley Baker]]:
+*** [[Geet]]
+*** [[Ruhi]]
+*** [[Camodillo]]
+** [[Darren Barnet]] - [[Daemin]]
+** [[Eric Bauza]] - [[Kosal]]
+** [[Anjali Bhimani]] - [[Saumya]]
+** [[Tobit Raphael Capati]] - [[Ulan]]
+** [[Dianne Doan]] - [[Zi]]
+** [[Zehra Fazal]] - [[Shilpa]]
+** [[Xanthe Huynh]] - [[Lan]]
+** [[Andrew Kishino]] - [[Hamka]]
+** [[Topher Ngo]] - [[Datu]]
+** [[Jennifer Sun Bell]] - [[Kayoko]] / Young Kayoko
+** [[Kimberly Woods]] - [[Uki]]
+
+* '''Additional voices''':
+** Eric Bauza - Firebender / Guard #2 / Benders / Guards / Ellorans
+** Major Curda - Airbender #4 / Ellorans
+** Anjali Bhimani - Airbender #2
+** Tobit Raphael Capati - Waterbender / Benders / Guards / Ellorans
+** Dianne Doan - Benders / Guards / Ellorans
+** Zehra Fazal - Elloran #1 / Elloran #2 / Ellorans
+** Xanthe Huynh - Earthbender / Airbender #1 / Benders / Guards / Ellorans
+** Andrew Kishino - Guard #1 / Elloran man / Benders / Guards / Ellorans
+** Topher Ngo - Airbender #3 / Benders / Guards / Ellorans
+** Jennifer Sun Bell - Mother / Airbender #5 / Ellorans
+** Kimberly Woods - Female guard / Benders / Guards / Ellorans
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Dome, The}}
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>0xobg5ct8ddxyb1h7b6c2qzmoxq6xyu</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>The Root Chakra</title>
+    <ns>0</ns>
+    <id>1426560</id>
+    <revision>
+      <id>3050833</id>
+      <parentid>3050799</parentid>
+      <timestamp>2026-10-30T23:09:40Z</timestamp>
+      <contributor>
+        <username>Icequeen NinjaWarrior</username>
+        <id>40220179</id>
+      </contributor>
+      <minor/>
+      <comment>/* Summary */</comment>
+      <origin>3050833</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="9685" sha1="2i6o51fs93x7fglakgzdpxxv5x3kara" xml:space="preserve">{{Icons|real}}
+{{UC}}
+:''This article is about the ''Avatar: Seven Havens'' episode. For the body point, see [[Chakras]].''
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|ð ə / ɹ oo t / tʃ ɑ k - ɹ ə|The Root Chakra}}&lt;ref name="Intstagram"&gt;{{Cite web |url=https://www.instagram.com/p/Dd9SiT1lA7e/?img_index=1 |title=Water is the element of change. Here's your exclusive look at the titles of episodes ten through thirteen from Avatar: Seven Havens, Book One: Survival 📖 |date=October 1, 2026 |accessdate=October 28, 2026 |publisher=Instagram }}&lt;/ref&gt;&lt;br /&gt;"The Root Chakra"
+| image    = The Root Chakra.png
+| book     = Survival
+| episode  = 13
+| date     = October 30, 2026
+| writer   = [[Chad Quandt]]
+| director = [[Kenji Ono]], [[Alexandra Chiu]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 113
+| prev     = "[[The Dome]]"
+| next     = ''Avatar: Seven Havens'' - Book Two
+}}"'''The Root Chakra'''" is the thirteenth and final [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the thirteenth episode overall of the series. It released on October 30, 2026, alongside "[[Ghosts and Spirits]]", "[[Battle of the Ruins]]", and "[[The Dome]]".
+
+== Overview ==
+''The fight for Ellora reaches its momentous conclusion, but powerful revelations from the past threaten to tear Pavi and Nisha apart.''&lt;ref name="JW"&gt;{{Cite web |url=https://www.justwatch.com/in/tv-show/avatar-seven-havens/season-1 |title=Avatar: Seven Havens - Book One: Survival |publisher=JustWatch |accessdate=October 28, 2026 }}&lt;/ref&gt;
+
+== Summary ==
+Inside the memory void, [[Pavi]] and [[Nisha]] watch as their mother, [[Saumya]], calls a young [[Geet]] to her side, remarking that he is lucky they did not leave without him. Nisha realizes that the dome has pulled them into the past and urges her sister to leave, but Pavi refuses, insisting that the answers they have been searching for are right in front of them and that they can finally learn what happened to their parents.
+
+In [[Ellora]], chaos erupts as the citizens attempt to evacuate the [[Seven Havens|haven]]. An injured [[Karthik]] begins to lose his composure until [[Jae]] reminds him that if anyone can handle the energy, it is the [[Avatar]], and that they must focus on getting people out of the haven. Admitting that he lost sight of his purpose, Karthik thanks Jae and manages to focus again. With the [[Bending Brigade|Brigade]] scattered and thousands of people still trapped in the haven, Jae rallies [[Lan]], [[Uki]], and the others, and asks [[Agam]] for help. Agam agrees, remarking that she would hate to lose her [[Agam's Bakery|father's shop]] and that it would be inconvenient if everyone perished. Jae sends the [[Bending arts|benders]] through the districts to spread word of the evacuation, though Agam refuses to join in his rallying cry of "For the survival of Ellora!"
+
+Meanwhile, in the [[Harshlands]], the [[Faceless]] caravan prepares to continue its journey to the [[Seven Havens#Republic Forest|Republic Forest]], but [[Zi]] announces that she is going back. Teasing her about having a crush on "that waterbender guy", her companions insist on coming with her.
+
+In the memory, the twins watch their parents prepare to leave their home in the middle of the night. Their mother kisses a sleeping young Nisha goodbye, apologizing and assuring her that it is for the best, before gently waking a young Pavi and telling her that they are going on a trip. When young Pavi asks why her sister is not coming, she is told that someone is on their way to get Nisha help, and her parents leave with her and Geet. Stunned, the present Pavi realizes that their parents left Nisha behind. Young Nisha soon wakes to find her family gone and sets off into the night with [[Ruhi]] to find them. Though Nisha begs her sister to go back home, Pavi insists that something is wrong and continues to follow the memory.
+
+As the evacuation continues in Ellora, Uki and her mother lead their family and their neighbors out of the haven, and the evacuees hope that the twins are saving them all.
+
+In the memory, young Nisha catches up with her family in the middle of a sandstorm. As her parents argue over whether to turn back, their mother embraces young Nisha. Moments later, young Pavi is held by her father, [[Pramodh]], while Nisha is overcome by fear and unleashes a burst of red energy bearing the symbol of the [[Anomaly]], which provokes several big rocks to fall on top of their parents and over Pavi's left leg. Devastated, the present Pavi realizes that Nisha was responsible for what happened to their parents, and that she had kept it from her all along.
+
+In Ellora, Agam struggles to hold back the dome with her [[earthbending]], until Zi and the Faceless return to help, with Zi saving [[Daemin]] from the energy. As the Brigade, the [[Order of the White Lotus|White Lotus]], and the Faceless stand together, Jae begins a speech about standing united, only for Zi to cut him off.
+
+Back in the void, Nisha begs Pavi to let her explain. Pavi confesses that she had always believed their parents left her because she was the Avatar, only to discover that their departure had been because of Nisha. The twins are thrown out of the memory, and as Ruhi catches Nisha, Pavi lands in the streets of Ellora. Realizing that she has lived in fear of what she truly is, Pavi takes in the dome's energy alone. Glowing with red energy, she shatters the Anomaly's symbols and expels the energy into the sky as a beam of light, destroying the dome and publicly revealing herself as another Avatar.
+
+Pavi finds herself in a starry spiritual realm surrounded by constellations, where she encounters the spirit of Avatars [[Korra]], [[Aang]], [[Roku]], and [[Kyoshi]]. As her root [[Chakras|chakra]] is unblocked, Pavi realizes that it is because she let go of her fear and accepted her identity as the Avatar. She sees a vision of the [[Seven Havens#Floating Isles|Floating Isles]], wondering whether they are in trouble, before waking up.
+
+Nisha runs to Pavi, overjoyed that she succeeded, and tearfully apologizes for not telling her the truth, admitting that she was terrified Pavi would leave her. Hurt, Pavi asks what happened to their twin promise, accusing her sister of betraying her family before running off and leaving Nisha alone she takes Nisha’s bracelet. Karthik soon arrives and embraces Nisha, telling her that he is proud of her, as she held back the dome long enough for the people to escape, and that thanks to her and Pavi, Ellora is safe.
+
+Jae later finds Pavi sitting alone in the ruined streets of the haven. Pavi reflects on how her life has changed since she saved a [[Crystal beetle|bug]] and met him, having gone from living invisibly to discovering her twin, joining the White Lotus, and being known by everyone as an Avatar. She explains that she saw the past Avatars, opened one of her chakras, and believes that she is needed in another haven. When Jae suggests reporting to Karthik, Pavi tells him that she is not going back, admitting that she does not know whether things will ever be right with Nisha again, and asks him to give her a head start before telling Karthik. Jae instead offers to accompany her, explaining that before meeting her, all he ever wanted was to be the best Brigade bender he could be and to keep Ellora surviving, having been taught to hate the Avatar. Though he admits that it is frightening to stray from the path he started on, Jae believes that this is the path he is meant to be on, and that Pavi is the key to fixing the world. Pavi agrees to let him come, on the condition that she is in charge.
+
+As the citizens return to Ellora and families are reunited, Agam passes her mask as Queen of the Faceless on to Zi, while Karthik and Nisha are welcomed by a cheering crowd. Later, standing alone on the haven's wall at sunset, Nisha weeps as Pavi, Geet, and Jae set off into the Harshlands to the Floating Isles.
+
+== Credits ==
+* '''Written by''':
+** [[Chad Quandt]]
+
+* '''Directed by''':
+** [[Kenji Ono]]
+** [[Alexandra Chiu]]
+
+* '''Starring''':
+** [[Major Curda]] - [[Jae]]
+** [[Aishu Devan]] - [[Nisha]] / Young Nisha
+** [[Sakina Jaffrey]] - [[Agam]]
+** [[Saheli Khan]] - [[Pavi]] / Young Pavi
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring''':
+** [[Dee Bradley Baker]]:
+*** [[Geet]] / Baby Geet
+*** [[Ruhi]] / Baby Ruhi
+** [[Darren Barnet]] - [[Daemin]]
+** [[Eric Bauza]]:
+*** [[Kosal]]
+*** Pich
+** [[Anjali Bhimani]] - [[Saumya]]
+** Tiana Camacho - [[Ahnah]]
+** [[Dianne Doan]] - [[Zi]]
+** Gary Farmer - [[Toklo]]
+** [[Xanthe Huynh]] - [[Lan]]
+** [[Andrew Kishino]] - [[Hamka]]
+** Sean T. Krishnan - [[Pramodh]]
+** [[Topher Ngo]] - [[Datu]]
+** [[Kimberly Woods]] - [[Uki]]
+
+* '''Additional voices''':
+** Eric Bauza - Ellorans
+** Anjali Bhimani - Ellorans
+** Tiana Camacho - Ellorans
+** Dianne Doan - Ellorans
+** Xanthe Huynh - Ellorans
+** Andre Kishinow - Ellorans
+** Sean T. Krishnan - Ellorans
+** Topher Ngo - Ellorans
+** Kimberly Woods - Ellorans
+
+== Production notes ==
+=== Translations ===
+{{Main|Translations in Avatar: Seven Havens#.22The_Root_Chakra.22|Translations in Avatar: Seven Havens}}
+
+=== Goofs ===
+* On Amazon Prime, this episode is titled "The Root of Chakra".&lt;ref name="PrimeVideo"&gt;{{Cite web |url=https://www.primevideo.com/detail/0LU7TBE6XBQN251PYPVFLWR1TJ |title=Avatar: Seven Havens – Season 1 |date= |accessdate=October 30, 2026 |publisher=Prime Video }}&lt;/ref&gt;
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Root Chakra, The}}
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>2i6o51fs93x7fglakgzdpxxv5x3kara</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Battle of the Ruins</title>
+    <ns>0</ns>
+    <id>1426557</id>
+    <revision>
+      <id>3050740</id>
+      <parentid>3050733</parentid>
+      <timestamp>2026-10-30T20:10:19Z</timestamp>
+      <contributor>
+        <username>Dcasawang1</username>
+        <id>1040506</id>
+      </contributor>
+      <comment>[[Project:Revert policy|Undid]] revision 3050733 by [[Special:Contributions/Dinosaurs20|Dinosaurs20]] ([[Message Wall:Dinosaurs20|wall]]) fine as it was</comment>
+      <origin>3050740</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="11751" sha1="nmt15d09h5hghsq7jpnxqrjhadrx27x" xml:space="preserve">{{Icons|real}}
+{{Images}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|b æ t ə l / ʌ v / ð ə / ɹ oo ə n z|Battle of the Ruins}}&lt;ref name="Intstagram"&gt;{{Cite web |url=https://www.instagram.com/p/Dd9SiT1lA7e/?img_index=1 |title=Water is the element of change. Here's your exclusive look at the titles of episodes ten through thirteen from Avatar: Seven Havens, Book One: Survival 📖 |date=October 1, 2026 |accessdate=October 28, 2026 |publisher=Instagram }}&lt;/ref&gt;&lt;br /&gt;"Battle of the Ruins"
+| image    = Battle of the Ruins.png
+| book     = Survival
+| episode  = 11
+| date     = October 30, 2026
+| writer   = [[Peter H. Lee]]
+| director = Michael Chang
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 111
+| prev     = "[[Ghosts and Spirits]]"
+| next     = "[[The Dome]]"
+}}"'''Battle of the Ruins'''" is the eleventh [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the eleventh episode overall of the series. It released on October 30, 2026, alongside "[[Ghosts and Spirits]]", "[[The Dome]]" , and "[[The Root Chakra]]".
+
+== Overview ==
+''Pavi and Nisha find shelter with the Faceless, but their future with the bandits is quickly left in doubt. Jae discovers Kayoko's disastrous plan and must reach the girls before it's too late!''&lt;ref name="JW"&gt;{{Cite web |url=https://www.justwatch.com/in/tv-show/avatar-seven-havens/season-1 |title=Avatar: Seven Havens - Book One: Survival |publisher=JustWatch |accessdate=October 28, 2026 }}&lt;/ref&gt;
+
+== Summary ==
+In the [[Faceless]] hideout among the [[Four nations|Old World]] ruins, [[Zi]] orders the rebels to prepare the caravan to depart before dawn, only for [[Kosal]] and the others to mock her for having fooled the [[Ellora]]ns into believing she was their queen. [[Agam]] leads [[Pavi]] and [[Nisha]] into the hideout, where, to the young [[Avatar]]'s surprise, the Faceless greet her with cheers. Agam explains that the Faceless and the Avatar have a lot in common, as both are feared by those who cannot understand or control them. Assuring the twins that they are not her prisoners, she invites them to join the Faceless on their journey to the [[Seven Havens#Republic Forest|Republic Forest]], where Nisha would finally be accepted for who she is.
+
+Although she is reluctant to leave Ellora, Nisha admits that it would be nice not to have to hide all the time. Pavi is saddened at the thought of never seeing her [[Pavi's rock friends|rock friends]], Luster and Mica, or [[Jae]] again, but Nisha reminds her that Jae is a liar and assures her that there will be plenty of rocks in the Republic Forest. The sisters agree that they do not care where they go as long as they are together, and Nisha accepts Agam's invitation on their behalf.
+
+Some of the Faceless children ask the Avatar to perform for them, and Pavi enthusiastically announces "The Nisha Show". As the crowd chants for the Avatar, Nisha prepares to [[Bending arts|bend]] but suddenly hears her own voice crying out for her parents, an echo of her vision. Startled, she drops the rocks she was holding and claims that she has lost her bending. The Faceless react with disappointment, and one of them tells Agam that it is not worth risking their necks for an Avatar who cannot bend, as Chancellor [[Kayoko]] will never stop hunting her. Agam calms her people, assuring them that a [[Spiritual beliefs in the World of Avatar|spiritual alignment]] will likely solve the problem.
+
+Meanwhile, beneath Ellora, Jae secretly watches as Kayoko and [[Datu]] visit a new prison built inside the overflow chambers, where the members of the [[Order of the White Lotus|White Lotus]] are being held. Kayoko informs [[Karthik]] that she has located the Avatar hiding in the ruins with the Faceless, and that with her newfound knowledge of the spirit energy, she intends to strike "two [[rattle raven]]s with one arrow". When Karthik begs her not to meddle with the dangerous energy, Kayoko accuses him of having hidden its power from her so that he and the Avatar could destroy Ellora, vowing to use the Avatar's own [[Weaponry in the World of Avatar|weapon]] against her.
+
+In the reservoir, where the red spirit energy is contained, Dr. [[Jia]] and Dr. [[Champa]] warn Kayoko that the energy will breach the reservoir within a week. Jia explains that the energy could be diverted through a tunnel leading toward the ruins, although a physical catalyst would be needed to raise its levels, as the energy becomes more volatile in the presence of fear. When Champa protests that diverting the energy is far too dangerous, Kayoko pushes him into the reservoir, thanking him for his sacrifice for the survival of Ellora. As the terrified scientist is consumed, the energy surges, and when Jia protests, the chancellor threatens her with the same fate. Kayoko orders her [[Elloran guard|guards]] and the [[Bending Brigade|Brigade]] to prepare to raid the ruins, while expressing her doubts about whether Jae's loyalties still lie with Karthik.
+
+In her tent, Agam reads Nisha's [[chakras]], discovering that the young Avatar is overflowing with energy. She explains that chakras are focus points of a person's inner energy, and that a blocked chakra can disrupt its natural flow, affecting both the spirit and bending. Agam reveals that she has known Pavi was a bender since the first time she visited [[Agam's Bakery|her shop]], having recognized her stance. Drawing the seven chakras in the sand, Agam explains that each one has a different nature, and Pavi recognizes their symbols from her encounter with the [[Anomaly]]. After reading Pavi's chakras, which she describes as "a mess", Agam explains that the first, the root chakra, deals with fear and survival. When Nisha asks whether they can still join the Faceless if her bending does not return, Agam apologetically replies that she must put her people first, as the Avatar's presence would make them a target for Kayoko and the other [[Seven Havens|havens]].
+
+Alone with her sister, Pavi points out the irony that Ellora rejected Nisha for being the Avatar, while the Faceless will not accept her because she cannot be one. Nisha realizes that Pavi could reveal herself as the other Avatar, but Pavi refuses, unwilling to let everyone know about her identity. Pavi instead offers to help Nisha recover her bending so she can remain the one and only Avatar, but when asked of what she is afraid, Nisha insists that she is not afraid of anything. Concluding that her sister simply needs to relax, Pavi takes her to a nearby pool for "Spa Pavi". After the water turns from scalding to freezing, Nisha finally relaxes as Pavi [[Songs in the World of Avatar|sings]] her their [[Return to Me|mother's lullaby]], but the song brings back the memory of her parents, and Nisha screams that she does not care whether her bending returns, as she does not want to be the Avatar.
+
+Elsewhere, Kayoko leads her forces out of the haven and toward the ruins, and upon her signal, the hatch is opened, unleashing the spirit energy into the tunnel.
+
+Among glowing crystals, Pavi apologizes for making things worse and confesses that she is afraid of being seen as the Avatar, wishing she were as brave as Nisha. Moved, Nisha admits that she never lost her bending; she is afraid of losing control, and of losing her sister because of something she did. Pavi reminds her of their twin promise, insisting that Nisha is stuck with her no matter what, and the two playfully tackle each other.
+
+Jae suddenly arrives, relieved to have found the twins, and is quickly welcomed by [[Geet]] and [[Ruhi]]. When Pavi and Nisha refuse to believe anything he says after he lied to them and put Karthik in prison, Jae explains that he arrested Karthik so that he would not be imprisoned as well, allowing him to discover Kayoko's plan and the location of the White Lotus' prison. He reminds them of his oath to protect them, assuring them that he would never betray them and will always be on their side. After checking his ears and finding no red rash, Pavi concludes that he is telling the truth, and the twins decide to trust him.
+
+Moments later, the spirit energy floods into the ruins, sending the Faceless into a panic. Agam struggles to hold back the energy with her [[earthbending]] while her people flee, until the twins and Jae arrive to help. Nisha tells Agam to lead her people to safety while she and Pavi hold back the energy, and Agam promises not to forget it. However, as the Faceless emerge from the ruins, they are ambushed by Kayoko's forces and captured. Among the prisoners, [[Uki]] confronts [[Lan]], asking whether she has become a bully for a fearmonger, while Kayoko declares that the traitors and thieves will rot in jail and demands to know where the Avatar is.
+
+Inside the ruins, the twins and Jae are overwhelmed as the energy forms a giant red diamond. Engulfed by it, the twins find themselves in a memory of their younger selves being carried through a sandstorm by their father, [[Pramodh]], who urges them not to look back. Recognizing their parents, the sisters are left stunned until Jae pulls them back. As the twins lose consciousness, Jae orders Ruhi and Geet to carry them to safety before rescuing an unconscious Agam with his [[airbending]] as the ruins collapse.
+
+Outside, Agam is devastated to see her people captured, remarking that Kayoko's fear has driven her past reason. Jae tells her that he has a plan to free both of their peoples, but needs her help, and she agrees. Approaching Kayoko, Jae apologizes for his absence, claiming that he had a hunch that the Avatar was hiding in the ruins, and although he did not find her, he managed to capture the leader of the Faceless. Impressed, Kayoko admits that she underestimated him, and orders the prisoners to be taken back to the haven, confident that with the captured benders, Ellora will be ready for the Avatar's attack. Moments later, a massive dome of red energy erupts from the ruins. When Datu wonders whether they caused it, Kayoko insists that it is the Avatar's retaliation.
+
+== Credits ==
+* '''Written by''':
+** [[Peter H. Lee]]
+
+* '''Directed by''':
+** Michael Chang
+
+* '''Starring''':
+** [[Major Curda]] - [[Jae]]
+** [[Aishu Devan]] - [[Nisha]]
+** [[Sakina Jaffrey]] - [[Agam]]
+** [[Saheli Khan]] - [[Pavi]]
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring''':
+** June Angela - Dr. [[Jia]]
+** [[Dee Bradley Baker]]:
+*** [[Geet]]
+*** [[Ruhi]]
+*** [[Ostrich horse]]
+*** [[Camodillo]]s
+** [[Eric Bauza]]:
+*** [[Kosal]]
+*** Pich
+** [[Dianne Doan]] - [[Zi]]
+** [[Zehra Fazal]] - [[Shilpa]]
+** Sean T. Krishnan:
+*** Dr. [[Champa]]
+*** [[Pramodh]]
+** [[Topher Ngo]] - [[Datu]]
+** [[Jennifer Sun Bell]] - [[Kayoko]]
+** [[Kimberly Woods]] - [[Uki]]
+
+* '''Additional voices''':
+** June Angela - [[Faceless]] / Faceless bandits / Faceless kids
+** Dee Bradley Baker - Ostrich horses
+** Eric Bauza - Faceless / Faceless kids / Faceless bandits
+** Aishu Devan - Faceless kids
+** Zehra Fazal - [[Elloran guard]] / Faceless kids
+** [[Xanthe Huynh]] - Faceless / Faceless kids / Faceless bandits
+** Sean T. Krishnan - Rescued guy / Faceless / Faceless kids / Faceless bandits
+** Topher Ngo - Faceless male / Faceless / Faceless kids / Faceless bandits
+** Jennifer Sun Bell - Faceless girl / Faceless / Faceless kids / Faceless bandits
+** Kimberly Woods - Faceless female / Faceless / Faceless kids / Faceless bandits
+
+== Production notes ==
+=== Translations ===
+{{Main|Translations in Avatar: Seven Havens#.22Battle_of_the_Ruins.22|Translations in Avatar: Seven Havens}}
+
+== References ==
+{{Reflist}}
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>nmt15d09h5hghsq7jpnxqrjhadrx27x</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Ghosts and Spirits</title>
+    <ns>0</ns>
+    <id>1426556</id>
+    <revision>
+      <id>3050764</id>
+      <parentid>3050763</parentid>
+      <timestamp>2026-10-30T20:52:25Z</timestamp>
+      <contributor>
+        <username>Dcasawang1</username>
+        <id>1040506</id>
+      </contributor>
+      <comment>she used both seismic sense and sandbending/earthbending (so earthbending to summarize all of it)</comment>
+      <origin>3050764</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="9218" sha1="3fcpe67rrd3mk21e72saru17y3x2ats" xml:space="preserve">{{Icons|real}}
+{{Images}}
+
+{{Episode infobox
+| series   = 4
+| chapter  = {{Avatarian|g oʊ s t s / u n d / s p ɪ ɹ ɪ t s|Ghosts and Spirits}}&lt;ref name="Intstagram"&gt;{{Cite web |url=https://www.instagram.com/p/Dd9SiT1lA7e/?img_index=1 |title=Water is the element of change. Here's your exclusive look at the titles of episodes ten through thirteen from Avatar: Seven Havens, Book One: Survival 📖 |date=October 1, 2026 |accessdate=October 28, 2026 |publisher=Instagram }}&lt;/ref&gt;&lt;br /&gt;"Ghosts and Spirits"
+| image    = Ghosts and Spirits.png
+| book     = Survival
+| episode  = 10
+| date     = October 30, 2026
+| writer   = [[Jennifer Cho Suhr]]
+| director = [[Kenji Ono]]
+| studio   = [[Chouette compagnie]]
+| guest    = 
+| prod     = 110
+| prev     = "[[The Envoys: Part Two]]"
+| next     = "[[Battle of the Ruins]]"
+}}"'''Ghosts and Spirits'''" is the tenth [[List of Avatar: Seven Havens episodes|episode]] of [[Book One: Survival]] of ''[[Avatar: Seven Havens]]'' and the tenth episode overall of the series. It released on October 30, 2026, alongside "[[Battle of the Ruins]]", "[[The Dome]]", and "[[The Root Chakra]]".
+
+== Overview ==
+''With Ellora under lockdown, Pavi steals away to the Eastern Outskirts and finally discovers her old home. Meanwhile, out in the Harshlands, Nisha makes a new spirit friend, who leads her to unlock a memory she wishes she could forget.''&lt;ref name="JW"&gt;{{Cite web |url=https://www.justwatch.com/in/tv-show/avatar-seven-havens/season-1 |title=Avatar: Seven Havens - Book One: Survival |publisher=JustWatch |accessdate=October 28, 2026 }}&lt;/ref&gt;
+
+== Summary ==
+In a nightmare, [[Pavi]] watches [[Nisha]], flee from an angry mob of [[Ellora]]ns citizens before being seized by shadowy figures with glowing red eyes. Waking beside [[Geet]] in [[Pavi's cave|her cave]], Pavi wonders where her sister has gone. Outside, Ellora is under lockdown as Chancellor [[Kayoko]] urges citizens to stay in their homes and report any suspicious behavior. To Pavi's delight, [[Sang]] returns to her. Pavi sees [[Min-Ho]] and [[Jin-Woo]] turn away children trying to cross districts for their sick mother, as cross-district travel without the appropriate documents is prohibited under Kayoko's lockdown.
+
+Two weeks after the Avatar's disappearance, Kayoko meets with [[Jae]], the new [[Military ranks in the World of Avatar#Commander 4|commander]] of the [[Bending Brigade]], and [[Lan]] from her carriage. Despite the Brigade's efforts, there is no trace of Nisha, and Kayoko is convinced that someone is helping her, although [[Karthik]] and the [[Order of the White Lotus|White Lotus]] are in prison. [[Datu]] suggests looking for the Avatar's twin, which leads Kayoko to inquire further. Jae dismisses Pavi as a simple [[Earthbending|earthbender]], but this only serves to anger the chancellor, who questions whether he is still in Karthik's pocket. Jae insists that he is Ellora's servant, and puts Lan in charge of finding Pavi. Kayoko offers a sizable reward for her capture. Once the chancellor leaves, Jae privately instructs Lan to bring Pavi straight to him. Unbeknownst to them, [[Amow]] overhears the conversation.
+
+Hiding in the [[Harshlands]], Nisha drives off a cormodile that attacks [[Ruhi]], declaring that no one messes with the Avatar. Moments later, however, she wonders what being the Avatar even means anymore. As a storm approaches, she and Ruhi return to their shelter.
+
+Meanwhile, Pavi meets with Amow in [[Agam's Bakery]]. The young thief has been selling her information about her sister in exchange for [[Cuisine in the World of Avatar|food]]. Having nothing else to trade, she gives her the broach that belonged to her mother, which she considers worth the price if it leads her to Nisha. Amow takes her to an alley, where she reveals that the [[Elloran Council|council]] has offered a reward for the Avatar's sister. Jae and Lan emerge to capture her, but Pavi, calling Jae a traitor, fends them off with Sang's help and her earthbending and escapes. Jae orders Lan to let her go, while Amow attempts to negotiate a discount on her reward. Back in her hideout, Pavi laments now that everyone is looking for her as well. Unable to find her sister, she decides to search for their parents instead.
+
+Sheltering in a cave from the storm, Nisha thinks she hears Pavi calling her name. Remembering Jae's advice about connecting with the world around her when her mind is quiet, she begins to meditate, only for a large moose-like [[Spirit World#Known spirits|spirit]] with a red mane and white antlers to appear before her. Nisha first challenges it to a fight, but upon realizing that it is not from this [[Earth|world]], she follows it as it departs, wondering whether she summoned it while trying to reach her sister.
+
+Pavi and Geet travel deep into the dunes to the [[Flora in the World of Avatar|bristlethorn tree]], a tree near the twins' former home. Although there is nothing in sight, Geet senses something, and Pavi uses her earthbending to uncover a house buried beneath the sand. Back in Ellora, Datu chases Amow into Kayoko's office, as the guard refuses to pay her for merely pointing out the Avatar's sister. Amow offers the chancellor another chance at capturing Pavi in exchange for a month's worth of rations, and after falsely claiming that Pavi robbed a local jeweler, she reveals that she has been searching for her parents in the Eastern Outskirts.
+
+Exploring the abandoned house, Pavi recalls a memory of her family, in which she and Nisha played hide-and-seek using [[airbending]] while their parents reminded them that [[Bending arts|bending]] was not allowed inside the house. As the memory fades, Pavi realizes that Nisha was right and that there is nothing left there but ghosts.
+
+As the storm draws closer, Nisha follows the spirit across the Harshlands, reluctant to return to Ellora, where everyone hates her. The spirit leads her to a site covered in [[Anomaly]] crystals that she recognizes before disappearing. When Nisha touches the largest crystal, she experiences a vision of her parents caught in a sandstorm, which leaves her horrified and screaming for them. Sensing her sister's pain from afar, Pavi rushes to Nisha's side on Geet's back, and the twins reunite in a tearful embrace. Pavi apologizes, promising that she is done chasing the past and that she only cares about the two of them, and Nisha forgives her. When Pavi asks what happened, Nisha hides the truth, claiming that she was attacked by a spirit, and the twins promise to face spirits together from then on.
+
+Caught in a massive sandstorm, the twins and their [[cat monkey]]s are surrounded by earth. In the darkness, they find [[Agam]], who explains that she is in a position to help them, unlike most of the people in their lives.
+
+Meanwhile, Jae enters the prison beneath the [[Elloran Council building|council building]] in search of the White Lotus, only to find the cells empty. Datu finds him there and reveals that Kayoko has moved the White Lotus prisoners to a new facility out of fear that someone might try to free them, but refuses to reveal its location. Taking Jae's hands, Datu admits that he understands why Jae kept the White Lotus a secret from him, just as he himself never told Jae about [[Molin]], and suggests that they no longer keep secrets from each other. Jae apologizes for having hidden so much from him, and the two embrace.
+
+Agam leads the twins through the Harshlands, and when Pavi complains that their destination is worse than her cave, Agam sandbends a dune apart, revealing a hidden Old World structure. Watching from a distance, two [[Elloran guard]]s, Min-Ho and Jin-Woo, rejoice at having found both the Avatar and the [[Faceless]], certain that they will receive a great reward.
+
+== Credits ==
+* '''Written by''':
+** [[Jennifer Cho Suhr]]
+
+* '''Directed by''':
+** [[Kenji Ono]]
+
+* '''Starring''':
+** [[Major Curda]] - [[Jae]]
+** [[Aishu Devan]] - [[Nisha]] / Young Nisha
+** [[Sakina Jaffrey]] - [[Agam]]
+** [[Saheli Khan]] - [[Pavi]] / Young Pavi
+** [[Akshay Khanna]] - [[Karthik]]
+
+* '''Also starring''':
+** [[Dee Bradley Baker]]:
+*** [[Geet]] / Baby Geet
+*** [[Ruhi]] / Baby Ruhi
+*** Cormodile
+** [[Eric Bauza]] - [[Jin-Woo]]
+** [[Anjali Bhimani]] - [[Saumya]]
+** [[Nia Castro]] - [[Amow]]
+** [[Yung-I Chang]] - [[Min-Ho]]
+** [[Dianne Doan]] - [[Zi]]
+** [[Xanthe Huynh]] - [[Lan]]
+** Sean T. Krishnan - [[Pramodh]]
+** [[Topher Ngo]] - [[Datu]]
+** [[Jennifer Sun Bell]] - [[Kayoko]]
+
+* '''Additional voices''':
+** Eric Bauza - Townsperson / Elloran citizens
+** Anjali Bhimani - Guards
+** Yung-I Chang - Council guard #1 / Elloran citizens / guards
+** Xanthe Huynh - Elloran citizens / guards
+** Sean T. Krishnan - Council guard #2 / Elloran citizens / guards
+** Topher Ngo - Elloran citizens / guards
+** Jennifer Sun Bell - Elloran citizens / guards
+
+== Production notes ==
+=== Translations ===
+{{Main|Translations in Avatar: Seven Havens#.22Ghosts_and_Spirits.22|Translations in Avatar: Seven Havens}}
+
+=== Goofs ===
+* Some posters of Nisha are mirrored horizontally.
+
+== References ==
+{{Reflist}}
+
+[[Category:A to Z]]
+[[Category:Book One: Survival]]
+[[Category:Episodes of Avatar: Seven Havens]]
+[[Category:Real world]]</text>
+      <sha1>3fcpe67rrd3mk21e72saru17y3x2ats</sha1>
+    </revision>
+  </page>
+</mediawiki>
