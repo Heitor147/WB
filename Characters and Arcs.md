@@ -1,6 +1,6 @@
 ﻿# Characters and Arcs
 ## [OC:] 
-- **Real Name**: 
+- **Full Name**: 
 - **Species**: 
 - **Role**: 
 - **Power Classification**: 

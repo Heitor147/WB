@@ -1,5 +1,6 @@
 ﻿#  Avatar AU - Characters and Arcs (Symbioses)
 ## Matsuyo
+- **Full Name**: Ishikawa Matsuyo
 - **Role**: Phoenix King (1st Phoenix Monarch cycle position — Fire Nation); Fire Lord Consort
 - **Status**: Alive
 - **Born**: 86 AG, Fire Nation
@@ -37,7 +38,7 @@
   - After completing her training, she returned to Okaya, and there, the Fire Sages told them that the building up conflict is gonna reach its peak at the winter solstice in four days. but she realized she still needed to learn plasmabending, and only the Royal Family have access to the knowledge of it. Zuko and Izumi started to argue heavily, in that situation, Matsuyo reaches Murara and asks her to "give him the wheel", so she enters the Phoenix State and interrupts the fight, announcing someone wants to talk, in which she allows Matsuyo to take over her body and talk to them. Matsuyo called out his daughter for being too much attached to "bureaucratic training programs", in which he asked her: "You know what happens when you gave bureaucracy too much power? We turn into New Ba Sing Se.", he told her that it doesn't matter that she didn't follow the protocol, what matters in the end is that she saved people, and now she only has four days to learn plasmabending and save thousands of lives. Punishing her would only make things worse, it would be immensively selfish and petty of her part—preventing the Phoenix Monarch from doing their job and saving thousands of lives simply because they defied her authority—. He also reprimanded Zuko for arguing with Izumi in front of everyone, and it really makes them look like two children fighting, not father and daughter talking. Murata awakes minutes later without any memory of what happened.
 
 ## Murata
-- **Real Name**: Sasaki Murata
+- **Full Name**: Sasaki Murata
 - **Role**: Phoenix Queen (2nd Phoenix Monarch cycle position — Fire Nation)
 - **Status**: Deceased
 - **Born**: 132 AG
@@ -74,6 +75,7 @@
   - In 200 AG, during the Cataclysm, Murata entered the Phoenix State and used its power to escort and rescue as much people as she could into the Imperial City, and she used her power to build a safe place for them. This place became one of the Seven Havens.
 
 ## Rinchen
+- **Full Name**: Rinchen Yeshe Slob Ma Aang
 - **Role**: Gale Master (1st Gale Master cycle position — Air Mandala)
 - **Status**: Deceased
 - **Born**: 104 AG, United Republic of Nations
@@ -96,7 +98,7 @@
     -   After Tenzin snapped and had a fight with Jinora, he was contacted by Rinchen's spirit, who told him that he should apologize to his daughter, and told him that the Air Nomads are gone, and the Air Acolytes are not meant to be their replacement, but their successors, the preservers of their legacy, and also, the Air Mandala is not an autocracy, and Jinora will eventually be the next leader, and she should have a good exemple of leadership.
 
 ## Jinora
-- **Real Name**: Jinora Sonam Slob Ma Tenzin
+- **Full Name**: Jinora Sonam Kanna Slob Ma Tenzin
 - **Species**: Human
 - **Role**: Gale Master (2nd Gale Master cycle position — Air Mandala)
 - **Status**: Deceased
