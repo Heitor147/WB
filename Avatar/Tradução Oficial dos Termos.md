@@ -1,9 +1,12 @@
 Tradução oficial dos nomes e termos:
 
 * Fire Lord/Fire Lady = Senhor(a) do Fogo
+* Gale Master = Mestre(a) do Vendaval
 * Overlord of Land = Susserano(a) da Terra
+* Dark Avatar = Avatar Sombrio
 * Twilight Herald = Arauto(a) do Crepúsculo
 * Badgermole = Toupeira-Texugo
+* Flying Bison = Bisão Voador
 * The Denied = Os Renegados
 * The Equalists = Os Igualitários
 * Crimson Lotus = Lótus Carmesim
