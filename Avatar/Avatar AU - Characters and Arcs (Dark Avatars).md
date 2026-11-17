@@ -1,5 +1,6 @@
 ﻿# Avatar AU - Characters and Arcs (Dark Avatars)
 ## Xiang Dai
+-  **Full Name**: Xiang Wang Xieren Dai
 -   **Species**: Human
 -   **Role**: Dark Avatar (2nd cycle position — Earth)
 -   **Status**: Deceased
@@ -50,6 +51,7 @@
     - After the Cataclysm, Xiang Dai's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Pikatti
+-   **Full Name**: Pikatti Maniitok
 -   **Species**: Human
 -   **Role**: Dark Avatar (1st cycle position — Water)
 -   **Status**: Deceased
@@ -85,6 +87,7 @@
     - After the Cataclysm, Pikatti's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Khando
+-  **Full Name**: Khando Gyaltsen
 -   **Species**: Human
 -   **Role**: Dark Avatar (4th cycle position — Air)
 -   **Status**: Deceased
@@ -131,6 +134,7 @@
     - After the Cataclysm, Khando's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Kiyoteru
+-   **Full Name**: Kobayashi Kiyoteru
 -   **Species**: Human
 -   **Role**: Dark Avatar (3rd cycle position — Fire)
 -   **Status**: Alive
@@ -176,6 +180,7 @@
     - After the Cataclysm, Kiyoteru's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Liao
+-   **Full Name**: Kolau Liao; clan and father's name unknown
 -   **Species**: Human
 -   **Role**: Dark Avatar (2nd cycle position — Earth)
 -   **Status**: Deceased

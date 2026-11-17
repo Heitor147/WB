@@ -110,6 +110,7 @@
   * After the Cataclysm, Gun's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Szeto
+- **Full Name**: Sagara Szeto
 - **Species**: Human
 - **Role**: Avatar (1st cycle position — Fire; 134th in the overall Cycle)
 - **Status**: Deceased
@@ -137,7 +138,7 @@
   - Faced with the chaos consuming his homeland, Szeto chose a highly unconventional path for an Avatar. Instead of imposing his will through military force or claiming direct control over the warring factions, he decided to save the Fire Nation by integrating himself into its governmental structure from the ground up. Rejecting privileges stemming from his spiritual title or birthright, Szeto joined Fire Lord Yosor's government as a humble junior minister. He worked as a common civil servant, rising through the bureaucratic ranks solely through merit and actual achievements, while carrying out orders from the Fire Lord and senior ministers.
   - Proving himself a talented bureaucrat, diplomat, and accountant, Szeto utilized the state apparatus to restore order to the country. As his actions were performed in the name of the crown, all his successes reflected directly on the central authority of the government. His exceptional performance led to his appointment as Grand Councilor to Fire Lord Yosor. In this leadership position, Szeto mediated a lasting peace agreement between the noble clans, stemming internal conflicts and reunifying the nation.
   - With political stability restored, Szeto turned his attention to rebuilding the national economy, weakened by years of mismanagement and conflict. As Grand Councilor, he ended the practice of currency devaluation, stabilizing the Fire Nation's financial system. Concerned for the most vulnerable populations, he created the first official assistance programs for farmers affected by famine and drought. He kept meticulous administrative records of his reforms and produced economic treatises, most notably the work *Theory of Grain Distribution*. His efficiency and dedication led to portraits of him being hung in the classrooms of Fire Nation schools as an example of virtue and governmental duty.
-  - In addition to his work in the Fire Nation, Szeto was involved in international and intellectual affairs. He visited the famous Wan Shi Tong Library in the desert and spent time at the Northern Air Temple, where he resided in the Avatar's quarters. These quarters were kept by him in extreme austerity, containing only a table and a bed, conveying the image of a transparent man without secrets. However, behind this austere facade, his diplomatic and political life was extremely complex, and he was considered behind the scenes a master in the field of espionage, intrigue, and political cunning. He also became known for codifying and standardizing procedures for official meetings between leaders and the Avatar, eliminating excessive rituals, ambiguous subtleties, and unnecessary repetitions that historically delayed diplomatic dialogues. Szeto passed peacefully in 440 BG. After his death, Szeto's self was preserved within the Avatar Spirit and could be contacted by future Avatars.
+  - In addition to his work in the Fire Nation, Szeto was involved in international and intellectual affairs. He visited the famous Wan Shi Tong Library in the desert and spent time at the Northern Air Temple, where he resided in the Avatar's quarters. These quarters were kept by him in extreme austerity, containing only a table and a bed, conveying the image of a transparent man without secrets. However, behind this austere facade, his diplomatic and political life was extremely complex, and he was considered behind the scenes a master in the field of espionage, intrigue, and political cunning. He also became known for codifying and standardizing procedures for official meetings between leaders and the Avatar, eliminating excessive rituals, ambiguous subtleties, and unnecessary repetitions that historically delayed diplomatic dialogues. Szeto passed peacefully in 440 BG, and as a asexual aromantic man, Szeto never married and never had children. After his death, Szeto's self was preserved within the Avatar Spirit and could be contacted by future Avatars.
   - After his death, Szeto received state honors in the Fire Nation, with his portrait being included in the Royal Gallery of the Royal Palace. The painting immortalized him wearing his characteristic ministerial robes and holding an abacus and an official state seal. An annual festival was also instituted in his honor. Among his cultural contributions is the proverb "You have lost the melon. Hang on to the sesame, no?", a saying focused on learning from mistakes and pursuing long-term goals, although the expression remained poorly understood outside his homeland. Szeto's impact resonated deeply in the life of his immediate successor, Yangchen. As a young woman, Yangchen felt the weight of living up to the reputation of the previous Avatar. During delicate negotiations between the Saowon clan and the sea spirits of Ma'inka Island, she observed that invoking Szeto's will contained the combined authority of a mother, a father, a sifu, and the Fire Lord. Later, however, Yangchen reflected that Szeto's life had been considerably "chaotic" due to his deep political commitments. 
   - By Avatar Kyoshi's lifetime, Szeto was honored by Fire Nation historians for saving their country, with scholars arguing that his efforts prevented the complete collapse of the Fire Nation and benefited its long-term development. He also remained a highly popular figure among commoners and the nobility of the Fire Nation. Over the next centuries, Szeto continued to be adored by Fire Nationals, but his reputation soured among historians belonging to the other nations. Some writers concluded that the Fire Avatar's official position in his home country's government had introduced biases into all of his decisions, with "consequences [that] would be disastrous" as time passed. Sister Disha, Avatar Roku's airbending teacher, was among those regarding Szeto as a deeply flawed Avatar. Even Earth Queen Katsura San was a vocal critique, claiming he was focusing to much in the Fire Nation and forgetting the other nations, essentially "stealing" her job. At least some of Szeto's writings survived many centuries, and were still read during Avatar Korra's time.
   - Szeto first appeared to Aang in a spiritual vision directed by Avatar Roku. In the vision, he was lavabending the magma from four volcanoes while in the Avatar State. The young airbender saw him again briefly in a similar vision during the battle at Wulong Forest, this time among a great number of Avatars all standing in a line, upon regaining his ability to enter the Avatar State. Aang temporarily lost his connection to Szeto after removing the firebending emblem from his meditation beads; however, upon crafting and attaching a new one, he saw him again in a lineup of his past lives to indicate his restored link.
@@ -146,6 +147,7 @@
   - After the Cataclysm, Szeto's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Yangchen
+- **Full Name**: Yangchen Tashi Slob Ma Jetsun
 - **Species**: Human
 - **Role**: Avatar (2nd cycle position — Air; 135th in the overall Cycle)
 - **Status**: Deceased
@@ -245,6 +247,7 @@
   - After the Cataclysm, Yangchen's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Kuruk
+- **Full Name**: Kuruk Tunerak
 - **Species**: Human
 - **Role**: Avatar (3rd cycle position — Water; 136th in the overall Cycle)
 - **Status**: Deceased
@@ -285,6 +288,7 @@
   - After the Cataclysm, Kuruk's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Kyoshi
+- **Full Name**: Luoyang Hark Yokoya Kyoshi
 - **Species**: Human
 - **Role**: Avatar (4th cycle position — Earth; 137th in the overall Cycle)
 - **Status**: Deceased
@@ -380,6 +384,7 @@
   - After the Cataclysm, Kyoshi's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Roku
+- **Full Name**: Sengoku Roku
 - **Species**: Human
 - **Role**: Avatar (1st cycle position — Fire; 138th in the overall Cycle)
 - **Status**: Deceased
@@ -456,6 +461,7 @@
   - After the Cataclysm, Roku's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Aang
+- **Full Name**: Aang Yangtso Slob Ma Gyatso Kanna
 - **Species**: Human
 - **Role**: Avatar (2nd cycle position — Air; 139th in the overall Cycle)
 - **Status**: Deceased
@@ -544,6 +550,7 @@
   - After the Cataclysm, Aang's self was sent to the Underworld. It underwent its own process there before being restored with its accumulated karmic progress when Wan and Amisut were summoned by Sandhya. They became part of the new Twilight Spirit alongside Amisut and Wan and are now able to be contacted by and interact with future Twilight Heralds.
 
 ## Korra
+- **Full Name**: Korra Massak
 - **Species**: Human
 - **Role**: Avatar (3rd cycle position — Water; 140th in the overall cycle)
 - **Status**: Deceased

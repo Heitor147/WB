@@ -70,6 +70,7 @@
   - Tsunako’s stay did not last long; her presence created a tense atmosphere, as she frequently berated Azula for listening to her husband and son. She spent her time plotting a coup d’état, eventually attempting to kill Azula while she slept. She was thwarted only when nine-year-old Takanori attacked her, allowing Azula to wake up and defend herself. As Tsunako lunged toward Takanori, Azula instinctively generated a bolt of lightning but missed; Takanori, acting on instinct, then generated a bolt of his own, which struck Tsunako in the chest and killed her instantly.
 
 ## Tagah
+-   **Full Name**: Tagah Chodrak Slob Ma Sonam
 -   **Species**: Human
 -   **Status**: Deceased
 -   **Born**: 5030 BG
@@ -125,6 +126,7 @@
     -   Aang ultimately rejected Tagah's beliefs and the older man watched in horror as the Avatar broke Sonam's staff. This not only removed the Denied's airbending powers and caused Jharana to shift back into the Spirit World, but also destroyed Tagah's tether to the world. He began to dissipate, hopelessly accusing Aang of destroying their people's last hope. In his final moments, Tagah was comforted by Aang, who argued that they both had to forgive themselves for their inability to protect their nation. Calmed by these words, the ancient airbender died in peace, jointly reciting an old Air Nomad proverb: "Air Nomads are formed from the mist. We walk the world for a moment in time. Then we return to the eternal wind."
 
 ## Damien
+-   **Full Name**: Yagawa Niren Zohanna Damien
 -   **Species**: Human
 -   **Status**: Deceased
 -   **Born**: 91 AG
@@ -154,6 +156,7 @@
     -   In 158 AG, the Red Lotus attempted to kidnap Korra. During the fight, P'Li aimed her combustionbending at Tonraq, and Sokka's boomerang struck her in the face. She dodged it, but the blast she fired went off course and hit Damien, who died from it.
 
 ## Hama
+- **Full Name**: Hama Noatak
 - **Species**: Human
 - **Status**: Deceased
 - **Born**: 18 AG, Wolf Cave, Southern Water Tribe
@@ -205,6 +208,7 @@
   - On a stormy night, Lao Ge infiltrated the Fire Nation Royal Palace, spoke to Fire Lord Zoryu in a friendly tone. He delivered Kyoshi's warning, though, he himself expressed support for the Fire Lord's ruthlessness. Zoryu was outraged that Kyoshi would send an assassin to threaten him, leaning on his title to disavow the method of communication. In response, Lao Ge put a single finger on the Fire Lord's chest and shoved him, having him fly back in his chair and nearly tipping it over. Lao Ge's voice dropped into a deadly register as he informed Zoryu that Kyoshi knew her mistake was trying to dabble in politics with the Fire Lord, and that she would only intervene after diplomacy had failed and hostilities could not escalate any further. Lao Ge stood back and wore his grandfatherly smile once more. Deciding the message has been sufficiently delivered, he prepared to leave through a window, telling Zoryu that while some people believed Yangchen watched over them, Kyoshi was certainly watching over him. When the Fire Lord childishly yelled that Kyoshi could not watch over him forever, the old man laughed loudly against the thunder booming behind him.
 
 ## Unalaq
+- **Full Name**: Unalaq Sesi
 - **Species**: Human
 - **Role**: Chief of the Northern Water Tribe; Chief of the Southern Water Tribe; False Dark Avatar; Avatar's spiritual mentor
 - **Status**: Deceased
