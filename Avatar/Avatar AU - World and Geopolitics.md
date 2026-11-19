@@ -76,10 +76,12 @@
 - **Foundation/Establishment**: 100 AG
 - **Dissolved/Collapsed**: 100 AG
 - **Area**: 
-  - **Total** ($\text{km}^2$): 481,.32; 707,379.91 (intented)
+  - **Total** ($\text{km}^2$): 
+    - 385,613.1 (includes the Fire Nation, Air Nomad territories, and the Earth Kingdom's territoy except for Si Wong Nation) 
+    - 707,379.91 (intented, includes the entire world)
 - **Population**: 
-  - **Total**: 41,120,000
-  - **Density** ($\text{km}^2$):  85.3
+  - **Total**: 45,142,400
+  - **Density** ($\text{km}^2$): 117.0
 - **GDP** (PPP): 1st
 - **GDP** (nominal): 1st
 - **Gini**: 0.7 — 0.8
@@ -133,7 +135,7 @@
   - Both sides take the deal, Azula crowned herself The Fire Queen, and declared the Kingdom of Penquan, a sovereign state independent from the Fire Nation. Queen Azula was a isolationist ruler, she made the already remote Penquan to completely cut off contact with the external world, specially the Fire Nation, and her rule actively refused any contact. She reigned unquestionably for the next decades, until 125 AG, when her son, Crown Prince Takanori (b. 107 AG) defied her oppressive rule in a rebellion supported by Iroh and overthrowned her. While he kept the autocratic structure, he revised her isolationist policies and restablished contact with the external world, creating new ties with the Fire Nation. Despite the reaproximation, both Zuko and Takanori expressed they had no plan or desire to reunite the two countries.
 
 ## Earth Nation
-### Earth Kingdom.
+### Earth Kingdom
 - **Official Name**: Earth Kingdom
 - **Capital**: Ba Sing Se (不碎城)
 - **Largest City**: Ba Sing Se
@@ -161,7 +163,10 @@
 - **Foundation/Establishment**: 5000 BG
 - **Dissolved/Collapsed**:  171 AG, restored in 174 AG.
 - **Area**: 
-  - **Total** ($\text{km}^2$): 434,344.8km^2$): 464,123
+  - **Total** ($\text{km}^2$): 
+    - 295,032.9 (de facto; Si Wong Nation controls the desert, the United Republic of Nations controls the former Fire Nation colonies; Zaofu, Jingyi and Kyoshi Island are independent states)
+    - 434,344 (de jure, includes the Si Wong Nation and excludes the United Republic of Nations)
+    - 464,123 (de jure under Queen Hou-Ting; includes the Si Wong Nation and the United Republic of Nations)
 - **Population**: 
   - **Total**: 39,800,000
   - **Density** ($\text{km}^2$): 85.7
@@ -209,7 +214,9 @@
 - **Historical Era**: Era of Korra & Kiyoteru (153 AG — present)
 - **Foundation/Establishment**: 174 AG
 - **Area**: 
-  - **Total** ($\text{km}^2$): 29,704; 464,053.11 (under Kuvira)
+  - **Total** ($\text{km}^2$): 
+    - 29,704; 
+    - 463,983.22 (under Kuvira, excluding Jingyi and Kyoshi Island)
 - **Population**: 
   - **Total**: 2,310,200; 39,800,000 (under Kuvira)
   - **Density** ($\text{km}^2$): 77.78, 85.7 (under Kuvira)Dissolved/Collapsed**:  174 AG
@@ -239,6 +246,35 @@
   - A brainwashed Wu managed to issue a royal decree to move up the election date, leading Guan to electoral success. As Governor of the State of Gaoling, the commander's first act was to have his soldiers arrest Mayor Rhee. Afterward, Kuvira approached, offering to rejoin the Earth Empire if Guan would brainwash her to erase her painful memories of those she had hurt. Guan brought her back to the reeducation camp, where Kuvira betrayed him by metalbending brainwashing helmets onto him and Sheng, in an attempt to have them admit how they stole the election. Mako and Bolin provided backup, attacking Kuvira and chasing her out of the tent, where Korra, Suyin, Toph, Opal, and a de-brainwashed Asami landed on Juicy to provide backup. While Korra stunned Mako and Bolin with her airbending, Asami cornered Dr. Sheng and stunned her with her electrified glove. The Beifong women used their bending to push back soldiers and mecha suits alike, while Kuvira tracked down Guan and duelled him with metalbending. Kuvira gained the upper hand, and was ready to kill Guan with a sharp piece of metal, but Suyin dissuaded her, saying that it would solve nothing, nor would it bring her peace. Kuvira chose to spare Guan's life, but forced his troops to surrender, apparently bringing an end to the Earth Empire, although some Earth Empire fundamentalists still remain and threaten the established multicultural diversity of the nation.
   - It was revelaed that the Earth Empire was never actually dissolved, as its fundamentalists retreated to a remote region in the far south of the continent and organized under the leadership of General Kamala, declaring independence and seceding from the newly restored Earth Kingdom. The Empire adopted extreme isolationism, maintaining only minimal diplomatic ties with other nations—a stance the international community likened to Penquan under the reign of Fire Queen Azula.
 
+### Si Wong Nation
+- **Official Name**: Si Wong Nation
+- **Capital**: None
+- **Ethnic Groups**: Si Wong
+- **Religions**: Earth Faith
+- **Demonym**: Siwongian
+- **Government**: Confederative tribal chiefdom
+- **Head of State & Government**: Tribal Chief
+- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present)
+- **Foundation/Establishment**: Before 5000 BG
+- **Dissolved/Collapsed**: 200 AG
+- **Area**: 
+  - **Total** ($\text{km}^2$): ~139,236.9
+- **Population**: 
+  - **Total**: ~8000
+  - **Density** ($\text{km}^2$): ~0.057
+- **History**: 
+  - The Si Wong tribes settled in the Si Wong Desert some time after the beetle-headed merchants, though they eventually became the predominant ethnic group of the region. Thanks to the desert's inaccessibility, the Earth Kingdom's government never managed to fully subdue the tribes. According to some Si Wong tribesmen legends, the desert used to be an ocean in the distant past, where fish and whale species swam, and their tribesmen sailed water instead of sand, the reason for their sandbending being more similar to waterbending rather than traditional earthbending. Since they often had contact with the Air Nomads, they also incorporated airbending features into sandbending.
+  - The Si Wong tribes have a unique culture, and share few customs with the rest of the continent. Organized into communes that in turn form several clans and tribes. Despite most tribes being independent from each other, they maintain their own permanent tribal meeting places, though these meeting places are more akin to waystations than settlements. Si Wong meeting places are adorned with large wayfinding stones. It is through these meeting places that they mantain the Si Wong Nation, a confederative nation formed by all tribes.
+  - After Wan Shi Tong moved his library to the physical world, the tribes began to trade with the spirit, delivering valuable texts and knowledge in exchange for access to the library's archives and its useful information. They also served as guides for any outsiders who wanted to cross the desert. The Si Wong tribes maintained a good relationship with Wan Shi Tong throughout the era of Kyoshi. A teenager of Si Wong tribal origin, Lek, was also a friend of Kyoshi, and one of her earthbending teachers in 296 BG.
+  - Some Si Wong natives attempted to rebel against Earth King Jialun's rule during the early era of Roku, but the uprising was swiftly crushed. In 66 BG, Prince Sozin hired a party of sandbender guides to take himself and his companions to Wan Shi Tong's library. Sozin assumed the guides were inevitably going to rob him, and was wary about them trying to kill him. One sandbender stopped their sand-sailer so the party could break for lunch, with Sozin getting Kozaru to stay alert as the prince and Dalisay made their way into a passageway, located past a crevice in the rock. Disturbed by the change in lighting, Sozin lit up the area around him with a lash of firebending, causing four hospitable members of the tribe to drop the teacups and cutlery they were carrying. The Fire Nationals injured the others as a fight ensued, until they realized their mistake. He chose to pay the guides double the agreed-upon payment after the incident. When they reached the library, the sandbenders helped set up camp, and stayed outside with Dalisay and Kozaru as Sozin went into the library. After he came to believe he had made a mistake sending Roku to Ashō's island, Sozin had the sandbenders take the group back to the Misty Palms Oasis as fast as they could.
+  - Around a decade later, the well of a sandbending tribe on the edge of the Si Wong Desert ran dry, with the locals discovering that a city nearby had tapped the underground reservoir, diverting water away from the desert. The tribespeople tried negotiating with the city to halt their use of the reservoir until a mutually beneficial solution could be found, but they were ignored. The sandbenders looked for a diplomat or an inventor who could help them. During this time, the tribes' association with Wan Shi Tong grew more fraught, as they were blamed for bringing people to the library who wanted to obtain an advantage for their own nation, rather than pursuing knowledge for the sake of knowledge alone. They were banned from future access to the library, and without reason to return, they no longer kept the building from sinking deeper beneath the sands.
+  - In course of the Hundred Year War, the Fire Army occupied parts of the Si Wong Desert. Though the Fire Nation's campaign mainly targeted the region's Earth Kingdom settlements, the tribes were not unaffected. For instance, Fire Nation infrastructure projects such as pipe networks began to drain the underground aquifers which supplied the wells and oases of the desert's Northern Plains. Unaware of the crisis' origin, many local Si Wong tribes were forced to relocate as their traditional sources of water dried up.
+  - In 100 AG, a group of sandbenders was present during Team Avatar's arrival at the Misty Palms Oasis. They soon spotted Avatar Aang's flying bison, Appa, and tried to approach him, only to be chased away by Professor Zei. Later on, Ghashiun's group of bandits managed to capture the sky bison despite his fierce resistance. They ransacked his saddle in hopes of finding valuables, but deemed everything inside garbage, even Sokka's club, although one of them liked an umbrella. In an attempt to escape, Appa caused the loss of a sand-sailer which the group had stolen from the Hami Tribe. Nonetheless, they later traded the sky bison to the beetle-headed merchants, who proceeded to sell him to a Fire Nation circus. Days later, some sandbenders – among them the thieves that stole Appa – searched for the sand-sailer Appa had caused the sandbenders to lose. This sand-sailer had been recovered by Team Avatar, and at first, the sandbenders accused the team of theft, but Sha-Mo jumped to their defense. Toph recognized the voice of one of the thieves, Ghashiun, and deduced that he stole Appa. At first, Ghashiun denied this charge, but when Toph revealed that he had muzzled the bison, Aang became enraged and entered the Avatar State. Fearful of Aang's rage-induced power, Ghashiun admitted his theft and stated that he traded the bison, who was probably, by that point, in Ba Sing Se as alleged by the buyers. The sandbenders subsequently offered to escort the group out of the desert, though this failed and had no choice but to escape from Aang's wrath on Sokka's insistence.
+  - From 100 AG, the groundwater in the desert's Northern Plains continued to dry up. To stay in their traditional homelands, some Si Wong clans opted to pledge loyalty to the Earth Kingdom to receive regular water supplies. Other Si Wong groups in the area also became raiders, regularly attacking Earth Kingdom settlements to steal their water. This sparked a long border conflict which continued until around the 130s AG, when Kya came to the area to work as a volunteer medic. Alongside a tribeswoman named Tsetseg and Bai Yin Du, the leader of Liyuan, Kya eventually discovered that the Earth Kingdom had maintained the Fire Nation's old pipe network and continued to drain the Northern Plains' aquifers in order to better control the region. Kya, Tsetseg, and Bai Yin Du destroyed at least one part of the pipe network, allowing the groundwater to regain normal levels in the area around Liyuan to the benefit of both Si Wong clans and Earth Kingdom settlers.
+  - Sometime before 171 AG, a group of sandbenders had surrounded an oasis in the middle of the desert, the only one for a hundred miles. Bumi, who was a commander in the United Forces at the time, along with his platoon had taken notice of these sandbenders as the troops approached the oasis in an attempt to retrieve water, but were not welcomed by the angry tribesmen. After she left Republic City, Suyin Beifong traveled to the Si Wong Desert and lived among a commune of sandbenders. She left sometime afterward to found the city of Zaofu.
+  - When Avatar Korra and Asami Sato rode their makeshift, metal sand-sailer out of the Si Wong Desert, a group of sandbenders eyed them in wonder before Asami offered to sell the metal vehicle to them. At a later point in the 170s AG, smugglers kidnapped a member of the tribes, prompting the latter's friend, Nianzhen, to follow them until Republic City. There, the tribeswoman caused some chaos as she attempted to find and rescue her friend.
+  - In 200 AG, after the Cataclysm, the Si Wong Nation collapsed as the Si Wong Desert became part of the Harshlands and became uninhabitable. The surviving Si Wong tribesmen were forced to flee to the nearby Havens, such as Ellora, Akasha, Floating Isles, Feather Mountain, and New Ba Sing Se.
+
 ### Kyoshi Island
 - **Official Name**: Republic of Yokoya
 - **Capital**: Yokoya
@@ -249,6 +285,7 @@
 - **Military**: Kyoshi Warriors
 - **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present)
 - **Foundation/Establishment**: 270 BG
+- **Dissolved/Collapsed**: 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 42,73
 - **Population**: 
@@ -266,6 +303,7 @@
   - In late 99 AG, Team Avatar visited Kyoshi Island. After initially capturing them as suspected spies, the locals treated them with great respect upon learning that Aang was the Avatar. However, the island's fishers and traders spread tales of the Avatar's arrival in the Earth Kingdom mainland, causing Prince Zuko to raid the island to capture Aang. The Fire Nation prince attacked Suki's village, causing considerable damage. In the raid's aftermath, insecurity increased on the island, and the Black Koi Pirates made an unsuccessful attempt at entrenching themselves at Koi Bay and Koi Harbor. After restoring some order and inspired by Avatar Aang's actions, one group of Kyoshi Warriors led by Suki eventually left the island to join the war effort in hopes of making a difference.
   - In 100 AG, Kyoshi Island was again visited by Sokka and Katara. The people of Suki's village were deeply disappointed upon learning that Aang was not with them, though Oyaji helped the two in finding evidence for the Avatar's trial at Chin Village. In 101 AG, Kyoshi Island had taken on a more active stance in politics. Upon Mai's request, the Kyoshi Warriors took on the role of becoming bodyguards for Fire Lord Zuko after several attempts to assassinate him. The Kyoshi Warriors additionally helped train the first nonbending police force in Cranefish Town.
   - Many years after the end of the Hundred Year War, Aang brought his son, Tenzin, to Kyoshi Island to ride the elephant koi. Following Earth Queen Hou-Ting's death and the fragmentation of the Earth Kingdom, Kyoshi Island was targeted by Kuvira to become part of the Earth Empire. However, Fire Lady Izumi sent the Fire Navy and Fire Air Force to guard the island and declared that any threat against the sovereignity of the island would be interpreted as a act of war against the Fire Nation itself. Also, at least a few members of Kuvira's inner circle feared that attacking the island could cause Avatar Kyoshi to manifest in its defense, like Dark Avatar Khando did to defend Jingyi from the Red Lotus.
+  - In 200 AG, after the Cataclysm, Kyoshi Island was destroyed and sank into the ocean. The survivors were forced to flee to the nearby Havens, such as Ellora.
 
 ### Jingyi
 - **Official Name**: Free City of Jingyi
@@ -276,6 +314,7 @@
 - **Legislature**: Sacred Council of Four
 - **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present)
 - **Foundation/Establishment**: 122 BG
+- **Dissolved/Collapsed**: 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 27.16
 - **Population**: 
@@ -287,6 +326,7 @@
   - The community became a target for *daofei* raiders, forcing Khando to intervene directly. In a single, continuous feat of earthbending, he raised an entire mountain range around Jingyi, isolating and shielding the settlement from the outside world; he officially seceded the town from the Earth Kingdom and declared it an independent city-state. He assumed leadership as a just and benevolent ruler; his time in Jingyi taught him that genuine kindness could be just as valuable as the manipulations he had practiced all his life. The founders and his closest associates were aware of his Machiavellian nature, yet they trusted his leadership.
   - Khando passed away in Jingyi in 82 BG, on the same day as Avatar Kyoshi. The entire community became spiritually imbued with the essence of his life and death. The population continued to revere him, and the descendants of the four founding orphans remained in charge of Jingyi for generations.
   - During the era of Korra and Kiyoteru, the Dark Avatar Kiyoteru traveled to Jingyi seeking to regain control over the Dark Avatar State, drawn by the village's powerful spiritual resonance. In the midst of this process, the settlement was invaded by operatives of the Red Lotus. To protect the village, the spirit of Khando took control of Kiyoteru's body, entered the Dark Avatar State, and decimated the invaders using a legendary sequence of waterbending, bloodbending to immobilize the targets, and airbending to hurl them out of Jingyi. Years later, when Kuvira planned to expand her dominion and incorporate Jingyi into her territory, she abandoned the idea for two clear reasons: the ring of mountains made any military invasion or siege unfeasible, and the renown of the Red Lotus's defeat made Kuvira fear that an invasion would trigger a direct manifestation of Khando to destroy her. The village maintained its autonomy and isolation intact.
+  - In 200 AG, after the Cataclysm, Jingyi was destroyed and the place where it once dwelled became part of the Harshlands. The survivors were forced to flee to the nearby Havens, such as Ellora.
 
 ### Zaofu
 - **Official Name**: City-State of Zaofu
