@@ -31,6 +31,10 @@
 ## Geography
 - **Ba Sing Se**: Ba Sing Se is the largest city in the world and is divided into several distinct zones. The Outer Wall is 100 meters tall, 45 meters thick, and encloses an area of 36,000 km², roughly equivalent to the size of Taiwan. Within it are the Agrarian Zone (26,090 km², roughly equivalent to Crimea), the Lower Ring (7,000 km², roughly equivalent to the Basque Country), the Middle Ring (2,600 km², roughly equivalent to Luxembourg), the Upper Ring (300 km², roughly equivalent to Malta), and the enclave containing the Royal Palace (10 km², roughly equivalent to Tokelau). The Inner Wall, which separates the Agrarian Zone from the Lower Ring, is 60 meters tall, 17.5 meters thick, and encloses an area of 225 km², roughly equivalent to Bucharest.
 
+## Politics
+- By 174 AG, at least five world leaders shared blood relations with the Avatar. The Chiefs of the Northern Water Tribe, Desna and Eska, were both paternal cousins of Avatar Korra, and the Chief of the Southern Water Tribe, Tonraq, was her father. The head of the Air Mandala, Tenzin, is the son of Avatar Aang, and his successors were his and Aang's direct descendants, and Fire Lady Izumi is the great-great-granddaughter of Avatar Roku.
+  - Two Air Nomad Avatars are the only known to serve as the heads of the nations: Sonam as the leader of the Air Union before its destruction, and Aang being the founder of the Air Acolytes, the representative councilman of his nation in the United Republic Council, and the patriarch of the only Air Nomad family post-genocide.
+
 ## Health
 - **Skin Cancer among the Si Wong**:  Due to their living in the sun-drenched Si Wong Desert, skin cancer is a common ailment among the Si Wong tribes. As a result, they are traditionally clad in multiple layers of clothing and use special goggles to protect themselves from the Sun.
 

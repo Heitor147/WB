@@ -464,7 +464,7 @@
 ## Aang
 - **Full Name**: Aang Yangtso Slob Ma Gyatso Kanna
 - **Species**: Human
-- **Role**: Avatar (2nd cycle position — Air; 139th in the overall Cycle)
+- **Role**: Avatar (2nd cycle position — Air; 139th in the overall Cycle), Air Nation Representative in the United Republic Council (110 AG — 153 AG), Leader of the Air Acolytes (102 AG — 153 AG)
 - **Status**: Deceased
 - **Born**: 12 BG
 - **Died**: 153 AG

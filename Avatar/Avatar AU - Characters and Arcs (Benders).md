@@ -1,7 +1,7 @@
 #  Avatar AU - Characters and Arcs (Benders)
 ## Sagara Tsunako
 - **Species**: Human
-- **Role**: Fire Nation Noblewoman; Fire Lady Consort
+- **Role**: Fire Nation Noblewoman; Fire Lady Consort (95 AG — 100 AG)
 - **Status**: Alive
 - **Born**: 55 AG, Fire Nation
 - **Marriage**: 95 AG, to Fire Lord Ozai, until 100 AG.
@@ -212,7 +212,7 @@
 ## Unalaq
 - **Full Name**: Unalaq Sesi
 - **Species**: Human
-- **Role**: Chief of the Northern Water Tribe; Chief of the Southern Water Tribe; False Dark Avatar; Avatar's spiritual mentor
+- **Role**: Chief of the Northern Water Tribe (151 AG — 171 AG); Chief of the Southern Water Tribe (171 AG); False Dark Avatar and the Avatar's spiritual mentor (171 AG)
 - **Status**: Deceased
 - **Born**: 128 AG
 - **Died**: 171 AG 
@@ -267,6 +267,7 @@
 
 ## Katara
 - **Full Name**: Katara Kanna
+- **Role**: Waterbending Member of Team Avatar (99 AG — 153 AG), Southern Water Tribe Representative in the United Republic Council (110 AG — 125 AG)
 - **Species**: Human 
 - **Status**: Deceased
 - **Born**: 85 AG

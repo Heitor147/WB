@@ -143,7 +143,7 @@
 - **Demonym**: None; the Earth Kingdom is massive, most people identify themselves more specifically by their city and/or region.
 - **Government**:
   - Confederate elective constitutional monarchy
-  - Federal papyrocratic constitutional monarchy (formerly)
+  - Composite federal papyrocratic constitutional monarchy (formerly)
   - Autocratic stratocratic absolute monarchy (formerly)
 - **Head of State**: The Earth Monarch (The Earth King/Queen; Federal, Ba Sing Se), Monarch (Omashu), Governor (Gaoling)
 - **Head of Government**: The Earth Monarch (The Earth King/Queen; Federal), Grand Secretariat (Ba Sing Se), Monarch (Omashu), Governor (Gaoling).
@@ -408,9 +408,9 @@
 - **Capital**: None
 - **Largest City**: None
 - **Ethnic Groups**: Air Acolytes
-- **Religions**: Air Acolytes
+- **Religions**: Air Faith
 - **Government**: Unitary pseudo-ecclesiocratic
-- **Head of State & Government**: The Gale Master
+- **Head of State & Government**: High Lama
 - **Legislature**: Council of Elders
 - **Military**: Air Army
 - **Historical Era**: Era of Aang & Xiang Dai (12 BG — 153 AG), Era of Korra & Kiyoteru (153 AG — present)
@@ -600,7 +600,7 @@
 - **Legislature**: United Republic Council
 - **Military**: United Forces
 - **Historical Era**: Era of Aang & Xiang Dai (12 BG — 153 AG), Era of Korra & Kiyoteru (153 AG — present)
-- **Foundation/Establishment**: c. 110 AG
+- **Foundation/Establishment**: 110 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 27,847.38
 - **Population**: 
@@ -614,7 +614,7 @@
 - **History**: 
   - The roots of what would eventually become the United Republic of Nations lay centuries before the Hundred Year War. The first human settlements were tribes of earthbenders, each forming their own city-state, until they were conquered by Ba Sing Se, making them part of the Earth Kingdom. Due to its massive size, the Earth King considered impossible to stablish a centralized government, so the Earth Kingdom became a confederate monarchy divided into semi-autonomous provinces. These regions enjoyed almost full independence from Ba Sing Se.
   - During Fire Lord Sozin's early expansionist campaign, he took advantage of the Earth Kingdom's instability and decentralisation, and launched an offensive, quickly dominating these regions and stablishing colonies there, and he was prevented from further advancing by Avatar Roku. When the Hundred Year War started, Sozin used the colonies to attack the Earth Kingdom. Over the next decades, several Fire Nationals moved there and married with people from the Earth Kingdom, which eventually caused their ethnicities and culture to become so mixed and intertwined that they couldn't fully identify with neither Fire Nation nor the Earth Kingdom anymore. This came to be the main divergence between Fire Lord Zuko and Earth King Kuei, which almost resulted in another war, had Avatar Aang not interfered who proposed a third option: give the colonies full independence and freedom to forge their own destiny, which they accepted.
-  - Several city-states developed there, but the most influential and developed one was Cranefish Town, located exactly where the legendary city of Jharana once lived. Years later, Cranefish Town became the residence of Avatar Aang himself. In 110 AG, the Earth King Kuei accepted to to give up these lands officially, so under Zuko and Aang, the city-states were unified under a single government, and they founded a new sovereign state: the United Republic of Nations, a place where people from all over the world, from all the four nations, could coexist and thrive together. The new republic was governed by a council of five citizens representing each of the original four nations, with two representing the polar Water Tribes. Cranefish Town became its capital and was renamed Republic City. The country was considered by Aang to be his magnum opus.
+  - Several city-states developed there, but the most influential and developed one was Cranefish Town, located exactly where the legendary city of Jharana once lived. Years later, Cranefish Town became the residence of Avatar Aang himself. In 110 AG, the Earth King Kuei accepted to give up these lands officially, so under Zuko and Aang, the city-states were unified under a single government, and they founded a new sovereign state: the United Republic of Nations, a place where people from all over the world, from all the four nations, could coexist and thrive together. The new republic was governed by a council of five citizens representing each of the original four nations, with two representing the polar Water Tribes. Cranefish Town became its capital and was renamed Republic City. The country was considered by Aang to be his magnum opus.
   - Republic City became a international hub and a center of diplomacy, many treaties, alliances and events between all the four nations happened there, the reestablishment of the Air Nation was one of the biggest events announced there. The capital began to experience demographic and political problems as a direct consequence of its nature as a large city. And after sometime,  wealthy people and corporations had great power over politics. Organized crime became rampant, culminating in Yakone's attempt to take over the city through his criminal empire. Yakone used bloodbending to commit his crimes and torment the citizens of Republic City before he had his bending removed by Aang in 128 AG. 
   - By 170 AG, the United Republic had entered a critical phase of civil unrest; resulting from wealth inequality among the citizens and increasing activity of bending triads, tensions between benders and nonbenders grew considerably. A man, only known by his alias Amon, took advantage of this opportunity and formed the Equalists, an organization of radical revolutionaries. They started the Anti-bending Revolution, threatening Republic City and its bending population. During the late stages of the conflict, the Equalists eventually used a fleet of airships to successfully seize the republic's capital. The United Forces responded by sending their First Division in an attempt to retake Republic City, but it was destroyed by the Equalists' secret biplane armada. After the destruction of the United Forces' First Division and the capture of the whole United Republic Council during this battle, the Equalist forces controlled almost the whole city. Lacking a capital, a government, and a strong military, the republic was on the verge of destruction. However, due to Team Avatar's involvement, the Equalist forces were soon defeated and Amon's secret was revealed. These events ended the revolution and Republic City was put back under government control. In the aftermath of the uproar, the council was abolished, and a new, democratic regime was established under the first elected president, a nonbender named Raiko.
   - In early 171 AG, civil unrest rose again in the United Republic, this time among its citizens of Water Tribe ancestry. When the Water Tribe Civil War ignited, tensions grew between Northern and Southern residents of Republic City. These tensions threatened to escalate due to the actions of the business magnate Varrick, who hoped to use the war to increase his profits. However, his attempted kidnapping of President Raiko failed and he was eventually arrested. Meanwhile, President Raiko decided not to intervene in the civil war or the fight against Vaatu, instead mobilizing the United Forces and the police in order to protect the republic in case of an attack.
