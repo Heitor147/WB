@@ -57,8 +57,8 @@ Chapter 16 to 17 — 1 day
 Chapter 17, 18, 19, 20, and 21 — 0 days
 Chapter 18 to 19 — 20.58 days
 Chapter 19 to 20 — 0.84 days
-Avatar: The Legend of Aang Book Three to Avatar Aang: The Last Airbender — 10 years
-Avatar Aang: The Last Airbender to The Legend of Korra Book One — 60 years
+Avatar: The Legend of Aang Book Three to Avatar Aang: The Last Airbender — 12 years
+Avatar Aang: The Last Airbender to The Legend of Korra Book One — 58 years
 Chapter 1 to 2 — 2.3 days
 Chapter 2 to 3 — 4 days
 Chapter 3 to 4 — 8 days
