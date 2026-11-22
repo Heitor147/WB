@@ -41,7 +41,7 @@
   - Acabri preserved the singulative system directly (using -at to single out one item from a collective noun) alongside internal ablaut plurals, while the Common Tongue family reanalyzed collective stems in *-h₂ (< *-ħ / *-ʕ) as neuter plurals and feminine singulars.
 - Kinship terms, body parts, and spatial relations were inalienably possessed and required a pronominal prefix or suffix directly attached to the stem (for example, *mi-nəm-h "my name", *ti-tɬak "your hand"). Alienable items like tools or animals could not take direct affixes and instead required a linking classifier noun meaning "property" or "thing" (*kʷer-n "crafted item"), a split preserved robustly in Sunera and Watanier.
 - **Verbal System**: The Ancestral Tongue finite verb followed a rigid five-slot template: [Subject/Object Proclitic=] + [Valency Prefix-] + ROOT(Ablaut) + [-Aspect/Mood] + [=Enclitic]. Before the root, a closed set of three consonantal prefixes altered argument structure and voice:
-  - *s- (Causative / Transitivizer): Turned intransitive or stative roots into active causatives (*gʷem- "go" -> *s-gʷem- "send, make go"). This prefix survives in Written Arimonda causative s-, Old Erahinta *s- prefixes (which later triggered voiceless sonorants and aspirated initials in Mandarin), Acabri's family Š-stem causatives (*ša-), and the Common Tongue's family s-mobile.
+  - *s- (Causative / Transitivizer): Turned intransitive or stative roots into active causatives (*gʷem- "go" -> *s-gʷem- "send, make go"). This prefix survives in Written Arimonda causative s-, Old Erahinta *s- prefixes (which later triggered voiceless sonorants and aspirated initials in Erahinta), Acabri's family Š-stem causatives (*ša-), and the Common Tongue's family s-mobile.
   - *m- (Stative / Middle / Intransitive): Detransitivized active roots into states or self-directed actions (*kʷer- "cut/make" -> *m-kʷer- "be cut, become"). It left behind Written Arimonda m- prefixes, Old Erahinta stative *m-, Acabri's family N- and M-stem medio-passives, and the Common Tongue's family middle endings (*-mai, *-medha).
   - *t- (Reflexive / Reciprocal): Indicated mutual action or action turning back on the agent, later surfacing in Acabri Form V, VI, and VIII infixes (ta- / -t-), Sunera indefinite object tla-, and Watanier passive-reflexive suffixes.
 - The Ancestral Tongue permitted direct objects to incorporate immediately before the verb root when the action was habitual or generic (*qʷar-kʷer- "stone-cutting" vs. *qʷar-m kʷer- "cutting the specific stone"). Watanier and Sunera expanded this mechanism into full polysynthesis, absorbing entire nominal phrases into the verb complex. Conversely, when two verbs occurred in sequence without a subordinating suffix, the second verb acted as an auxiliary conveying direction, completion, or benefaction (*bher- gʷem- "carry-come" = "bring"). In Fasir and Bhanti, this pattern crystallized into complex light-verb predicates (kardan, karnā "to do/make"), while Erahinta grammaticalized the secondary verbs into aspectual particles and coverbs (bǎ, gěi, -le).
@@ -78,11 +78,12 @@
 - *bher- / *bhor- — carry, hold, bear
 - *wid- / *wojd- — see, find, know
 
-## Arimonda
+## Erahi-Arimonda
+### Arimonda
 - The Arimonda language or Arimondic languages are a branch of the Arimon languages in the Erahi-Arimonda language family. Descending from Old Arimonda, there are 50 recognized Arimondic languages, which branch into more than 200 dialects, which can be grouped into eight dialect continua. These languages are spoken in parts of Air Mandala.
 - The earliest attested form of Arimonda is Old Arimonda, reflected in documents from the adoption of writing by the Air Union. By the lifetime of Avatar Sonam, literary Arimonda underwent comprehensive standardization, resulting in Classical Arimonda.
 
-### Evolution Process
+#### Evolution Process
 - **Ancestral Tongue to Proto-Erahi-Arimonda**:
   - **Loss of ATR Harmony and Prefix Syncope**: The Ancestral Tongue's six-vowel system (*i, *u, *e, *o, *a, *ə) and Advanced Tongue Root harmony collapsed into a simpler vowel inventory without harmonic alternation. Once vowel harmony disappeared, unstressed vowels inside prefixes deleted entirely. Syllabic prefixes like causative *sə- and stative *mə- compressed into bare consonantal proclitics (*s-, *m-) pressed directly against the root onset.
   - **Retraction and Merger of Back Consonants**: The uvular series (*q, *ɢ, *qʼ) merged into plain velars (*k, *g, *kʼ) in most environments, while pharyngeal fricatives (*ħ, *ʕ) either merged with glottal *h or lowered adjacent vowels before disappearing. Before liquids, initial uvulars weakened to weak fricative prefixes and eventually dropped, turning Ancestral Tongue *qʷar- ("stone, mountain") into Pre-Arimonda *q-ri and Old Arimonda ri ("mountain").
@@ -97,35 +98,19 @@
   - The sharpest grammatical break occurred in verb agreement. The Ancestral Tongue indexed subjects and objects via unstressed preverbal clitics (*mi=, *ti=). While peripheral Erahi-Arimonda branches (such as Kiranti and rGyalrongic) fused these clitics into complex polypersonal verb paradigms, central Arimonda dropped them completely. Stripped of person marking, spoken Arimonda compensated by grammaticalizing copulas and existential verbs (yin, red, yod, 'dug) into an obligatory egophoric and evidential system, shifting the verb's focus from who performed the action to how the speaker knows it happened.
 - The dialect spoken in Jharana served as the basis for Classical Arimonda, and Modern Standard Arimonda is largely derived from that.
 
-### Phonology
+#### Phonology
 - The structure of a Arimonda syllable is relatively simple; no consonant cluster is allowed and codas are only allowed with a single consonant. Vowels can be either short or long, and long vowels may further be nasalized. Vowel harmony is observed in two syllable words as well as verbs with a finite ending. Also, tones are contrastive in this language, where at least two tonemes are distinguished.
-
-#### Consonant phonemes of Standard Arimonda
-| | Bilabial | | Alveolar | | Retroflex | (Alveolo-) Palatal | | Velar | | Glottal |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Nasal** | m | | n | | | ɲ | | ŋ | | |
-| **Stop** | pʰ | p | tʰ | t | ʈʰ ~ ʈʂʰ<br>ʈ ~ ʈʂ | cʰ | c | kʰ | k | ʔ |
-| **Affricate** | | | tsʰ | ts | | tɕʰ | tɕ | | | |
-| **Fricative** | | | s | | ʂ | ɕ | | | | h |
-| **Approximant** | w | | ɹ | | | j | | | | |
-| **Lateral** | | | l̥ | l | | | | | | |
-* In the low tone, the unaspirated /p, t, ts, ʈ ~ ʈʂ, tɕ, c, k/ are voiced [b, d, dz, ɖ ~ ɖʐ, dʑ, ɟ, ɡ], whereas the aspirated stops and affricates /pʰ, tʰ, tsʰ, ʈʰ ~ ʈʂʰ, tɕ, cʰ, kʰ/ lose some of their aspiration. Thus, in this context, the main distinction between /p, t, ts, ʈ ~ ʈʂ, tɕ, c, k/ and /pʰ, tʰ, tsʰ, ʈʰ ~ ʈʂʰ, tɕʰ, cʰ, kʰ/ is voicing. The dialect of the upper social strata in Jharana does not use voiced stops and affricates in the low tone.
-* The approximant /ɹ/ has four realizations [ɹ], [ʐ], [ɾ] and [r]. 
-* The consonants /m/, /ŋ/, /p/, /r/, /l/, and /k/ may appear in syllable-final positions. The Classical Arimonda final /n/ is still present, but its modern pronunciation is normally realized as a nasalisation of the preceding vowel, rather than as a discrete consonant (see above). However, /k/ is not pronounced in the final position of a word except in very formal speech. Also, syllable-final /r/ and /l/ are often not clearly pronounced but realized as a lengthening of the preceding vowel. The phonemic glottal stop /ʔ/ appears only at the end of words in the place of /s/, /t/, or /k/, which were pronounced in Classical Arimonda but have since been elided.
-
-#### Vowel phonemes of Standard Arimonda
-| | Front | Central | Back |
-| :--- | :---: | :---: | :---: |
-| **Close** | i y | | u |
-| **Close-mid** | e ø | | o |
-| **Open-mid** | ɛ | | |
-| **Open** | | a | |
+- **Consonants**: m, n, ɲ, ŋ, pʰ, p, tʰ, t, ʈʰ ~ ʈʂʰ, ʈ ~ ʈʂ, cʰ, c, kʰ, k, ʔ, tsʰ, ts, tɕʰ, tɕ, s, ʂ, ɕ, h, w, ɹ, j, l̥, l
+  * In the low tone, the unaspirated /p, t, ts, ʈ ~ ʈʂ, tɕ, c, k/ are voiced [b, d, dz, ɖ ~ ɖʐ, dʑ, ɟ, ɡ], whereas the aspirated stops and affricates /pʰ, tʰ, tsʰ, ʈʰ ~ ʈʂʰ, tɕ, cʰ, kʰ/ lose some of their aspiration. Thus, in this context, the main distinction between /p, t, ts, ʈ ~ ʈʂ, tɕ, c, k/ and /pʰ, tʰ, tsʰ, ʈʰ ~ ʈʂʰ, tɕʰ, cʰ, kʰ/ is voicing. The dialect of the upper social strata in Jharana does not use voiced stops and affricates in the low tone.
+  * The approximant /ɹ/ has four realizations [ɹ], [ʐ], [ɾ] and [r]. 
+  * The consonants /m/, /ŋ/, /p/, /r/, /l/, and /k/ may appear in syllable-final positions. The Classical Arimonda final /n/ is still present, but its modern pronunciation is normally realized as a nasalisation of the preceding vowel, rather than as a discrete consonant (see above). However, /k/ is not pronounced in the final position of a word except in very formal speech. Also, syllable-final /r/ and /l/ are often not clearly pronounced but realized as a lengthening of the preceding vowel. The phonemic glottal stop /ʔ/ appears only at the end of words in the place of /s/, /t/, or /k/, which were pronounced in Classical Arimonda but have since been elided.
+- **Vowels**: i, y, u, e, ø, o, ɛ, a
 - Three additional vowels are sometimes described as significantly distinct: [ʌ] or [ə], which is normally an allophone of /a/; [ɔ], which is normally an allophone of /o/; and [ɛ̈] (an unrounded, centralised, mid front vowel), which is normally an allophone of /e/. These sounds normally occur in closed syllables; because Arimonda does not allow geminated consonants, there are cases in which one syllable ends with the same sound as the one following it. The result is that the first is pronounced as an open syllable but retains the vowel typical of a closed syllable. Sources vary on whether the [ɛ̈] phone (resulting from /e/ in a closed syllable) and the [ɛ] phone (resulting from /a/ through the i-mutation) are distinct or basically identical. Phonemic vowel length exists in Arimonda but in a restricted set of circumstances. Assimilation of Classical Arimonda's suffixes, normally 'i (འི་), at the end of a word produces a long vowel in Arimonda; the feature is sometimes omitted in phonetic transcriptions. In normal spoken pronunciation, a lengthening of the vowel is also frequently substituted for the sounds [r] and [l] when they occur at the end of a syllable. The vowels /i/, /y/, /e/, /ø/, and /ɛ/ each have nasalized forms: /ĩ/, /ỹ/, /ẽ/, /ø̃/, and /ɛ̃/, respectively. These historically result from /in/, /un/, /en/, /on/, /an/, and are reflected in the written language. The vowel quality of /un/, /on/ and /an/ has shifted, since historical /n/, along with all other coronal final consonants, caused a form of umlaut in some branches of Central Arimonda. In some unusual cases, the vowels /a/, /u/, and /o/ may also be nasalised.
 
-#### Tones
+##### Tones
 - The Jharana dialect is usually described as having two tones: high and low. However, in monosyllabic words, each tone can occur with two distinct contours. The high tone can be pronounced with either a flat or a falling contour, and the low tone can be pronounced with either a flat or rising-falling contour, the latter being a tone that rises to a medium level before falling again. It is normally safe to distinguish only between the two tones because there are very few minimal pairs that differ only because of contour. The difference occurs only in certain words ending in the sounds [m] or [ŋ]. In polysyllabic words, tone mainly distinguishes meaning in the first syllable. This means that from the point of view of phonological typology, Tibetan could more accurately be described as a pitch-accent language than a true tone language, in the latter of which all syllables in a word can carry their own tone.
 
-### Ortography
+#### Ortography
 - ཀ — /ka/
 - ཅ	— /tʃa/
 - ཏ	— /ta/
@@ -195,7 +180,7 @@
 - ༻ — right bracket
 - Transliteration: ![alt-text](https://upload.wikimedia.org/wikipedia/commons/f/f0/Wylie_transliteration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
-### Grammar
+#### Grammar
 - Nouns are not usually marked for grammatical gender or number. Natural gender may be conveyed through the lexicon. In human or animate nouns, gender may be indicated through suffixes. These suffixes are generally: པ་ (pa) or པོ་ (po) "male", མ་ (ma) or མོ་ (mo) "female".
 - Number is never marked in inanimate nouns or animals. Even human nouns can only take the plural marker ཚོ་ (tsho) if they are specified or definite. Arimonda does not mark definiteness, and such a meaning would be left to be deduced from the context. Arimonda nouns are marked for six cases: absolutive, agentive, genitive, ablative, associative and oblique. Particles are attached to entire noun phrases, not to individual nouns. Case suffixes are attached to the noun phrase as a whole, while the actual noun remains unchanged. The form taken by the suffix depends on the final sound of the word to which the suffix is attached.
   - **Absolutive case**: The unmarked form of the noun, which may be used as the subject of an intransitive verb, the object of a transitive verb or the experiencer of an emotion.
@@ -230,16 +215,22 @@
 | **Imperfective** | གི་ཡོད་<br>*gi yod* | གི་ཡོག་རེད་<br>*gi yog red* | གི་འདུག་ ~ གིས་<br>*gi 'dug / gis* | |
 | **Future** | གི་ཡིན་<br>*gi yin* | གི་རེད་<br>*gi red* | | |
 
-### Vocabulary
+#### Vocabulary
 - སློབ་མ — disciple
 - ཨ་མ་ — mother
   - ཨ་མ་ལགས་ — mother (polite; honorific)
 - ཨ་པ་ — father
   - པ་ལགས་ — father (polite; honorific)
 - རླུང - air, wind
+- ཆུ — water
+- ས་གཞི། — land, earth
+- མེ — fire
 - འབྲོག་པ — nomad
   - འབྲོག་མོ — female nomad
 - དགེ་ཚུལ་ — acolyte
+- ཚོ་པ་ — tribe
+- རྒྱལ་ཁམས — kingdom, empire
+- རྒྱལ་ཁབ — country, nation
 - བླ་མ — lama, guru
 - གྲྭ་པ — monk
   - ཨ་ནི — female monk; nun; aunt
@@ -257,3 +248,121 @@
 - ལྷན་ཁང་། — council; ministry
 - བཀའ་ཤག — cabinet
 - བཀའ་བསྡུ། — religious council
+- དགེ་རྒན — teacher
+- སློབ་དཔོན — shifu, martial arts instructor
+
+### Erahinta
+- Erahinta is the largest branch of the Erahitic languages, which are a branch of the Erahi-Arimonda family. Most Erahinta varieties have four lexical tones, alongside unstressed syllables commonly described as having a neutral tone.
+- Contrary to popular belief, Erahinta is not a single language, but rather a group of closely related languages and dialects, and despite their close relation, most of them are mutually unintelligible. Historically, the Earth Kingdom has considered all of them as dialects of the same language, but the scholar consensus is that they actually classify as separate languages.
+  - Middle Erahinta is widely considered as the last common ancestor of all varieties.
+
+#### Evolution Process
+- **Proto-Erahi-Arimonda to Old Erahinta**: Old Erahinta, spoken during the Hao dynasty, remained completely atonal and retained both the sesquisyllabic word shape and the consonantal codas inherited from the Ancestral Tongue. Before vanishing, the fused Ancestral Tongue prefixes heavily altered root-initial consonants. Causative *s- devoiced following nasals and liquids (*s-n > *n̥, *s-l > *l̥), which later hardened into aspirated stops or sibilants. Stative *m- triggered prenasalization and voicing on following voiceless stops. Ancestral Tongue's productive internal vowel alternation (*e ~ *o ~ *Ø) froze into static word families. Speakers could no longer inflect a verb on the fly by shifting its vowel, though pairs of related words survived with distinct vowels and prefixes (for instance, an intransitive verb with a voiced initial paired against a causative counterpart with an *s- prefix). Through prolonged contact with neighboring riverine languages and frequent object topicalization, basic clause order shifted from Ancestral Tongue's verb-final SOV pattern to SVO, even as postpositions and prenominal modifiers persisted.
+- **Old Erahinta to Middle Erahinta**: Between the Hao dynasty and the Hou-Ting transition, Old Erahinta underwent a sweeping structural shift that eliminated consonant clusters and gave birth to lexical tone. Unstressed minor syllables fused entirely with the root initial. Clusters containing medial *-r- merged into retroflex stops and affricates, while front vowels and palatal glides triggered palatalization. The Ancestral Tongue's syllable-final glottal stop (*-ʔ) and perfective/nominalizing suffix (*-s, which weakened to *-h) had survived into Old Erahinta as segmental consonants. As speakers dropped final *-ʔ, the accompanying glottal tension raised the pitch at the end of the syllable, producing the Rising tone (shǎngshēng). When final *-s/*-h eroded away, its breathy release lowered pitch at the syllable's end, creating the Departing tone (qùshēng). Syllables ending in plain vowels or nasals (*-m, *-n, *-ŋ) defaulted to the Level tone (píngshēng), while syllables ending in oral stops (*-p, *-t, *-k) formed the checked Entering tone (rùshēng).
+- Now, we get to the point where the family diverges into multiple branches, all having Middle Erahinta as their last common ancestor.
+  - **Middle Erahinta to Modern Erahinta**: From the Hou-Ting dynasty onwards, northern dialects experienced rapid phonological leveling that produced Modern Standard Erahinta. Ancestral Tongue's voiced obstruents (*b, *d, *g, *dz) had survived intact into Middle Erahinta, naturally depressing the pitch of following vowels. When northern dialects devoiced all voiced obstruents, that pitch difference became phonemic: the Level tone split into high-level yīnpíng (from voiceless initials) and rising yángpíng (from voiced initials). Voiced obstruents in the Rising tone shifted into the Departing tone, yielding Erahinta's four-tone system. Final -p, -t, -k disappeared completely, scattering Entering tone words across the remaining tones. Final -m merged into -n, leaving Erahinta with only two permissible syllable codas (-n and -ŋ). Later, velars (k, kʰ, x) and alveolar sibilants (ts, tsʰ, s) palatalized before high front vowels (i, y), creating the modern alveolo-palatal series (j, q, x in Pinyin). Losing prefixes, clusters, and stop codas generated massive homophony. To keep words distinct, Erahinta paired monosyllabic roots into disyllabic compounds. With Ancestral Tongue's case suffixes and verbal affixes gone, grammar relied on word order and grammaticalized serial verbs: Ancestral Tongue's serial verb constructions evolved into aspect markers like -le (from a verb meaning "to finish") and object-fronting coverbs like bǎ ("to grasp"), while optional Ancestral Tongue mensural nouns solidified into obligatory numeral classifiers.
+  - **Middle Erahinta to Gaolinguese**: Following the southward migrations of Erahitic speakers, Gaoling dialects diverged from northern Erahinta varieties along two defining lines: tonal splitting and coda conservatism. In Middle Erahinta, initial stops and fricatives still contrasted voiced (*b, *d, *g, *z) against voiceless (*p, *t, *k, *s). When Gaolinguese devoiced its initial obstruents, voiced initials merged with voiceless ones (typically becoming aspirated in the level tone and unaspirated elsewhere). Because voiced consonants naturally lower vocal fold vibration, syllables that once began with a voiced consonant split into a lower pitch register (Yang), while historically voiceless initials remained in the upper register (Yin). This split doubled Middle Erahinta's four tonal categories into Gaolinguese's classic six contour tones (plus three checked tones on -p, -t, -k syllables). While Erahinta deleted all final stops (-p, -t, -k) and merged -m into -n, Gaolinguese kept all six Ancestral Tongue coda consonants intact (-p, -t, -k, -m, -n, -ŋ). A Gaolinguese speaker saying 三 or 食 still pronounces the exact bilabial nasal or velar stop coda that closed the syllable four thousand years earlier. Ancestral Tongue's serial verb constructions completed their transformation into Gaolinguese's post-verbal aspect suffixes. Verbs meaning "finish," "pass," and "arrive" attached directly after main verbs to mark completion and experience, producing modern forms like 食咗 and 去過.
+
+#### Phonology
+- The phonology of Standard Erahinta has historically derived from the Ba Sing Se dialect. However, pronunciation varies widely among speakers, who may introduce elements of their local varieties. Television and radio announcers are chosen for their ability to affect a standard accent. The sound system has not only segments—i.e. vowels and consonants—but also tones, and each syllable has one. In addition to the four main tones, there is a neutral tone that appears on weak syllables.
+- **Consonants**: m, n, ŋ, p, t, t͡s, ʈ͡ʂ, (t͡ɕ), k, pʰ, tʰ, t͡sʰ, ʈ͡ʂʰ, (t͡ɕʰ), kʰ, f, s, ʂ, (ɕ), x ~ h, l ~ ɾ, ɻ ~ ʐ
+- The syllables written in pinyin as zi, ci, si, zhi, chi, shi, ri may be described as a sibilant consonant (z, c, s, zh, ch, sh, r in pinyin) followed by a syllabic consonant (also known as apical vowel in classic literature): [ɹ̩ ~ z̩], a laminal denti-alveolar voiced continuant,[a] in zi, ci, si ([tsɹ̩ tsʰɹ̩ sɹ̩]); [ɻ̩ ~ ʐ̩], an apical retroflex voiced continuant,[a] in zhi, chi, shi, ri ([ʈʂɻ̩ ʈʂʰɻ̩ ʂɻ̩ ɻɻ̩]). Alternatively, the nucleus may be described not as a syllabic consonant, but as a vowel: [ɨ], similar to Russian ы and the vowel in American "roses", in zi, ci, si, zhi, chi, shi, ri ([tsɨ tsʰɨ sɨ ʈʂɨ ʈʂʰɨ ʂɨ ɻɨ]).Phonologically, these syllables may be analyzed as having their own vowel phoneme, /ɨ/. However, it is possible to merge this with the phoneme /i/ (to which it is historically related), since the two are in complementary distribution – provided that the § Alveolo-palatal series is either left un-merged, or is merged with the velars rather than the retroflex or alveolar series. (That is, [t͡ɕi], [t͡sɨ], and [ʈ͡ʂɨ] all exist, but *[ki] and *[kɨ] do not exist, so there is no problem merging both [i]~[ɨ] and [k]~[t͡ɕ] at the same time.) Another approach is to regard the syllables assigned above to /ɨ/ as having an (underlying) empty nuclear slot ("empty rhyme", 空韵), i.e. as not containing a vowel phoneme at all. This is more consistent with the syllabic consonant description of these syllables, and is consistent with the view that phonological representations are minimal (underspecified). When this is the case, sometimes the phoneme is described as shifting from voiceless to voiced, e.g. sī becoming /sź̩/. Syllabic consonants may also arise as a result of weak syllable reduction; see below. Syllabic nasal consonants are also heard in certain interjections; pronunciations of such words include [m], [n], [ŋ], [hm], [hŋ].
+- **Vowels**: a, ə, ɛ, ɤ, o, e, i, u, y, ʊ
+- Syllables in Standard Chinese have the maximal form (CG)V(X)$^T$,  traditionally analysed as an "initial" consonant C, a "final", and a tone T. The final consists of a "medial" G (which may be one of the glides [j, w, ɥ]), a vowel V, and a coda X, which may be one of [n, ŋ, ɚ̯, i̯, u̯]. The vowel and coda may also be grouped as the "rhyme",  sometimes spelled "rime". Any of C, G, and X (and V, in some analyses) may be absent. However, in some analyses, C cannot be absent, due to the zero initial being considered a consonant. Only a few of the permutations possible under the above scheme actually occur. There are only some 35 final combinations (medial+rime) in actual syllables (see pinyin finals). There are only about 400 different syllables when tone is ignored, and only about 1300 when it is taken into account. This is a far smaller number of distinct syllables than one finds in English. Since a Chinese syllable usually constitutes a whole word, or morpheme at least, there are a lot of homophones. On the other hand, in Standard Chinese, the average word has almost exactly two syllables, eliminating most homophony issues, even when tone is disregarded, especially when context is taken into account.
+- **Tones**: Standard Erahinta, like all varieties of Erahinta, is tonal. This means that in addition to consonants and vowels, the pitch contour of a syllable is used to distinguish words from each other. Many non-native Erahinta speakers have difficulties mastering the tones of each character, but correct tonal pronunciation is essential for intelligibility because of the vast number of words in the language that only differ by tone (i.e. are minimal pairs with respect to tone). Statistically, tones are as important as vowels in Standard Erahinta. The tones are: high (¯), rising (´), low (◌̌), falling (`), and neutral. The high tone is like saying "Aah" for a doctor; the rising tone is like asking a confused "What?" or "Huh?"; the low tone is like saying a skeptical or drawn-out "Uh..." or "Well...".; the falling tone is like saying a firm, angry "No!" or "Stop!".
+
+#### Ortography
+- Erahinta is written in a logographic script.
+
+#### Grammar
+- Erahinta is a strongly analytic language, having almost no inflectional morphemes, and relying on word order and particles to express relationships between the parts of a sentence. Nouns are not marked for case and rarely marked for number. Verbs are not marked for agreement or grammatical tense, but aspect is marked using post-verbal particles.
+- The basic word order is subject–verb–object (SVO), as in the Common Tongue. Nouns are generally preceded by any modifiers (adjectives, possessives and relative clauses), and verbs also generally follow any modifiers (adverbs, auxiliary verbs and prepositional phrases). The predicate can be an intransitive verb, a transitive verb followed by a direct object, a copula (linking verb) (是) followed by a noun phrase, etc. In predicative use, Erahinta adjectives function as stative verbs, forming complete predicates in their own right without a copula. Erahinta additionally differs from the Common Tongue in that it forms another kind of sentence by stating a topic and following it by a comment. To do this in the Common Tongue, speakers generally flag the topic of a sentence by prefacing it with "as for". The time when something happens can be given by an explicit term such as "yesterday", by relative terms such as "formerly", etc. Classifiers or measure words are required when using numerals, demonstratives and similar quantifiers. There are many different classifiers in the language, and each noun generally has a particular classifier associated with it.
+- Pronouns:
+
+Person | Singular | | Plural | |
+| :--- | :---: | :---: | :---: | :---: |
+| **1st** | 我<br>I, me | | 我们 / 我們\*<br>we, us | 咱们 / 咱們†<br>we, us (inclusive) |
+| **2nd** | 你<br>thou, you (informal) | 您<br>you (formal) | 你们 / 你們<br>you (generic) | 您<br>you (formal) |
+| **3rd** | 他, 她, 它<br>he, him / she, her / it | | 他们 / 他們, 她们 / 她們, 它们 / 它們<br>they, them
+* 我们 / 我們 can be either inclusive or exclusive, depending on the circumstance where it is used.
+* 咱们 / 咱們 is mainly used by northern speakers.
+
+#### Vocabulary
+- 學生 — disciple
+    - Erahinta: xuéshēng /ɕy̯ɛ³⁵ ʂɤŋ³/
+    - Gaolinguese: hok6 saang1 /hɔːk̚² saːŋ⁵⁵/
+- 媽 — mother
+  - Erahinta: mā /ma˥/
+  - Gaolinguese: maa1 /maː˥/
+- 爸 — father
+  - Erahinta: bà /pa̠⁵¹/
+  - Gaolinguese: baa1 /pɑː⁵⁵/
+- 空氣 - air, wind
+  - Erahinta: kōngqì /kʰʊŋ⁵⁵ t͡ɕʰi⁵¹/
+  - Gaolinguese: hung1 hei3 /hʊŋ⁵⁵ hei̯³³/
+- 地 - land, earth
+  - Erahinta: dì /ti⁵¹/
+  - Gaolinguse: dei6 /tei̯²²/
+- 火 — fire
+  - Erahinta: huǒ /xwɔ²¹⁴/
+  - Gaolinguese: fo2 /fɔː³⁵/
+- 水 — water
+  - Erahinta: shuǐ /ʂweɪ̯²¹⁴/
+  - Gaolinguese: seoi2 /sɵy̯³⁵/
+- 遊牧 — nomad
+  - Erahinta: yóumù /joʊ̯³⁵ mu⁵¹/
+  - Gaolinguese: jau4 muk6 /jɐu̯²¹ mʊk̚²/
+- 輔祭 - acolyte, deacon
+  - Erahinta: fǔjì /fu²¹⁴⁻²¹ t͡ɕi⁵¹/
+  - Gaolinguese: fu6 zai3 /fuː²² t͡sɐi̯³³/
+- 王國 — kingdom, empire
+  - Erahinta: wángguó /wɑŋ³⁵ kwɔ³⁵/
+  - Gaolinguese: wong4 gwok3 /wɔːŋ²¹ kʷɔːk̚³/
+- 國 — nation, country
+  - Erahinta: guó /kwɔ³⁵/
+  - Gaolinguese: gwok3 /kʷɔːk̚³/
+- 王 — king
+  - Erahinta: wáng /wɑŋ³⁵/
+  - Gaolinguese: wong4 /wɔːŋ²¹/
+- 部落 — tribe
+  - Erahinta: bùluò /pu⁵¹ lu̯ɔ⁵¹/
+  - Gaolinguese: bou6 lok6 /pou̯²² lɔːk̚²/
+- 上師 — lama, guru
+  - Erahinta: shàngshī /ʂɑŋ˥˩ ʂɻ̩˥/
+  - Gaolinguese: soeng6 si1 /sœːŋ˨ siː˥/
+- 僧人 — monk
+  - Erahinta: sēngrén /səŋ˥ ɻən˧˥/
+  - Gaolinguese: zang1 jan4 /tsɐŋ˥ jɐn˨˩/
+- 尼姑 — female monk, nun
+  - Erahinta: nígū /ni˧˥ ku˥/
+  - Gaolinguese: nei4 gu1 /nei˨˩ kuː˥/
+- 長老 — elder
+  - Erahinta: zhǎnglǎo /ʈʂɑŋ˨˩˦ lɑʊ˨˩˦/
+  - Gaolinguese: zoeng2 lou5 /tsœːŋ˧˥ lou˩˧/
+- 同盟 — alliance, league, union
+  - Erahinta: tóngméng /tʰʊŋ˧˥ məŋ˧˥/
+  - Gaolinguese: tung4 mang4 /tʰʊŋ˨˩ mɐŋ˨˩/
+- 主權 — sovereignty
+  - Erahinta: zhǔquán /ʈʂu˨˩˦ tɕʰyɛn˧˥/
+  - Gaolinguese: zyu2 kyun4 /tsyː˧˥ kʰyːn˨˩/
+- 獨立 — independence, freedom
+  - Erahinta: dúlì /tu˧˥ li˥˩/
+  - Gaolinguese: duk6 laap6 /tʊk̚˨ laːp̚˨/
+- 議會 — general council; assembly
+  - Erahinta: yìhuì /i˥˩ xweɪ˥˩/
+  - Gaolinguese: ji5 wui2 /jiː˩˧ wuːi˧˥/
+- 部 — council; ministry
+  - Erahinta: bù /pu˥˩/
+  - Gaolinguese: bou6 /pou˨/
+- 內閣 — cabinet
+  - Erahinta: nèigé /neɪ˥˩ kɤ˧˥/
+  - Gaolinguese: noi6 gok3 /nɔːi˨ kɔːk̚˧/
+- 結集 — religious council
+  - Erahinta: jiéjí /tɕjɛ˧˥ tɕi˧˥/
+  - Gaolinguese: git3 zaap6 /kiːt̚˧ tsaːp̚˨/
+- 老師 — teacher
+  - Erahinta: lǎoshī /lɑʊ˨˩˦ ʂɻ̩˥/
+  - Gaolinguese: lou5 si1 /lou˩˧ siː˥/
+- 師父 — shifu, martial arts instructor
+  - Erahinta: shīfu /ʂɻ̩˥ fu/
+  - Gaolinguese: si1 fu2 /siː˥ fuː˧˥/
