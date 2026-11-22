@@ -194,5 +194,65 @@
 - ༻ — right bracket
 - Transliteration: ![alt-text](https://upload.wikimedia.org/wikipedia/commons/f/f0/Wylie_transliteration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
+### Grammar
+- Nouns are not usually marked for grammatical gender or number. Natural gender may be conveyed through the lexicon. In human or animate nouns, gender may be indicated through suffixes. These suffixes are generally: པ་ (pa) or པོ་ (po) "male", མ་ (ma) or མོ་ (mo) "female".
+- Number is never marked in inanimate nouns or animals. Even human nouns can only take the plural marker ཚོ་ (tsho) if they are specified or definite. Arimonda does not mark definiteness, and such a meaning would be left to be deduced from the context. Arimonda nouns are marked for six cases: absolutive, agentive, genitive, ablative, associative and oblique. Particles are attached to entire noun phrases, not to individual nouns. Case suffixes are attached to the noun phrase as a whole, while the actual noun remains unchanged. The form taken by the suffix depends on the final sound of the word to which the suffix is attached.
+  - **Absolutive case**: The unmarked form of the noun, which may be used as the subject of an intransitive verb, the object of a transitive verb or the experiencer of an emotion.
+  - **Genitive case**: Marks possession and is often translated as "of". The form of the genitive suffix depends on the last sound of the noun: if the last sound is a vowel or འ་ ('a) then the suffix is འི་ ('i); if the last sound is ག་ (-g) or ང་ (-ng) then the suffix is གི་ (gi); if the last sound is ད་ (-d), བ་ (-b), ས་ (-s) or one of the secondary sound suffixes then the genitive suffix is ཀྱི་ (kyi); if the last sound is ན་ (-n), མ་ (-m), ར་ (-r) or ལ་ (-l) then the suffix is གྱི་ (gyi). The genitive is also used to form relative clauses. Here, the genitive suffix is attached to the verb and is translated as "that" or "who".
+  - **Agentive case**: Formally the agentive (or ergative) case is built upon the genitive by adding ས་ (-s) to the latter; consequently: if the last sound is a vowel or འ་ ('a) then the suffix is ས་ (-s); if the last sound is ག་ (-g) or ང་ (-ng) then the suffix is གིས་ (gis); if the last sound is ད་ (-d), བ་ (-b), ས་ (-s) or one of the secondary sound suffixes then the genitive suffix is ཀྱིས་ (kyis); if the last sound is ན་ (-n), མ་ (-m), ར་ (-r) or ལ་ (-l) then the suffix is གྱིས་ (gyis). The agentive is used for ergative and instrumental functions. The ergative function occurs with the subject, agent or causer of transitive verbs, the agent of "mental" and "verbal" actions and the perceiver of a sensation.
+  - **Ablative case**: Always suffixed with ནས་ (nas). It marks direction away from the noun. Like the agentive case, the ablative can also take the ergative role marking the agent of an action.
+  - **Associative case**: Marked by the suffix དང་ (dang), which may be translated as "and" but also as "with", "against" or have no translation at all. When speaking, after the associative suffix is used, a pause is inserted. The associative suffix cannot combine with other case or plural markers on the same noun or noun phrase.
+  - **Oblique case**: The oblique suffix fulfills the functions of both the dative and locative cases. The dative case marks the indirect object of an action and can be translated as "to". The locative case marks place, with or without movement, or time, and can be translated as "on", "in", "at" or "to". There are two varieties of the suffix, one of which is dependent on the final sound of the noun and one that is not. The form –ར་ -r is found only after vowels and འ་ 'a whereas –ལ་ -la can be found after all sounds including vowels and <'a>. The <-r> form is rarely used to mark the dative with monosyllabic words except the personal pronouns and demonstrative and interrogative adjectives.
+- Pronouns have between one and three registers and three numbers: singular, dual and plural.
+
+| Person | Register | Gender | singular | dual | plural |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| **1st person** | | | ང་<br>*nga* | ང་གཉིས་<br>*nga-gnyis* | ང་ཚོ་<br>*nga-tsho* |
+| **2nd person** | **ordinary** | | རང་<br>*rang* | རང་གཉིས་<br>*rang-gnyis* | རང་ཚོ་<br>*rang-tsho* |
+| | **honorific** | | ཁྱེད་རང་<br>*khyed-rang* | ཁྱེད་རང་གཉིས་<br>*khyed-rang-gnyis* | ཁྱེད་རང་ཚོ་<br>*khyed-rang-tsho* |
+| | **pejorative** | | ཁྱོད་<br>*khyod* | ཁྱོད་གཉིས་<br>*khyod-gnyis* | ཁྱོད་ཚོ་<br>*khyod-tsho* |
+| **3rd person** | **ordinary** | | ཁོང་<br>*khong* | ཁོང་གཉིས་<br>*khong-gnyis* | ཁོང་ཚོ་<br>*khong-tsho* |
+| | **familiar** | **male** | ཁོ་(རང་)<br>*kho-(rang)* | ཁོ་(རང་)གཉིས་<br>*kho-(rang)-gnyis* | ཁོ་(རང་)ཚོ་<br>*kho-(rang)-tsho* |
+| | | **female** | མོ་(རང་)<br>*mo-(rang)* | མོ་(རང་)གཉིས་<br>*mo-(rang)-gnyis* | མོ་(རང་)ཚོ་<br>*mo-(rang)-tsho* |
+
+- Arimonda has proximal, medial and distal demonstrative pronouns: proximal འདི་ ('di) "this"; medial དེ་ (de) "that"; distal ཕ་གི་ (pha-gi) "that over there (yonder)". འདི་ ('di) and དེ་ (de) also have temporal meanings where འདི་ ('di) is connected with present and དེ་ (de) is connected with the past or the future. ཕ་གི་ (pha-gi), on the other hand, can only express spatial distance. From these demonstrative pronouns the following adverbs are derived: འདིར་ ('dir) "here", དེར་ (der) "there", and ཕ་གིར་ (pha-gir) "over there". The demonstratives can be used as both pronouns and adjectives. As pronouns they act much in the same way as the third person pronouns do, but may also refer to previous clauses or events. As adjectives they appear after the noun and act as any other adjective would. Both adjectival and pronominal demonstratives are capable of receiving both case and number suffixes.
+- There is an important division of verbs into two main classes: volitional and non-volitional. The former concerns controllable actions, and the latter non-controllable actions. This difference is comparable to that in the Common Tongue between _look_ and _see_, and between listen and hear: listen and look are volitional because one can choose to do them or not, while see and hear are non-volitional because they do not denote deliberate actions. These two classes are important when conjugating any Arimonda verb because each class can only use a particular set of suffixes. This means that volitional verbs cannot use the same suffixes as non-volitional verbs and vice versa.
+- Both the volitional and non-volitional classes contain transitive as well as intransitive verbs. The forms of transitive and intransitive verbs remain the same if the two verbs share the same root. The difference between transitive and intransitive is only evident in the way each verb is used: if the verb takes an object then it is transitive, if it does not then it is intransitive. This distinction determines which case the nouns will take: monovalent verbs are intransitive, and their single argument takes the absolutive case; divalent verbs are transitive, with the agent in the ergative case and the patient in the absolutive case. This is the basis for the classification of the Tibetan language as having ergative–absolutive alignment, although the ergative case can also have rhetorical uses.
+- Verbs in modern spoken Arimonda have between one and three stems. These are the present-future stem, the past stem and the imperative stem. Many verbs, however, only have one stem when spoken, remaining distinct only in writing, meaning that inflection is based mainly on the use of verbal auxiliaries. The verb is inflected by means of attaching suffixes to the verb stem in a similar way to nouns and pronouns.
+- Arimonda has several verbs that can be translated as "to be" or "to have" which appear in two classes. Copulas in the first class are essential, meaning that they denote an essential quality of the noun. Copulas in the second class are existential, meaning that they express the existence of a phenomenon or a characteristic and suggests an evaluation by the speaker. There are three essential copulas: assertive རེད་ (red), revelatory རེད་བཞག་ (red-bzhag), egophoric ཡིན་ (yin).
+- Tibetan copulas function as markers of both evidentiality and aspect. The study of these copulas has contributed substantially to the understanding of evidentiality cross-linguistically. The table below shows the paradigm of Lhasa Tibetan verb endings that express tense/aspect and evidentiality/egophoricity:
+
+| | Egophoric | Factual/Assertive (non-egophoric) | Evidential: Direct/Testimonial | Evidential: Inferential |
+| :--- | :---: | :---: | :---: | :---: |
+| **Perfective** | པ་ཡིན་<br>*pa yin* | པ་རེད་<br>*pa red* | སོང་<br>*song* | ཞག་<br>*zhag* |
+| **Perfect** | ཡོད་<br>*yod* | ཡོག་རེད་<br>*yog red* | འདུག་<br>*'dug* | |
+| **Imperfective** | གི་ཡོད་<br>*gi yod* | གི་ཡོག་རེད་<br>*gi yog red* | གི་འདུག་ ~ གིས་<br>*gi 'dug / gis* | |
+| **Future** | གི་ཡིན་<br>*gi yin* | གི་རེད་<br>*gi red* | | |
+
 ### Vocabulary
 - སློབ་མ — disciple
+- ཨ་མ་ — mother
+  - ཨ་མ་ལགས་ — mother (polite; honorific)
+- ཨ་པ་ — father
+  - པ་ལགས་ — father (polite; honorific)
+- རླུང - air, wind
+- འབྲོག་པ — nomad
+  - འབྲོག་མོ — female nomad
+- དགེ་ཚུལ་ — acolyte
+- བླ་མ — lama, guru
+- གྲྭ་པ — monk
+  - ཨ་ནི — female monk; nun; aunt
+- རྒན་པ — old; older; elder
+- དབྱངས་ཅན — female given name; singer; goddess of learning
+- དབྱངས — melodiousness; voice; melody; tone; vowel
+- ཅན — possessing; having; subject to
+- དབང — power; force; might
+- ཆེན — great; big; large
+- དབང་ཆེན — male given name; great power
+- མནའ་མཐུན — alliance; league; union
+- བདག་དབང — sovereignity
+- རང་བཙན — freedom; independence
+- ལྷན་ཚོགས། — general council; assembly
+- ལྷན་ཁང་། — council; ministry
+- བཀའ་ཤག — cabinet
+- བཀའ་བསྡུ། — religious council
