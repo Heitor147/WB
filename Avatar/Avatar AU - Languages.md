@@ -1,7 +1,12 @@
 # Avatar AU - Languages
 ## Ancestral Tongue
 - The Ancestral Tongue is the original language of the Avatar world, spoken by the first humans. It is a complex language with a rich history, and it is the shared ancestor of all languages. The Ancestral Tongue is no longer widely spoken, but it is still studied by scholars and linguists. The Ancestral Tongue did not have a written form.
-- The Ancestral Tongue was spoken until the Harmonic Convergence of 9829 BG, where humanity left the lion turtle cities, and the langauge gradually splitted and evolved into all the different languages spoken in the world today.
+- The Ancestral Tongue was spoken until the Harmonic Convergence of 9829 BG, where humanity left the lion turtle cities, and the langauge gradually splitted and evolved into all the different languages spoken in the world today. Its main descendants are:
+  - **Erahi-Arimonda Family**: The family that originated Erahinta, Arimonda, and all langauges related to it.
+  - **Common Tongue Family**: The family that originated the Common Tongue, Fasir, Bhanti, and all languages related to it.
+  - **Acabrionic Family**: The family that originated the Acabri language and all languages related to it.
+  - **Watanieran Family**
+  - **Siwongian Family**
 
 ### Phonology
 - The Ancestral Tongue possessed a dense consonant inventory paired with a symmetrical six-vowel system governed by tongue-root harmony. Descendant branches simplified this inventory along divergent typological paths, preserving different subsets of the original contrasts.
@@ -10,10 +15,51 @@
   - Two features of this system account for major phonological splits across its descendants. First, the uvulars (*q, *ɢ, *qʼ) and pharyngeals (*ħ, *ʕ) survived intact in Acabri and Watanier, backed adjacent vowels in early Common Tongue and Si Wong, and merged into plain velars in Erahinta, Finera, and the Common Tongue. Second, the voiceless lateral obstruents (*ɬ, *tɬ, *tɬʼ) remained distinct in Watanier (/ɬ/) and Sunera (/tɬ/), whereas Eurasian branches shifted them to plain /l/, /s/, or interdental /θ/. 
   - The vowel inventory contrasted six qualities (*i, *u, *e, *o, *a, *ə) alongside phonemic length and an Advanced Tongue Root (+ATR vs. -ATR) harmony rule across polysyllabic words. the Ancient Tongue was atonal. Lexical tone and pitch accent developed independently in Erahinta, Lhasa Arimoda, and Finera after the loss of syllable-final laryngeals (*-ʔ, *-h) and the devoicing of initial obstruents, which depressed fundamental frequency on following vowels.
 
+### Grammar
+- The Ancestral Tongue distinguished between stressed independent pronouns used for core arguments and unstressed preverbal clitics (*mi=, *ti=, *na=) that indexed subjects and objects on the verb. In the first and second persons, the pronominal system also preserved suppletive stems conditioned by ergative versus absolutive-oblique case alignment.
+  - 1SG (Ergative / Tonic) — *ŋa
+  - 1SG (Oblique / Clitic) — *mi / *mi=
+  - 2SG (Absolutive / Clitic) — *ti / *ti=
+  - 2SG (Oblique / Possessive) — *kʷə
+  - 3SG / Animate Dem. — *sa
+  - 3SG / Inanimate Dem. — *ta
+  - 1PL (Inclusive / Exclusive) — *na / *man
+- Verbal roots followed a canonical *CVC shape and alternated between e-grade (imperfective/durative), o-grade (perfective/resultative), and zero-grade (derived and nominalized stems). Aspect and voice were marked by a compact set of outer suffixes, primarily *-t (durative/imperfective), *-s or *-k (perfective/aorist), and *-n (participle/gerund):
+  - **Imperfective clause**: *mi=gʷem-t ("I am going / I go" -> preverbal clitic + e-grade root + durative suffix)
+  - **Perfective clause**: *ŋa-k gʷom-s ("I went" -> ergative subject + o-grade root + perfective suffix)
+- Over time, Sunera and Acabri fused the preverbal clitics directly onto the verb stem as inflectional prefixes (ni-, ti- and y-, t-, n-), while Watanier, Si Wong, and Finera dropped the proclitics and grammaticalized auxiliary verbs into complex suffixal chains.
+- The Ancestral Tongue nouns lacked grammatical gender and obligatory plural marking. Instead, nominal morphology revolved around split-ergative case alignment, a collective-singulative number contrast, and a distinction between alienable and inalienable possession. In imperfective and durative clauses, the Ancestral Tongue aligned nominatively (treating transitive and intransitive subjects alike against the object). In perfective and resultative clauses, it shifted to ergative-absolutive alignment, marking the transitive agent with an instrumental-ergative suffix while leaving both the transitive patient and intransitive subject unmarked.
+  - Absolutive — *-Ø
+  - Ergative-Instrumental — *-k / *-s
+  - Accusative-Dative — *-m / *-n
+  - Genitive-Locative — *-i / *-ŋ
+  - Ablative-Partitive — *-tə
+- Bare nouns in the Ancestral Tongue were transnumeral: *qʷar denoted "stone" as a substance, a single rock, or a pile of stones depending on context. When speakers needed to individuate a single unit from a mass or group, they attached the singulative suffix *-tɬ, whereas *-kʷə or *-lar marked a distributive or associative plural ("X and those with X").
+- This asymmetry explains several divergent developments across Eurasia and the Americas:
+  - Erahinta, Finera, and Arimonda retained the transnumeral bare noun, relying on optional mensural nouns that later grammaticalized into numeral classifiers.
+  - Sunera: The singulative suffix *-tɬ fused onto virtually all singular nouns as the obligatory absolutive ending -tl / -tli (tetl "stone"), which drops whenever a plural or possessive affix is added.
+  - Acabri preserved the singulative system directly (using -at to single out one item from a collective noun) alongside internal ablaut plurals, while the Common Tongue family reanalyzed collective stems in *-h₂ (< *-ħ / *-ʕ) as neuter plurals and feminine singulars.
+- Kinship terms, body parts, and spatial relations were inalienably possessed and required a pronominal prefix or suffix directly attached to the stem (for example, *mi-nəm-h "my name", *ti-tɬak "your hand"). Alienable items like tools or animals could not take direct affixes and instead required a linking classifier noun meaning "property" or "thing" (*kʷer-n "crafted item"), a split preserved robustly in Sunera and Watanier.
+- **Verbal System**: The Ancestral Tongue finite verb followed a rigid five-slot template: [Subject/Object Proclitic=] + [Valency Prefix-] + ROOT(Ablaut) + [-Aspect/Mood] + [=Enclitic]. Before the root, a closed set of three consonantal prefixes altered argument structure and voice:
+  - *s- (Causative / Transitivizer): Turned intransitive or stative roots into active causatives (*gʷem- "go" -> *s-gʷem- "send, make go"). This prefix survives in Written Arimonda causative s-, Old Erahinta *s- prefixes (which later triggered voiceless sonorants and aspirated initials in Mandarin), Acabri's family Š-stem causatives (*ša-), and the Common Tongue's family s-mobile.
+  - *m- (Stative / Middle / Intransitive): Detransitivized active roots into states or self-directed actions (*kʷer- "cut/make" -> *m-kʷer- "be cut, become"). It left behind Written Arimonda m- prefixes, Old Erahinta stative *m-, Acabri's family N- and M-stem medio-passives, and the Common Tongue's family middle endings (*-mai, *-medha).
+  - *t- (Reflexive / Reciprocal): Indicated mutual action or action turning back on the agent, later surfacing in Acabri Form V, VI, and VIII infixes (ta- / -t-), Sunera indefinite object tla-, and Watanier passive-reflexive suffixes.
+- The Ancestral Tongue permitted direct objects to incorporate immediately before the verb root when the action was habitual or generic (*qʷar-kʷer- "stone-cutting" vs. *qʷar-m kʷer- "cutting the specific stone"). Watanier and Sunera expanded this mechanism into full polysynthesis, absorbing entire nominal phrases into the verb complex. Conversely, when two verbs occurred in sequence without a subordinating suffix, the second verb acted as an auxiliary conveying direction, completion, or benefaction (*bher- gʷem- "carry-come" = "bring"). In Fasir and Bhanti, this pattern crystallized into complex light-verb predicates (kardan, karnā "to do/make"), while Erahinta grammaticalized the secondary verbs into aspectual particles and coverbs (bǎ, gěi, -le).
+- **Syntax**: The Ancestral Tongue syntax was strictly head-final (SOV) and left-branching:
+  - Modifiers, demonstratives, and genitives always preceded their head noun.
+  - Spatial relations were expressed by postpositions derived from body-part nouns (such as *qʷar-i "stone-GEN" + *ʔod "head/top" = "on top of the stone"), a system preserved almost intact in Finera, Si Wong, Arimonda, Bhanti, and Sunera.
+  - The Ancestral Tongue had no relative pronouns (such as the Common Tongue who or which) and no finite subordinate conjunctions (such as because or although).
+- Instead, complex sentences were built through converb chaining and participial nominalization. Non-final verbs in a narrative took a converb suffix (*-tə for sequential action, *-n for simultaneous state) and lacked person agreement, deferring tense and subject marking to the final main verb of the sentence.
+  - **Ancestrsl Tongue Clause Chaining**: *mi=mərʔ-m kʷer-tə, ʔed-t | 1SG.CL=water-ACC make-CVB, eat-DUR | "Having fetched water, I am eating."
+  - This single syntactic strategy accounts for Finera -te verb chaining, Si Wong converbs (-ju, -ged), Bhanti conjunctive participles (-kar), and Watanier participial moods. Similarly, relative clauses were formed by placing a nominalized verb (*-n or *-kʷə) directly before the head noun, the exact structure still used in Finera, Si Wong, Erahinta (with de), and Arimonda.
+  - To see how split-ergativity, ablaut, and valency prefixes interacted in connected speech, compare a transitive imperfective clause with its perfective counterpart:
+    - **Imperfective (Nominative-Accusative Alignment, e-grade root)**: *ti=qʷar-m s-bher-t | 2SG.CL=stone-ACC CAUS-carry-DUR | "You are making [someone] carry the stone." (The subject is indexed by the proclitic *ti=, the object takes accusative *-m, and the root stays in the e-grade *bher-.)
+    - **Perfective (Ergative-Absolutive Alignment, o-grade root)**: *ŋa-k qʷar-Ø s-bhor-s | 1SG.ERG stone-ABS CAUS-carry.PFV-PFV | "I made [someone] carry the stone." (The agent takes the ergative suffix *-k, the patient drops to the unmarked absolutive *-Ø, and the root shifts to o-grade *bhor- with the perfective suffix *-s.)
+
 ### Morphology
 - Lexical roots in the Ancient Tongue adhered to a biconsonantal *CVC (occasionally *CVCC) canonical shape modulated by qualitative and quantitative ablaut (*e ~ *o ~ *Ø). Each daughter family reinterpreted this root template differently:
   - Afroasiatic abstracted the two root consonants (C₁-C₂) into discontinuous consonantal skeletons, absorbing fossilized derivational prefixes and suffixes as third radicals to construct triconsonantal patterns.
-  - The Common Tongue preserved both the *CVC stem and internal ablaut as primary markers of tense, aspect, and nominal derivation.
+  - The Common Tongue family preserved both the *CVC stem and internal ablaut as primary markers of tense, aspect, and nominal derivation.
   - Arimoda fused productive derivational prefixes (*s- causative, *m- stative) directly onto roots, producing the dense initial clusters attested in Written Arimoda (bsgrubs) that Old and Middle Erahinta later eroded into open CV(N) syllables compensated by tone.
   - Finera enforced strict open-syllable constraints (CVCV), deleting codas or inserting epenthetic vowels to convert heavy roots into light moraic stems.
 - Morphologically, the Ancient Tongue was suffix-dominant and mildly agglutinative, encoding nominal case, number, and tense-aspect through transparent postposed morphemes while indexing subject and object arguments via unstressed preverbal pronominal clitics. Those proclitics grammaticalized into verbal prefixes in Sunera (ni-, ti-) and imperfective person prefixes in Acabri (y-, t-, n-), whereas Watanier and Si Wong shed the clitics and expanded the suffixal chain. Noun incorporation and serial verb constructions were optional stylistic devices in the proto-language; Watanier and Sunera expanded incorporation into full polysynthesis, while Fasir, Bhanti, and Erahinta grammaticalized serial verbs into light-verb predicates (kardan, karnā) and aspectual coverbs (bǎ, -le).
@@ -26,3 +72,127 @@
 - *nəm-h — name, mark
 - *tɬak- — take, grasp, hand
 - *ʔamma — mother, female elder
+- *gʷem- / *gʷom- — go, come, step
+- *ʔed- / *ʔod- — eat, bite
+- *kʷer- / *kʷor- — do, make, cut
+- *bher- / *bhor- — carry, hold, bear
+- *wid- / *wojd- — see, find, know
+
+## Arimonda
+- The Arimonda language or Arimondic languages are a branch of the Arimon languages in the Erahi-Arimonda language family. Descending from Old Arimonda, there are 50 recognized Arimondic languages, which branch into more than 200 dialects, which can be grouped into eight dialect continua. These languages are spoken in parts of Air Mandala.
+- The earliest attested form of Arimonda is Old Arimonda, reflected in documents from the adoption of writing by the Air Union. By the lifetime of Avatar Sonam, literary Arimonda underwent comprehensive standardization, resulting in Classical Arimonda.
+
+### Evolution Process
+- **Ancestral Tongue to Proto-Erahi-Arimonda**:
+  - **Loss of ATR Harmony and Prefix Syncope**: The Ancestral Tongue's six-vowel system (*i, *u, *e, *o, *a, *ə) and Advanced Tongue Root harmony collapsed into a simpler vowel inventory without harmonic alternation. Once vowel harmony disappeared, unstressed vowels inside prefixes deleted entirely. Syllabic prefixes like causative *sə- and stative *mə- compressed into bare consonantal proclitics (*s-, *m-) pressed directly against the root onset.
+  - **Retraction and Merger of Back Consonants**: The uvular series (*q, *ɢ, *qʼ) merged into plain velars (*k, *g, *kʼ) in most environments, while pharyngeal fricatives (*ħ, *ʕ) either merged with glottal *h or lowered adjacent vowels before disappearing. Before liquids, initial uvulars weakened to weak fricative prefixes and eventually dropped, turning Ancestral Tongue *qʷar- ("stone, mountain") into Pre-Arimonda *q-ri and Old Arimonda ri ("mountain").
+  - **Grammaticalization of New Prefixes**: Alongside Ancestral Tongue's inherited valency prefixes (*s- causative, *m- stative, *t- reflexive), Proto-Erahi-Arimonda fused a labial prefix *b- (derived from the auxiliary verb *bher- "bear, carry") onto transitive stems to mark completed or volitional action.
+- **Proto-Erahi-Arimonda to Old Arimonda**: When Gale Master Yangtso crafted the Air Script to write Old Arimonda, the orthography recorded a language packed with consonant clusters. Those clusters were the fossilized remains of the Ancestral Tongue's agglutinative prefix chains and root ablaut.
+  - **Consonantal Shifts**: Ancestral Tongue's three-way laryngeal contrast on stops (voiceless, voiced, ejective: *p, *b, *pʼ) shifted in Pre-Arimonda to voiceless unaspirated, voiced, and voiceless aspirated (p, b, ph). The glottal tension of the old ejectives was reinterpreted as post-release aspiration. Meanwhile, the lateral obstruents (*tɬ, *dɮ, *tɬʼ, *ɬ) merged into dental stops and affricates or plain laterals. Thus, Ancestral Tongue *tɬak- ("take, grasp") shifted its onset from a lateral affricate to an aspirated dental stop, yielding Classical Arimonda theg ("lift, carry").
+  - **Ablaut and Prefix Stacking in the Verb**: Classical Arimonda verbs famously inflect across four stems (Present, Past, Future, Imperative) using a combination of prefixes, suffixes, and internal vowel changes. Every piece of this paradigm comes directly from the Ancestral Tongue morphophonology: Arimonda stem changes preserve Ancestral Tongue qualitative ablaut (*e imperfective vs. *o perfective vs. *Ø imperative). The Ancestral Tongue marked perfective verbs with *-s. Classical Arimonda kept that exact suffix on past and imperative verb stems (-s). The Ancestral Tongue valency prefixes (*s-, *m-) and the Proto-Erahi-Arimonda volitional prefix *b- became Classical Arimonda's "preradiclas" (sngon-'jug: b-, g-, d-, m-, '-) and "head letters" (mgo-can: r-, l-, s-). For example, the Ancestral Tongue root *kʷer- / *kʷor- ("do, make") developed into the Classical Arimonda irregular verb byed (present, < *b-kʷet), byas (past, < *b-kʷor-s, preserving both the *o > a ablaut and perfective *-s), and gyis (imperative, < *g-kʷər-s). Similarly, Ancestral Tongue *ʔed- / *ʔod- ("eat") underwent prefixal affrication to become Classical Arimonda za (present, < *dz-ad) and bzas (past, < *b-dz-ad-s).
+- **Classical Arimonda to Modern Standard Arimonda**: After the fall of the Air Union, spoken central dialects underwent rapid cluster simplification and tonogenesis, following the exact trajectory seen in Erahinta: Stacked preradicals and head letters (bs-, brg-, sgr-) dropped, leaving only the root consonant (often palatalized or retroflexed by former medial glides like -r- and -y-). Voiced initial stops (b, d, g) devoiced into aspirated or unaspirated voiceless stops (ph/p, th/t, kh/k). To preserve the lost distinction, vowels following historically voiceless or s- prefixed initials developed a **High tone**, while vowels following historically voiced initials developed a **Low tone**. Classical de (< Ancestral Tongue *ta "that") devoiced and dropped into a low rising tone in Modern Arimonda ([tʰe˩˧]), whereas sgrub ("accomplish") lost its s- and r- to emerge with a high level tone and retroflex onset ([ʈʂup˥˥]). Syllable-final stops (-d, -g, -b) and the old Ancestral Tongue perfective suffix -s (along with remnants of Ancestral Tongue final laryngeals *-ʔ and *-h) eroded into glottal stops, vowel nasalization, or falling tone contours.
+- While Arimonda phonology transformed dramatically, its core grammar stayed remarkably faithful to the Ancestral Tongue:
+  - Unlike the Common Tongue or Erahinta, Arimonda kept the Ancestral Tongue's ergative alignment. The Ancestral Tongue ergative-instrumental suffix *-s survived directly as the Classical Arimonda ergative marker -s after open syllables (nga-s "by me") and fused with the genitive *-kʷə / *-i after consonants to form -kyis, -gyis, and -gis. Over time, Arimonda expanded ergativity from strictly perfective clauses to nearly all transitive verbs regardless of aspect.
+  - Arimonda never developed finite subordinate conjunctions or relative pronouns. It continued the Ancestral Tongue's left-branching SOV syntax, postpositions derived from body parts (nang "inside", steng "top"), and converb chaining (-ste and -nas, direct descendants of Ancestral Tongue sequential *-tə and simultaneous *-n).
+  - The sharpest grammatical break occurred in verb agreement. The Ancestral Tongue indexed subjects and objects via unstressed preverbal clitics (*mi=, *ti=). While peripheral Erahi-Arimonda branches (such as Kiranti and rGyalrongic) fused these clitics into complex polypersonal verb paradigms, central Arimonda dropped them completely. Stripped of person marking, spoken Arimonda compensated by grammaticalizing copulas and existential verbs (yin, red, yod, 'dug) into an obligatory egophoric and evidential system, shifting the verb's focus from who performed the action to how the speaker knows it happened.
+
+### Phonology
+- The structure of a Arimonda syllable is relatively simple; no consonant cluster is allowed and codas are only allowed with a single consonant. Vowels can be either short or long, and long vowels may further be nasalized. Vowel harmony is observed in two syllable words as well as verbs with a finite ending. Also, tones are contrastive in this language, where at least two tonemes are distinguished.
+
+#### Consonant phonemes of Standard Arimonda
+| | Bilabial | | Alveolar | | Retroflex | (Alveolo-) Palatal | | Velar | | Glottal |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Nasal** | m | | n | | | ɲ | | ŋ | | |
+| **Stop** | pʰ | p | tʰ | t | ʈʰ ~ ʈʂʰ<br>ʈ ~ ʈʂ | cʰ | c | kʰ | k | ʔ |
+| **Affricate** | | | tsʰ | ts | | tɕʰ | tɕ | | | |
+| **Fricative** | | | s | | ʂ | ɕ | | | | h |
+| **Approximant** | w | | ɹ | | | j | | | | |
+| **Lateral** | | | l̥ | l | | | | | | |
+* In the low tone, the unaspirated /p, t, ts, ʈ ~ ʈʂ, tɕ, c, k/ are voiced [b, d, dz, ɖ ~ ɖʐ, dʑ, ɟ, ɡ], whereas the aspirated stops and affricates /pʰ, tʰ, tsʰ, ʈʰ ~ ʈʂʰ, tɕ, cʰ, kʰ/ lose some of their aspiration. Thus, in this context, the main distinction between /p, t, ts, ʈ ~ ʈʂ, tɕ, c, k/ and /pʰ, tʰ, tsʰ, ʈʰ ~ ʈʂʰ, tɕʰ, cʰ, kʰ/ is voicing. The dialect of the upper social strata in Lhasa does not use voiced stops and affricates in the low tone.
+* The approximant /ɹ/ has four realizations [ɹ], [ʐ], [ɾ] and [r]. 
+* The consonants /m/, /ŋ/, /p/, /r/, /l/, and /k/ may appear in syllable-final positions. The Classical Arimonda final /n/ is still present, but its modern pronunciation is normally realized as a nasalisation of the preceding vowel, rather than as a discrete consonant (see above). However, /k/ is not pronounced in the final position of a word except in very formal speech. Also, syllable-final /r/ and /l/ are often not clearly pronounced but realized as a lengthening of the preceding vowel. The phonemic glottal stop /ʔ/ appears only at the end of words in the place of /s/, /t/, or /k/, which were pronounced in Classical Arimonda but have since been elided.
+
+#### Vowel phonemes of Standard Arimonda
+| | Front | Central | Back |
+| :--- | :---: | :---: | :---: |
+| **Close** | i y | | u |
+| **Close-mid** | e ø | | o |
+| **Open-mid** | ɛ | | |
+| **Open** | | a | |
+- Three additional vowels are sometimes described as significantly distinct: [ʌ] or [ə], which is normally an allophone of /a/; [ɔ], which is normally an allophone of /o/; and [ɛ̈] (an unrounded, centralised, mid front vowel), which is normally an allophone of /e/. These sounds normally occur in closed syllables; because Arimonda does not allow geminated consonants, there are cases in which one syllable ends with the same sound as the one following it. The result is that the first is pronounced as an open syllable but retains the vowel typical of a closed syllable. Sources vary on whether the [ɛ̈] phone (resulting from /e/ in a closed syllable) and the [ɛ] phone (resulting from /a/ through the i-mutation) are distinct or basically identical. Phonemic vowel length exists in Arimonda but in a restricted set of circumstances. Assimilation of Classical Arimonda's suffixes, normally 'i (འི་), at the end of a word produces a long vowel in Arimonda; the feature is sometimes omitted in phonetic transcriptions. In normal spoken pronunciation, a lengthening of the vowel is also frequently substituted for the sounds [r] and [l] when they occur at the end of a syllable. The vowels /i/, /y/, /e/, /ø/, and /ɛ/ each have nasalized forms: /ĩ/, /ỹ/, /ẽ/, /ø̃/, and /ɛ̃/, respectively. These historically result from /in/, /un/, /en/, /on/, /an/, and are reflected in the written language. The vowel quality of /un/, /on/ and /an/ has shifted, since historical /n/, along with all other coronal final consonants, caused a form of umlaut in some branches of Central Arimonda. In some unusual cases, the vowels /a/, /u/, and /o/ may also be nasalised.
+
+#### Tones
+- The Lhasa dialect is usually described as having two tones: high and low. However, in monosyllabic words, each tone can occur with two distinct contours. The high tone can be pronounced with either a flat or a falling contour, and the low tone can be pronounced with either a flat or rising-falling contour, the latter being a tone that rises to a medium level before falling again. It is normally safe to distinguish only between the two tones because there are very few minimal pairs that differ only because of contour. The difference occurs only in certain words ending in the sounds [m] or [ŋ]. In polysyllabic words, tone mainly distinguishes meaning in the first syllable. This means that from the point of view of phonological typology, Tibetan could more accurately be described as a pitch-accent language than a true tone language, in the latter of which all syllables in a word can carry their own tone.
+
+### Ortography
+- ཀ — /ka/
+- ཅ	— /tʃa/
+- ཏ	— /ta/
+- པ	— /pa/
+- ཙ	— /tsa/
+- ཞ — /ʒa/
+- ར	— /ra/
+- ཧ	— /ha/
+- ཁ — /kʰa/
+- ཆ — /tʃʰa/
+- ཐ	— /tʰa/
+- ཕ	— /pʰa/
+- ཚ	— /tsʰa/
+- ཟ — /za/
+- ལ	— /la/
+- ཨ	— /a/
+- ག — /ga/
+- ཇ — /dʒa/
+- ད — /da/
+- བ — /ba/
+- ཛ — /dza/
+- འ — /ɦa/
+- ཤ	— /ʃa/
+- ང — /ŋa/
+- ཉ	— /ɲa/
+- ན	— /na/
+- མ — /ma/
+- ཝ	— /wa/
+- ཡ	— /ja/
+- ས	— /sa/
+- ི	— /i/
+- ུ — /u/
+- ེ — /e/
+- ོ — /o/
+- ༳ = -0.5
+- ༠ = 0
+- ༪ = 0.5
+- ༡ = 1
+- ༫	= 1.5
+- ༢ = 2
+- ༬ = 2.5
+- ༣ = 3
+- ༭ = 3.5
+- ༤ = 4
+- ༮ = 4.5
+- ༥ = 5
+- ༯ = 5.5
+- ༦ = 6
+- ༰ = 6.5
+- ༧ = 7
+- ༱ = 7.5
+- ༨ = 8
+- ༲ = 8.5
+- ༩ = 9
+- ༄༅། ། — marks beginning of a text, before a headline
+- ༉ — list enumerator
+- ་ — syllable delimiter
+- ། — full stop, comma, or semicolon
+- ། ། — marks end of a paragraph or topic
+- ༎ །། — marks end of a chapter or entire section
+- ༈ — marks the start of a new text, often in a collection of texts, separates chapters, and surrounds inserted text
+- ༴ — repetition
+- ༓ — caret (indicates text insertion)
+- ༼ — left roof bracket
+- ༽ — right roof bracker
+- ༺ — left bracket
+- ༻ — right bracket
+- Transliteration: ![alt-text](https://upload.wikimedia.org/wikipedia/commons/f/f0/Wylie_transliteration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+### Vocabulary
+- སློབ་མ — disciple
