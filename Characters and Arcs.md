@@ -12,6 +12,9 @@
 - **Temperament**: 
 - **Gender Identity**: 
 - **Orientation**: sexual orientation
+- **Ethnicity**: 
+- **Nationality**: 
+- **Language**: 
 - **Powers and Abilities**
   - Power 1
     - Subpower 1

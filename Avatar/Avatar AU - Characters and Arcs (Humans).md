@@ -12,6 +12,9 @@
 - **Temperament**: Passionate 
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Bisexual Biromantic
+- **Ethnicity**: Southerner Tribesman with Northerner heritage 
+- **Nationality**: Southern Water Tribe, United Republic of Nations
+- **Language**: Watanier, Common Tongue, Erahinta (non-fluent)
 - **Weaknesses and Limitations**
   - **Psychological**
     - **Xenophobia**: Patriotic and prone to holding a grudge, he strongly desired and eventually meted out vengeance for the Fire Nation's decimation of the Water Tribe and the death of his mother. However, Sokka proved he was against attacking civilians, as he spoke against Jet's physical attack on an old man, despite the latter being from the Fire Nation and actively foiled Jet's attempt to flood a Fire Nation-occupied village. One of the biggest changes in Sokka during his participation in the Hundred Year War was his learning to accept people of the Fire Nation, learning that no nation was entirely good or bad, meaning that he should not blame the people of the nation, but rather its ruler.
@@ -65,6 +68,9 @@
 - **Temperament**: Unshakable
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Heterosexual Heteroromantic
+- **Ethnicity**: Southerner Tribesman with Northerner heritage 
+- **Nationality**: Southern Water Tribe
+- **Language**: Watanier, Common Tongue
 - **History and Arcs**
   - Born to Kanna in 54 AG, Hakoda grew up in the traditional Southern Water Tribe capital of Wolf Cove and, like all Water Tribe boys, was taught to be a warrior. He was a good friend of Bato, and the two of them had many famous and hilarious adventures, including one time when they lassoed an arctic hippo. Hakoda eventually became the leader of the local Wolf Cove tribe despite the Southern Water Tribe being a matriarchy, the reason being because Kanna didn't have a daughter. He married Kya and fathered two children: Sokka and Katara. Hakoda recognized Katara's waterbending abilities when she was young and encouraged her to develop them, knowing that her skills would be key to rebuild the Southern Water Tribe; he even traveled around the entire South Pole continent, looking for a waterbender to train his daughter, but could not find one.
   - When Sokka was nine and Katara eight, Hakoda rallied his village's warriors to fend off an attack of the Southern Raiders, who had been tasked by Fire Lord Azulon to kill the last waterbender of the Southern Water Tribe. During the battle, he was alerted by Katara that a Fire Nation soldier had invaded their home and was threatening Kya. He rushed to their house but by the time he got there, the soldier was gone and his wife was murdered. Though devastated by his wife's murder, Kya's sacrifice to protect their daughter Katara convinced Hakoda to become more proactive as a leader. He believed that he could honor Kya's memory by making the world a better place, not just for his children but also all people of the Southern Water Tribe.

@@ -10,6 +10,9 @@
 - **Temperament**: Decisive
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Bisexual Biromantic
+- **Ethnicity**: Unclear 
+- **Nationality**: Fire Lion Turle
+- **Language**: Ancestral Tongue
 - **Powers and Abilities**
   - **Avatar Physiology**
     - **Firebending**: Fire was the first element wielded by Wan, bestowed by the lion turtle his city stood on. He was the first to use it as an extension of his body instead of a foraging tool, and with Raava's help he created the Dancing Dragon technique and developed flame deflection, fire redirection, jet propulsion and bigger plumes of fire, making it his favorite and most proficient bending art.
@@ -50,6 +53,9 @@
 - **Temperament**: Unshakable
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Sapphic
+- **Ethnicity**: Air Nomad 
+- **Nationality**: Air Union
+- **Language**: Old Arimonda
 - **Powers and Abilities**
   - **Avatar Physiology**
     - **Airbending**
@@ -82,6 +88,9 @@
 * **Temperament**: Irascible
 * **Gender Identity**: Cisgender Man
 * **Orientation**: Homosexual Homoromantic
+- **Ethnicity**: Water Tribe 
+- **Nationality**: Water Tribe
+- **Language**: Watanier, Common Tongue
 * **Powers and Abilities**
   * **Avatar Physiology**
     * **Airbending**
@@ -121,6 +130,9 @@
 - **Temperament**: Methodical
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Asexual Aromantic
+- **Ethnicity**: Fire National
+- **Nationality**: Fire Nation
+- **Language**: Finera, Common Tongue
 - **Powers and Abilities**
   - **Avatar Physiology**
     - **Airbending**
@@ -158,6 +170,9 @@
 - **Temperament**: Meticulous
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Heterosexual Heteroromantic
+- **Ethnicity**: Air Nomad
+- **Nationality**: Western Air Temple, Air Nomad Confederation
+- **Language**: 
 - **Powers and Abilities**
   - **Avatar Physiology**
     - **Airbending**: Yangchen was an airbending master, having achieved arrow tattoos at a young age.
@@ -258,6 +273,9 @@
 - **Temperament**: Volatile
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Heterosexual Heteroromantic
+- **Ethnicity**: Northerner Tribesman
+- **Nationality**: Northern Water Tribe
+- **Language**: Watanier, Common Tongue
 - **Powers and Abilities**
   - **Avatar Physiology**
     - **Airbending**
@@ -299,6 +317,9 @@
 - **Temperament**: Passionate
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Bisexual Biromantic
+- **Ethnicity**: Mixed (Air Nomad and Earth Kingdomer) 
+- **Nationality**: Earth Kingdom, Kyoshi Island
+- **Language**: Erahinta, Finera (non-fluent), Common Tongue
 - **Powers and Abilities**
   - **Avatar Physiology**
     - **Airbending**: Though she lacked an airbending master during her time with the Flying Opera Company, Kyoshi was naturally talented with the element. She knocked back Tieguai the Immortal with a gust, rose in a vortex of air, and fought several elite Fire Nation guards in close quarters by pushing them against walls and ceilings.
@@ -395,6 +416,9 @@
 - **Temperament**: Centered
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Heterosexual Heteroromantic
+- **Ethnicity**: Fire National 
+- **Nationality**: Fire Nation
+- **Language**: Finera, Common Tongue
 - **Powers and Abilities**
   - **Avatar Physiology**
     - **Airbending**: Roku began learning airbending at the Southern Air Temple under Gyatso, becoming a master after three years and relying on it as much as his native fire, aided by a glider for long-distance travel. He used it to shield himself from the toxic volcanic gases that killed him, to cool lava with his breath, and to blast back Fire Lord Sozin.
@@ -472,6 +496,9 @@
 - **Temperament**: Spontaneous
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Pansexual Panromantic
+- **Ethnicity**: Air Nomad 
+- **Nationality**: United Republic of Nations; Air Nomad Confederation (formerly)
+- **Language**: Arimonda, Common Tongue
 - **Powers and Abilities**
   - **Avatar Physiology**
     - **Airbending**: Long before discovering his identity as the Avatar, Aang was already a powerful bender and an Airbending prodigy, having inherited the "Upper Breath" trait from his maternal great-grandmother, Gale Master Sangmo. The foundational tier of airbending encompassing basic wind generation, air detection, breath manipulation, air bouncing, air walking, and aerokinetic surfing. The mechanics involve manipulating ambient air pressure and directional flow to create gentle drafts, cushion landings, or glide across surfaces. Thanks to his talent, Aang was officially recognized as a Junior Master at age twelve and received his tattoos, having mastered every available technique and even invented a technique of his own. After being freed from the iceberg, Aang further honed his mastery of Airbending, eventually attaining the rank of Senior Master.
@@ -561,6 +588,9 @@
 - **Temperament**: Volatile
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Bisexual Biromantic
+- **Ethnicity**: Southerner Tribeswoman with Northerner heritage
+- **Nationality**: Southern Water Tribe
+- **Language**: Watanier, Common Tongue
 - **Powers and Abilities**
   - **Avatar Physiology**
     - **Airbending**: Unlike the prior three elements, airbending did not come easily to Korra. Tenzin explained that it was due to its innate nature of being the most opposite to her personality. Despite that, Korra did eventually learned and mastered the air.

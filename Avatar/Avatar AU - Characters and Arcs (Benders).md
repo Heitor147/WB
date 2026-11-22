@@ -8,6 +8,9 @@
 - **Died**: 116 AG, Penquan Island
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Not specified
+- **Ethnicity**: Fire National 
+- **Nationality**: Fire Nation
+- **Language**: Finera, Common Tongue
 - **Powers and Abilities**
   - **Phoenix Blood**
     - **Firebending**: Tsunako is one of the few surviving members of a clan that genuinely preserves the Phoenix Blood. She is an exceptionally powerful and talented firebender, with the control, output, and precision necessary to generate and manipulate blue fire consciously. Unlike Ozai, however, she combines overwhelming offensive ability with a mastery of neutral jing, allowing her to alternate between attack and defense at exactly the right moment. This gives her a decisive advantage over Ozai in a direct confrontation: he relies almost entirely on positive jing, while she can absorb, evade, redirect, and counter before shifting back into an attack.
@@ -77,6 +80,9 @@
 -   **Died**: 112 AG
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Achilean
+- **Ethnicity**: Air Nomad 
+- **Nationality**: Air Union
+- **Language**: Classical Arimonda
 -   **Powers and Abilities**
     -   **Airbending**: Originally a non-bender, Tagah was bestowed with Airbending by Avatar Sonam. Due to his abnormally high chi, Tagah immediately become a powerful airbender, quickly evolving. Under Sonam's direct guidance, Tagah became a master airbender and received his tattoos. He employs a lethal Bagua-based fighting style characterized by aggressive, octagonal elbow-first movements. He can read air currents to navigate ancient sky paths without a map, and used airbending while falling amid mountain debris to guide Aang safely during the collapse of Mount Baihu.
         -   **Air Tethering**: An ancient Air Nomad technique taught directly by Avatar Sonam. It involves connecting the air currents between two or more benders to synchronize and propel their flight together. During the journey across the Endless Ocean, Tagah taught this maneuver to Aang, flying alongside the young Avatar to demonstrate the mobility potential two airbending masters can achieve when working in tandem.
@@ -126,13 +132,16 @@
     -   Aang ultimately rejected Tagah's beliefs and the older man watched in horror as the Avatar broke Sonam's staff. This not only removed the Denied's airbending powers and caused Jharana to shift back into the Spirit World, but also destroyed Tagah's tether to the world. He began to dissipate, hopelessly accusing Aang of destroying their people's last hope. In his final moments, Tagah was comforted by Aang, who argued that they both had to forgive themselves for their inability to protect their nation. Calmed by these words, the ancient airbender died in peace, jointly reciting an old Air Nomad proverb: "Air Nomads are formed from the mist. We walk the world for a moment in time. Then we return to the eternal wind."
 
 ## Damien
--   **Full Name**: Yagawa Niren Zohanna Damien
+-   **Full Name**: Yagawa Niren Zohana Damien
 -   **Species**: Human
 -   **Status**: Deceased
 -   **Born**: 91 AG
 -   **Died**: 158 AG
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Gay
+- **Ethnicity**: Mixed (Fire National and Earth Kingdomer) 
+- **Nationality**: None
+- **Language**: Finera, Common Tongue
 -   **Powers and Abilities**
     -   **Airbending**: Originally a nonbender, Damien was bestowed with airbending by Tagah. Unlike the airbending Tagah granted to the other Denied, which was conditional, his was permanent and unconditional, so it did not depend on Tagah's life and he kept it after Tagah's death. His chi was normal, so his mastery came from training and dedication rather than natural talent.
         -   **Vacuum Creation**: Damien developed a specific application of this ability, vacuum asphyxiation, which pairs the creation of a vacuum around a target's head with Breath Manipulation, removing the air from the target's lungs. Until then, each method had been used on its own. Avatar Yangchen, whose technique inspired him, used only the vacuum: she removed all the air from a room to suffocate a person, but stopped before the person died. Damien does not stop. Used on a victim, it causes loss of consciousness within about 9 to 12 seconds and death within 1 to 2 minutes, and it leaves obvious signs of asphyxia and hypoxia in the body, signs that only an airbender could have caused. He used it for the first time to kill Yorikage in 110 AG, and later to kill Ozai in 113 AG. He also taught how it worked to Zaheer, who could only put it into practice after his airbending awakened in the Harmonic Convergence of 171 AG, and who, like Damien, used it to kill: Earth Queen Hou-Ting, and then in an attempt to kill Korra in the Avatar State.
@@ -162,6 +171,9 @@
 - **Born**: 18 AG, Wolf Cave, Southern Water Tribe
 - **Died**: 115 AG, Wolf Cave, Southern Water Tribe
 - **Gender Identity**: Cisgender Woman
+- **Ethnicity**: Southerner Tribeswoman 
+- **Nationality**: Southern Water Tribe
+- **Language**: Watanier, Finera, Common Tongue (non-fluent)
 - **Powers and Abilities**
   - **Waterbending**: Hama was a very powerful waterbender and, along with Katara, one of few living waterbenders from the Southern Water Tribe during the Hundred Year War. She was also the only remaining master of the Southern style until she passed her knowledge on to Katara. Her prowess was of such a standard that she was able to resist Fire Nation captivity during the Southern Water Tribe raids longer than any other of her fellow waterbenders.
     - **Lunar Empowerment**: Like all waterbenders, Hama draws power from the Moon, with her power being influenced by the current lunar phase. Hama's bending is at its weakest in the New Moon and at its strongest in the Full Moon.
@@ -219,6 +231,9 @@
 - **Temperament**: Unshakable 
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Heterosexual Heteroromantic
+- **Ethnicity**: Northerner Tribesman 
+- **Nationality**: Northern Water Tribe
+- **Language**: Watanier, Common Tongue
 - **Powers and Abilities**
   - **Waterbending**: Unalaq is a waterbending master of the Northern style. While the Northern style traditionally uses a large amount of water and the environment, Unalaq was such an adaptative fighter that he could adapt the Northern style so he can fight with very little water available. When no other source was available, he used a water skin to fight effectively. His water attacks were strong enough to shatter boulders and earth shields conjured by earthbenders. Unalaq is an agile and capable fighter, and his bending is backed by solid hand-to-hand movement. He held his own against younger, athletic benders like Mako and Bolin and overcame Tonraq’s attacks, claiming to be too strong for him.
     - **Lunar Empowerment**: Like all waterbenders, Unalaq draws power from the Moon, with his power being influenced by the current lunar phase. Unalaq's bending is at its weakest in the New Moon and at its strongest in the Full Moon.
@@ -270,12 +285,15 @@
 - **Role**: Waterbending Member of Team Avatar (99 AG — 153 AG), Southern Water Tribe Representative in the United Republic Council (110 AG — 125 AG)
 - **Species**: Human 
 - **Status**: Deceased
-- **Born**: 85 AG
+- **Born**: 85 AG, Wolf Cove
 - **Marriage**: After 110 AG, to Aang
-- **Died**: 196 AG
+- **Died**: 196 AG, Wolf Cove
 - **Temperament**: Passionate
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Heterosexual Heteroromantic
+- **Ethnicity**: Southerner Tribeswoman with Northerner heritage
+- **Nationality**: Southern Water Tribe
+- **Language**: Watanier, Common Tongue
 - **Powers and Abilities**
   - **Waterbending**: Katara's most notable ability was her waterbending. She rapidly developed her skill at the art, as her fierce resolve to master the element helped her become one of the most powerful waterbending masters in her era. As a child Katara kept practicing waterbending even though she did not have a teacher, as her father could not find one, learning whatever little she could with great ambition. Over the course of her childhood, she taught herself basic waterbending techniques and managed to develop some simple forms. This was a difficult feat, considering she had almost no opportunity to observe waterbending in practice. Katara pushes, pulls, and streams water, drawing it from any source, including unseen water in the environment. As a child with no teacher, she self-taught basic forms and small streams, and by the time she found Aang she could also make modest waves. Even before she had any formal training and being entirely self-taught, her raw power allowed her to challange and hold her own against Master Pakku, a far more experienced and trained waterbender. She was initially trained in the Northern style, at first she was self-taught with a Northern Water Tribe waterbending scroll in a pirate-traders ship, and later she reluctantly convinced Master Pakku to train her, allowing her to fully master the Northern style. After training for a brief period under Hama, Katara learnt the Southern style and became a master herself, and made it one of her life's goals to train a new generation of waterbenders and form new masters, ensuring the Southern style survives beyond her death.
     - **Water Whip**: A lash of water used for striking, grabbing, and trapping. She first learned it from the scroll alongside Aang, then developed a hand-held variant. She caught Azula’s hand mid-strike to stop her from killing Aang, cleared dozens of Royal Earthbender Guards with whips and streams, and in the Crystal Catacombs made two enormous whips that briefly trapped Azula and later matched Zuko’s giant fire whips.

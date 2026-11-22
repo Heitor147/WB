@@ -17,6 +17,7 @@
 - **Religions**: Fire Faith
 - **Ethnic Groups**: Fire Nationals, Bhanti
 - **Demonym**: Fire National
+- **Languages**: Finera (official)
 - **Government**: 
   - Autocratic absolute hereditary monarchy
   - Semi-constitutional hereditary monarchy (formerly)
@@ -70,6 +71,7 @@
 - **Ethnic Groups**: Fire Nationals, Earth Kingdomers, Water Tribesmen (intented)
 - **Religions**: Phoenix Faith (intented)
 - **Demonym**: Phoenix Imperial
+- **Languages**: Finera (official)
 - **Government**: Hereditary totalitarian fascist military dictatorship
 - **Head of State & Government**: The Phoenix King/Queen 
 - **Military**: Fire Army, Domestic Forces (territorial defense, law enforcement, prison guard), Fire Navy, Fire Air Force.
@@ -100,6 +102,7 @@
 - **Largest City**: Bitol 
 - **Religions**: Sun Sages
 - **Ethnic Groups**: Sun Warriors
+- **Languages**: Sunera (official)
 - **Government**: Tribal chiefdom
 - **Head of State**: Chief
 - **Head of Government**: Chief
@@ -123,6 +126,7 @@
 - **Largest City**: Hakizashi
 - **Ethnic Groups**: Fire Natioanls
 - **Demonym**: Penquanese
+- **Languages**: Finera (official)
 - **Government**: Autocratic absolute hereditary monarchy
 - **Head of State & Government**: The Fire King/Queen
 - **Historical Era**: Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
@@ -148,6 +152,7 @@
 - **Demonym**: 
   - Earth Kingdomer (de jure);
   - None, de facto; the Earth Kingdom is massive, most people identify themselves more specifically by their city and/or region.
+- **Languages**: Erahinta (official), Gaolinguese, Si Wong, Fasir, Acabri
 - **Government**:
   - Confederate elective constitutional monarchy
   - Composite federal papyrocratic constitutional monarchy (formerly)
@@ -213,6 +218,8 @@
 ### Earth Empire
 - **Capital**: Ba Sing Se, Zaofu, Gaoling
 - **Largest City**: Ba Sing Se
+- **Ethnic Groups**: Earth Kingdomers, Si Wong
+- **Languages**: Erahinta (official), Gaolinguese, Si Wong, Fasir, Acabri
 - **Government**: Fascist military dictatorship
 - **Head of State**: General
 - **Head of Government**: General
@@ -236,7 +243,7 @@
   - **Coins** (top-down value): Platinum $\rightarrow$ Gold $\rightarrow$ Silver $\rightarrow$ Copper
 - **History**: 
   - Following the queen's assassination at the hands of Zaheer in 171 AG, the Earth Kingdom experienced a time of anarchy and civil unrest. This prompted Kuvira to travel to the Earth Kingdom capital, Ba Sing Se, with Baatar Jr., Varrick, and a selection of Zaofu's security team and few wealthy elites to bring stability to the situation. The successful mission earned Kuvira the trust of the world leaders and she was appointed as the internationally recognized interim president of the nation. Kuvira grew her army further, with which she embarked on a campaign to end the chaos in the rest of the Earth Kingdom. In the process, she recruited Bolin to aid in her cause and gathered many followers who were dissatisfied with the Earth Kingdom Royal Family. 
-  - Traversing the Earth Kingdom for years, by 174 AG Kuvira had managed to stabilize most of the nation by having ninety percent of the states under her control. Although she initially brought wealth and stability to the states that accepted her protection, it came at the compromise of their freedoms; many citizens were forced into slave labor to acquire resources to maintain her armies, while those that resisted, as well as those not of Earth Kingdom ethnicity, were sent to reeducation facilities. 
+  - Traversing the Earth Kingdom for years, by 174 AG Kuvira had managed to stabilize most of the nation by having ninety percent of the states under her control. Although she initially brought wealth and stability to the states that accepted her protection, it came at the compromise of their freedoms; many citizens were forced into slave labor to acquire resources to maintain her armies, while those that resisted, as well as those not of Earth Kingdomer ethnicity, were sent to reeducation facilities. 
   - One notable reeducation camp was placed at Gaoling, where the most unreliable troops of the Earth Empire were supposed to be transformed into loyal and capable soldiers. Kuvira entrusted this task to Commander Guan, the head of the Earth Empire's southern forces, and Doctor Sheng. While traveling toward the state of Yi in 174 AG, Kuvira's train was halted by a bandit-erected blockade. Although troops had been dispersed, Kuvira gave the order to call them back and she took care of the bandits singlehandedly, forcing them to pledge their allegiance to her.
   - Despite the state of Yi being overrun by bandits for several months, the governor was not pleased to see Kuvira and her military forces when they arrived. In a private audience, Kuvira offered him the chance to submit to her rule in exchange for the full protection of her army. Dismissing Kuvira's attempt to help as a move to conquer all the states, the governor told the army to leave his state. Kuvira gave the governor one day to reconsider her offer while she and her forces waited at the border, though the governor eventually conceded after Kai and Opal's attempt to bring in supplies via flying bison was thwarted by bandits aboard a biplane. After Kuvira's offer was signed, Earth Empire soldiers and mecha suits moved in and handed out food and supplies to the hungry townspeople. The people cheered for Kuvira and her army, while she declared Yi to be under her protection.
   - The army train made its way to Republic City the day before Wu's coronation as the new Earth King. With a small delegation of officers, Kuvira traveled to the Republic City Four Elements where they claimed the Presidential Suite for their own, even though it had been previously occupied by Wu. The following day, Kuvira and her officers attended Wu's coronation ceremony where she was expected to hand back control to the new Earth Monarch. However, she denounced the newly crowned king's authority and dissolved the Earth Kingdom in favor of the Earth Empire under her own rule, to which her officers and supporters applauded. The world leaders were warned that anyone who tried to oppose them would be met with military counterattacks.
@@ -260,6 +267,7 @@
 - **Religions**: Earth Faith
 - **Demonym**: Siwongian
 - **Government**: Confederative tribal chiefdom
+- **Languages**: Si Wong (official)
 - **Head of State & Government**: Tribal Chief
 - **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
 - **Foundation/Establishment**: Before 5000 BG
@@ -289,6 +297,7 @@
 - **Ethnic Groups**: Yokoyan/Kyoshi Islander
 - **Denonym**: Kyoshi Islander
 - **Religions**: Earth Faith
+- **Languages**: Erahinta (official), Finera and Watanier (recognized minority)
 - **Government**: Federal democratic republic
 - **Head of State & Government**: Governor
 - **Military**: Kyoshi Warriors
@@ -319,6 +328,7 @@
 - **Capital**: N/A (City-state)
 - **Largest City**: N/A (City-state) 
 - **Government**: Unitary elective parliamentary directional republic
+- **Languages**: Jingyian (official), Erahinta
 - **Head of State & Government**: Sacred Council of Four
 - **Legislature**: Sacred Council of Four
 - **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
@@ -370,6 +380,7 @@
 - **Largest City**: Jharana
 - **Ethnic Groups**: Air Nomads
 - **Religions**: Air Faith
+- **Languages**: Old Arimonda, Classical Arimonda (both official)
 - **Government**: Unitary elective theocracy
 - **Head of State & Government**: The Gale Master & Air Avatars
 - **Legislature**: Council of Elders
@@ -393,6 +404,7 @@
 - **Ethnic Groups**: Air Nomads
 - **Religions**: Air Faith
 - **Demonym**: Air Nomad
+- **Languages**: Modern Standarad Arimonda (official)
 - **Government**: Confederate directional ecclesiocracy
 - **Head of State & Government**: Council of Elders, The Gale Master (formerly)
 - **Legislature**: Council of Elders
@@ -420,6 +432,7 @@
 - **Ethnic Groups**: Air Acolytes
 - **Religions**: Air Faith
 - **Government**: Unitary pseudo-ecclesiocratic
+- **Languages**: Modern Standard Arimonda (official)
 - **Head of State & Government**: High Lama
 - **Legislature**: Council of Elders
 - **Military**: Air Army
@@ -441,7 +454,7 @@
   - When Rinchen passes away in 160 AG, Tenzin, son of Avatar Aang is elected by the Council of Elders as the regent until the next incarnation of the Gale Master comes of age and is fully realized.
 
 ## Water Nation
-### Water Tribe
+### Ancient Water Tribe
 - **Capital**: Unknown
 - **Largest City**: Unknown
 - **Religions**: Water Faith
@@ -470,6 +483,7 @@
 - **Religions**: Tuism
 - **Ethnic Groups**: Northerner Tribesmen
 - **Denonym**: Northern Water Tribesman/Tribeswoman
+- **Languages**: Watanier (official)
 - **Government**: 
   - Unitary hereditary monarchic chiefdom
   - Confederate hereditary monarchic chiefdom (formerly)
@@ -527,6 +541,7 @@
 - **Religions**: Laism
 - **Ethnic Groups**: Southerner Tribesmen
 - **Denonym**: Southern Water Tribesman/Tribeswoman
+- **Languages**: Watanier (official)
 - **Government**: 
   - Federal parliamentary elective chiefdom
   - Confederate hereditary monarchic chiefdom (formerly)
@@ -587,6 +602,7 @@
 - **Religions**: Sagarism
 - **Ethnic Groups**: Central Tribesmen
 - **Denonym**: Central Water Tribesman/Tribeswoman
+- **Languages**: Watanier and Foggy Swamp Creole (official)
 - **Government**: Tribal cheifdom
 - **Head of State & Government**: Chief
 - **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG), Water Tribe Civil War (171 AG)
@@ -616,6 +632,7 @@
 - **Largest City**: Republic City
 - **Ethnic Groups**: Fire Nationals, Earth Kingdomers, Air Acolytes, Water Tribesmen
 - **Denonym**: Republicans
+- **Languages**: Common Tongue (official)
 - **Government**: 
   - Unitary presidential representative democractic republic with tones of plutocracy
   - Unitary directional plutocratic corporatocratic republic (formerly)
@@ -655,7 +672,7 @@
 - **Official Name**: Ellora, the Haven of Wind and Sand
 - **Capital**: N/A (city-state)
 - **Largest City**: N/A (city-state)
-- **Ethnic Groups**: Mixed (Air Nomads, Fire Nationals, people of the Earth Kingdom, Water Tribe)
+- **Ethnic Groups**: Mixed (Air Acolytes, Fire Nationals, Earth Kingdomers, Kyoshi Islanders, Si Wong, Water Tribe)
 - **Demonym**: Elloran
 - **Government**: Meritocratic arliamentary directional republic
 - **Head of State & Government**: Chancellor, Council

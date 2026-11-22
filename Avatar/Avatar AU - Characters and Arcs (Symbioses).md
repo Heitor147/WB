@@ -9,6 +9,9 @@
 - **Temperament**: Restless
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Homosexual Homoromantic
+- **Ethnicity**: Fire National with Sun Warrior heritage 
+- **Nationality**: Fire Nation
+- **Language**: Finera, Common Tongue
 - **Powers and Abilities**
   - **Phoenix Monarch Physiology**
     - **Firebending**: Dormant since birth, showing no trace of activity until Shao awakens it directly years later. In the interval between the awakening and the completed symbiosis, Shao trains him personally in the material aspect alone, deliberately withholding the sub-skills and retaining them for himself, the same caution the framework's Material and Spiritual Aspects principle would predict: raw firebending output scales with the strength of the host's connection to Shao, and pouring the full breadth of a Great Spirit's power into an untrained body before it can handle the material basics would kill him outright rather than empower him. Full command over both the material and spiritual aspects only follows once the symbiosis completes, at which point the sub-skills withheld throughout training become available in full.
@@ -47,6 +50,9 @@
 - **Temperament**: Passionate
 - **Gender Identity**: Cisgender Woman (Butch)
 - **Orientation**: Pansexual Panromantic
+- **Ethnicity**: Fire National 
+- **Nationality**: Fire Nation
+- **Language**: Finera, Common Tongue
 - **Powers and Abilities**
   - **Phoenix Monarch Physiology**
     - **Firebending**
@@ -83,9 +89,14 @@
 - **Died**: 160 AG, natural causes
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Asexual Aromantic
+- **Ethnicity**: Air Acolyte with Air Nomad heritage
+- **Nationality**: United Republic of Nations, Air Mandala
+- **Language**: Common Tongue, Arimonda
 - **Powers and Abilities**
     - **Gale Master Physiology**
         - **Airbending**: Dormant until 120 AG, when it surfaces unprompted at age 16 rather than through the training path common among Air Acolytes.
+        - **Energybending**
+          - **Gale State**
 - **Weaknesses and Limitations**
     - **Psychological**
     - **Biological**
@@ -109,6 +120,9 @@
 - **Temperament**: Methodic
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Heterosexual Heteroromantic
+- **Ethnicity**: Air Acolyte with Air Nomad heritage 
+- **Nationality**: Feather Mountain, Air Mandala, United Republic of Nations
+- **Language**: 
 - **Powers and Abilities**
   - **Gale Master Physiology**
     - **Airbending**: Jinora is an airbending master who generates air currents to make blasts, swipes, whirlwinds and pressure blasts, and uses them for both offense and mobility. She was already a prodigy by the time her identity as the Gale Master was exposed, and she received her master tattos at 11 years old. She sped up the spinning airbending gates with a blast of air to demonstrate them to Korra. When Korra earthbent her and Ikki into the sky, she airbent her way down to a soft landing. She fought off Equalist chi-blockers on Air Temple Island alongside Ikki and Meelo, going toe-to-toe with agile fighters and striking first. With Opal, she blasted Kuvira backward just as she was about to kill Korra at Zaofu, then built a large whirlwind to hold off the incoming soldiers. She bent a Red Lotus guard’s robes to pull loose the keys to the prisoners’ shackles. She helped blast the Colossus with air currents in a failed attempt to topple it. During Tokuga’s attack she bent the air around the poison gas to contain it so Republic City’s civilians stayed safe.
@@ -171,6 +185,9 @@
 -   **Temperament**: Decisive
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Achilean
+- **Ethnicity**: Northerner Tribesman 
+- **Nationality**: Northern Water Tribe, Southern Water Tribe
+- **Language**: Watanier, Common Tongue
 -   **Powers and Abilities**
     -   **Beacon of the Tides Physiology**
         -   **Waterbending**: Already an active, spiritually inclined bender before any contact with Tui, descended from an earlier Beacon incarnation and carrying the lineage's recessive white-streak trait. Tui guides him personally through the material aspect, from foundational principles to the most advanced established techniques, but he stalls short of full mastery on two fronts at once: the sub-skills of the second family (bloodbending, poisonbending, and the like) remain closed to him, and the Beacon State itself is accessible only as a receptacle for Tui's power rather than a fused, co-equal state, since the symbiosis hasn't completed. Chi is connected; fusion isn't. Full command over both the material and spiritual aspects, sub-skills included, only follows once the symbiosis completes.
@@ -207,6 +224,9 @@
 -  **Temperament**: Centered
 -  **Gender Identity**: Cisgender Man
 -  **Orientation**: Homosexual Homoromantic
+- **Ethnicity**: Southerner Tribesman 
+- **Nationality**: Southern Water Tribe
+- **Language**: Watanier, Common Tongue (non-fluent)
 -   **Powers and Abilities**
     -   **Vortex of the Tides Physiology**
         -   **Waterbending**: A practitioner of Laism's traditional style before any contact with La, built around the Sacral and Solar Plexus Chakras and expressed through aggressive, trunk-driven physical movement rather than the North's restrained, controlled forms. Involuntary chi surges plague him well before he understands their cause, producing violent aquatic resonances and bouts of dizziness that intensify in step with the industrial contamination spreading through Wolf Cove's bay, a dormant spirit reacting against what's poisoning the water around it. Under Atka's supervision, he disciplines the material aspect first, the same caution the framework's Material and Spiritual Aspects principle demands elsewhere: pushing La's full spiritual weight through untrained channels before they can hold it would tear them apart rather than empower him. He advances from Novice to Specialist within months under that regimen, and the Vortex State closes the remaining distance to full mastery the instant it completes.
@@ -238,6 +258,9 @@
 -   **Temperament**: Volatile
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Heterosexual Heteroromantic
+- **Ethnicity**: Mixed (Southerner Tribesman and Kyoshi Islander; Northerner Tribesman and Earth Kingdomer heritage) 
+- **Nationality**: 
+- **Language**: 
 -   **Powers and Abilities**
     -   **Overlord of Land Physiology**
         -   **Earthbending**: Nonexistent at birth — Kenta is the son of two nonbenders, Sokka and Suki, and shows no bending of any kind through childhood. Weichi awakens it in him directly and from nothing the first time he enters the Telluric State involuntarily, the same pattern the framework predicts whenever a Great Spirit reopens a cycle with no living host to inherit sub-skills from: the knowledge comes from the Spirit itself rather than from accumulated past lives. During the landslide that first triggers the State, he opens a trench deep enough to swallow the entire mass of falling earth and rock, then seals it shut again using that same earth, containing the disaster before any of it reaches the house.
@@ -283,6 +306,9 @@
 -   **Temperament**: Disciplinated
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Demisexual Demiromantic (Achilean)
+- **Ethnicity**: Earth Kingdomer 
+- **Nationality**: Earth Kingdom
+- **Language**: Erahinta, Gaolinguese, Common Tongue
 -   **Powers and Abilities**
     -   **Overlord of Land Physiology**
         -   **Earthbending**: Nonexistent for the first 21 years of his life — Weichi has almost nothing to work with in a household and district built on wealth and material comfort rather than spirituality, and the symbiosis stays dormant far longer in him than it ever did in Kenta. It finally surfaces the first time he involuntarily enters the Telluric State, defending his family during a home invasion.

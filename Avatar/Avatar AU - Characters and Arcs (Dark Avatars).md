@@ -9,6 +9,9 @@
 -   **Counterpart**: Avatar Aang (Air)
 -   **Gender Identity**: Cisgender Woman
 -   **Orientation**: Homosexual Homoromantic (Lesbian)
+- **Ethnicity**: Earth Kingdomer 
+- **Nationality**: Earth Kingdom
+- **Language**: Erahinta, Finera, Watanier, Arimonda (non-fluent), Common Tongue
 -   **Powers and Abilities**
     -   **Dark Avatar Physiology**
         -   **Earthbending**
@@ -60,6 +63,9 @@
 -   **Counterpart**: Avatar Roku (Fire)
 -   **Gender Identity**: Transgender Woman
 -   **Orientation**: Asexual Aromantic
+- **Ethnicity**: Northerner Tribeswoman
+- **Nationality**: Nothern Water Tribe
+- **Language**: Watanier, Finera, Common Tongue
 -   **Powers and Abilities**
     -   **Dark Avatar Physiology**
         -   **Waterbending**: One of the most talented waterbenders to ever live by the account of everyone who remembers her at the Northern Water Tribe, with a raw command of the element rarely matched even among senior masters.
@@ -96,6 +102,9 @@
 -   **Counterpart**: Avatar Kyoshi (Earth)
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Bisexual Biromantic
+- **Ethnicity**: Air Nomad 
+- **Nationality**: Earth Kingdom, Jingyi
+- **Language**: Erahinta, Jingyian, Common Tongue
 -   **Powers and Abilities**
     -   **Dark Avatar Physiology**
         -   **Airbending**
@@ -142,6 +151,9 @@
 -   **Counterpart**: Avatar Korra (Water)
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Pansexual Panromantic
+- **Ethnicity**: Fire Natioanl 
+- **Nationality**: Fire Nation
+- **Language**: Finera, Common Tongue, Southern Air Temple Sign Language
 -   **Powers and Abilities**
     -   **Dark Avatar Physiology**
         -   **Firebending**: Native to him from birth, awakened young and violently under circumstances that had nothing to do with training.
@@ -188,6 +200,9 @@
 -   **Died**: 345 BG
 -   **Counterpart**: Avatar Yangchen (Air)
 -   **Gender Identity**: Cisgender Man
+- **Ethnicity**: Earth Kingdomer 
+- **Nationality**: Earth Kingdom
+- **Language**: Erahinta, Common Tongue
 -   **Powers and Abilities**
     -   **Dark Avatar Physiology**
         -   **Earthbending**: Native to him. It first manifested involuntarily at 13, when he earthbent his way out of the volcanic interior of the Unanimity island after every other earthbender in his group had died there.
