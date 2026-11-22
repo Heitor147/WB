@@ -15,6 +15,7 @@
 - **Capital**: Imperial City
 - **Largest City**: Imperial City
 - **Religions**: Fire Faith
+- **Ethnic Groups**: Fire Nationals, Bhanti
 - **Demonym**: Fire National
 - **Government**: 
   - Autocratic absolute hereditary monarchy
@@ -25,8 +26,9 @@
 - **Legislature**: Council of the Fire Sages
 - **Military**: Fire Army, Domestic Forces (territorial defense, law enforcement, prison guard), Fire Navy, Fire Air Force.
   - **Hierarchy** (top-down): Fire Lord/Lady (Commander-in-Chief) $\rightarrow$ General, Admiral (Navy) $\rightarrow$ Colonel, Commander (Navy) $\rightarrow$ Captain $\rightarrow$ First Lieutenant $\rightarrow$ Sergeant $\rightarrow$ Drill Sergeant $\rightarrow$ Private
-- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present)
+- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
 - **Foundation/Establishment**: Unification Wars in the Fire Islands (7529 BG — 7523 BG) 
+- **Dissolved/Collapsed**: 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 40,357
 - **Population**: 
@@ -64,8 +66,8 @@
 
 ### Phoenix Empire
 - **Capital**: Imperial City
-- **Largest City**:  Imperial City
-- **Ethnic Groups**: Fire Nationals, people of the Earth Kingdom
+- **Largest City**: Imperial City
+- **Ethnic Groups**: Fire Nationals, Earth Kingdomers, Water Tribesmen (intented)
 - **Religions**: Phoenix Faith (intented)
 - **Demonym**: Phoenix Imperial
 - **Government**: Hereditary totalitarian fascist military dictatorship
@@ -103,6 +105,7 @@
 - **Head of Government**: Chief
 - **Historical Era**: Era of Wan & Amisut (9829 BG — 9779 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG)
 - **Foundation/Establishment**: 9829 BG
+- **Dissolved/Collapsed**: 200 AG
 - **Area**:
   - **Total** ($\text{km}^2$): 52
 - **Population**: 
@@ -118,10 +121,11 @@
 - **Official Name**: Kingdom of Penquan
 - **Capital**: Hakizashi
 - **Largest City**: Hakizashi
+- **Ethnic Groups**: Fire Natioanls
 - **Demonym**: Penquanese
 - **Government**: Autocratic absolute hereditary monarchy
 - **Head of State & Government**: The Fire King/Queen
-- **Historical Era**: Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present)
+- **Historical Era**: Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
 - **Foundation/Establishment**: 103 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 322.8
@@ -139,16 +143,18 @@
 - **Official Name**: Earth Kingdom
 - **Capital**: Ba Sing Se (不碎城)
 - **Largest City**: Ba Sing Se
+- **Ethnic Groups**: Earth Kingdomers, Yokoyans/Kyoshi Islanders, Si Wong
 - **Religions**: Earth Faith
-- **Demonym**: None; the Earth Kingdom is massive, most people identify themselves more specifically by their city and/or region.
+- **Demonym**: 
+  - Earth Kingdomer (de jure);
+  - None, de facto; the Earth Kingdom is massive, most people identify themselves more specifically by their city and/or region.
 - **Government**:
   - Confederate elective constitutional monarchy
   - Composite federal papyrocratic constitutional monarchy (formerly)
   - Autocratic stratocratic absolute monarchy (formerly)
 - **Head of State**: The Earth Monarch (The Earth King/Queen; Federal, Ba Sing Se), Monarch (Omashu), Governor (Gaoling)
 - **Head of Government**: The Earth Monarch (The Earth King/Queen; Federal), Grand Secretariat (Ba Sing Se), Monarch (Omashu), Governor (Gaoling).
-- **Military**: Earth Army (lead by the Council of Five; five high-ranking generals), Earth Navy, Earth Air ForceConfederate papyrocratic constitutional monarchy (formerly)
-  - Autocratic stratocratic absolute monarchy (formerly)
+- **Military**: Earth Army (lead by the Council of Five; five high-ranking generals), Earth Navy, Earth Air Force.
 - **Head of State**: The Earth Monarch (The Earth King/Queen; Federal, Ba Sing Se), Monarch (Omashu), Governor (Gaoling, Kyoshi Island), Matriarch (Zaofu). 
 - **Head of Government**: The Earth Monarch (The Earth King/Queen; Federal), Grand Secretariat (Ba Sing Se), Monarch (Omashu), Governor (Gaoling, Kyoshi Island), Matriarch (Zaofu).
 - **Military**: Earth Army (lead by the Council of Five; five high-ranking generals), Earth Navy, Earth Air Force, Kyoshi Warriors (Kyoshi Island only),
@@ -159,9 +165,9 @@
   - The **Lower Ring** housed the city's lower classes and most of its population. Most refugees from the wars lived there, and it had the highest crime rate of the three rings. Most residents worked with their hands as artisans, laborers, and craftsmen; the remainder were merchants and food vendors.
   - The **Middle Ring** housed the city's middle class. It contained a wide range of shops and restaurants, as well as the financial district and City Hall, one of the ring's oldest buildings. Ba Sing Se University, a major repository of knowledge and an important city landmark, was also located there. Its buildings were larger than those in the Lower Ring, with green-tiled roofs, and the ring was wealthier and more peaceful, with many flowers and trees. Middle Ring citizens could freely enter the Agrarian Zone, Lower Ring, Middle Ring, and Upper Ring without a permit. The Flying Carp Carnival was also held there.
   - The **Upper Ring**, the wealthiest of the three, housed the city's upper class, military personnel, and government officials. The city's most important citizens lived there, protected from criminal activity by the presence of the Dai Li. During the reign of Queen Hou-Ting, most Upper Ring residents descended from wealthy families whose fortunes stretched back so many generations that they no longer understood what “honest work” meant; the vast majority belonged to the city's old money.
-- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present)
+- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
 - **Foundation/Establishment**: 5000 BG
-- **Dissolved/Collapsed**:  171 AG, restored in 174 AG.
+- **Dissolved/Collapsed**:  171 AG, restored in 174 AG; 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 
     - 295,032.9 (de facto; Si Wong Nation controls the desert, the United Republic of Nations controls the former Fire Nation colonies; Zaofu, Jingyi and Kyoshi Island are independent states)
@@ -211,8 +217,9 @@
 - **Head of State**: General
 - **Head of Government**: General
 - **Military**: Earth Army (lead by the Council of Five; five high-ranking generals), Earth Navy, Earth Air Force
-- **Historical Era**: Era of Korra & Kiyoteru (153 AG — present)
+- **Historical Era**: Era of Korra & Kiyoteru (153 AG — 200 AG)
 - **Foundation/Establishment**: 174 AG
+- **Dissolved/Collapsed**: 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 
     - 29,704; 
@@ -254,7 +261,7 @@
 - **Demonym**: Siwongian
 - **Government**: Confederative tribal chiefdom
 - **Head of State & Government**: Tribal Chief
-- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present)
+- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
 - **Foundation/Establishment**: Before 5000 BG
 - **Dissolved/Collapsed**: 200 AG
 - **Area**: 
@@ -276,14 +283,16 @@
   - In 200 AG, after the Cataclysm, the Si Wong Nation collapsed as the Si Wong Desert became part of the Harshlands and became uninhabitable. The surviving Si Wong tribesmen were forced to flee to the nearby Havens, such as Ellora, Akasha, Floating Isles, Feather Mountain, and New Ba Sing Se.
 
 ### Kyoshi Island
-- **Official Name**: Republic of Yokoya
+- **Official Name**: Federal Republic of Kyoshi Island
 - **Capital**: Yokoya
 - **Largest City**: Yokoya
+- **Ethnic Groups**: Yokoyan/Kyoshi Islander
+- **Denonym**: Kyoshi Islander
 - **Religions**: Earth Faith
 - **Government**: Federal democratic republic
 - **Head of State & Government**: Governor
 - **Military**: Kyoshi Warriors
-- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present)
+- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
 - **Foundation/Establishment**: 270 BG
 - **Dissolved/Collapsed**: 200 AG
 - **Area**: 
@@ -312,7 +321,7 @@
 - **Government**: Unitary elective parliamentary directional republic
 - **Head of State & Government**: Sacred Council of Four
 - **Legislature**: Sacred Council of Four
-- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present)
+- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
 - **Foundation/Establishment**: 122 BG
 - **Dissolved/Collapsed**: 200 AG
 - **Area**: 
@@ -337,8 +346,9 @@
 - **Government**: Meritocratic hereditary autocracy
 - **Head of State & Government**: Patriarch/Matriarch
 - **Military**: Metal Army 
-- **Historical Era**: Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present)
-- **Foundation/Establishment**: 143  AG
+- **Historical Era**: Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
+- **Foundation/Establishment**: 143 AG
+- **Dissolved/Collapsed**: 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 4.31
 - **Population**: 
@@ -413,8 +423,9 @@
 - **Head of State & Government**: High Lama
 - **Legislature**: Council of Elders
 - **Military**: Air Army
-- **Historical Era**: Era of Aang & Xiang Dai (12 BG — 153 AG), Era of Korra & Kiyoteru (153 AG — present)
+- **Historical Era**: Era of Aang & Xiang Dai (12 BG — 153 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
 - **Foundation/Establishment**: 125 AG 
+- **Dissolved/Collapsed**: 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 50,419
 - **Population**: 
@@ -434,6 +445,8 @@
 - **Capital**: Unknown
 - **Largest City**: Unknown
 - **Religions**: Water Faith
+- **Ethnic Groups**: Water Tribesmen
+- **Denonym**: Water Tribesman/Tribeswoman
 - **Government**: Tribal chiefdom
 - **Head of State & Government**: Tribal Chief
 - **Historical Era**: Era of Sonam (4960 BG — 5000 BG)
@@ -455,6 +468,8 @@
 - **Capital**: Agna Qel'a
 - **Largest City**: Agna Qel'a
 - **Religions**: Tuism
+- **Ethnic Groups**: Northerner Tribesmen
+- **Denonym**: Northern Water Tribesman/Tribeswoman
 - **Government**: 
   - Unitary hereditary monarchic chiefdom
   - Confederate hereditary monarchic chiefdom (formerly)
@@ -462,8 +477,9 @@
 - **Legislature**: Council of Elders
 - **Military**: Northern Guard, Thin Claws (elite unit), Navy
   - **Hierarchy** (top-down): Tribal Chief $\rightarrow$ General $\rightarrow$ Master $\rightarrow$ Soldier
-- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present), Water Tribe Civil War (171 AG)
+- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG), Water Tribe Civil War (171 AG)
 - **Foundation/Establishment**: 5000 BG
+- **Dissolved/Collapsed**: 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 33,968
 - **Population**: 
@@ -509,6 +525,8 @@
 - **Capital**: Wolf Cove
 - **Largest City**: Wolf Cove
 - **Religions**: Laism
+- **Ethnic Groups**: Southerner Tribesmen
+- **Denonym**: Southern Water Tribesman/Tribeswoman
 - **Government**: 
   - Federal parliamentary elective chiefdom
   - Confederate hereditary monarchic chiefdom (formerly)
@@ -517,8 +535,9 @@
   - Head Chieftian (Before 171 AG)
 - **Legislature**: Council of Elders
 - **Military**: Southern Guard, Thin Claws (elite unit), Navy
-- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present), Water Tribe Civil War (171 AG)
+- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG), Water Tribe Civil War (171 AG)
 - **Foundation/Establishment**: 5000 BG
+- **Dissolved/Collapsed**: 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 46,748
 - **Population**: 
@@ -566,10 +585,13 @@
 - **Capital**: None
 - **Largest City**: None
 - **Religions**: Sagarism
+- **Ethnic Groups**: Central Tribesmen
+- **Denonym**: Central Water Tribesman/Tribeswoman
 - **Government**: Tribal cheifdom
-- **Head of State & Government**: Tribal Chief
-- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — present), Water Tribe Civil War (171 AG)
+- **Head of State & Government**: Chief
+- **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG), Water Tribe Civil War (171 AG)
 - **Foundation/Establishment**: c. 1000 BG
+- **Dissolved/Collapsed**: 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 43,500
 - **Population**: 
@@ -592,6 +614,8 @@
 - **Official Name**: United Republic of Nations
 - **Capital**: Republic City
 - **Largest City**: Republic City
+- **Ethnic Groups**: Fire Nationals, Earth Kingdomers, Air Acolytes, Water Tribesmen
+- **Denonym**: Republicans
 - **Government**: 
   - Unitary presidential representative democractic republic with tones of plutocracy
   - Unitary directional plutocratic corporatocratic republic (formerly)
@@ -599,8 +623,9 @@
 - **Head of Government**: President; United Republic Council (formerly)
 - **Legislature**: United Republic Council
 - **Military**: United Forces
-- **Historical Era**: Era of Aang & Xiang Dai (12 BG — 153 AG), Era of Korra & Kiyoteru (153 AG — present)
+- **Historical Era**: Era of Aang & Xiang Dai (12 BG — 153 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
 - **Foundation/Establishment**: 110 AG
+- **Dissolved/Collapsed**: 200 AG
 - **Area**: 
   - **Total** ($\text{km}^2$): 27,847.38
 - **Population**: 
