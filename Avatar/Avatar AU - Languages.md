@@ -250,6 +250,19 @@
 - བཀའ་བསྡུ། — religious council
 - དགེ་རྒན — teacher
 - སློབ་དཔོན — shifu, martial arts instructor
+- ཡིན་ — to be
+- ཡོད་ — to exist, be located, or have
+- བྱེད་ — to do, make, or perform
+- འགྲོ་ — to go
+- ཡོང་ — to come
+- ཟ་ — to eat
+- འཐུང་ — to drink
+- འབྲི་ — to write
+- ཤེས་ — to know
+- དྲན་ — to remember or be mindful of
+- མཐོང་ — to see
+- ལྟ་ — to watch or look at
+- དགོས་ — to want
 
 ### Erahinta
 - Erahinta is the largest branch of the Erahitic languages, which are a branch of the Erahi-Arimonda family. Most Erahinta varieties have four lexical tones, alongside unstressed syllables commonly described as having a neutral tone.
@@ -262,6 +275,9 @@
 - Now, we get to the point where the family diverges into multiple branches, all having Middle Erahinta as their last common ancestor.
   - **Middle Erahinta to Modern Erahinta**: From the Hou-Ting dynasty onwards, northern dialects experienced rapid phonological leveling that produced Modern Standard Erahinta. Ancestral Tongue's voiced obstruents (*b, *d, *g, *dz) had survived intact into Middle Erahinta, naturally depressing the pitch of following vowels. When northern dialects devoiced all voiced obstruents, that pitch difference became phonemic: the Level tone split into high-level yīnpíng (from voiceless initials) and rising yángpíng (from voiced initials). Voiced obstruents in the Rising tone shifted into the Departing tone, yielding Erahinta's four-tone system. Final -p, -t, -k disappeared completely, scattering Entering tone words across the remaining tones. Final -m merged into -n, leaving Erahinta with only two permissible syllable codas (-n and -ŋ). Later, velars (k, kʰ, x) and alveolar sibilants (ts, tsʰ, s) palatalized before high front vowels (i, y), creating the modern alveolo-palatal series (j, q, x in Pinyin). Losing prefixes, clusters, and stop codas generated massive homophony. To keep words distinct, Erahinta paired monosyllabic roots into disyllabic compounds. With Ancestral Tongue's case suffixes and verbal affixes gone, grammar relied on word order and grammaticalized serial verbs: Ancestral Tongue's serial verb constructions evolved into aspect markers like -le (from a verb meaning "to finish") and object-fronting coverbs like bǎ ("to grasp"), while optional Ancestral Tongue mensural nouns solidified into obligatory numeral classifiers.
   - **Middle Erahinta to Gaolinguese**: Following the southward migrations of Erahitic speakers, Gaoling dialects diverged from northern Erahinta varieties along two defining lines: tonal splitting and coda conservatism. In Middle Erahinta, initial stops and fricatives still contrasted voiced (*b, *d, *g, *z) against voiceless (*p, *t, *k, *s). When Gaolinguese devoiced its initial obstruents, voiced initials merged with voiceless ones (typically becoming aspirated in the level tone and unaspirated elsewhere). Because voiced consonants naturally lower vocal fold vibration, syllables that once began with a voiced consonant split into a lower pitch register (Yang), while historically voiceless initials remained in the upper register (Yin). This split doubled Middle Erahinta's four tonal categories into Gaolinguese's classic six contour tones (plus three checked tones on -p, -t, -k syllables). While Erahinta deleted all final stops (-p, -t, -k) and merged -m into -n, Gaolinguese kept all six Ancestral Tongue coda consonants intact (-p, -t, -k, -m, -n, -ŋ). A Gaolinguese speaker saying 三 or 食 still pronounces the exact bilabial nasal or velar stop coda that closed the syllable four thousand years earlier. Ancestral Tongue's serial verb constructions completed their transformation into Gaolinguese's post-verbal aspect suffixes. Verbs meaning "finish," "pass," and "arrive" attached directly after main verbs to mark completion and experience, producing modern forms like 食咗 and 去過.
+  - **Old Erahinta to Old Jingyian**: Cut off from the northern plains before Middle Erahinta innovations took hold, Old Jingyian underwent tonogenesis directly from Old Erahinta laryngeal and suffixal codas. Open syllables and plain sonorant codas (*-m, *-n, *-ŋ, *-r) yielded the Ping (Level) tone. Ancestral Tongue's syllable-final glottal stop (*-ʔ) creaked the preceding vowel and dropped, producing the Shang (Rising) tone. Ancestral Tongue's final *-h and perfective/causative *-s suffix merged into post-coda *-s > *-h, creating the Qu (Departing) tone. Syllables ending in voiceless stops (*-p, *-t, *-k) formed the checked Ru (Entering) tone. Ancestral Tongue's voicing contrast in initial obstruents (*b, *d, *g vs. *p, *t, *k) split all four tones into a high Yin register (voiceless initials) and a low Yang register (voiced initials), establishing an eight-tone system before voiced stops devoiced. Unlike Mandarin, Old Jingyian resisted dentilabialization (keeping Ancestral Tongue bilabials *p, *b intact before rounded vowels instead of shifting them to f-) and resisted velar palatalization (keeping *k, *g as velars before front vowels). Where Old Erahinta retained a unstressed prefix from Ancestral Tongue (*m- or *s-), the following root initial weakened intervocalically into Old Jingyian's characteristic softened stops (*-p, *-t, *-k), which later lenited to fricatives, liquids, or zero in Modern Jingyian.
+    - **Old Jingyian to Modern Jingyian**: Old Jingyian developed three radical phonological processes that define Modern Jingyian today: Lingering laryngeal tension from Ancestral Tongue *-h/*-s and glottalized codas caused vowels to split by tone. Under high, unconstricted tones (Yin Ping, Yang Ping, Yin Shang), close vowels (i, u, y) remained high. Under glottalized or contour tones (Yin Qu, Yang Qu, Yin Ru), they lowered into diphthongs (ei, ou, øy), while mid vowels (e, o, ø) opened to (a, ɔ, œ). Inside compound words and phrases, non-initial syllables undergo systematic intervocalic lenition: labial stops (p, pʰ) soften to [β], alveolar stops and sibilants (t, tʰ, s, ts, tsʰ) soften to [l] or [ʒ], and velars (k, kʰ, h) soften to [ɣ] or drop completely. Ancestral Tongue's varied coda consonants (*-m, *-n, *-ŋ, *-p, *-t, *-k, *-r) collapsed entirely into two segments in Modern Jingyian: all nasals merged into -ŋ, and all oral stops merged into a single glottal stop -ʔ, returning the syllable coda full circle to Ancestral Tongue's glottal stop.
+  - **Middle Erahinta to Omashuan**: Unlike Erahinta, which devoiced all Middle Erahinta voiced obstruents (*b > p/pʰ), Omashuanpreserved the original Ancestral Tongue/Middle Erahinta three-way split (*p vs. *pʰ vs. *b). In modern Omashuan, voiced stops and fricatives (/b, d, g, v, z, dz, ɦ/) are pronounced with breathy or slack voice utterance-initially and modal voicing between vowels. All three Middle Erahinta oral stop codas (*-p, *-t, *-k) neutralized into a single glottal stop (-ʔ), preserving the checked Rù syllable structure that Erahinta lost entirely. Final nasals (*-m, *-n, *-ŋ) merged into velar -ŋ or dropped after nasalizing and fronting the preceding vowel (turning Middle Erahinta *an into Omashuan /ø/ or /ẽ/). Lost codas and medial glides triggered widespread vowel splitting, expanding the six-vowel Ancestral Tongue system into over a dozen Omashuan monophthongs, including front rounded /y/ and /ø/. Omashuan collapsed the eight Middle Erahinta tone categories into five isolated citation tones, then subordinated syllable tones to phonological words. Inside compounds and phrases, the tone of the initial syllable spreads rightward across all subsequent syllables, turning lexical tone into a word-level pitch-accent system. All remnants of Ancestral Tongue root ablaut, split-ergative case suffixes, and preverbal pronominal clitics vanished. Grammatical roles rely strictly on SVO order, disyllabic compounding, and analytic function words. The Ancestral Tongue serial-verb mechanism survived in new grammaticalized forms: postverbal ləʔ (了) for perfective aspect, ku (过) for experiential aspect, preverbal nɔ (拿) for object fronting (performing the role of Erahinta bǎ), and pəʔ (拨) for passive and dative marking. Ancestral Tongue's transnumeral nouns and optional unit nouns crystallized into an obligatory numeral classifier system anchored by the general classifier kəʔ (个). In the pronominal system, Ancestral Tongue 1SG ergative *ŋa survived directly as Omashuan ŋu (我, retaining the initial velar nasal that Erahinta lost in wǒ), while 2SG was replaced by the polite noun nɔŋ (侬, originally "person") and 3SG by the distal demonstrative ɦi (伊).
 
 #### Phonology
 - The phonology of Standard Erahinta has historically derived from the Ba Sing Se dialect. However, pronunciation varies widely among speakers, who may introduce elements of their local varieties. Television and radio announcers are chosen for their ability to affect a standard accent. The sound system has not only segments—i.e. vowels and consonants—but also tones, and each syllable has one. In addition to the four main tones, there is a neutral tone that appears on weak syllables.
@@ -288,81 +304,228 @@ Person | Singular | | Plural | |
 * 咱们 / 咱們 is mainly used by northern speakers.
 
 #### Vocabulary
-- 學生 — disciple
-    - Erahinta: xuéshēng /ɕy̯ɛ³⁵ ʂɤŋ³/
-    - Gaolinguese: hok6 saang1 /hɔːk̚² saːŋ⁵⁵/
-- 媽 — mother
-  - Erahinta: mā /ma˥/
-  - Gaolinguese: maa1 /maː˥/
-- 爸 — father
-  - Erahinta: bà /pa̠⁵¹/
-  - Gaolinguese: baa1 /pɑː⁵⁵/
-- 空氣 - air, wind
-  - Erahinta: kōngqì /kʰʊŋ⁵⁵ t͡ɕʰi⁵¹/
-  - Gaolinguese: hung1 hei3 /hʊŋ⁵⁵ hei̯³³/
-- 地 - land, earth
-  - Erahinta: dì /ti⁵¹/
-  - Gaolinguse: dei6 /tei̯²²/
+- 弟子 — disciple
+  - Erahinta: dìzǐ /ti⁵¹ tsɿ²¹⁴/
+  - Gaolinguese: dai6 zi2 /tɐi²² tsiː³⁵/
+  - Jingyian: dâi-cṳ̄ /tai²⁴² tsy³³/
+  - Omashuan: di6 tsy5 /di²³ tsɿ³⁴/
+- 母親 — mother
+  - Erahinta: mǔqīn /mu²¹⁴ tɕʰin⁵⁵/
+  - Gaolinguese: mou5 can1 /mou¹³ tsʰɐn⁵⁵/
+  - Jingyian: mū-chĭng /mu³³ tsʰiŋ⁵⁵/
+  - Omashuan: mu6 chin1 /mu²³ tɕʰin⁵³/
+- 父親 — father
+  - Erahinta: fùqīn /fu⁵¹ tɕʰin⁵⁵/
+  - Gaolinguese: fu6 can1 /fuː²² tsʰɐn⁵⁵/
+  - Jingyian: hô-chĭng /hou²⁴² tsʰiŋ⁵⁵/
+  - Omashuan: vu6 chin1 /vu²³ tɕʰin⁵³/
+- 風 — air, wind
+  - Erahinta: fēng /fəŋ⁵⁵/
+  - Gaolinguese: fung1 /fʊŋ⁵⁵/
+  - Jingyian: hŭng /huŋ⁵⁵/
+  - Omashuan: fon1 /foŋ⁵³/
+- 水 — water
+  - Erahinta: shuǐ /ʂweɪ²¹⁴/
+  - Gaolinguese: seoi2 /sɵy³⁵/
+  - Jingyian: cūi /tsui³³/
+  - Omashuan: sy5 /sɿ³⁴/
+- 土地 — land, earth
+  - Erahinta: tǔdì /tʰu²¹⁴ ti⁵¹/
+  - Gaolinguese: tou2 dei6 /tʰou³⁵ tei²²/
+  - Jingyian: tū-dê /tʰu³³ tei²⁴²/
+  - Omashuan: thu5 di6 /tʰu³⁴ di²³/
 - 火 — fire
   - Erahinta: huǒ /xwɔ²¹⁴/
   - Gaolinguese: fo2 /fɔː³⁵/
-- 水 — water
-  - Erahinta: shuǐ /ʂweɪ̯²¹⁴/
-  - Gaolinguese: seoi2 /sɵy̯³⁵/
-- 遊牧 — nomad
-  - Erahinta: yóumù /joʊ̯³⁵ mu⁵¹/
-  - Gaolinguese: jau4 muk6 /jɐu̯²¹ mʊk̚²/
-- 輔祭 - acolyte, deacon
-  - Erahinta: fǔjì /fu²¹⁴⁻²¹ t͡ɕi⁵¹/
-  - Gaolinguese: fu6 zai3 /fuː²² t͡sɐi̯³³/
+  - Jingyian: huōi /huoi³³/
+  - Omashuan: hu5 /hu³⁴/
+- 牧民 — nomad
+  - Erahinta: mùmín /mu⁵¹ min³⁵/
+  - Gaolinguese: muk6 man4 /mʊk̚² mɐn²¹/
+  - Jingyian: mŭk-mìng /muʔ⁵ miŋ⁵³/
+  - Omashuan: moh8 min6 /moʔ¹² min²³/
+  - 女牧民 — female nomad
+    - Erahinta: nǚ mùmín /ny²¹⁴ mu⁵¹ min³⁵/
+    - Gaolinguese: neoi5 muk6 man4 /nɵy¹³ mʊk̚² mɐn²¹/
+    - Jingyian: nṳ̄-mŭk-mìng /ny³³ muʔ⁵ miŋ⁵³/
+    - Omashuan: nyu6 moh8 min6 /ɲy²³ moʔ¹² min²³/
+- 沙彌 — acolyte
+  - Erahinta: shāmí /ʂa⁵⁵ mi³⁵/
+  - Gaolinguese: saa1 nei4 /saː⁵⁵ nei²¹/
+  - Jingyian: să-nì /sa⁵⁵ ni⁵³/
+  - Omashuan: so1 mi6 /so⁵³ mi²³/
+- 部落 — tribe
+  - Erahinta: bùluò /pu⁵¹ lwɔ⁵¹/
+  - Gaolinguese: bou6 lok6 /pou²² lɔːk̚²/
+  - Jingyian: buô-lŏk /puo²⁴² loʔ⁵/
+  - Omashuan: bu6 loh8 /bu²³ loʔ¹²/
 - 王國 — kingdom, empire
   - Erahinta: wángguó /wɑŋ³⁵ kwɔ³⁵/
   - Gaolinguese: wong4 gwok3 /wɔːŋ²¹ kʷɔːk̚³/
-- 國 — nation, country
-  - Erahinta: guó /kwɔ³⁵/
-  - Gaolinguese: gwok3 /kʷɔːk̚³/
-- 王 — king
-  - Erahinta: wáng /wɑŋ³⁵/
-  - Gaolinguese: wong4 /wɔːŋ²¹/
-- 部落 — tribe
-  - Erahinta: bùluò /pu⁵¹ lu̯ɔ⁵¹/
-  - Gaolinguese: bou6 lok6 /pou̯²² lɔːk̚²/
-- 上師 — lama, guru
-  - Erahinta: shàngshī /ʂɑŋ˥˩ ʂɻ̩˥/
-  - Gaolinguese: soeng6 si1 /sœːŋ˨ siː˥/
+  - Jingyian: uòng-guók /uoŋ⁵³ kuoʔ²⁴/
+  - Omashuan: waon6 kueh7 /wɑ̃²³ kwəʔ⁵⁵/
+- 國家 — country, nation
+  - Erahinta: guójiā /kwɔ³⁵ tɕja⁵⁵/
+  - Gaolinguese: gwok3 gaa1 /kʷɔːk̚³ kaː⁵⁵/
+  - Jingyian: guók-gă /kuoʔ²⁴ ka⁵⁵/
+  - Omashuan: kueh7 ka1 /kwəʔ⁵⁵ ka⁵³/
+- 喇嘛 — lama, guru
+  - Erahinta: lǎma /la²¹⁴ ma/
+  - Gaolinguese: laa1 maa1 /laː⁵⁵ maː⁵⁵/
+  - Jingyian: lā-mā /la³³ ma³³/
+  - Omashuan: la1 ma1 /la⁵³ ma⁵³/
 - 僧人 — monk
-  - Erahinta: sēngrén /səŋ˥ ɻən˧˥/
-  - Gaolinguese: zang1 jan4 /tsɐŋ˥ jɐn˨˩/
-- 尼姑 — female monk, nun
-  - Erahinta: nígū /ni˧˥ ku˥/
-  - Gaolinguese: nei4 gu1 /nei˨˩ kuː˥/
-- 長老 — elder
-  - Erahinta: zhǎnglǎo /ʈʂɑŋ˨˩˦ lɑʊ˨˩˦/
-  - Gaolinguese: zoeng2 lou5 /tsœːŋ˧˥ lou˩˧/
-- 同盟 — alliance, league, union
-  - Erahinta: tóngméng /tʰʊŋ˧˥ məŋ˧˥/
-  - Gaolinguese: tung4 mang4 /tʰʊŋ˨˩ mɐŋ˨˩/
+  - Erahinta: sēngrén /səŋ⁵⁵ ɻən³⁵/
+  - Gaolinguese: zang1 jan4 /tsɐŋ⁵⁵ jɐn²¹/
+  - Jingyian: cĕng-nèng /tsɛŋ⁵⁵ neiŋ⁵³/
+  - Omashuan: sen1 nyin6 /sən⁵³ ɲin²³/
+  - 尼姑 — female monk; nun; aunt
+    - Erahinta: nígū /ni³⁵ ku⁵⁵/
+    - Gaolinguese: nei4 gu1 /nei²¹ kuː⁵⁵/
+    - Jingyian: nì-gŭ /ni⁵³ ku⁵⁵/
+    - Omashuan: nyi6 ku1 /ɲi²³ ku⁵³/
+- 長者 — old; older; elder
+  - Erahinta: zhǎngzhě /ʈʂɑŋ²¹⁴ ʈʂɤ²¹⁴/
+  - Gaolinguese: zoeng2 ze2 /tsœːŋ³⁵ tsɛː³⁵/
+  - Jingyian: diōng-ciā /tyoŋ³³ tsia³³/
+  - Omashuan: tsan5 tse5 /tsã³⁴ tse³⁴/
+- 妙音 — female given name; singer; goddess of learning
+  - Erahinta: miàoyīn /mjɑʊ⁵¹ in⁵⁵/
+  - Gaolinguese: miu6 jam1 /miːu²² jɐm⁵⁵/
+  - Jingyian: miêu-ĭng /mieu²⁴² iŋ⁵⁵/
+  - Omashuan: miau6 in1 /miɔ²³ in⁵³/
+- 韻 — melodiousness; voice; melody; tone; vowel
+  - Erahinta: yùn /yn⁵¹/
+  - Gaolinguese: wan6 /wɐn²²/
+  - Jingyian: ông /ouŋ²⁴²/
+  - Omashuan: yun6 /yn²³/
+- 具 — possessing; having; subject to
+  - Erahinta: jù /tɕy⁵¹/
+  - Gaolinguese: geoi6 /kɵy²²/
+  - Jingyian: gê̤ṳ /køy²⁴²/
+  - Omashuan: jiu6 /dʑy²³/
+- 威 — power; force; might
+  - Erahinta: wēi /weɪ⁵⁵/
+  - Gaolinguese: wai1 /wɐi⁵⁵/
+  - Jingyian: ŭi /ui⁵⁵/
+  - Omashuan: ue1 /we⁵³/
+- 大 — great; big; large
+  - Erahinta: dà /ta⁵¹/
+  - Gaolinguese: daai6 /taːi²²/
+  - Jingyian: duâi /tuai²⁴²/
+  - Omashuan: da6 /da²³/
+- 大威 — male given name; great power
+  - Erahinta: dàwēi /ta⁵¹ weɪ⁵⁵/
+  - Gaolinguese: daai6 wai1 /taːi²² wɐi⁵⁵/
+  - Jingyian: dâi-ŭi /tai²⁴² ui⁵⁵/
+  - Omashuan: da6 ue1 /da²³ we⁵³/
+- 聯盟 — alliance; league; union
+  - Erahinta: liánméng /ljɛn³⁵ məŋ³⁵/
+  - Gaolinguese: lyun4 mang4 /lyːn²¹ mɐŋ²¹/
+  - Jingyian: lièng-mèng /lieŋ⁵³ mɛŋ⁵³/
+  - Omashuan: li6 man6 /li²³ mã²³/
 - 主權 — sovereignty
-  - Erahinta: zhǔquán /ʈʂu˨˩˦ tɕʰyɛn˧˥/
-  - Gaolinguese: zyu2 kyun4 /tsyː˧˥ kʰyːn˨˩/
-- 獨立 — independence, freedom
-  - Erahinta: dúlì /tu˧˥ li˥˩/
-  - Gaolinguese: duk6 laap6 /tʊk̚˨ laːp̚˨/
-- 議會 — general council; assembly
-  - Erahinta: yìhuì /i˥˩ xweɪ˥˩/
-  - Gaolinguese: ji5 wui2 /jiː˩˧ wuːi˧˥/
-- 部 — council; ministry
-  - Erahinta: bù /pu˥˩/
-  - Gaolinguese: bou6 /pou˨/
+  - Erahinta: zhǔquán /ʈʂu²¹⁴ tɕʰɥɛn³⁵/
+  - Gaolinguese: zyu2 kyun4 /tsyː³⁵ kʰyːn²¹/
+  - Jingyian: ciō-guòng /tsyo³³ kuoŋ⁵³/
+  - Omashuan: tsy5 joe6 /tsɿ³⁴ dʑø²³/
+- 獨立 — freedom; independence
+  - Erahinta: dúlì /tu³⁵ li⁵¹/
+  - Gaolinguese: duk6 laap6 /tʊk̚² laːp̚²/
+  - Jingyian: dŭk-lĭk /tuʔ⁵ liʔ⁵/
+  - Omashuan: doh8 lih8 /doʔ¹² liɪʔ¹²/
+- 大會 — general council; assembly
+  - Erahinta: dàhuì /ta⁵¹ xweɪ⁵¹/
+  - Gaolinguese: daai6 wui2 /taːi²² wuːi³⁵/
+  - Jingyian: dâi-huôi /tai²⁴² huoi²⁴²/
+  - Omashuan: da6 we6 /da²³ we²³/
+- 部會 — council; ministry
+  - Erahinta: bùhuì /pu⁵¹ xweɪ⁵¹/
+  - Gaolinguese: bou6 wui2 /pou²² wuːi³⁵/
+  - Jingyian: buô-huôi /puo²⁴² huoi²⁴²/
+  - Omashuan: bu6 we6 /bu²³ we²³/
 - 內閣 — cabinet
-  - Erahinta: nèigé /neɪ˥˩ kɤ˧˥/
-  - Gaolinguese: noi6 gok3 /nɔːi˨ kɔːk̚˧/
+  - Erahinta: nèigé /neɪ⁵¹ kɤ³⁵/
+  - Gaolinguese: noi6 gok3 /nɔːi²² kɔːk̚³/
+  - Jingyian: nô̤i-góh /nøy²⁴² kɔʔ²⁴/
+  - Omashuan: ne6 koh7 /ne²³ koʔ⁵⁵/
 - 結集 — religious council
-  - Erahinta: jiéjí /tɕjɛ˧˥ tɕi˧˥/
-  - Gaolinguese: git3 zaap6 /kiːt̚˧ tsaːp̚˨/
+  - Erahinta: jiéjí /tɕjɛ³⁵ tɕi³⁵/
+  - Gaolinguese: git3 zaap6 /kiːt̚³ tsaːp̚²/
+  - Jingyian: giék-cĭk /kieʔ²⁴ tsiʔ⁵/
+  - Omashuan: cih7 zih8 /tɕiɪʔ⁵⁵ ziɪʔ¹²/
 - 老師 — teacher
-  - Erahinta: lǎoshī /lɑʊ˨˩˦ ʂɻ̩˥/
-  - Gaolinguese: lou5 si1 /lou˩˧ siː˥/
+  - Erahinta: lǎoshī /lɑʊ²¹⁴ ʂʅ⁵⁵/
+  - Gaolinguese: lou5 si1 /lou¹³ siː⁵⁵/
+  - Jingyian: lō̤-sṳ̆ /lɔ³³ sy⁵⁵/
+  - Omashuan: lau6 sy1 /lɔ²³ sɿ⁵³/
 - 師父 — shifu, martial arts instructor
-  - Erahinta: shīfu /ʂɻ̩˥ fu/
-  - Gaolinguese: si1 fu2 /siː˥ fuː˧˥/
+  - Erahinta: shīfu /ʂʅ⁵⁵ fu/
+  - Gaolinguese: si1 fu2 /siː⁵⁵ fuː³⁵/
+  - Jingyian: sṳ̆-hô /sy⁵⁵ hou²⁴²/
+  - Omashuan: sy1 vu6 /sɿ⁵³ vu²³/
+- 是 — to be
+  - Erahinta: shì /ʂʅ⁵¹/
+  - Gaolinguese: si6 /siː²²/
+  - Jingyian: sê /sei²⁴²/
+  - Omashuan: zy6 /zɿ²³/
+- 有 — to exist, be located, or have
+  - Erahinta: yǒu /joʊ²¹⁴/
+  - Gaolinguese: jau5 /jɐu¹³/
+  - Jingyian: ō̤ /ɔ³³/
+  - Omashuan: yeu6 /jɤ²³/
+- 做 — to do, make, or perform
+  - Erahinta: zuò /tswɔ⁵¹/
+  - Gaolinguese: zou6 /tsou²²/
+  - Jingyian: có̤ /tsɔ²¹³/
+  - Omashuan: tsu5 /tsu³⁴/
+- 去 — to go
+  - Erahinta: qù /tɕʰy⁵¹/
+  - Gaolinguese: heoi3 /hɵy³³/
+  - Jingyian: kó̤ /kʰɔ²¹³/
+  - Omashuan: chi5 /tɕʰi³⁴/
+- 來 — to come
+  - Erahinta: lái /laɪ³⁵/
+  - Gaolinguese: loi4 /lɔːi²¹/
+  - Jingyian: lì /li⁵³/
+  - Omashuan: le6 /le²³/
+- 吃 — to eat
+  - Erahinta: chī /ʈʂʰʅ⁵⁵/
+  - Gaolinguese: hek3 /hɛːk̚³/
+  - Jingyian: kiék /kʰieʔ²⁴/
+  - Omashuan: chih7 /tɕʰiɪʔ⁵⁵/
+- 飲 — to drink
+  - Erahinta: yǐn /in²¹⁴/
+  - Gaolinguese: jam2 /jɐm³⁵/
+  - Jingyian: īng /iŋ³³/
+  - Omashuan: in5 /in³⁴/
+- 寫 — to write
+  - Erahinta: xiě /ɕjɛ²¹⁴/
+  - Gaolinguese: se2 /sɛː³⁵/
+  - Jingyian: siā /sia³³/
+  - Omashuan: sia5 /ɕia³⁴/
+- 知道 — to know
+  - Erahinta: zhīdào /ʈʂʅ⁵⁵ tɑʊ⁵¹/
+  - Gaolinguese: zi1 dou6 /tsiː⁵⁵ tou²²/
+  - Jingyian: dĭ-dô̤ /ti⁵⁵ tɔ²⁴²/
+  - Omashuan: tsy1 dau6 /tsɿ⁵³ dɔ²³/
+- 念 — to remember or be mindful of
+  - Erahinta: niàn /njɛn⁵¹/
+  - Gaolinguese: nim6 /niːm²²/
+  - Jingyian: niêng /nieŋ²⁴²/
+  - Omashuan: nyan6 /ɲiã²³/
+- 看見 — to see
+  - Erahinta: kànjiàn /kʰan⁵¹ tɕjɛn⁵¹/
+  - Gaolinguese: hon3 gin3 /hɔːn³³ kiːn³³/
+  - Jingyian: káng-giéng /kʰaŋ²¹³ kieŋ²¹³/
+  - Omashuan: khoe5 cie5 /kʰø³⁴ tɕi³⁴/
+- 看 — to watch or look at
+  - Erahinta: kàn /kʰan⁵¹/
+  - Gaolinguese: hon3 /hɔːn³³/
+  - Jingyian: káng /kʰaŋ²¹³/
+  - Omashuan: khoe5 /kʰø³⁴/
+- 要 — to want
+  - Erahinta: yào /jɑʊ⁵¹/
+  - Gaolinguese: jiu3 /jiːu³³/
+  - Jingyian: iéu /ieu²¹³/
+  - Omashuan: iau5 /iɔ³⁴/

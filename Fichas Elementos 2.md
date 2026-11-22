@@ -30,9 +30,9 @@
 - **Atomic Radius**: $135$ $\text{pm}$
 - **Covalent Radius**: $122 \pm 3$ $\text{pm}$
 - **Van der Waals Radius**: $187$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://en.wikipedia.org/wiki/File:31_(Ga_I)_NIST_ASD_emission_spectrum.png)
+- **Spectrum Lines**: ![alt text](https://en.wikipedia.org/wiki/File:31_(Ga_I)_NIST_ASD_emission_spectrum.png)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**: base-centered orthorhombic (oS8) ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Base-centered_orthorhombic.svg/120px-Base-centered_orthorhombic.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Crystal Structure**: base-centered orthorhombic (oS8) ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Base-centered_orthorhombic.svg/120px-Base-centered_orthorhombic.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Lattice Constants**: $a = 452.05$ $\text{pm}$, $b = 766.25$ $\text{pm}$, $c = 452.66$ $\text{pm}$ (at $20$ $\text{ªC}$)
 - **Thermal Expansion**: $20.5 \times 10^{-6}$ $\text{K}$ (at $20$ $\text{ºC}$)
 - **Thermal Conductivity**: $40.6$ $\text{W/(m•K)}$

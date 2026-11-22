@@ -51,9 +51,9 @@
 - **Atomic Radius**: $151$ $\text{pm}$ (empirical)
 - **Covalent Radius**: $132 \pm 3$ $\text{pm}$
 - **Van der Waals Radius**: $155$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/80_%28Hg_I%29_NIST_ASD_emission_spectrum.png/330px-80_%28Hg_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Spectrum Lines**: ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/80_%28Hg_I%29_NIST_ASD_emission_spectrum.png/330px-80_%28Hg_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**: rhombohedral (hR1) ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Rhombohedral.svg/60px-Rhombohedral.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Crystal Structure**: rhombohedral (hR1) ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Rhombohedral.svg/60px-Rhombohedral.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Lattice Constants**: $\alpha_{n} = 301.06$ $\text{pm}$, $a = 70.529º$ $\text{pm}$, $a_{h} = 347.64$ $\text{pm}$, $c = 673.20$ $\text{pm}$ (at triple point)
 - **Thermal Expansion**: $60.4 \times 10^{-5}$ $\text{K}^{-1}$ (at $25$ $\text{ºC}$)
 - **Thermal Conductivity**: $8.30$ $\text{W/(m•K)}$
@@ -145,9 +145,9 @@
 - **Atomic Radius**: $170$ $\text{pm}$ (empirical)
 - **Covalent Radius**: $145 \pm 7$ $\text{pm}$
 - **Van der Waals Radius**: $196$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/81_%28Tl_I%29_NIST_ASD_emission_spectrum.png/1920px-81_%28Tl_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- **Spectrum Lines**: ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/81_%28Tl_I%29_NIST_ASD_emission_spectrum.png/1920px-81_%28Tl_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**: hexagonal close-packed (hcp) (hP2) ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hexagonal_close_packed.svg/250px-Hexagonal_close_packed.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Crystal Structure**: hexagonal close-packed (hcp) (hP2) ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hexagonal_close_packed.svg/250px-Hexagonal_close_packed.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Lattice Constants**: $a = 345.66$ $\text{pm}$, $c = 552.52$ $\text{pm}$ (at $20$ $\text{ªC}$)
 - **Thermal Expansion**: $2.99 \times 10^{-8}$ $\text{m}^{-1}$ (at $25$ $\text{ºC}$)
 - **Thermal Conductivity**: $46.1$ $\text{W/(m•K)}$

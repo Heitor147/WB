@@ -322,9 +322,9 @@
 - **Atomic Radius**: $112$ $\text{pm}$ (empirical)
 - **Covalent Radius**: $96 \pm 3$ $\text{pm}$
 - **Van der Waals Radius**: $153$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/4_%28Be_I%29_NIST_ASD_emission_spectrum.png/960px-4_%28Be_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Spectrum Lines**: ![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/4_%28Be_I%29_NIST_ASD_emission_spectrum.png/960px-4_%28Be_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**: hexagonal close-packed (hcp) (hP2) ![alt-text](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Hexagonal_close_packed.svg/120px-Hexagonal_close_packed.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Crystal Structure**: hexagonal close-packed (hcp) (hP2) ![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Hexagonal_close_packed.svg/120px-Hexagonal_close_packed.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Lattice Constants**: $a = 228.60$ $\text{pm}$, $c = 358.42$ $\text{pm}$ (at $20$ $\text{ºC}$)
 - **Thermal Expansion**: $10.98 \times 10^{-6}$ $\text{K}^{-1}$ (at $20$ $\text{ºC}$)
 - **Thermal Conductivity**: $200$ $\text{W/(m•K)}$
@@ -407,9 +407,9 @@
 - **Atomic Radius**: $90$ $\text{pm}$ (empirical)
 - **Covalent Radius**: $84 \pm 3$ $\text{pm}$
 - **Van der Waals Radius**: $192$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5_%28B_I%29_NIST_ASD_emission_spectrum.png/960px-5_%28B_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Spectrum Lines**: ![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5_%28B_I%29_NIST_ASD_emission_spectrum.png/960px-5_%28B_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**: rhombohedral ![alt-text](https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Rhombohedral.svg/120px-Rhombohedral.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Crystal Structure**: rhombohedral ![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Rhombohedral.svg/120px-Rhombohedral.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Thermal Expansion**: $5$-$7 \times 10^{-6}$ $\text{K}^{-1}$ (at $20$ $\text{ºC}$)
 - **Thermal Conductivity**: $27.4$ $\text{W/(m•K)}$
 - **Electrical Resistivity**: $~10^6$ $\text{n}\Omega•\text{m}$ (at $20$ $\text{ºC}$)
@@ -476,9 +476,9 @@
   3. $4620.5$ $\text{kJ/mol}$
 - **Covalent Radius**: $\text{sp}^3$: $77$ $\text{pm}$; $\text{sp}^2$: $73$ $\text{pm}$; $\text{sp}$: $69$ $\text{pm}$
 - **Van der Waals Radius**: $170$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://upload.wikimedia.org/wikipedia/commons/5/5d/6_%28C_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
+- **Spectrum Lines**: ![alt text](https://upload.wikimedia.org/wikipedia/commons/5/5d/6_%28C_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**: graphite: simple hexagonal (hP4) ![alt-text](https://upload.wikimedia.org/wikipedia/commons/c/c2/Hexagonal.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original); diamond: face-centered diamond-cubic (cF8) ![alt-text](https://upload.wikimedia.org/wikipedia/commons/1/1d/Diamond_cubic_crystal_structure.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
+- **Crystal Structure**: graphite: simple hexagonal (hP4) ![alt text](https://upload.wikimedia.org/wikipedia/commons/c/c2/Hexagonal.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original); diamond: face-centered diamond-cubic (cF8) ![alt text](https://upload.wikimedia.org/wikipedia/commons/1/1d/Diamond_cubic_crystal_structure.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
 - **Lattice Constants**: graphite: $a = 246.14$ $\text{pm}$, $c = 670.94$ $\text{pm}$ (at $20$ $\text{°C}$); diamond: $a = 356.707$ $\text{pm}$ (at $20$ $\text{°C}$)
 - **Thermal Expansion**: diamond: $0.8  \times 10^{-6}$ $\text{K}^{-1}$ (at $25$ $\text{ºC}$)
 - **Thermal Conductivity**: graphite: $119-165$ $\text{W/(m•K)}$; diamond: $900-2300$ $\text{W/(m•K)}$
@@ -567,9 +567,9 @@
   3. $4578.1$ $\text{kJ/mol}$
 - **Covalent Radius**: $71 \pm 1$ $\text{pm}$
 - **Van der Waals Radius**: $155$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/7_%28N_I%29_NIST_ASD_emission_spectrum.png/960px-7_%28N_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Spectrum Lines**: ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/7_%28N_I%29_NIST_ASD_emission_spectrum.png/960px-7_%28N_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**: hexagonal (hP4) ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Hexagonal.svg/120px-Hexagonal.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Crystal Structure**: hexagonal (hP4) ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Hexagonal.svg/120px-Hexagonal.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Lattice Constants**: $a = 411.6$ $\text{pm}$, $c = 673.4$ $\text{pm}$ (at $20$ $\text{ºC}$)
 - **Thermal Conductivity**: $25.83 \times 10^{-3}$ $\text{W/(m•K)}$
 - **Magnetic Ordering**: Diamagnetic
@@ -649,9 +649,9 @@
   3. $5300.5$ $\text{kJ/mol}$
 - **Covalent Radius**: $66 \pm 2$ $\text{pm}$
 - **Van der Waals Radius**: $152$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/8_%28O_I%29_NIST_ASD_emission_spectrum.png/960px-8_%28O_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Spectrum Lines**: ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/8_%28O_I%29_NIST_ASD_emission_spectrum.png/960px-8_%28O_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**: cubic (cP16) ![alt-text]( https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Cubic.svg/120px-Cubic.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Crystal Structure**: cubic (cP16) ![alt text]( https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Cubic.svg/120px-Cubic.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Lattice Constants**: $a = 678.28$ $\text{pm}$ (at t.p.)
 - **Thermal Conductivity**: $26.58 \times 10^{-3}$ $\text{W/(m•K)}$
 - **Electrical Resistivity**: $$ $\text{n}\Omega•\text{m}$ (at $20$ $\text{ºC}$)
@@ -734,9 +734,9 @@
   3. $6147$ $\text{kJ/mol}$
 - **Covalent Radius**: $64$ $\text{pm}$
 - **Van der Waals Radius**: $135$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/9_%28F_I%29_NIST_ASD_emission_spectrum.png/960px-9_%28F_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Spectrum Lines**: ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/9_%28F_I%29_NIST_ASD_emission_spectrum.png/960px-9_%28F_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**:  cubic ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Cubic.svg/120px-Cubic.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Crystal Structure**:  cubic ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Cubic.svg/120px-Cubic.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Thermal Conductivity**: $0.02591$ $\text{W/(m•K)}$
 - **Magnetic Ordering**: Diamagnetic ($−1.2×10^{−4}$)
 - **CAS Number**: 7782-41-4
@@ -815,9 +815,9 @@
   3. $6122$ $\text{kJ/mol}$
 - **Covalent Radius**: $57$ $\text{pm}$
 - **Van der Waals Radius**: $154$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/10_%28Ne_I%29_NIST_ASD_emission_spectrum.png/960px-10_%28Ne_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Spectrum Lines**: ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/10_%28Ne_I%29_NIST_ASD_emission_spectrum.png/960px-10_%28Ne_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**:  face-centered cubic (fcc) (cF4) ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Cubic-face-centered.svg/120px-Cubic-face-centered.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Crystal Structure**:  face-centered cubic (fcc) (cF4) ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Cubic-face-centered.svg/120px-Cubic-face-centered.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Lattice Constants**: $a = 453.77$ $\text{pm} (at. t.p.)
 - **Thermal Conductivity**: $49.1 \times 10^{-3}$ $\text{W/(m•K)}$
 - **Magnetic Ordering**: Diamagnetic
@@ -884,9 +884,9 @@
 - **Atomic Radius**: $186$ $\text{pm}$ (empirical)
 - **Covalent Radius**: $166 \pm 9$ $\text{pm}$
 - **Van der Waals Radius**: $227$ $\text{pm}$
-- **Spectrum Lines**: ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/11_%28Na_I%29_NIST_ASD_emission_spectrum.png/960px-11_%28Na_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Spectrum Lines**: ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/11_%28Na_I%29_NIST_ASD_emission_spectrum.png/960px-11_%28Na_I%29_NIST_ASD_emission_spectrum.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Natural Ocorrence**: primordial
-- **Crystal Structure**: body-centered cubic (bcc) (cl2) ![alt-text](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cubic-body-centered.svg/120px-Cubic-body-centered.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+- **Crystal Structure**: body-centered cubic (bcc) (cl2) ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cubic-body-centered.svg/120px-Cubic-body-centered.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 - **Lattice Constants**: $a = 428.74$ $\text{pm}$ (at $20$ $\text{ºC}$)
 - **Thermal Expansion**: $69.91 \times 10^{-6	}$ $\text{K}$ (at $20$ $\text{ºC}$)
 - **Thermal Conductivity**: $142$ $\text{W/(m•K)}$
