@@ -555,7 +555,7 @@ Person | Singular | | Plural | |
 | Uvular | /q/ ↔ /ʁ/ |
 
 ### Ortohraphy
-![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Watanier.svg/1280px-Watanier.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Inuktitut.svg/1280px-Inuktitut.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 ### Grammar
 - Nouns (atiqausit) are the parts of speech that describe people, places, and things. Nouns are marked for number, case, and possession. Inuktut has three numbers; singular, dual, and plural. Inuktut has eight noun cases, all of which display various roles within the sentence.
