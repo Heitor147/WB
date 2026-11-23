@@ -7,6 +7,7 @@
   - **Acabrionic Family**: The family that originated the Acabri language and all languages related to it.
   - **Sunera-Watanier Family**
   - **Siwongian Family**
+- It is important to notice that the evolutionary process that gave origin to all those languages took thousands of years to take place, and many changes weren't exclusively caused by natural evolution, but some were also motivated by political, social, cultural, and even economic reasons. 
 
 ### Phonology
 - The Ancestral Tongue possessed a dense consonant inventory paired with a symmetrical six-vowel system governed by tongue-root harmony. Descendant branches simplified this inventory along divergent typological paths, preserving different subsets of the original contrasts.
