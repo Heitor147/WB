@@ -5,7 +5,7 @@
   - **Erahi-Arimonda Family**: The family that originated Erahinta, Arimonda, and all langauges related to it.
   - **Common Tongue Family**: The family that originated the Common Tongue, Fasir, Bhanti, and all languages related to it.
   - **Acabrionic Family**: The family that originated the Acabri language and all languages related to it.
-  - **Watanieran Family**
+  - **Sunera-Watanier Family**
   - **Siwongian Family**
 
 ### Phonology
@@ -529,3 +529,306 @@ Person | Singular | | Plural | |
   - Gaolinguese: jiu3 /jiːu³³/
   - Jingyian: iéu /ieu²¹³/
   - Omashuan: iau5 /iɔ³⁴/
+
+## Watanier
+- **Watanier**, also known as **Polar Tongue**, is the langauge spoken by the people of the Water Tribe. While Watanier preserved the Ancient Tongue's uvular consonants, voiceless laterals, and split-ergative foundation better than almost any branch, it radically reorganized the proto-language's morphological typology—eliminating nearly all prefixes and turning free serial verbs and incorporated nouns into an exclusively suffixing polysynthetic system.
+
+### Evolution Process
+- **Ancient Tongue to Proto-Sunera-Watanier**: The three-way laryngeal contrast (voiceless, voiced, ejective) collapsed into a two-way contrast as ejective stops (*pʼ, *tʼ, *kʼ, *qʼ) merged with plain voiceless stops (*p, *t, *k, *q). The pharyngeal fricatives (*ħ, *ʕ) merged into the uvular fricatives (*χ, *ʁ) while lowering and backing adjacent vowels. Mid vowels (*e, *o) raised and merged into high vowels (*i, *u), reducing the Ancient Tongue six-vowel inventory (*i, *u, *e, *o, *a, *ə) to the symmetrical four-vowel system (*i, *u, *a, *ə) characteristic of the entire Watanierian lineage. With mid vowels gone, Advanced Tongue Root (ATR) vowel harmony disappeared. Speakers abandoned the preverbal pronominal clitics (*mi=, *ti=) in favor of postverbal enclitic pronouns (*=ŋa, *=kʷə). Simultaneously, serial verb constructions began fusing directly onto main verb stems as bound aspectual and modal suffixes.
+- **Proto-Sunera-Watanier to Proto-Watanier**: Word-initial voiced stops (*b, *d, *g, *ɢ) devoiced to *p, *t, *k, *q (for example, *bher- "carry/hold" became *pər-). Intervocalically, those same voiced stops lenited into voiced fricatives (*v, *ð, *ɣ, *ʁ). Labiovelar stops (*kʷ, *gʷ) lost labialization or backed to uvulars before central and low vowels (*gʷem- "go/come" > *qai-). The Ancient Tongue's optional noun incorporation and serial verb stacking became mandatory derivational machinery. Incorporated nouns fused with following verb roots to create hundreds of productive derivational suffixes ("postbases"), stripping away free function words and turning the verb into a self-contained clause. The Ancient Tongue's split-ergative system leveled out in favor of full morphological ergativity across all tenses and aspects. The Proto-Boreal ergative suffix (*-k) and genitive suffix (*-ŋ) merged into a single Relative case (*-m / *-k), marking both transitive agents and possessors against the unmarked Absolutive case (*-Ø).
+- **Proto-Watanier to Old Watanier**: Word-final glottal stops (*-ʔ) hardened into uvular stops (*-q), while initial prothetic vowels broke up disallowed word-initial sonorant patterns. Thus, *mərʔ ("water") shifted to *iməq. Intervocalic *ð (from *d) shifted to the alveolar tap/approximant *r (*n-ʔed-i "eat" > *nəri-). The voiceless lateral fricative *ɬ survived intact (written ł in modern Watanier), whereas word-initial lateral affricates (*tɬ-) simplified to plain stops before front vowels (*tɬak- "take/grasp" > *tiɣu-). The Ancient Tongue's non-finite converbs (*-tə sequential, *-n simultaneous) and participial nominalizers (*-kʷə) grammaticalized into the specialized Watanierian mood paradigm (indicative, interrogative, participial, subordinative, and contemporative moods). Internal root vowel alternation ceased to function as a productive marker of tense or aspect, surviving only as frozen stem allomorphy in a handful of archaic verbs.
+- **Old Watanier to Modern Watanier**: *ə disappeared as an independent phoneme, lowering to a before uvulars (*iməq > imaq "water") and merging with i elsewhere (*nəri- > niri- "eat"). However, this merger left a permanent morphophonemic footprint: "strong i" (inherited directly from *i) triggers palatalization or assibilation on following alveolar consonants (t > s, n > ng, l > j), whereas "weak i" (derived from *ə) leaves following alveolars unchanged. Medial consonant clusters inherited from Old Watanier assimilated progressively from west to east across the Watanier dialect continuum. Modern Watanier geminated them into -tt- and -mm-. The modern Watanier verb stabilized into a rigid four-part linear chain (ROOT + [Derivational Postbases] + [Mood] + [Portmanteau Subject/Object Agreement]), incorporating both the ancient Ancient Tongue ergative case alignment and a productive antipassive construction (-si- / -nnik-) to demote indefinite objects.
+
+### Phonology
+- **Consonants**: /m/, /p/, /v/, /n/, /t/, /s/, /ɬ/, /ɟ/, /l/, /j/, /k/, /ɣ/, /q/, /h/, /ʁ/
+- **Vowels**: /a/, /a:/, /i/, /i:/, /u/, /u:/
+  - ":" indicates a long vowel
+- **Syllabic Structure**: (C)V(V)(C)
+- **Regressive Assimilation**: Where two consonants meet at a morpheme boundary, the first consonant assimilates the *manner* of articulation of the second, provided both belong to the same articulatory family (point of articulation). Consonants from different families do not assimilate.
+
+**Articulatory Families:**
+| Family | Consonants |
+|---|---|
+| Bilabial | /p/ ↔ /m/ ↔ /v/ |
+| Alveolar | /t/ ↔ /n/ ↔ /s, ɬ, l/ |
+| Velar | /k/ ↔ /ɣ/ |
+| Uvular | /q/ ↔ /ʁ/ |
+
+### Ortohraphy
+![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Watanier.svg/1280px-Watanier.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+
+### Grammar
+- Nouns (atiqausit) are the parts of speech that describe people, places, and things. Nouns are marked for number, case, and possession. Inuktut has three numbers; singular, dual, and plural. Inuktut has eight noun cases, all of which display various roles within the sentence.
+
+
+| | Singular | Dual | Plural |
+| :--- | :---: | :---: | :---: |
+| **Nominative** |  | -**uk** | -**t** |
+| **Ergative** | -**up** | | |
+| **Accusative** | -**mik** | -**ngnik** | -**nik** |
+| **Locative** | -**mi** | -**ngni** | -**ni** |
+| **Ablative** | -**mit** | -**ngnit** | -**nit** |
+| **Allative** | -**mut** | -**ngnut** | -**nut** |
+| **Prolative** | -**kkut** | -**ukkut** | -**tigut** |
+| **Equative** | -**tut** | -**titut** | |
+
+- Watanier uses a split-ergative structure, marking the subject of a non-specific verb and the object of a specific verb in the same way – the absence of a specific morphological marker – and marks the subject of a specific verb and the object of a non-specific verb with particular morphological elements. This kind of morphosyntactic structure is often called an ergative structure. However, ergativity in its most clearly defined instances is primarily about transitive and intransitive verbs. This dichotomy is not identical to the specific/non-specific verb distinction in Watanier, since Watanier usage is also concerned with the definiteness of the objects of verb. Consequently, the application of the notion of ergativity to Watanier, and to many other languages, is somewhat controversial. Regardless, by analogy with more conventionally ergative languages, the -up, -k, -it endings described above are often called ergative suffixes which are taken to be indicative of the ergative case, while the -mik, -rnik, -nik endings are called accusative. This usage is often seen in linguistics literature describing Watanier, and sometimes in pedagogic literature and dictionaries, but remains a quite foreign vocabulary to most Inuit. The Watanier language also uses the ergative and the accusative cases in different forms: the ergative also appears as a genitive, marking the possessor of a noun. This ergative-genitive case is required to be used for the relation between two nouns. However, it is identical to the nominative in the dual and plural. The locative cases (locative, ablative, allative, and prolative) correspond roughly to the Common Tongue prepositions in/on, from, to, and through/by. The equative case is most similar to the preposition like/as; hence the language name of Watanier, "like the people."
+- Watanier verbs fall into two major categories with different morphological properties: non-specific verbs and specific verbs. Many verbs belong in both categories, and can take either set of endings depending on the type of information about the verb's arguments that speakers intend to communicate. Others are restricted to one category or require a morphological change in order to move between categories. Every fully inflected Watanier verb can act alone as a proposition. No other words are required to form a syntactically correct sentence. This section will only cover two of the most common sets of endings for these two verb classes and a small selection of verbal modifiers. Watanier has a large and diverse set of verbal inflections, of which this article can only cover a small portion designed to give some sense of how the Watanier language works.
+  - **Non-specific verbs**: Non-specific verbs are verbs that either are intransitive (they have no direct object), or have an indefinite noun as their object. In the Common Tongue, an indefinite noun is marked by the lack of the article the or, if the noun is singular (and countable) the article a(n). In Watanier, when it is the object of a verb, it is distinguished by the use of a non-specific verb and particular suffix described below. A definite noun, in contrast, requires the use of a specific verb when it is the object of a verb. As a general rule, a correctly formed Watanier verb must start with a root and end with a suffix that indicates the grammatical person of its subject. The indicative is the simplest form of the verb in Watanier, and for state verbs – verbs indicating a condition or a situation – this form indicates the present tense: The condition or situation is presently the case. For action verbs, it indicates that the action has recently been completed, mixing tense and aspect. Watanier verbs are divided into state verbs and action verbs. However, the distinction may not match how non-Watanier speakers would categorise verbs. For example, the verb root pisuk-, meaning "to be walking" – is a state verb in Watanier. 
+  - When the verb root ends in a consonant, the suffixes that indicate the grammatical person all begin with t:
+
+  | | Singular | Dual | Plural |
+  | --- | --- | --- | --- |
+  | 1st person | -**tunga** | -**tuguk** | -**tugut** |
+  | 2nd person | -**tutit** | -**tusik** | -**tusi** |
+  | 3rd person | -**tuq** | -**tuuk** | -**tut** |
+
+  - Verb roots that end in a vowel have suffixes that start with a j:
+
+  | | Singular | Dual | Plural |
+  | --- | --- | --- | --- |
+  | 1st person | -**junga** | -**juguk** | -**jugut** |
+  | 2nd person | -**jutit** | -**jusik** | -**jusi** |
+  | 3rd person | -**juq** | -**juuk** | -**jut** |
+
+  - **Interrogative**: There are additional p/v forms used to indicate interrogative statements – asking questions – although they may indicate other subtle distinctions of aspect. When they are used to ask questions, the last vowel may be doubled to indirectly indicate rising pitch. 
+
+  | Ending in Consonant | Singular | Dual | Plural |
+  | --- | --- | --- | --- |
+  | 1st person | -**punga** | -**pinuk** | -**pita** |
+  | 2nd person | -**pit** | -**pisik** | -**pisi** |
+  | 3rd person | -**pa** | -**pak** | -**pat** |
+
+  | Ending in Vowel | Singular | Dual | Plural |
+  | --- | --- | --- | --- |
+  | 1st person | -**vunga** | -**vinuk** | -**vita** |
+  | 2nd person | -**vit** | -**visik** | -**visi** |
+  | 3rd person | -**va** | -**vak** | -**vat** |
+
+  - This way, one can very compactly pose and answer simple yes/no questions. The subject of a non-specific verb has no special morphological mark. The object of a non-specific verb must end in a suffix that indicates its syntactic role. The object of a non-specific verb takes one of the suffixes below, depending on its number:
+  **Indefinite suffixes**
+
+  | Number | Sufix | Note |
+  | --- | --- | --- |
+  | Singular | -mik | /m/ nasalises a preceding consonant | 
+  | Dual | -rnik | deletes any preceding consonant and doubles the length of the preceding vowel |
+  | Plural | -nik | /n/ nasalises a preceding consonant |
+  
+  - **Specific verbs**: Specific verbs – verbs whose objects are definite as opposed to indefinite – take suffixes that indicate the grammatical person and number of both the subject and the object.
+  - **Suffixes after vowels**
+
+  | Object | 1st sg. | 2nd sg. | 3rd sg. | 1st du. | 2nd du. | 3rd du. | 1st pl. | 2nd pl. | 3rd pl. |
+  | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | **1st sg.** | | ᔭᙵ<br>*-jannga* | ᔮᖓ<br>*-jaanga* | | ᔭᔅᓯᙵ<br>*-jassinnga* | ᔮᖓ<br>*-jaanga* | | ᔭᔅᓯᙵ<br>*-jassinnga* | ᔮᖓ<br>*-jaanga* |
+  | **2nd sg.** | ᔭᒋᑦ<br>*-jagit* | | ᔮᑎᑦ<br>*-jaatit* | ᔭᑦᑎᒋᑦ<br>*-jattigit* | | ᔮᑎᑦ<br>*-jaatit* | ᔭᑦᑎᒋᑦ<br>*-jattigit* | | ᔮᑎᑦ<br>*-jaatit* |
+  | **3rd sg.** | ᔭᕋ<br>*-jara* | ᔭᐃᑦ<br>*-jait* | ᔭᖓ<br>*-janga* | ᔭᕗᒃ<br>*-javuk* | ᔭᓯᒃ<br>*-jasik* | ᔭᖓᒃ<br>*-jangak* | ᔭᕗᑦ<br>*-javut* | ᔭᓯ<br>*-jasi* | ᔭᖓᑦ<br>*-jangat* |
+  | **1st du.** | | ᔭᑦᑎᒍᒃ<br>*-jattiguk* | ᔮᑎᒍᒃ<br>*-jaatiguk* | | ᔭᑦᑎᒍᒃ<br>*-jattiguk* | ᔮᑎᒍᒃ<br>*-jaatiguk* | | ᔭᑦᑎᒍᒃ<br>*-jattiguk* | ᔮᑎᒍᒃ<br>*-jaatiguk* |
+  | **2nd du.** | ᔭᔅᓯᒃ<br>*-jassik* | | ᔮᓯᒃ<br>*-jaasik* | ᔭᔅᓯᒃ<br>*-jassik* | | ᔮᓯᒃ<br>*-jaasik* | ᔭᔅᓯᒃ<br>*-jassik* | | ᔮᓯᒃ<br>*-jaasik* |
+  | **3rd du.** | ᔮᒃᑲᒃ<br>*-jaakkak* | ᔮᒃᑭᒃ<br>*-jaakkik* | ᔭᖏᒃ<br>*-jangik* | ᔭᕗᒃ<br>*-javuk* | ᔭᓯᒃ<br>*-jasik* | ᔭᖏᒃ<br>*-jangik* | ᔭᕗᒃ<br>*-javuk* | ᔭᓯᒃ<br>*-jasik* | ᔭᖏᒃ<br>*-jangik* |
+  | **1st pl.** | | ᔭᑦᑎᒍᑦ<br>*-jattigut* | ᔮᑎᒍᑦ<br>*-jaatigut* | | ᔭᑦᑎᒍᑦ<br>*-jattigut* | ᔮᑎᒍᑦ<br>*-jaatigut* | | ᔭᑦᑎᒍᑦ<br>*-jattigut* | ᔮᑎᒍᑦ<br>*-jaatigut* |
+  | **2nd pl.** | ᔭᔅᓯ<br>*-jassi* | | ᔮᓯ<br>*-jaasi* | ᔭᔅᓯ<br>*-jassi* | | ᔮᓯ<br>*-jaasi* | ᔭᔅᓯ<br>*-jassi* | | ᔮᓯ<br>*-jaasi* |
+  | **3rd pl.** | ᔭᒃᑲ<br>*-jakka* | ᔭᑎᑦ<br>*-jatit* | ᔭᖏᑦ<br>*-jangit* | ᔭᕗᑦ<br>*-javut* | ᔭᓯ<br>*-jasi* | ᔭᖏᑦ<br>*-jangit* | ᔭᕗᑦ<br>*-javut* | ᔭᓯ<br>*-jasi* | ᔭᖏᑦ<br>*-jangit* |
+    - When the verb ends in a consonant, the suffixes will begin with a "t" instead.
+  
+  - **Interrogative suffixes**:
+  
+  | Object | 1st sg. | 2nd sg. | 3rd sg. | 1st du. | 2nd du. | 3rd du. | 1st pl. | 2nd pl. | 3rd pl. |
+  | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | **1st sg.** | | ᕕᖓ<br>*-vinga* | ᕚᖓ<br>*-vaanga* | | ᕕᓯᙵ<br>*-visinnga* | ᕚᖓ<br>*-vaanga* | | ᕕᓯᙵ<br>*-visinnga* | ᕚᖓ<br>*-vaanga* |
+  | **2nd sg.** | ᕙᒋᑦ<br>*-vagit* | | ᕚᑎᑦ<br>*-vaatit* | ᕙᑦᑎᒋᑦ<br>*-vattigit* | | ᕚᑎᑦ<br>*-vaatit* | ᕙᑦᑎᒋᑦ<br>*-vattigit* | | ᕚᑎᑦ<br>*-vaatit* |
+  | **3rd sg.** | ᕙᕋ<br>*-vara* | ᕕᐅᒃ<br>*-viuk* | ᕙᐅᒃ<br>*-vauk* | ᕙᕗᒃ<br>*-vavuk* | ᕕᑎᒍᒃ<br>*-vitiguk* | ᕙᑦᔪᒃ<br>*-vajjuk* | ᕙᕗᑦ<br>*-vavut* | ᕕᓯᐅᒃ<br>*-visiuk* | ᕙᑦᔪᒃ<br>*-vajjuk* |
+  | **1st du.** | | ᕕᑦᑎᒍᒃ<br>*-vittiguk* | ᕚᑎᒍᒃ<br>*-vaatiguk* | | ᕕᑎᒍᒃ<br>*-vitiguk* | ᕚᑎᒍᒃ<br>*-vaatiguk* | | ᕕᑎᒍᒃ<br>*-vitiguk* | ᕚᑎᒍᒃ<br>*-vaatiguk* |
+  | **2nd du.** | ᕙᔅᓯᒃ<br>*-vassik* | | ᕚᓯᒃ<br>*-vaasik* | ᕙᔅᓯᒃ<br>*-vassik* | | ᕚᓯᒃ<br>*-vaasik* | ᕙᔅᓯᒃ<br>*-vassik* | | ᕚᓯᒃ<br>*-vaasik* |
+  | **3rd du.** | ᕚᒃᑲᒃ<br>*-vaakkak* | ᕕᒋᒃ<br>*-vigik* | ᕙᖏᒃ<br>*-vangik* | ᕙᕗᒃ<br>*-vavuk* | ᕕᓯᒃᑯᒃ<br>*-visikkuk* | ᕙᖏᒃ<br>*-vangik* | ᕙᕗᒃ<br>*-vavuk* | ᕕᓯᒃᑯᒃ<br>*-visikkuk* | ᕙᖏᒃ<br>*-vangik* |
+  | **1st pl.** | | ᕕᑦᑎᒍᑦ<br>*-vittigut* | ᕚᑎᒍᑦ<br>*-vaatigut* | | ᕕᑎᒍᑦ<br>*-vitigut* | ᕚᑎᒍᑦ<br>*-vaatigut* | | ᕕᑎᒍᑦ<br>*-vitigut* | ᕚᑎᒍᑦ<br>*-vaatigut* |
+  | **2nd pl.** | ᕙᔅᓯ<br>*-vassi* | | ᕚᓯ<br>*-vaasi* | ᕙᔅᓯ<br>*-vassi* | | ᕚᓯ<br>*-vaasi* | ᕙᔅᓯ<br>*-vassi* | | ᕚᓯ<br>*-vaasi* |
+  | **3rd pl.** | ᕙᒃᑲ<br>*-vakka* | ᕕᒋᑦ<br>*-vigit* | ᕙᖏᑦ<br>*-vangit* | ᕙᕗᑦ<br>*-vavut* | ᕕᓯᐅᒃ<br>*-visiuk* | ᕙᖏᑦ<br>*-vangit* | ᕙᕗᑦ<br>*-vavut* | ᕕᓯᐅᒃ<br>*-visiuk* | ᕙᖏᑦ<br>*-vangit
+    - When the verb ends in a consonant, the suffixes will begin with a "p" instead.
+  - The subject of a specific verb requires a specific suffix to indicate its syntactic role. The subject of a specific verb takes the following suffixes, depending on its grammatical number:
+
+  | Number | Sufix | Note |
+  | --- | --- | --- |
+  | Singular | -up | /u/ disappears when it is preceded by a double vowel | 
+  | Dual | -k | doubles the preceding vowel, if it is not already double |
+  | Plural | -it | /i/ disappears when it is preceded by a double vowel |
+
+  - All of the suffixes above delete any consonant that immediately precedes them.  The object of a specific verb needs no particular suffix at all. Some verbs are automatically both specific and non-specific verbs, depending only on which suffixes they receive. The verb taku- – to see – is one example. However, other verbs require an additional suffix to shift classes. Many action verbs that specifically involve an actor performing an action on another are specific verbs that take the suffix -si- in order to become non-specific verbs. Many verbs of emotion alternate between the suffixes -suk- and -gi- to change whether or not they are specific. This is important when attributing an emotion to a person without designating the cause. To do so, Watanier always uses the non-specific form.
+  - **Reflexive verb**: A reflexive verb is a verb which must have both an object and a subject, but where, in some context, both the object and the subject are identical. In Watanier, this situation is expressed by using a specific verb but by affixing a non-specific ending to it.
+- In addition to root verb morphemes and inflexions to indicate the number and person of the arguments, Watanier has a large inventory of morphemes that modify the verb and may be placed between the root morpheme and inflexions, or at the end of the inflected verb. In pedagogic and linguistic literature on Watanier, these infix morphemes are often called verb chunks. These modifiers indicate tense, aspect, manner and a variety of functions that in Common Tongue require auxiliary verbs, adverbs, or other structures. This section can only list a small selection of the many verb chunks, in order to give a sense for how the system works
+
+| Infix | Role | Note |
+| --- | --- | --- |
+| -**nngit**- | negates the verb | deletes a preceding consonant |
+| -**luaq**- | excessively | deletes a preceding consonant |
+| -**galuaq**- | although, but | undergoes consonant sandhi, depending on the preceding letter context; as a general rule, it is used when the verb is finished; when the verb is finished in "k" or "t", the suffix changes it into a "k"; when the verb is finished in "q", the suffix changes it into a "r".
+
+- While the languages of Common Tongue's family tend to make tense distinctions in terms of before or after some reference event, Watanier makes a number of somewhat fuzzy distinctions depending on how far into the past or the future the event took place. In the Common Tongue, this distinction requires additional words to place the event in time, but in Watanier the tense marker itself carries much of that information.
+
+| Infix | Role | Note |
+| --- | --- | --- |
+| -**laaq**- | future, tomorrow, or lateer | deletes a preceding consonant |
+| -**niaq**- | later today | nasalises a preceding consonant |
+| -**liq**- | in process, right now | deletes a preceding consonant; when applied to a state verb, it emphasizes that the state holds at the present time; for action verbs, it means that the action is taking place right now, instead of having just finished |
+| -**rataaq**- | immediate past, a moment ago, no more than a few seconds | deletes a preceding consonant |
+| -**qqau**- | just now, a few minutes ago | deletes a preceding consonant |
+| -**lauq**- | more remote past, yesterday or earlier,  up to perhaps a year | deletes a preceding consonant |
+| -**lauqsima**- | remote past, several years or more ago |
+
+- Watanier marks the subject of a non-specific verb and the object of a specific verb in the same way – the absence of a specific morphological marker – and marks the subject of a specific verb and the object of a non-specific verb with particular morphological elements. This kind of morphosyntactic structure is often called an ergative structure. However, ergativity in its most clearly defined instances is primarily about transitive and intransitive verbs. This dichotomy is not identical to the specific/non-specific verb distinction in Watanier, since Watanier usage is also concerned with the definiteness of the objects of verb. Consequently, the application of the notion of ergativity to Watanier, and to many other languages, is somewhat controversial. Regardless, by analogy with more conventionally ergative languages, the -up, -k, -it endings described above are often called ergative suffixes which are taken to be indicative of the ergative case, while the -mik, -rnik, -nik endings are called accusative. This usage is often seen in linguistics literature describing Watanier, and sometimes in pedagogic literature and dictionaries, but remains a quite foreign vocabulary to most Inuit.
+
+### Vocabulary
+- ᒪᓕᒃᑎ — disciple
+- ᐊᓈᓇ — mother
+- ᐊᑖᑕ — father
+- ᐊᓄᕆ — air, wind
+- ᐃᒥᖅ — water
+- ᓄᓇ — land, earth
+- ᐃᑯᒪ — fire
+- ᓅᑦᑐᖅ — nomad
+  - ᐊᕐᓇᖅ ᓅᑦᑐᖅ — female nomad
+- ᐃᑲᔪᖅᑎ — acolyte
+- ᓄᓇᖃᑎᒌᑦ — tribe
+- ᐊᑕᓐᖑᐃᕕᒃ — kingdom, empire
+- ᓄᓇᖓᑦ — country, nation
+- ᐊᖓᒃᑯᖅ — lama, guru
+- ᑐᒃᓯᐊᕐᕕᖕᒥᐅᑕᖅ — monk
+  - ᑐᒃᓯᐊᕐᕕᖕᒥᐅᑕᖅ ᐊᕐᓇᖅ; ᐊᑦᓴᒃ — female monk; nun; aunt
+- ᐅᑐᖅᑲᖅ — old; older; elder
+- ᓂᐱᖃᖅᑐᖅ — female given name; singer; goddess of learning
+- ᓂᐱ — melodiousness; voice; melody; tone; vowel
+- -ᖃᖅᑐᖅ — possessing; having; subject to
+- ᓴᖏᓂᖅ — power; force; might
+- ᐊᖏᔪᖅ — great; big; large
+- ᓴᖏᓂᕐᔪᐊᖅ — male given name; great power
+- ᑲᑦᑐᕝᕕᒃ — alliance; league; union
+- ᐃᒻᒥᓂᒃ ᐊᐅᓚᑦᓯᓂᖅ — sovereignty
+- ᓇᒻᒥᓂᖅ — freedom; independence
+- ᑲᑎᒪᔾᔪᐊᖅᑐᑦ — general council; assembly
+- ᑲᑎᒪᔨᑦ — council; ministry
+- ᐊᖓᔪᖅᑳᑦ ᑲᑎᒪᔨᑦ — cabinet
+- ᐅᒃᐱᕐᓂᓕᕆᔩᑦ ᑲᑎᒪᔨᑦ — religious council
+- ᐃᓕᓐᓂᐊᖅᑎᑦᓯᔨ — teacher
+- ᐊᔪᕆᖅᓱᐃᔨ — shifu, martial arts instructor
+- -ᐅ- — to be
+- ᐱᑕᖃᖅ- / -ᖃᖅ- — to exist, be located, or have
+- ᐱᓕᕆ- / ᓴᓇ- — to do, make, or perform
+- ᐊᐅᓪᓚᖅ- — to go
+- ᖃᐃ- — to come
+- ᓂᕆ- — to eat
+- ᐃᒥᖅ- — to drink
+- ᑎᑎᕋᖅ- — to write
+- ᖃᐅᔨᒪ- — to know
+- ᐃᖅᑲᐅᒪ- — to remember or be mindful of
+- ᑕᑯ- — to see
+- ᑕᐅᑐᒃ- — to watch or look at
+- ᐱᔪᒪ- — to want
+
+## Si Wong
+- **Si Wong** is the principal language of the Siwongian language family that originated in the Si Wong Desert. It is spoken by ethnic Si Wong, and the only official language of the Si Wong Nation.
+
+### Evolution Process
+- **Ancestral Tongue to Proto-Siwongian**: Ejective stops merged with plain voiceless stops (*pʼ, *tʼ, *kʼ, *qʼ > *p, *t, *k, *q), while lateral affricates and fricatives collapsed into plain alveolar sonorants and sibilants (*tɬ, *dɮ > *l; *ɬ > *s). Pharyngeal consonants (*ħ, *ʕ) and syllable-final laryngeals (*-ʔ, *-h) disappeared, transferring their articulatory tension onto neighboring vowels. Roots that once contained pharyngeals or uvulars developed retracted tongue-root (-ATR) back vowels, locking in the strict vowel harmony system that still governs Si Wong today. Labiovelars lost their lip rounding (*kʷ > *k, *gʷ > *g), rounding adjacent front vowels in the process (such as *kʷi- > *ke-, yielding the interrogative stem ken "who"). Speakers generalized the nominative-accusative alignment of imperfective clauses across all tenses. Subjects became uniformly unmarked (*-Ø), while the old perfective ergative suffix (*-k / *-s) was reanalyzed as a past-tense and participial marker. Preverbal pronominal proclitics (*mi=, *ti=) eroded before finite verbs, leaving independent pronouns to express subject arguments.
+- **Proto-Siwongian to Old Si Wong**: Word-final consonant clusters and certain single codas were broken up by epenthetic harmonic vowels (*CVC > *CVCV). *bher- ("carry/grasp") became *bari-, *ʔed- ("eat") became *ide-, and *mərʔ ("water") became *mören ("river") through the absorption of an old collective nasal suffix. Word-initial *p weakened to a bilabial fricative *ɸ (the ancestor of Middle Si Wong h-). Initial *m denasalized to *b before high front vowels, splitting the first-person singular pronoun into nominative *bi (from *mi) versus oblique *min-. Initial *w dropped before front vowels (*wid- > *ide- "see"). The Ancient Tongue's valency prefixes (*s- causative, *m- stative, *t- reflexive) ceased to be productive and fossilized into lexical stems. Grammatical ablaut disappeared entirely, replaced by purely suffixal voice morphology (causative *-Ul-, passive *-GdA-, reciprocal *-ldU-).
+- **Old Si Wong to Middle Si Wong**: Alveolar stops *t and *d affricated to *č and *ǰ before *i and *e. Consequently, second-person singular *ti became *či ("you"), *wide- ("see") became *üǰe-, and the old ablative suffix *-tə (via *-ti) became *-či (later -(a)ča). The phonemic distinction between velars (*k, *g) and uvulars (*q, *ɢ) merged into a single back-consonant series governed by vowel harmony: uvular [q, ɢ] appeared automatically in back-vowel words, and velar [k, g] appeared in front-vowel words. Thus, *qʷar- ("rock/mountain") surfaced as *qada ("cliff", incorporating a fossilized dental suffix *-tə). High-frequency verbs dropped intervocalic *r (*kiri-, from *kʷer-, contracted to *kii- "do/make"), while labial-nasal sequences dissimilated (*nəm-h > *ner "name"). The  clause-chaining suffixes (*-tə, *-n) expanded into the classic Siwongian converb system (*-ǰu, *-ged, *-n), while body-part postpositions fused into the modern case endings (genitive *-yin from *-i, accusative *-yi from *-m/-n). 
+- **Middle Si Wong to Classical Si Wong**: Proto-Siwongian *ɸ (from *p) survived as a breathy glottal fricative h- at the start of words (haran "person", hula'an "red"). Medial *g and *ɣ deleted between vowels, creating two-syllable hiatus sequences written with an apostrophe or glottal stop in modern transcriptions (aɣula > a'ula "mountain", baɣatur > ba'atur "hero"). Short *i in initial syllables assimilated to the vowel of the following syllable (miqan > maqan "meat", nidün > nüdün "eye"). Nominative pronouns began cliticizing onto the end of finite verbs (yabu-bi "I go", yabu-či "you go"), recreating a suffixal version of the Ancient Tongue's old proclitic person-marking cycle.
+- **Classical Si Wong to Modern Si Wong**: Classical Si Wong h- vanished completely (hula'an > ulaan "red"). Middle Si Wong V'V hiatus sequences fused into phonemic long vowels (a'ula > uul "mountain", ba'atur > baatar "hero"). Unstressed final short vowels eroded in Si Wong, turning open syllables into closed ones and creating word-final consonant clusters (qada > khad "cliff", mören > mörön "river", üǰe-kü > üzeh "to see"). Non-palatalized *č and *ǰ shifted forward to alveolar affricates ts and dz (written z) in Si Wong, turning Middle Si Wong üǰe- ("see") into üze-, while original *či ("you") retained its palatal quality as chi. In Modern Si Wong, the historical front/back palatal harmony shifted phonetically back into a tongue-root (+ATR vs. -ATR / pharyngeal) opposition, inadvertently recreating the exact articulatory mechanism of Proto-Boreal twelve millennia after its breakup.
+
+### Phonology
+- **Consonants**: /m/, /mʲ/, /n/, /nʲ/, /ŋ/, /p/, /pʲ/,	/t/, /tʲ/, /ɡ/,	/ɡʲ/, /ɢ/, (pʰ), (pʲʰ),	/tʰ/, /tʲʰ/, (kʰ), (kʲʰ), /ts/,	/tʃ/, /tsʰ/, /tʃʰ/, (f), /s/, /ʃ/, /x/, /xʲ/, /ɮ/,	/ɮʲ/, /r/, /rʲ/, /w̜/, /w̜ʲ/, /j/							
+- **Vowels**: /a/, /a:/, /e:/, /ɵ/, /i/, /i:/, /ɔ/, /ɔ:/, /o:/, /ʊ/, /ʊ:/, /u/, /u:/
+- **Vowel Harmony System**: ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mongolian_vowel_harmony_Venn_diagram.svg/1280px-Mongolian_vowel_harmony_Venn_diagram.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- **Syllable Structure**: CVVCCC, where the last C is a word-final suffix. A single short vowel rarely appears in syllable-final position. If a word was monosyllabic historically, *CV has become CVV. In native words, the following consonants do not occur word-initially: /w̜/, /ɮ/, /r/, /w̜ʲ/, /ɮʲ/, /rʲ/, /tʰʲ/, and /tʲ/. [ŋ] is restricted to codas (else it becomes [n]), and /p/ and /pʲ/ do not occur in codas for historical reasons. For two-consonant clusters, the following restrictions obtain:
+  - a palatalized consonant can be preceded only by another palatalized consonant or sometimes by /ɢ/ and /ʃ/
+  - /ŋ/ may precede only /ʃ, x, ɡ, ɡʲ/ and /ɢ/
+  - /j/ does not seem to appear in second position
+  - /p/ and /pʲ/ do not occur as first consonant and as second consonant only if preceded by /m/ or /ɮ/ or their palatalized counterparts.
+- Clusters that do not conform to these restrictions will be broken up by an epenthetic nonphonemic vowel in a syllabification that takes place from right to left. For instance, хоёр (khoyor) 'two', ажил (ajil) 'work', and саармаг (saarmag) 'neutral' are, phonemically, /xɔjr/, /atʃɮ/, and /saːrmɡ/ respectively. In such cases, an epenthetic vowel is inserted to prevent disallowed consonant clusters. Thus, in the examples given above, the words are phonetically [ˈxɔjɔ̆r], [ˈatʃĭɮ], and [ˈsaːrmăɢ]. The phonetic form of the epenthetic vowel follows from vowel harmony triggered by the vowel in the preceding syllable. Usually it is a centralized version of the same sound, with the following exceptions: preceding /u/ produces [e]; /i/ will be ignored if there is a nonneutral vowel earlier in the word; and a postalveolar or palatalized consonant will be followed by an epenthetic [i], as in [ˈatʃĭɮ].
+
+### Ortography
+![alt text](https://i.pinimg.com/736x/3c/8c/ef/3c8cef374ebcffb73dfa35ce30a223da.jpg)
+
+### Grammar
+- Modern Si Wong is an agglutinative—almost exclusively suffixing—language, with the only exception being reduplication. Si Wong also does not have gendered nouns, or definite articles like "the". Most of the suffixes consist of a single morpheme. There are many derivational morphemes. For example, the word (baiguullagiinkh) consists of the root bai 'to be', an epenthetic ‑g‑, the causative ‑uul‑ (hence 'to cause to be', to found), the derivative suffix ‑laga that forms nouns created by the action (like -ation in organisation) and the complex suffix ‑iinkh denoting something that belongs to the modified word (‑iin would be genitive). Nominal compounds are quite frequent. Some derivational verbal suffixes are rather productive, e.g. (yarikh) 'to speak', ярилц (yarilc) 'to speak with each other'. Formally, the independent words derived using verbal suffixes can roughly be divided into three classes: final verbs, which can only be used sentence-finally, i.e. ‑na (mainly future or generic statements) or ‑ö (second person imperative); participles (often called "verbal nouns"), which can be used clause-finally or attributively, i.e. ‑san (perfect-past) or ‑maar 'want to'; and converbs, which can link clauses or function adverbially, i.e. ‑j (qualifies for any adverbial function or neutrally connects two sentences) or ‑tal (the action of the main clause takes place until the action expressed by the suffixed verb begins). 
+- Roughly speaking, Si Wong has between seven and nine cases: nominative (unmarked), genitive, dative-locative, accusative, ablative, instrumental, comitative, privative and directive, though the final two are not always considered part of the case paradigm. If a direct object is definite, it must take the accusative, while it must take the nominative if it is indefinite. In addition to case, a number of postpositions exist that usually govern the genitive, dative-locative, comitative and privative cases, including a marked form of the nominative (which can itself then take further case forms). There is also a possible attributive case (when a noun is used attributively), which is unmarked in most nouns but takes the suffix (‑n) when the stem has an unstable nasal. Nouns can also take a reflexive-possessive suffix, indicating that the marked noun is possessed by the subject of the sentence: bi naiz-aa avar-san I friend-reflexive-possessive save-perfect 'I saved my friend'. However, there are also somewhat noun-like adjectives to which case suffixes seemingly cannot be attached directly unless there is ellipsis.
+  - **Nominative case**: The nominative case is used when a noun (or other part of speech acting as one) is the subject of the sentence, and the agent of whatever action (not just physically) takes place in the sentence. In Si Wong, the nominative case does not have an ending.
+  - **Accusative case**: The accusative case is used when a noun acts as a direct object (or just "object"), and receives action from a transitive verb. It is formed by: (‑g) after stems ending in long vowels or diphthongs, or when a stem ending in (n) has an unstable velar (unstable g). (‑iig) after back vowel stems ending in unpalatalized consonants (except g and k), short vowels (except i) or iotated vowels. (‑iig) after front vowel stems ending in consonants, short vowels or iotated vowels; and after all stems ending in the palatalized consonants (j), (ch) and (sh), as well as (g), (k), (i). If the stem ends in a short vowel or (i), it is replaced by the suffix.
+  - **Genitive case**: The genitive case is used to show possession of something. For regular stems, it is formed by: (‑n) after stems ending in the diphthongs (ai), (oi), (ei), (yai), (yoi) or (yei), or the long vowel (ii). (‑ii) after back vowel stems ending in (n). (‑ii) after front vowel stems ending in (n). (‑iin) after back vowel stems ending in unpalatalized consonants (except n, g and k), short vowels (except и) or iotated vowels. (‑iin) after front vowel stems ending in consonants (other than n), short vowels or iotated vowels; and after all stems ending in the palatalized consonants (j), (ch) and (sh), as well as (g), (k), (i). (‑giin) after stems ending in a long vowel (other than ii), or after the diphthongs  (ia), (io) or (iu). Note: If the stem ends in a short vowel or (i), it is replaced by the suffix. For stems with an unstable nasal (unstable n), it is formed by: (‑nii) after back vowel stems (other than those ending in i). (‑nii) after front vowel stems (other than those ending in i). (‑inii) after back vowel stems ending in (i). (‑inii) after front vowel stems ending in (i). Note: If the stem ends in (i), it is replaced by the suffix. For stems with an unstable velar (unstable g), it is formed by (‑giin).
+  - **Dative-locative case**: The dative-locative case is used to show the location of something, or to specify that something is in something else. For regular stems or those with an unstable velar (unstable g), it is formed by: (‑d) after stems ending in vowels or the vocalized consonants (l), (m) and (n), and a small number of stems ending in (v) and (r). (‑t) after stems ending in (g) and (k), most stems ending in (v) and (r), and stems ending in (s) when it is preceded by a vowel. (‑id) after stems ending in the palatalized consonants (j), (ch) and (sh). (‑ad), (‑od), (‑öd) or (‑ed) after all other stems (depending on the vowel harmony of the stem). For stems with an unstable nasal (unstable n), it is formed by: (‑nd) after stems ending in vowels. (‑ind) after stems ending in the palatalized consonants (j), (ch) and (sh). (‑and), (‑ond), (‑önd) or (‑end) after all other stems (depending on the vowel harmony of the stem).
+- Plurality may be left unmarked, but there are overt plurality markers, some of which are restricted to humans. A noun that is modified by a numeral usually does not take any plural affix. There are many ways of forming plurals in Si Wong: Some plurals are formed by adding -nuud or -nüüd. If the last vowel of the previous word is (a), (y), or (o), then -nüüd is used; If the last vowel of the previous word is e, ө, ü, or i then -nüüd is used. In other plurals, just -uud or -üüd is added without the "n"; Also -chuud or -chüÜd is used sometimes; Plus -d is used if the word ends in "unstable n" or vowel; Another way of forming plurals is by adding -nar; The -chuul or -chüÜl suffix is used rarely in some words; Adding to that, -s is used in few words.
+- **Pronouns**:
+
+| Person | Number | Register / Clusivity | Nominative<br>(subject) | Accusative<br>(object) | Genitive<br>(possession) | Oblique stem<br>(all other cases) |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| **1st person** | **singular** | | *bi* | *namaig* | *minii* | *nad-* |
+| | **plural** | **exclusive** | *bid* | *bidniig* | *bidnii* | *bidn-* |
+| | | **inclusive** | | | *manai* | *man-* |
+| **2nd person** | **singular** | **familiar** | *chi* | *chamaig* | *chinii* | *cham-* |
+| | | **polite** | *ta* | *taniig* | *tanii* | |
+| | **plural** | | *ta nar* | – | *tanai/ta nariin* | *tan-* |
+| **3rd person** | **singular** | | *ter* | *tüüniig* | *tüünii* | – |
+| **3rd person** | **plural** | | *ted* | *tedniig* | *ted nariin* | – |
+
+- Negation is mostly expressed by -güi after participles and by the negation particle bish after nouns and adjectives; negation particles preceding the verb (for example in converbal constructions) exist, but tend to be replaced by analytical constructions. When asking questions in Si Wong, a question marker is used to show a question is being asked. There are different question markers for yes/no questions and for information questions. For yes/no questions, uu and üü are used when the last word ends in a short vowel or a consonant, and their use depends on the vowel harmony of the previous word. When the last word ends in a long vowel or a diphthong, then юу and юү are used (again depending on vowel harmony). For information questions (questions asking for information with an interrogative word like who, what, when, where, why, etc.), the question particles are ve and be, depending on the last sound in the previous word.
+- In Si Wong, verbs have a stem and an ending:
+  - Past Tense (-san/-son/-sen/-sön)
+  - Informed Past Tense (any point in past) (-v)
+  - Informed Past Tense (not long ago) (-laa/-loo/-lee/-löö)
+  - Non-Informed Past Tense (generally a slightly to relatively more distant past) (-jee/-chee)
+  - Present Perfect Tense (-dag/-dog/-deg/-dög)
+  - Present Progressive Tense (-j/-ch baina)
+  - (Reflective) Present Progressive Tense (-aa/-oo/-ee/-öö)
+  - Simple Present Tense (-na/-no/-ne/-nö)
+  - Simple Future (-h (bolno))
+  - Infinitive (-h)
+- **Differential case marking**: Si Wong uses differential case marking, being a regular differential object marking (DOM) language. DOM emerges from a complicated interaction of factors such as referentiality, animacy and topicality. Si Wong also exhibits a specific type of differential subject marking (DSM), in which the subjects of embedded clauses (including adverbial clauses) occur with accusative case.
+- The noun phrase has the order: demonstrative pronoun/numeral, adjective, noun. Attributive sentences precede the whole NP. Titles or occupations of people, low numerals indicating groups, and focus clitics are put behind the head noun. Possessive pronouns (in different forms) may either precede or follow the NP. The verbal phrase consists of the predicate in the center, preceded by its complements and by the adverbials modifying it and followed (mainly if the predicate is sentence-final) by modal particles. Most often, of course, the predicate consists of a verb. However, there are several types of nominal predicative constructions, with or without a copula. Auxiliaries that express direction and aktionsart (among other meanings) can with the assistance of a linking converb occupy the immediate postverbal position. The next position is filled by converb suffixes in connection with the auxiliary. Suffixes occupying this position express grammatical aspect; e.g. progressive and resultative. 
+- Unmarked phrase order is subject–object–predicate. While the predicate generally has to remain in clause-final position, the other phrases are free to change order or to wholly disappear. The topic tends to be placed clause-initially, new information rather at the end of the clause. Topic can be overtly marked with bol, which can also mark contrastive focus, overt additive focus ('even, also') can be marked with the clitic ch, and overt restrictive focus with the clitic l ('only'). The inventory of voices in Si Wong consists of passive, causative, reciprocal, plurative, and cooperative. In a passive sentence, the verb takes the suffix -gd- and the agent takes either dative or instrumental case, the first of which is more common. In the causative, the verb takes the suffix -uul-, the causee (the person caused to do something) in a transitive action (e.g. 'raise') takes dative or instrumental case, and the causee in an intransitive action (e.g. 'rise') takes accusative case. Causative morphology is also used in some passive contexts. The semantic attribute of animacy is syntactically important: thus the sentence, 'the bread was eaten by me', which is acceptable in the Common Tongue, would not be acceptable in Si Wong. The reciprocal voice is marked by -ld-, the plurative by -cgaa-, and the cooperative by -lc-. Si Wong allows for adjectival depictives that relate to either the subject or the direct object, e.g. Liena nücgen untdag 'Lena sleeps naked', while adjectival resultatives are marginal. 
+- One way to conjoin clauses is to have the first clause end in a converb, as in the following example using the converb -bol. Some verbal nouns in the dative (or less often in the instrumental) function very similar to converbs.  Quite often, postpositions govern complete clauses. In contrast, conjunctions take verbal nouns without case. Finally, there is a class of particles, usually clause-initial, that are distinct from conjunctions but that also relate clauses.
+- Si Wong has a complementizer auxiliary verb ge-. ge- literally means 'to say' and in converbal form gej precedes either a psych verb or a verb of saying. As a verbal noun like gedeg (with ni) it can form a subset of complement clauses. As gene it may function as an evidentialis marker. Si Wong clauses tend to be combined paratactically, which sometimes gives rise to sentence structures which are subordinative despite resembling coordinative structures in other languages. In the subordinate clause the subject, if different from the subject of main clause, sometimes has to take accusative or genitive case. There is marginal occurrence of subjects taking ablative case as well. Subjects of attributive clauses in which the head has a function (as is the case for all English relative clauses) usually require that if the subject is not the head, then it take the genitive.
+
+### Vocabulary
+- ᠱᠠᠪᠢ — disciple
+- ᠡᠭᠡᠵᠢ — mother
+- ᠠᠪᠤ — father
+- ᠬᠡᠢ — air, wind
+- ᠤᠰᠤ — water
+- ᠭᠠᠵᠠᠷ — land, earth
+- ᠭᠠᠯ — fire
+- ᠨᠡᠭᠦᠳᠡᠯᠴᠢᠨ — nomad
+  - ᠨᠡᠭᠦᠳᠡᠯᠴᠢᠨ ᠡᠮᠡᠭᠲᠡᠢ — female nomad
+- ᠭᠡᠴᠦᠯ — acolyte
+- ᠠᠶᠢᠮᠠᠭ — tribe
+- ᠬᠠᠭᠠᠨᠲᠤ ᠤᠯᠤᠰ — kingdom, empire
+- ᠤᠯᠤᠰ — country, nation
+- ᠪᠯᠠᠮ᠎ᠠ — lama, guru
+- ᠬᠤᠪᠠᠷᠠᠭ — monk
+  - ᠴᠢᠪᠠᠭᠠᠨᠴᠠ; ᠠᠪᠠᠭ᠎ᠠ ᠡᠭᠡᠴᠢ — female monk; nun; aunt
+- ᠬᠥᠭᠰᠢᠨ; ᠠᠬᠠᠮᠠᠳ — old; older; elder
+- ᠡᠭᠰᠢᠭᠯᠡᠩᠲᠦ — female given name; singer; goddess of learning
+- ᠡᠭᠰᠢᠭ — melodiousness; voice; melody; tone; vowel
+- -ᠲᠤ / -ᠲᠦ — possessing; having; subject to
+- ᠬᠦᠴᠦ — power; force; might
+- ᠶᠡᠬᠡ — great; big; large
+- ᠶᠡᠬᠡ ᠬᠦᠴᠦ — male given name; great power
+- ᠬᠣᠯᠪᠤᠭ᠎ᠠ — alliance; league; union
+- ᠪᠦᠷᠢᠨ ᠡᠷᠬᠡ — sovereignty
+- ᠡᠷᠬᠡ ᠴᠢᠯᠦᠭᠡ; ᠲᠤᠰᠠᠭᠠᠷ ᠲᠣᠭᠲᠠᠨᠢᠯ — freedom; independence
+- ᠬᠤᠷᠠᠯ — general council; assembly
+- ᠶᠠᠮᠤ — council; ministry
+- ᠵᠠᠰᠠᠭ ᠤᠨ ᠭᠠᠵᠠᠷ — cabinet
+- ᠨᠣᠮ ᠤᠨ ᠴᠢᠭᠤᠯᠭᠠᠨ — religious council
+- ᠪᠠᠭᠰᠢ — teacher
+- ᠰᠤᠷᠭᠠᠭᠴᠢ — shifu, martial arts instructor
+- ᠪᠣᠯᠬᠤ — to be
+- ᠪᠠᠶᠢᠬᠤ — to exist, be located, or have
+- ᠬᠢᠬᠦ — to do, make, or perform
+- ᠶᠠᠪᠤᠬᠤ — to go
+- ᠢᠷᠡᠬᠦ — to come
+- ᠢᠳᠡᠬᠦ — to eat
+- ᠤᠤᠭᠤᠬᠤ — to drink
+- ᠪᠢᠴᠢᠬᠦ — to write
+- ᠮᠡᠳᠡᠬᠦ — to know
+- ᠰᠠᠨᠠᠬᠤ — to remember or be mindful of
+- ᠦᠵᠡᠬᠦ — to see
+- ᠬᠠᠷᠠᠬᠤ — to watch or look at
+- ᠬᠦᠰᠡᠬᠦ — to want
