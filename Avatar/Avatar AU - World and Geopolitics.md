@@ -297,7 +297,7 @@
 - **Ethnic Groups**: Yokoyan/Kyoshi Islander
 - **Denonym**: Kyoshi Islander
 - **Religions**: Earth Faith
-- **Languages**: Erahinta (official), Finera and Watanier (recognized minority)
+- **Languages**: Erahinta and Yokoyan (official), Finera and Watanier (recognized minority)
 - **Government**: Federal democratic republic
 - **Head of State & Government**: Governor
 - **Military**: Kyoshi Warriors
@@ -327,7 +327,7 @@
 - **Official Name**: Free City of Jingyi
 - **Capital**: N/A (City-state)
 - **Largest City**: N/A (City-state) 
-- **Government**: Unitary elective parliamentary directional republic
+- **Government**: Meritocractic unitary elective parliamentary directional republic
 - **Languages**: Jingyian (official), Erahinta
 - **Head of State & Government**: Sacred Council of Four
 - **Legislature**: Sacred Council of Four
@@ -343,7 +343,8 @@
 - **History**: 
   - Jingyi’s origins trace back to four children abandoned in a forest who were rescued by the Dark Avatar Khando. He fed them and entrusted them to the care of the Eastern Air Temple. Years later, as adults, these four individuals reunited with other destitute orphans to found an isolated community, naming the settlement Jingyi.
   - The community became a target for *daofei* raiders, forcing Khando to intervene directly. In a single, continuous feat of earthbending, he raised an entire mountain range around Jingyi, isolating and shielding the settlement from the outside world; he officially seceded the town from the Earth Kingdom and declared it an independent city-state. He assumed leadership as a just and benevolent ruler; his time in Jingyi taught him that genuine kindness could be just as valuable as the manipulations he had practiced all his life. The founders and his closest associates were aware of his Machiavellian nature, yet they trusted his leadership.
-  - Khando passed away in Jingyi in 82 BG, on the same day as Avatar Kyoshi. The entire community became spiritually imbued with the essence of his life and death. The population continued to revere him, and the descendants of the four founding orphans remained in charge of Jingyi for generations.
+  - Khando passed away in Jingyi in 82 BG, on the same day as Avatar Kyoshi. The entire community became spiritually imbued with the essence of his life and death. The population continued to revere him, and the descendants of the four founding orphans remained in charge of Jingyi for generations. As Khando became a queer icon, Jingyi became a safe haven for queer people, and many people moved there.
+  - After his death, the Sacred Council of Four, formerly led by him, rose to  became the supreme political authority in the city. The Council's seats are held by the descendants of the four founding orphans, who must pass through a selection process to prove themselves as a worthy sucessor and they most be elected by the population. The Council also had a impeachment process, which allowed the population to remove a member of the Council if they were deemed unfit to govern.
   - During the era of Korra and Kiyoteru, the Dark Avatar Kiyoteru traveled to Jingyi seeking to regain control over the Dark Avatar State, drawn by the village's powerful spiritual resonance. In the midst of this process, the settlement was invaded by operatives of the Red Lotus. To protect the village, the spirit of Khando took control of Kiyoteru's body, entered the Dark Avatar State, and decimated the invaders using a legendary sequence of waterbending, bloodbending to immobilize the targets, and airbending to hurl them out of Jingyi. Years later, when Kuvira planned to expand her dominion and incorporate Jingyi into her territory, she abandoned the idea for two clear reasons: the ring of mountains made any military invasion or siege unfeasible, and the renown of the Red Lotus's defeat made Kuvira fear that an invasion would trigger a direct manifestation of Khando to destroy her. The village maintained its autonomy and isolation intact.
   - In 200 AG, after the Cataclysm, Jingyi was destroyed and the place where it once dwelled became part of the Harshlands. The survivors were forced to flee to the nearby Havens, such as Ellora.
 
