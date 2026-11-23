@@ -216,6 +216,91 @@
 | **Future** | གི་ཡིན་<br>*gi yin* | གི་རེད་<br>*gi red* | | |
 
 #### Vocabulary
+- འདི་ — this
+- དེ་ — that
+- འདིར་ — here
+- དེར་ — there
+- སུ་ — who
+- ཅི་ — what
+- གང་ན་ — where
+- ནམ་ — when
+- ཇི་ལྟར་ — how
+- མི་ — not
+- ཐམས་ཅད་ — all
+- མང་པོ་ — many
+- ཁ་ཤས་ — some
+- ཉུང་ཉུང་ — few
+- གཞན་པ་ — other
+- གཅིག་ — one
+- གཉིས་ — two
+- གསུམ་ — three
+- བཞི་ — four
+- ལྔ་ — five
+- ཆེན་པོ་ — big
+- རིང་པོ་ — long
+- རྒྱ་ཆེན་པོ་ — wide
+- མཐུག་པོ་ — thick
+- ལྗིད་པོ་ — heavy
+- ཆུང་ཆུང་ — small
+- ཐུང་ཐུང་ — short
+- དོག་པོ་ — narrow
+- སྲབ་པོ་ — thin
+- བུད་མེད་ — woman
+- སྐྱེས་པ་ — man (adult male)
+- མི་ — man (human being)
+- བྱིས་པ་ — child
+- ཆུང་མ་ — wife
+- ཁྱོ་ག་ — husband
+- ཨ་མ་ — mother
+- ཨ་ཕ་ — father
+- དུད་འགྲོ་ — animal
+- ཉ་ — fish
+- བྱ་ — bird
+- ཁྱི་ — dog
+- ཤིག་ — louse
+- སྦྲུལ་ — snake
+- འབུ་ — worm
+- ཤིང་སྡོང་ — tree
+- ནགས་ཚལ་ — forest
+- དབྱུག་པ་ — stick
+- ཤིང་ཏོག་ — fruit
+- ས་བོན་ — seed
+- ལོ་མ་ — leaf
+- རྩ་བ་ — root
+- ཤིང་ཤུན་ — bark (of a tree)
+- མེ་ཏོག་ — flower
+- རྩྭ་ — grass
+- ཐག་པ་ — rope
+- པགས་པ་ — skin
+- ཤ་ — meat
+- ཁྲག་ — blood
+- རུས་པ་ — bone
+- ཚིལ་ — fat (noun)
+- སྒོ་ང་ — egg
+- རྭ་ཅོ་ — horn
+- རྔ་མ་ — tail
+- སྒྲོ་ — feather
+- སྐྲ་ — hair
+- མགོ་ — head
+- རྣ་བ་ — ear
+- མིག་ — eye
+- སྣ་ — nose
+- ཁ་ — mouth
+- སོ་ — tooth
+- ལྕེ་ — tongue (organ)
+- སེན་མོ་ — fingernail
+- རྐང་པ་ — foot
+- རྐང་པ་ — leg
+- པུས་མོ་ — knee
+- ལག་པ་ — hand
+- གཤོག་པ་ — wing
+- གྲོད་ཁོག་ — belly
+- རྒྱུ་མ་ — guts
+- སྐེ་ — neck
+- རྒྱབ་ — back
+- ནུ་མ་ — breast
+- སྙིང་ — heart
+- མཆིན་པ་ — liver
 - སློབ་མ — disciple
 - ཨ་མ་ — mother
   - ཨ་མ་ལགས་ — mother (polite; honorific)
@@ -250,19 +335,118 @@
 - བཀའ་བསྡུ། — religious council
 - དགེ་རྒན — teacher
 - སློབ་དཔོན — shifu, martial arts instructor
-- ཡིན་ — to be
-- ཡོད་ — to exist, be located, or have
-- བྱེད་ — to do, make, or perform
-- འགྲོ་ — to go
-- ཡོང་ — to come
-- ཟ་ — to eat
-- འཐུང་ — to drink
-- འབྲི་ — to write
-- ཤེས་ — to know
-- དྲན་ — to remember or be mindful of
-- མཐོང་ — to see
-- ལྟ་ — to watch or look at
-- དགོས་ — to want
+- ཉི་མ་ — sun
+- ཟླ་བ་ — moon
+- སྐར་མ་ — star
+- ཆར་པ་ — rain
+- གཙང་པོ་ — river
+- མཚོ་ — lake
+- རྒྱ་མཚོ་ — sea
+- ཚྭ་ — salt
+- རྡོ་ — stone
+- བྱེ་མ་ — sand
+- རྡུལ་ — dust
+- སྤྲིན་པ་ — cloud
+- སྨུག་པ་ — fog
+- ནམ་མཁའ་ — sky
+- ཁ་བ་ — snow
+- འཁྱགས་རོམ་ — ice
+- དུ་བ་ — smoke
+- ཐལ་བ་ — ash
+- འཚིག་པ་ — to burn
+- ལམ་ — road
+- རི་ — mountain
+- དམར་པོ་ — red
+- ལྗང་ཁུ་ — green
+- སེར་པོ་ — yellow
+- དཀར་པོ་ — white
+- ནག་པོ་ — black
+- མཚན་མོ་ — night
+- ཉིན་མོ་ — day
+- ལོ་ — year
+- དྲོན་པོ་ — warm
+- གྲང་མོ་ — cold
+- གང་བ་ — full
+- གསར་པ་ — new
+- རྙིང་པ་ — old
+- བཟང་པོ་ — good
+- ངན་པ་ — bad
+- རུལ་བ་ — rotten
+- བཙོག་པ་ — dirty
+- དྲང་པོ་ — straight
+- ཟླུམ་པོ་ — round
+- རྣོ་པོ་ — sharp (as a knife)
+- རྟུལ་པོ་ — dull (as a knife)
+- འཇམ་པོ་ — smooth
+- རློན་པ་ — wet
+- སྐམ་པོ་ — dry
+- ཡང་དག་པ་ — correct
+- ཉེ་པོ་ — near
+- ཐག་རིང་པོ་ — far
+- གཡས་ — right
+- གཡོན་ — left
+- ན་ — at
+- ནང་དུ་ — in
+- དང་ — with
+- དང་ — and
+- གལ་ཏེ་ — if
+- གང་ཡིན་ཟེར་ན་ — because
+- མིང་ — name
+- འཐུང་བ་ — to drink
+- ཟ་བ་ — to eat
+- རྨུག་པ་ — to bite
+- འཇིབ་པ་ — to suck
+- མཆིལ་མ་འཕེན་པ་ — to spit
+- སྐྱུག་པ་ — to vomit
+- འབུད་པ་ — to blow
+- དབུགས་གཏོང་བ་ — to breathe
+- དགོད་པ་ — to laugh
+- མཐོང་བ་ — to see
+- ཐོས་པ་ — to hear
+- ཤེས་པ་ — to know
+- སེམས་པ་ — to think
+- སྣོམ་པ་ — to smell
+- འཇིགས་པ་ — to fear
+- གཉིད་ཁུག་པ་ — to sleep
+- འཚོ་བ་ — to live
+- འཆི་བ་ — to die
+- གསོད་པ་ — to kill
+- འཛིང་བ་ — to fight
+- རྔོན་པ་ — to hunt
+- རྡུང་བ་ — to hit
+- གཅོད་པ་ — to cut
+- གཤོག་པ་ — to split
+- འབིགས་པ་ — to stab
+- འཕྲུག་པ་ — to scratch
+- རྐོ་བ་ — to dig
+- རྐྱལ་རྒྱག་པ་ — to swim
+- འཕུར་བ་ — to fly
+- འགྲོ་བ་ — to walk
+- ཡོང་བ་ — to come
+- ཉལ་བ་ — to lie (as in a bed)
+- སྡོད་པ་ — to sit
+- ལངས་པ་ — to stand
+- འཁོར་བ་ — to turn (intransitive)
+- ལྷུང་བ་ — to fall
+- སྤྲོད་པ་ — to give
+- འཛིན་པ་ — to hold
+- བཙིར་བ་ — to squeeze
+- འཕུར་བ་ — to rub
+- འཁྲུད་པ་ — to wash
+- ཕྱིས་པ་ — to wipe
+- འཐེན་པ་ — to pull
+- འཕུལ་བ་ — to push
+- འཕེན་པ་ — to throw
+- སྡོམ་པ་ — to tie
+- འཚེམ་པ་ — to sew
+- བགྲང་བ་ — to count
+- ཟེར་བ་ — to say
+- གླུ་ལེན་པ་ — to sing
+- རྩེད་མོ་རྩེ་བ་ — to play
+- འཕྱོ་བ་ — to float
+- འབབ་པ་ — to flow
+- འཁྱགས་པ་ — to freeze
+- སྐྲང་བ་ — to swell
 
 ### Erahinta
 - Erahinta is the largest branch of the Erahitic languages, which are a branch of the Erahi-Arimonda family. Most Erahinta varieties have four lexical tones, alongside unstressed syllables commonly described as having a neutral tone.
@@ -304,231 +488,1161 @@ Person | Singular | | Plural | |
 * 咱们 / 咱們 is mainly used by northern speakers.
 
 #### Vocabulary
-- 弟子 — disciple
-  - Erahinta: dìzǐ /ti⁵¹ tsɿ²¹⁴/
-  - Gaolinguese: dai6 zi2 /tɐi²² tsiː³⁵/
-  - Jingyian: dâi-cṳ̄ /tai²⁴² tsy³³/
-  - Omashuan: di6 tsy5 /di²³ tsɿ³⁴/
+- 這 — this
+  - Erahinta: zhè /ʈʂɤ⁵¹/
+  - Gaolinguese: ze2 /t͡sɛː³⁵/
+  - Jingyian: ciā /t͡sia³³/
+  - Omashuan: tse5 /t͡sᴇ³⁴/
+- 那 — that
+  - Erahinta: nà /na⁵¹/
+  - Gaolinguese: naa5 /naː¹³/
+  - Jingyian: nā /na³³/
+  - Omashuan: na6 /na²³/
+- 這裡 — here
+  - Erahinta: zhèlǐ /ʈʂɤ⁵¹ li²¹⁴/
+  - Gaolinguese: ze2 leoi5 /t͡sɛː³⁵ lɵy¹³/
+  - Jingyian: ciā-diē /t͡sia³³ lie³³/
+  - Omashuan: tse5-li6 /t͡sᴇ³³ li⁴⁴/
+- 那裡 — there
+  - Erahinta: nàlǐ /na⁵¹ li²¹⁴/
+  - Gaolinguese: naa5 leoi5 /naː¹³ lɵy¹³/
+  - Jingyian: nā-diē /na³³ lie³³/
+  - Omashuan: na6-li6 /na²² li⁴⁴/
+- 誰 — who
+  - Erahinta: shéi /ʂei³⁵/
+  - Gaolinguese: seoi4 /sɵy²¹/
+  - Jingyian: sùi /suoi⁵³/
+  - Omashuan: zoe6 /zø²³/
+- 什麼 — what
+  - Erahinta: shénme /ʂən³⁵ mə/
+  - Gaolinguese: sam6 mo1 /sɐm²² mɔː⁵⁵/
+  - Jingyian: sié-nó̤h /sie²¹ nɔʔ²⁴/
+  - Omashuan: sa6-meq8 /sa²² məʔ⁴⁴/
+- 哪裡 — where
+  - Erahinta: nǎlǐ /na²¹⁴ li²¹⁴/
+  - Gaolinguese: naa5 leoi5 /naː¹³ lɵy¹³/
+  - Jingyian: nā-diē /na³³ lie³³/
+  - Omashuan: na6-li6 /na²² li⁴⁴/
+- 何時 — when
+  - Erahinta: héshí /xɤ³⁵ ʂɻ̩³⁵/
+  - Gaolinguese: ho4 si4 /hɔː²¹ siː²¹/
+  - Jingyian: hò̤-sì /hɔ⁵³ si⁵³/
+  - Omashuan: ghu6-zy6 /ɦu²² zz̩⁴⁴/
+- 如何 — how
+  - Erahinta: rúhé /ʐu³⁵ xɤ³⁵/
+  - Gaolinguese: jyu4 ho4 /jyː²¹ hɔː²¹/
+  - Jingyian: ṳ̀-hò̤ /y⁵³ hɔ⁵³/
+  - Omashuan: zy6-ghu6 /zz̩²² ɦu⁴⁴/
+- 不 — not
+  - Erahinta: bù /pu⁵¹/
+  - Gaolinguese: bat1 /pɐt̚⁵/
+  - Jingyian: bók /pouʔ²⁴/
+  - Omashuan: peq7 /pəʔ⁵⁵/
+- 全部 — all
+  - Erahinta: quánbù /t͡ɕʰyɛn³⁵ pu⁵¹/
+  - Gaolinguese: cyun4 bou6 /t͡sʰyːn²¹ pou²²/
+  - Jingyian: ciòng-buô /t͡sioŋ⁵³ puo²⁴²/
+  - Omashuan: zie6-bu6 /ʑi²² bu⁴⁴/
+- 多 — many
+  - Erahinta: duō /tuo⁵⁵/
+  - Gaolinguese: do1 /tɔː⁵⁵/
+  - Jingyian: dŏ̤ /tɔ⁵⁵/
+  - Omashuan: tu1 /tu⁵³/
+- 一些 — some
+  - Erahinta: yīxiē /i⁵⁵ ɕiɛ⁵⁵/
+  - Gaolinguese: jat1 se1 /jɐt̚⁵ sɛː⁵⁵/
+  - Jingyian: ék-siă /eiʔ²⁴ sia⁵⁵/
+  - Omashuan: iq7-sia1 /iɪʔ⁵⁵ sia³³/
+- 少 — few
+  - Erahinta: shǎo /ʂɑu²¹⁴/
+  - Gaolinguese: siu2 /siːu³⁵/
+  - Jingyian: ciēu /t͡sieu³³/
+  - Omashuan: sau5 /sɔ³⁴/
+- 其他 — other
+  - Erahinta: qítā /t͡ɕʰi³⁵ tʰa⁵⁵/
+  - Gaolinguese: kei4 taa1 /kʰei²¹ tʰaː⁵⁵/
+  - Jingyian: gì-tă /ki⁵³ tʰa⁵⁵/
+  - Omashuan: ji6-tha1 /dʑi²² tʰa⁴⁴/
+- 一 — one
+  - Erahinta: yī /i⁵⁵/
+  - Gaolinguese: jat1 /jɐt̚⁵/
+  - Jingyian: ék /eiʔ²⁴/
+  - Omashuan: iq7 /iɪʔ⁵⁵/
+- 二 — two
+  - Erahinta: èr /ɑɻ⁵¹/
+  - Gaolinguese: ji6 /jiː²²/
+  - Jingyian: nê /nei²⁴²/
+  - Omashuan: nyi6 /ȵi²³/
+- 三 — three
+  - Erahinta: sān /san⁵⁵/
+  - Gaolinguese: saam1 /saːm⁵⁵/
+  - Jingyian: săng /saŋ⁵⁵/
+  - Omashuan: sae1 /sɛ⁵³/
+- 四 — four
+  - Erahinta: sì /sɻ̩⁵¹/
+  - Gaolinguese: sei3 /sei³³/
+  - Jingyian: sé /sei²¹³/
+  - Omashuan: sy5 /sz̩³⁴/
+- 五 — five
+  - Erahinta: wǔ /u²¹⁴/
+  - Gaolinguese: ng5 /ŋ̍¹³/
+  - Jingyian: ngū /ŋu³³/
+  - Omashuan: ng6 /ŋ̍²³/
+- 大 — big
+  - Erahinta: dà /ta⁵¹/
+  - Gaolinguese: daai6 /taːi²²/
+  - Jingyian: dâi /tai²⁴²/
+  - Omashuan: du6 /du²³/
+- 長 — long
+  - Erahinta: cháng /ʈʂʰɑŋ³⁵/
+  - Gaolinguese: coeng4 /t͡sʰœːŋ²¹/
+  - Jingyian: dòng /touŋ⁵³/
+  - Omashuan: zan6 /zã²³/
+- 寬 — wide
+  - Erahinta: kuān /kʰuan⁵⁵/
+  - Gaolinguese: fun1 /fuːn⁵⁵/
+  - Jingyian: kuăng /kʰuaŋ⁵⁵/
+  - Omashuan: khoe1 /kʰuø⁵³/
+- 厚 — thick
+  - Erahinta: hòu /xou⁵¹/
+  - Gaolinguese: hau5 /hɐu¹³/
+  - Jingyian: gâu /kau²⁴²/
+  - Omashuan: gheu6 /ɦɤ²³/
+- 重 — heavy
+  - Erahinta: zhòng /ʈʂʊŋ⁵¹/
+  - Gaolinguese: cung5 /t͡sʰʊŋ¹³/
+  - Jingyian: dâe̤ng /tøyŋ²⁴²/
+  - Omashuan: zon6 /zoŋ²³/
+- 小 — small
+  - Erahinta: xiǎo /ɕiɑu²¹⁴/
+  - Gaolinguese: siu2 /siːu³⁵/
+  - Jingyian: siēu /sieu³³/
+  - Omashuan: siau5 /ɕiɔ³⁴/
+- 短 — short
+  - Erahinta: duǎn /tuan²¹⁴/
+  - Gaolinguese: dyun2 /tyːn³⁵/
+  - Jingyian: dōi /tɔi³³/
+  - Omashuan: toe5 /tø³⁴/
+- 窄 — narrow
+  - Erahinta: zhǎi /ʈʂai²¹⁴/
+  - Gaolinguese: zaak3 /t͡saːk̚³/
+  - Jingyian: cáh /t͡saʔ²⁴/
+  - Omashuan: tsaq7 /t͡saʔ⁵⁵/
+- 薄 — thin
+  - Erahinta: báo /pɑu³⁵/
+  - Gaolinguese: bok6 /pɔːk̚²/
+  - Jingyian: bŏ̤h /pɔʔ⁵/
+  - Omashuan: boq8 /boʔ¹²/
+- 女人 — woman
+  - Erahinta: nǚrén /ny²¹⁴ ʐən³⁵/
+  - Gaolinguese: neoi5 jan4 /nɵy¹³ jɐn²¹/
+  - Jingyian: nū-nèng /ny³³ neiŋ⁵³/
+  - Omashuan: nyu6-nyin6 /ȵy²² ȵɪɲ⁴⁴/
+- 男人 — man (adult male)
+  - Erahinta: nánrén /nan³⁵ ʐən³⁵/
+  - Gaolinguese: naam4 jan4 /naːm²¹ jɐn²¹/
+  - Jingyian: nàng-nèng /naŋ⁵³ neiŋ⁵³/
+  - Omashuan: noe6-nyin6 /nø²² ȵɪɲ⁴⁴/
+- 人 — man (human being)
+  - Erahinta: rén /ʐən³⁵/
+  - Gaolinguese: jan4 /jɐn²¹/
+  - Jingyian: nèng /neiŋ⁵³/
+  - Omashuan: nyin6 /ȵɪɲ²³/
+- 孩子 — child
+  - Erahinta: háizi /xai³⁵ t͡sz̩/
+  - Gaolinguese: haai4 zi2 /haːi²¹ t͡siː³⁵/
+  - Jingyian: hài-cṳ̄ /hai⁵³ t͡sy³³/
+  - Omashuan: ghe6-tsy5 /ɦᴇ²² t͡sz̩⁴⁴/
+- 妻子 — wife
+  - Erahinta: qīzi /t͡ɕʰi⁵⁵ t͡sz̩/
+  - Gaolinguese: cai1 zi2 /t͡sʰɐi⁵⁵ t͡siː³⁵/
+  - Jingyian: chă-cṳ̄ /t͡sʰa⁵⁵ t͡sy³³/
+  - Omashuan: chi1-tsy5 /t͡ɕʰi⁵⁵ t͡sz̩³³/
+- 丈夫 — husband
+  - Erahinta: zhàngfu /ʈʂɑŋ⁵¹ fu/
+  - Gaolinguese: zoeng6 fu1 /t͡sœːŋ²² fuː⁵⁵/
+  - Jingyian: diông-hŭ /tioŋ²⁴² hu⁵⁵/
+  - Omashuan: zan6-fu1 /zã²² fu⁴⁴/
 - 母親 — mother
-  - Erahinta: mǔqīn /mu²¹⁴ tɕʰin⁵⁵/
-  - Gaolinguese: mou5 can1 /mou¹³ tsʰɐn⁵⁵/
-  - Jingyian: mū-chĭng /mu³³ tsʰiŋ⁵⁵/
-  - Omashuan: mu6 chin1 /mu²³ tɕʰin⁵³/
+  - Erahinta: mǔqīn /mu²¹⁴ t͡ɕʰin⁵⁵/
+  - Gaolinguese: mou5 can1 /mou¹³ t͡sʰɐn⁵⁵/
+  - Jingyian: mū-chĭng /mu³³ t͡sʰiŋ⁵⁵/
+  - Omashuan: mu6-chin1 /mu²² t͡ɕʰɪɲ⁴⁴/
 - 父親 — father
-  - Erahinta: fùqīn /fu⁵¹ tɕʰin⁵⁵/
-  - Gaolinguese: fu6 can1 /fuː²² tsʰɐn⁵⁵/
-  - Jingyian: hô-chĭng /hou²⁴² tsʰiŋ⁵⁵/
-  - Omashuan: vu6 chin1 /vu²³ tɕʰin⁵³/
+  - Erahinta: fùqīn /fu⁵¹ t͡ɕʰin⁵⁵/
+  - Gaolinguese: fu6 can1 /fuː²² t͡sʰɐn⁵⁵/
+  - Jingyian: hô-chĭng /hou²⁴² t͡sʰiŋ⁵⁵/
+  - Omashuan: vu6-chin1 /vu²² t͡ɕʰɪɲ⁴⁴/
+- 動物 — animal
+  - Erahinta: dòngwù /tʊŋ⁵¹ u⁵¹/
+  - Gaolinguese: dung6 mat6 /tʊŋ²² mɐt̚²/
+  - Jingyian: dông-ŭk /touŋ²⁴² uʔ⁵/
+  - Omashuan: don6-veq8 /doŋ²² vəʔ⁴⁴/
+- 魚 — fish
+  - Erahinta: yú /y³⁵/
+  - Gaolinguese: jyu4 /jyː²¹/
+  - Jingyian: ngṳ̀ /ŋy⁵³/
+  - Omashuan: ng6 /ŋ̍²³/
+- 鳥 — bird
+  - Erahinta: niǎo /niɑu²¹⁴/
+  - Gaolinguese: niu5 /niːu¹³/
+  - Jingyian: cēu /t͡seu³³/
+  - Omashuan: nyiau5 /ȵiɔ³⁴/
+- 狗 — dog
+  - Erahinta: gǒu /kou²¹⁴/
+  - Gaolinguese: gau2 /kɐu³⁵/
+  - Jingyian: kēng /kʰeiŋ³³/
+  - Omashuan: keu5 /kɤ³⁴/
+- 蝨子 — louse
+  - Erahinta: shīzi /ʂɻ̩⁵⁵ t͡sz̩/
+  - Gaolinguese: sat1 zi2 /sɐt̚⁵ t͡siː³⁵/
+  - Jingyian: sáik-cṳ̄ /saiʔ²⁴ t͡sy³³/
+  - Omashuan: seq7-tsy5 /səʔ⁵⁵ t͡sz̩³³/
+- 蛇 — snake
+  - Erahinta: shé /ʂɤ³⁵/
+  - Gaolinguese: se4 /sɛː²¹/
+  - Jingyian: siè /sie⁵³/
+  - Omashuan: zo6 /zo²³/
+- 蟲 — worm
+  - Erahinta: chóng /ʈʂʰʊŋ³⁵/
+  - Gaolinguese: cung4 /t͡sʰʊŋ²¹/
+  - Jingyian: tè̤ng /tʰøyŋ⁵³/
+  - Omashuan: zon6 /zoŋ²³/
+- 樹 — tree
+  - Erahinta: shù /ʂu⁵¹/
+  - Gaolinguese: syu6 /syː²²/
+  - Jingyian: chéu /t͡sʰieu²¹³/
+  - Omashuan: zy6 /zz̩²³/
+- 森林 — forest
+  - Erahinta: sēnlín /sən⁵⁵ lin³⁵/
+  - Gaolinguese: sam1 lam4 /sɐm⁵⁵ lɐm²¹/
+  - Jingyian: sĕng-lìng /seiŋ⁵⁵ liŋ⁵³/
+  - Omashuan: sen1-lin6 /səɲ⁵⁵ lɪɲ³³/
+- 木棍 — stick
+  - Erahinta: mùgùn /mu⁵¹ kuən⁵¹/
+  - Gaolinguese: muk6 gwan3 /mʊk̚² kwɐn³³/
+  - Jingyian: mŭk-góng /muʔ⁵ kouŋ²¹³/
+  - Omashuan: moq8-kuen5 /moʔ¹¹ kuəɲ²³/
+- 水果 — fruit
+  - Erahinta: shuǐguǒ /ʂuei²¹⁴ kuo²¹⁴/
+  - Gaolinguese: seoi2 gwo2 /sɵy³⁵ kwɔː³⁵/
+  - Jingyian: cūi-guō /t͡suoi³³ kuo³³/
+  - Omashuan: sy5-ku5 /sz̩³³ ku⁴⁴/
+- 種子 — seed
+  - Erahinta: zhǒngzi /ʈʂʊŋ²¹⁴ t͡sz̩/
+  - Gaolinguese: zung2 zi2 /t͡sʊŋ³⁵ t͡siː³⁵/
+  - Jingyian: cṳ̄ng-cṳ̄ /t͡syŋ³³ t͡sy³³/
+  - Omashuan: tson5-tsy5 /t͡soŋ³³ t͡sz̩⁴⁴/
+- 葉子 — leaf
+  - Erahinta: yèzi /iɛ⁵¹ t͡sz̩/
+  - Gaolinguese: jip6 zi2 /jiːp̚² t͡siː³⁵/
+  - Jingyian: niŏ̤h-cṳ̄ /nɔʔ⁵ t͡sy³³/
+  - Omashuan: yiq8-tsy5 /ɦiɪʔ¹¹ t͡sz̩²³/
+- 根 — root
+  - Erahinta: gēn /kən⁵⁵/
+  - Gaolinguese: gan1 /kɐn⁵⁵/
+  - Jingyian: gṳ̆ng /kyŋ⁵⁵/
+  - Omashuan: ken1 /kəɲ⁵³/
+- 樹皮 — bark (of a tree)
+  - Erahinta: shùpí /ʂu⁵¹ pʰi³⁵/
+  - Gaolinguese: syu6 pei4 /syː²² pʰei²¹/
+  - Jingyian: chéu-puòi /t͡sʰieu²¹³ pʰuoi⁵³/
+  - Omashuan: zy6-bi6 /zz̩²² bi⁴⁴/
+- 花 — flower
+  - Erahinta: huā /xua⁵⁵/
+  - Gaolinguese: faa1 /faː⁵⁵/
+  - Jingyian: huă /hua⁵⁵/
+  - Omashuan: ho1 /ho⁵³/
+- 草 — grass
+  - Erahinta: cǎo /t͡sʰɑu²¹⁴/
+  - Gaolinguese: cou2 /t͡sʰou³⁵/
+  - Jingyian: chō̤ /t͡sʰɔ³³/
+  - Omashuan: tshau5 /t͡sʰɔ³⁴/
+- 繩子 — rope
+  - Erahinta: shéngzi /ʂəŋ³⁵ t͡sz̩/
+  - Gaolinguese: sing4 zi2 /sɪŋ²¹ t͡siː³⁵/
+  - Jingyian: sìng-cṳ̄ /siŋ⁵³ t͡sy³³/
+  - Omashuan: zen6-tsy5 /zəɲ²² t͡sz̩⁴⁴/
+- 皮膚 — skin
+  - Erahinta: pífū /pʰi³⁵ fu⁵⁵/
+  - Gaolinguese: pei4 fu1 /pʰei²¹ fuː⁵⁵/
+  - Jingyian: puòi-hŭ /pʰuoi⁵³ hu⁵⁵/
+  - Omashuan: bi6-fu1 /bi²² fu⁴⁴/
+- 肉 — meat
+  - Erahinta: ròu /ʐou⁵¹/
+  - Gaolinguese: juk6 /jʊk̚²/
+  - Jingyian: nṳ̆k /nyʔ⁵/
+  - Omashuan: nyoq8 /ȵioʔ¹²/
+- 血 — blood
+  - Erahinta: xuè /ɕyɛ⁵¹/
+  - Gaolinguese: hyut3 /hyːt̚³/
+  - Jingyian: háik /haiʔ²⁴/
+  - Omashuan: shiuq7 /ɕyɪʔ⁵⁵/
+- 骨頭 — bone
+  - Erahinta: gǔtou /ku²¹⁴ tʰou/
+  - Gaolinguese: gwat1 tau4 /kwɐt̚⁵ tʰɐu²¹/
+  - Jingyian: gáuk-tàu /kauʔ²⁴ tʰau⁵³/
+  - Omashuan: kueq7-deu6 /kuəʔ⁵⁵ dɤ³³/
+- 脂肪 — fat (noun)
+  - Erahinta: zhīfáng /ʈʂɻ̩⁵⁵ fɑŋ³⁵/
+  - Gaolinguese: zi1 fong1 /t͡siː⁵⁵ fɔːŋ⁵⁵/
+  - Jingyian: ciĕ-huòng /t͡sie⁵⁵ huoŋ⁵³/
+  - Omashuan: tsy1-vaon6 /t͡sz̩⁵⁵ vɑ̃³³/
+- 蛋 — egg
+  - Erahinta: dàn /tan⁵¹/
+  - Gaolinguese: daan6 /taːn²²/
+  - Jingyian: dâng /taŋ²⁴²/
+  - Omashuan: dae6 /dɛ²³/
+- 角 — horn
+  - Erahinta: jiǎo /t͡ɕiɑu²¹⁴/
+  - Gaolinguese: gok3 /kɔːk̚³/
+  - Jingyian: gáuk /kauʔ²⁴/
+  - Omashuan: koq7 /koʔ⁵⁵/
+- 尾巴 — tail
+  - Erahinta: wěiba /uei²¹⁴ pa/
+  - Gaolinguese: mei5 baa1 /mei¹³ paː⁵⁵/
+  - Jingyian: muōi-bă /muoi³³ pa⁵⁵/
+  - Omashuan: nyi6-po1 /ȵi²² po⁴⁴/
+- 羽毛 — feather
+  - Erahinta: yǔmáo /y²¹⁴ mɑu³⁵/
+  - Gaolinguese: jyu5 mou4 /jyː¹³ mou²¹/
+  - Jingyian: ṳ̄-mò̤ /y³³ mɔ⁵³/
+  - Omashuan: yu6-mau6 /ɦy²² mɔ⁴⁴/
+- 頭髮 — hair
+  - Erahinta: tóufa /tʰou³⁵ fa/
+  - Gaolinguese: tau4 faat3 /tʰɐu²¹ faːt̚³/
+  - Jingyian: tàu-huák /tʰau⁵³ huaʔ²⁴/
+  - Omashuan: deu6-faq7 /dɤ²² fɐʔ⁴⁴/
+- 頭 — head
+  - Erahinta: tóu /tʰou³⁵/
+  - Gaolinguese: tau4 /tʰɐu²¹/
+  - Jingyian: tàu /tʰau⁵³/
+  - Omashuan: deu6 /dɤ²³/
+- 耳朵 — ear
+  - Erahinta: ěrduo /ɑɻ²¹⁴ tuo/
+  - Gaolinguese: ji5 do2 /jiː¹³ tɔː³⁵/
+  - Jingyian: ngī-dō̤ /ŋi³³ tɔ³³/
+  - Omashuan: nyi6-tu5 /ȵi²² tu⁴⁴/
+- 眼睛 — eye
+  - Erahinta: yǎnjing /iɛn²¹⁴ t͡ɕiŋ/
+  - Gaolinguese: ngaan5 zing1 /ŋaːn¹³ t͡sɪŋ⁵⁵/
+  - Jingyian: ngāng-cĭng /ŋaŋ³³ t͡siŋ⁵⁵/
+  - Omashuan: ngae6-tsin1 /ŋɛ²² t͡sɪɲ⁴⁴/
+- 鼻子 — nose
+  - Erahinta: bízi /pi³⁵ t͡sz̩/
+  - Gaolinguese: bei6 zi2 /pei²² t͡siː³⁵/
+  - Jingyian: pê-cṳ̄ /pʰei²⁴² t͡sy³³/
+  - Omashuan: biq8-tsy5 /biɪʔ¹¹ t͡sz̩²³/
+- 嘴 — mouth
+  - Erahinta: zuǐ /t͡suei²¹⁴/
+  - Gaolinguese: zeoi2 /t͡sɵy³⁵/
+  - Jingyian: chói /t͡sʰɔi²¹³/
+  - Omashuan: tsy5 /t͡sz̩³⁴/
+- 牙齒 — tooth
+  - Erahinta: yáchǐ /ia³⁵ ʈʂʰɻ̩²¹⁴/
+  - Gaolinguese: ngaa4 ci2 /ŋaː²¹ t͡sʰiː³⁵/
+  - Jingyian: ngà-chī /ŋa⁵³ t͡sʰi³³/
+  - Omashuan: nga6-tshy5 /ŋa²² t͡sʰz̩⁴⁴/
+- 舌頭 — tongue (organ)
+  - Erahinta: shétou /ʂɤ³⁵ tʰou/
+  - Gaolinguese: sit6 tau4 /siːt̚² tʰɐu²¹/
+  - Jingyian: siĕk-tàu /sieʔ⁵ tʰau⁵³/
+  - Omashuan: zeq8-deu6 /zəʔ¹¹ dɤ²³/
+- 指甲 — fingernail
+  - Erahinta: zhǐjia /ʈʂɻ̩²¹⁴ t͡ɕia/
+  - Gaolinguese: zi2 gaap3 /t͡siː³⁵ kaːp̚³/
+  - Jingyian: cī-gák /t͡si³³ kaʔ²⁴/
+  - Omashuan: tsy5-kaq7 /t͡sz̩³³ kɐʔ⁴⁴/
+- 腳 — foot
+  - Erahinta: jiǎo /t͡ɕiɑu²¹⁴/
+  - Gaolinguese: goek3 /kœːk̚³/
+  - Jingyian: kă /kʰa⁵⁵/
+  - Omashuan: ciaq7 /t͡ɕiɐʔ⁵⁵/
+- 腿 — leg
+  - Erahinta: tuǐ /tʰuei²¹⁴/
+  - Gaolinguese: teoi2 /tʰɵy³⁵/
+  - Jingyian: tōi /tʰɔi³³/
+  - Omashuan: the5 /tʰᴇ³⁴/
+- 膝蓋 — knee
+  - Erahinta: xīgài /ɕi⁵⁵ kai⁵¹/
+  - Gaolinguese: sat1 goi3 /sɐt̚⁵ kɔːi³³/
+  - Jingyian: chék-gái /t͡sʰeiʔ²⁴ kai²¹³/
+  - Omashuan: chiq7-ke5 /t͡ɕʰiɪʔ⁵⁵ kᴇ³³/
+- 手 — hand
+  - Erahinta: shǒu /ʂou²¹⁴/
+  - Gaolinguese: sau2 /sɐu³⁵/
+  - Jingyian: chiū /t͡sʰiu³³/
+  - Omashuan: seu5 /sɤ³⁴/
+- 翅膀 — wing
+  - Erahinta: chìbǎng /ʈʂʰɻ̩⁵¹ pɑŋ²¹⁴/
+  - Gaolinguese: ci3 bong2 /t͡sʰiː³³ pɔːŋ³⁵/
+  - Jingyian: chié-bōng /t͡sʰie²¹³ pouŋ³³/
+  - Omashuan: tshy5-paon5 /t͡sʰz̩³³ pɑ̃⁴⁴/
+- 肚子 — belly
+  - Erahinta: dùzi /tu⁵¹ t͡sz̩/
+  - Gaolinguese: tou5 zi2 /tʰou¹³ t͡siː³⁵/
+  - Jingyian: dô-cṳ̄ /tou²⁴² t͡sy³³/
+  - Omashuan: du6-tsy5 /du²² t͡sz̩⁴⁴/
+- 腸子 — guts
+  - Erahinta: chángzi /ʈʂʰɑŋ³⁵ t͡sz̩/
+  - Gaolinguese: coeng4 zi2 /t͡sʰœːŋ²¹ t͡siː³⁵/
+  - Jingyian: dòng-cṳ̄ /touŋ⁵³ t͡sy³³/
+  - Omashuan: zan6-tsy5 /zã²² t͡sz̩⁴⁴/
+- 脖子 — neck
+  - Erahinta: bózi /puo³⁵ t͡sz̩/
+  - Gaolinguese: but6 zi2 /puːt̚² t͡siː³⁵/
+  - Jingyian: buŏk-cṳ̄ /puoʔ⁵ t͡sy³³/
+  - Omashuan: boq8-tsy5 /boʔ¹¹ t͡sz̩²³/
+- 背 — back
+  - Erahinta: bèi /pei⁵¹/
+  - Gaolinguese: bui3 /puːi³³/
+  - Jingyian: buói /puɔi²¹³/
+  - Omashuan: pe5 /pᴇ³⁴/
+- 乳房 — breast
+  - Erahinta: rǔfáng /ʐu²¹⁴ fɑŋ³⁵/
+  - Gaolinguese: jyu5 fong4 /jyː¹³ fɔːŋ²¹/
+  - Jingyian: ṳ̄-bùng /y³³ puŋ⁵³/
+  - Omashuan: zy6-vaon6 /zz̩²² vɑ̃⁴⁴/
+- 心臟 — heart
+  - Erahinta: xīnzàng /ɕin⁵⁵ t͡sɑŋ⁵¹/
+  - Gaolinguese: sam1 zong6 /sɐm⁵⁵ t͡sɔːŋ²²/
+  - Jingyian: sĭng-câung /siŋ⁵⁵ t͡sauŋ²⁴²/
+  - Omashuan: sin1-zaon6 /sɪɲ⁵⁵ zɑ̃³³/
+- 肝臟 — liver
+  - Erahinta: gānzàng /kan⁵⁵ t͡sɑŋ⁵¹/
+  - Gaolinguese: gon1 zong6 /kɔːn⁵⁵ t͡sɔːŋ²²/
+  - Jingyian: găng-câung /kaŋ⁵⁵ t͡sauŋ²⁴²/
+  - Omashuan: koe1-zaon6 /kø⁵⁵ zɑ̃³³/
+- 弟子 — disciple
+  - Erahinta: dìzi /ti⁵¹ t͡sz̩/
+  - Gaolinguese: dai6 zi2 /tɐi²² t͡siː³⁵/
+  - Jingyian: dâ̤-cṳ̄ /tɛ²⁴² t͡sy³³/
+  - Omashuan: di6-tsy5 /di²² t͡sz̩⁴⁴/
+- 母親 — mother
+  - Erahinta: mǔqīn /mu²¹⁴ t͡ɕʰin⁵⁵/
+  - Gaolinguese: mou5 can1 /mou¹³ t͡sʰɐn⁵⁵/
+  - Jingyian: mū-chĭng /mu³³ t͡sʰiŋ⁵⁵/
+  - Omashuan: mu6-chin1 /mu²² t͡ɕʰɪɲ⁴⁴/
+  - 令堂 — mother (polite; honorific)
+    - Erahinta: lìngtáng /liŋ⁵¹ tʰɑŋ³⁵/
+    - Gaolinguese: ling6 tong4 /lɪŋ²² tʰɔːŋ²¹/
+    - Jingyian: lêng-dòng /leiŋ²⁴² touŋ⁵³/
+    - Omashuan: lin6-daon6 /lɪɲ²² dɑ̃⁴⁴/
+- 父親 — father
+  - Erahinta: fùqīn /fu⁵¹ t͡ɕʰin⁵⁵/
+  - Gaolinguese: fu6 can1 /fuː²² t͡sʰɐn⁵⁵/
+  - Jingyian: hô-chĭng /hou²⁴² t͡sʰiŋ⁵⁵/
+  - Omashuan: vu6-chin1 /vu²² t͡ɕʰɪɲ⁴⁴/
+  - 令尊 — father (polite; honorific)
+    - Erahinta: lìngzūn /liŋ⁵¹ t͡suən⁵⁵/
+    - Gaolinguese: ling6 zyun1 /lɪŋ²² t͡syːn⁵⁵/
+    - Jingyian: lêng-cŏng /leiŋ²⁴² t͡souŋ⁵⁵/
+    - Omashuan: lin6-tsen1 /lɪɲ²² t͡səɲ⁴⁴/
 - 風 — air, wind
   - Erahinta: fēng /fəŋ⁵⁵/
   - Gaolinguese: fung1 /fʊŋ⁵⁵/
   - Jingyian: hŭng /huŋ⁵⁵/
   - Omashuan: fon1 /foŋ⁵³/
 - 水 — water
-  - Erahinta: shuǐ /ʂweɪ²¹⁴/
+  - Erahinta: shuǐ /ʂuei²¹⁴/
   - Gaolinguese: seoi2 /sɵy³⁵/
-  - Jingyian: cūi /tsui³³/
-  - Omashuan: sy5 /sɿ³⁴/
-- 土地 — land, earth
-  - Erahinta: tǔdì /tʰu²¹⁴ ti⁵¹/
-  - Gaolinguese: tou2 dei6 /tʰou³⁵ tei²²/
-  - Jingyian: tū-dê /tʰu³³ tei²⁴²/
-  - Omashuan: thu5 di6 /tʰu³⁴ di²³/
+  - Jingyian: cūi /t͡suoi³³/
+  - Omashuan: sy5 /sz̩³⁴/
+- 大地 — land, earth
+  - Erahinta: dàdì /ta⁵¹ ti⁵¹/
+  - Gaolinguese: daai6 dei6 /taːi²² tei²²/
+  - Jingyian: dâi-dê /tai²⁴² tei²⁴²/
+  - Omashuan: du6-di6 /du²² di⁴⁴/
 - 火 — fire
-  - Erahinta: huǒ /xwɔ²¹⁴/
+  - Erahinta: huǒ /xuo²¹⁴/
   - Gaolinguese: fo2 /fɔː³⁵/
-  - Jingyian: huōi /huoi³³/
+  - Jingyian: huōi /huɔi³³/
   - Omashuan: hu5 /hu³⁴/
 - 牧民 — nomad
   - Erahinta: mùmín /mu⁵¹ min³⁵/
   - Gaolinguese: muk6 man4 /mʊk̚² mɐn²¹/
   - Jingyian: mŭk-mìng /muʔ⁵ miŋ⁵³/
-  - Omashuan: moh8 min6 /moʔ¹² min²³/
+  - Omashuan: moq8-min6 /moʔ¹¹ mɪɲ²³/
   - 女牧民 — female nomad
     - Erahinta: nǚ mùmín /ny²¹⁴ mu⁵¹ min³⁵/
     - Gaolinguese: neoi5 muk6 man4 /nɵy¹³ mʊk̚² mɐn²¹/
-    - Jingyian: nṳ̄-mŭk-mìng /ny³³ muʔ⁵ miŋ⁵³/
-    - Omashuan: nyu6 moh8 min6 /ɲy²³ moʔ¹² min²³/
+    - Jingyian: nū mŭk-mìng /ny³³ muʔ⁵ miŋ⁵³/
+    - Omashuan: nyu6 moq8-min6 /ȵy²³ moʔ¹¹ mɪɲ²³/
 - 沙彌 — acolyte
   - Erahinta: shāmí /ʂa⁵⁵ mi³⁵/
   - Gaolinguese: saa1 nei4 /saː⁵⁵ nei²¹/
   - Jingyian: să-nì /sa⁵⁵ ni⁵³/
-  - Omashuan: so1 mi6 /so⁵³ mi²³/
+  - Omashuan: so1-mi6 /so⁵⁵ mi³³/
 - 部落 — tribe
-  - Erahinta: bùluò /pu⁵¹ lwɔ⁵¹/
+  - Erahinta: bùluò /pu⁵¹ luo⁵¹/
   - Gaolinguese: bou6 lok6 /pou²² lɔːk̚²/
-  - Jingyian: buô-lŏk /puo²⁴² loʔ⁵/
-  - Omashuan: bu6 loh8 /bu²³ loʔ¹²/
+  - Jingyian: buô-lŏ̤h /puo²⁴² lɔʔ⁵/
+  - Omashuan: bu6-loq8 /bu²² loʔ⁴⁴/
 - 王國 — kingdom, empire
-  - Erahinta: wángguó /wɑŋ³⁵ kwɔ³⁵/
-  - Gaolinguese: wong4 gwok3 /wɔːŋ²¹ kʷɔːk̚³/
+  - Erahinta: wángguó /uɑŋ³⁵ kuo³⁵/
+  - Gaolinguese: wong4 gwok3 /wɔːŋ²¹ kwɔːk̚³/
   - Jingyian: uòng-guók /uoŋ⁵³ kuoʔ²⁴/
-  - Omashuan: waon6 kueh7 /wɑ̃²³ kwəʔ⁵⁵/
+  - Omashuan: waon6-koq7 /wɑ̃²² koʔ⁴⁴/
 - 國家 — country, nation
-  - Erahinta: guójiā /kwɔ³⁵ tɕja⁵⁵/
-  - Gaolinguese: gwok3 gaa1 /kʷɔːk̚³ kaː⁵⁵/
+  - Erahinta: guójiā /kuo³⁵ t͡ɕia⁵⁵/
+  - Gaolinguese: gwok3 gaa1 /kwɔːk̚³ kaː⁵⁵/
   - Jingyian: guók-gă /kuoʔ²⁴ ka⁵⁵/
-  - Omashuan: kueh7 ka1 /kwəʔ⁵⁵ ka⁵³/
+  - Omashuan: koq7-ka1 /koʔ⁵⁵ ka³³/
 - 喇嘛 — lama, guru
   - Erahinta: lǎma /la²¹⁴ ma/
-  - Gaolinguese: laa1 maa1 /laː⁵⁵ maː⁵⁵/
-  - Jingyian: lā-mā /la³³ ma³³/
-  - Omashuan: la1 ma1 /la⁵³ ma⁵³/
-- 僧人 — monk
-  - Erahinta: sēngrén /səŋ⁵⁵ ɻən³⁵/
-  - Gaolinguese: zang1 jan4 /tsɐŋ⁵⁵ jɐn²¹/
-  - Jingyian: cĕng-nèng /tsɛŋ⁵⁵ neiŋ⁵³/
-  - Omashuan: sen1 nyin6 /sən⁵³ ɲin²³/
+  - Gaolinguese: laa3 maa1 /laː³³ maː⁵⁵/
+  - Jingyian: lā-mă /la³³ ma⁵⁵/
+  - Omashuan: la6-ma1 /la²² ma⁴⁴/
+- 僧侶 — monk
+  - Erahinta: sēnglǚ /səŋ⁵⁵ ly²¹⁴/
+  - Gaolinguese: zang1 leoi5 /t͡sɐŋ⁵⁵ lɵy¹³/
+  - Jingyian: cĕng-lṳ̄ /t͡seiŋ⁵⁵ ly³³/
+  - Omashuan: sen1-lyu6 /səɲ⁵⁵ ly³³/
   - 尼姑 — female monk; nun; aunt
     - Erahinta: nígū /ni³⁵ ku⁵⁵/
     - Gaolinguese: nei4 gu1 /nei²¹ kuː⁵⁵/
     - Jingyian: nì-gŭ /ni⁵³ ku⁵⁵/
-    - Omashuan: nyi6 ku1 /ɲi²³ ku⁵³/
-- 長者 — old; older; elder
-  - Erahinta: zhǎngzhě /ʈʂɑŋ²¹⁴ ʈʂɤ²¹⁴/
-  - Gaolinguese: zoeng2 ze2 /tsœːŋ³⁵ tsɛː³⁵/
-  - Jingyian: diōng-ciā /tyoŋ³³ tsia³³/
-  - Omashuan: tsan5 tse5 /tsã³⁴ tse³⁴/
+    - Omashuan: nyi6-ku1 /ȵi²² ku⁴⁴/
+- 年長 — old; older; elder
+  - Erahinta: niánzhǎng /niɛn³⁵ ʈʂɑŋ²¹⁴/
+  - Gaolinguese: nin4 zoeng2 /niːn²¹ t͡sœːŋ³⁵/
+  - Jingyian: nièng-diōng /nieŋ⁵³ tioŋ³³/
+  - Omashuan: nyie6-tsan5 /ȵi²² t͡sã⁴⁴/
 - 妙音 — female given name; singer; goddess of learning
-  - Erahinta: miàoyīn /mjɑʊ⁵¹ in⁵⁵/
+  - Erahinta: miàoyīn /miɑu⁵¹ in⁵⁵/
   - Gaolinguese: miu6 jam1 /miːu²² jɐm⁵⁵/
   - Jingyian: miêu-ĭng /mieu²⁴² iŋ⁵⁵/
-  - Omashuan: miau6 in1 /miɔ²³ in⁵³/
-- 韻 — melodiousness; voice; melody; tone; vowel
-  - Erahinta: yùn /yn⁵¹/
-  - Gaolinguese: wan6 /wɐn²²/
-  - Jingyian: ông /ouŋ²⁴²/
-  - Omashuan: yun6 /yn²³/
-- 具 — possessing; having; subject to
-  - Erahinta: jù /tɕy⁵¹/
-  - Gaolinguese: geoi6 /kɵy²²/
-  - Jingyian: gê̤ṳ /køy²⁴²/
-  - Omashuan: jiu6 /dʑy²³/
-- 威 — power; force; might
-  - Erahinta: wēi /weɪ⁵⁵/
-  - Gaolinguese: wai1 /wɐi⁵⁵/
-  - Jingyian: ŭi /ui⁵⁵/
-  - Omashuan: ue1 /we⁵³/
-- 大 — great; big; large
-  - Erahinta: dà /ta⁵¹/
-  - Gaolinguese: daai6 /taːi²²/
-  - Jingyian: duâi /tuai²⁴²/
-  - Omashuan: da6 /da²³/
+  - Omashuan: miau6-in1 /miɔ²² ɪɲ⁴⁴/
+- 音韻 — melodiousness; voice; melody; tone; vowel
+  - Erahinta: yīnyùn /in⁵⁵ yn⁵¹/
+  - Gaolinguese: jam1 wan6 /jɐm⁵⁵ wɐn²²/
+  - Jingyian: ĭng-ông /iŋ⁵⁵ ouŋ²⁴²/
+  - Omashuan: in1-yun6 /ɪɲ⁵⁵ ɦyɪɲ³³/
+- 具有 — possessing; having; subject to
+  - Erahinta: jùyǒu /t͡ɕy⁵¹ iou²¹⁴/
+  - Gaolinguese: geoi6 jau5 /kɵy²² jɐu¹³/
+  - Jingyian: gê̤ṳ-iū /køy²⁴² iu³³/
+  - Omashuan: ju6-yeu6 /dʑy²² ɦɤ⁴⁴/
+- 威力 — power; force; might
+  - Erahinta: wēilì /uei⁵⁵ li⁵¹/
+  - Gaolinguese: wai1 lik6 /wɐi⁵⁵ lɪk̚²/
+  - Jingyian: ŭi-lĭk /ui⁵⁵ liʔ⁵/
+  - Omashuan: ue1-liq8 /uᴇ⁵⁵ liɪʔ³³/
+- 宏大 — great; big; large
+  - Erahinta: hóngdà /xʊŋ³⁵ ta⁵¹/
+  - Gaolinguese: wang4 daai6 /wɐŋ²¹ taːi²²/
+  - Jingyian: hèng-dâi /heiŋ⁵³ tai²⁴²/
+  - Omashuan: ghon6-du6 /ɦoŋ²² du⁴⁴/
 - 大威 — male given name; great power
-  - Erahinta: dàwēi /ta⁵¹ weɪ⁵⁵/
+  - Erahinta: dàwēi /ta⁵¹ uei⁵⁵/
   - Gaolinguese: daai6 wai1 /taːi²² wɐi⁵⁵/
   - Jingyian: dâi-ŭi /tai²⁴² ui⁵⁵/
-  - Omashuan: da6 ue1 /da²³ we⁵³/
+  - Omashuan: du6-ue1 /du²² uᴇ⁴⁴/
 - 聯盟 — alliance; league; union
-  - Erahinta: liánméng /ljɛn³⁵ məŋ³⁵/
+  - Erahinta: liánméng /liɛn³⁵ məŋ³⁵/
   - Gaolinguese: lyun4 mang4 /lyːn²¹ mɐŋ²¹/
-  - Jingyian: lièng-mèng /lieŋ⁵³ mɛŋ⁵³/
-  - Omashuan: li6 man6 /li²³ mã²³/
-- 主權 — sovereignty
-  - Erahinta: zhǔquán /ʈʂu²¹⁴ tɕʰɥɛn³⁵/
-  - Gaolinguese: zyu2 kyun4 /tsyː³⁵ kʰyːn²¹/
-  - Jingyian: ciō-guòng /tsyo³³ kuoŋ⁵³/
-  - Omashuan: tsy5 joe6 /tsɿ³⁴ dʑø²³/
+  - Jingyian: lièng-mèng /lieŋ⁵³ meiŋ⁵³/
+  - Omashuan: lie6-man6 /li²² mã⁴⁴/
+- 主權 — sovereignity
+  - Erahinta: zhǔquán /ʈʂu²¹⁴ t͡ɕʰyɛn³⁵/
+  - Gaolinguese: zyu2 kyun4 /t͡syː³⁵ kʰyːn²¹/
+  - Jingyian: ciō-guòng /t͡sio³³ kuoŋ⁵³/
+  - Omashuan: tsy5-jie6 /t͡sz̩³³ dʑi⁴⁴/
 - 獨立 — freedom; independence
   - Erahinta: dúlì /tu³⁵ li⁵¹/
   - Gaolinguese: duk6 laap6 /tʊk̚² laːp̚²/
   - Jingyian: dŭk-lĭk /tuʔ⁵ liʔ⁵/
-  - Omashuan: doh8 lih8 /doʔ¹² liɪʔ¹²/
+  - Omashuan: doq8-liq8 /doʔ¹¹ liɪʔ²³/
 - 大會 — general council; assembly
-  - Erahinta: dàhuì /ta⁵¹ xweɪ⁵¹/
+  - Erahinta: dàhuì /ta⁵¹ xuei⁵¹/
   - Gaolinguese: daai6 wui2 /taːi²² wuːi³⁵/
-  - Jingyian: dâi-huôi /tai²⁴² huoi²⁴²/
-  - Omashuan: da6 we6 /da²³ we²³/
-- 部會 — council; ministry
-  - Erahinta: bùhuì /pu⁵¹ xweɪ⁵¹/
-  - Gaolinguese: bou6 wui2 /pou²² wuːi³⁵/
-  - Jingyian: buô-huôi /puo²⁴² huoi²⁴²/
-  - Omashuan: bu6 we6 /bu²³ we²³/
+  - Jingyian: dâi-huôi /tai²⁴² huɔi²⁴²/
+  - Omashuan: du6-we6 /du²² uᴇ⁴⁴/
+- 委員會 — council; ministry
+  - Erahinta: wěiyuánhuì /uei²¹⁴ yɛn³⁵ xuei⁵¹/
+  - Gaolinguese: wai2 jyun4 wui2 /wɐi³⁵ jyːn²¹ wuːi³⁵/
+  - Jingyian: ūi-uòng-huôi /ui³³ uoŋ⁵³ huɔi²⁴²/
+  - Omashuan: ue5-yoe6-we6 /uᴇ³³ ɦyø⁴⁴ uᴇ⁴⁴/
 - 內閣 — cabinet
-  - Erahinta: nèigé /neɪ⁵¹ kɤ³⁵/
+  - Erahinta: nèigé /nei⁵¹ kɤ³⁵/
   - Gaolinguese: noi6 gok3 /nɔːi²² kɔːk̚³/
-  - Jingyian: nô̤i-góh /nøy²⁴² kɔʔ²⁴/
-  - Omashuan: ne6 koh7 /ne²³ koʔ⁵⁵/
-- 結集 — religious council
-  - Erahinta: jiéjí /tɕjɛ³⁵ tɕi³⁵/
-  - Gaolinguese: git3 zaap6 /kiːt̚³ tsaːp̚²/
-  - Jingyian: giék-cĭk /kieʔ²⁴ tsiʔ⁵/
-  - Omashuan: cih7 zih8 /tɕiɪʔ⁵⁵ ziɪʔ¹²/
+  - Jingyian: nô̤i-góh /nɔi²⁴² koʔ²⁴/
+  - Omashuan: ne6-koq7 /nᴇ²² koʔ⁴⁴/
+- 法會 — religious council
+  - Erahinta: fǎhuì /fa²¹⁴ xuei⁵¹/
+  - Gaolinguese: faat3 wui2 /faːt̚³ wuːi³⁵/
+  - Jingyian: huák-huôi /huaʔ²⁴ huɔi²⁴²/
+  - Omashuan: faq7-we6 /fɐʔ⁵⁵ uᴇ³³/
 - 老師 — teacher
-  - Erahinta: lǎoshī /lɑʊ²¹⁴ ʂʅ⁵⁵/
+  - Erahinta: lǎoshī /lɑu²¹⁴ ʂɻ̩⁵⁵/
   - Gaolinguese: lou5 si1 /lou¹³ siː⁵⁵/
   - Jingyian: lō̤-sṳ̆ /lɔ³³ sy⁵⁵/
-  - Omashuan: lau6 sy1 /lɔ²³ sɿ⁵³/
+  - Omashuan: lau6-sy1 /lɔ²² sz̩⁴⁴/
 - 師父 — shifu, martial arts instructor
-  - Erahinta: shīfu /ʂʅ⁵⁵ fu/
+  - Erahinta: shīfu /ʂɻ̩⁵⁵ fu/
   - Gaolinguese: si1 fu2 /siː⁵⁵ fuː³⁵/
   - Jingyian: sṳ̆-hô /sy⁵⁵ hou²⁴²/
-  - Omashuan: sy1 vu6 /sɿ⁵³ vu²³/
-- 是 — to be
-  - Erahinta: shì /ʂʅ⁵¹/
-  - Gaolinguese: si6 /siː²²/
-  - Jingyian: sê /sei²⁴²/
-  - Omashuan: zy6 /zɿ²³/
-- 有 — to exist, be located, or have
-  - Erahinta: yǒu /joʊ²¹⁴/
-  - Gaolinguese: jau5 /jɐu¹³/
-  - Jingyian: ō̤ /ɔ³³/
-  - Omashuan: yeu6 /jɤ²³/
-- 做 — to do, make, or perform
-  - Erahinta: zuò /tswɔ⁵¹/
-  - Gaolinguese: zou6 /tsou²²/
-  - Jingyian: có̤ /tsɔ²¹³/
-  - Omashuan: tsu5 /tsu³⁴/
-- 去 — to go
-  - Erahinta: qù /tɕʰy⁵¹/
-  - Gaolinguese: heoi3 /hɵy³³/
-  - Jingyian: kó̤ /kʰɔ²¹³/
-  - Omashuan: chi5 /tɕʰi³⁴/
-- 來 — to come
-  - Erahinta: lái /laɪ³⁵/
-  - Gaolinguese: loi4 /lɔːi²¹/
-  - Jingyian: lì /li⁵³/
-  - Omashuan: le6 /le²³/
+  - Omashuan: sy1-vu6 /sz̩⁵⁵ vu³³/
+- 太陽 — sun
+  - Erahinta: tàiyáng /tʰai⁵¹ iɑŋ³⁵/
+  - Gaolinguese: taai3 joeng4 /tʰaːi³³ jœːŋ²¹/
+  - Jingyian: tái-iòng /tʰai²¹³ ioŋ⁵³/
+  - Omashuan: tha5-yan6 /tʰa³³ ɦiã⁴⁴/
+- 月亮 — moon
+  - Erahinta: yuèliang /yɛ⁵¹ liɑŋ/
+  - Gaolinguese: jyut6 loeng6 /jyːt̚² lœːŋ²²/
+  - Jingyian: nguŏk-liông /ŋuoʔ⁵ lioŋ²⁴²/
+  - Omashuan: yiq8-lian6 /ɦiɪʔ¹¹ liã²³/
+- 星星 — star
+  - Erahinta: xīngxing /ɕiŋ⁵⁵ ɕiŋ/
+  - Gaolinguese: sing1 sing1 /sɪŋ⁵⁵ sɪŋ⁵⁵/
+  - Jingyian: sĭng-sĭng /siŋ⁵⁵ siŋ⁵⁵/
+  - Omashuan: sin1-sin1 /sɪɲ⁵⁵ sɪɲ³³/
+- 雨 — rain
+  - Erahinta: yǔ /y²¹⁴/
+  - Gaolinguese: jyu5 /jyː¹³/
+  - Jingyian: ṳ̄ /y³³/
+  - Omashuan: yu6 /ɦy²³/
+- 河流 — river
+  - Erahinta: héliú /xɤ³⁵ liou³⁵/
+  - Gaolinguese: ho4 lau4 /hɔː²¹ lɐu²¹/
+  - Jingyian: ò̤-liù /ɔ⁵³ liu⁵³/
+  - Omashuan: ghu6-lieu6 /ɦu²² liɤ⁴⁴/
+- 湖 — lake
+  - Erahinta: hú /xu³⁵/
+  - Gaolinguese: wu4 /wuː²¹/
+  - Jingyian: hù /hu⁵³/
+  - Omashuan: ghu6 /ɦu²³/
+- 海 — sea
+  - Erahinta: hǎi /xai²¹⁴/
+  - Gaolinguese: hoi2 /hɔːi³⁵/
+  - Jingyian: hāi /hai³³/
+  - Omashuan: he5 /hᴇ³⁴/
+- 鹽 — salt
+  - Erahinta: yán /iɛn³⁵/
+  - Gaolinguese: jim4 /jiːm²¹/
+  - Jingyian: sièng /sieŋ⁵³/
+  - Omashuan: yie6 /ɦi²³/
+- 石頭 — stone
+  - Erahinta: shítou /ʂɻ̩³⁵ tʰou/
+  - Gaolinguese: sek6 tau4 /sɛːk̚² tʰɐu²¹/
+  - Jingyian: siŏh-tàu /sioʔ⁵ tʰau⁵³/
+  - Omashuan: zaq8-deu6 /zɐʔ¹¹ dɤ²³/
+- 沙子 — sand
+  - Erahinta: shāzi /ʂa⁵⁵ t͡sz̩/
+  - Gaolinguese: saa1 zi2 /saː⁵⁵ t͡siː³⁵/
+  - Jingyian: săi-cṳ̄ /sai⁵⁵ t͡sy³³/
+  - Omashuan: so1-tsy5 /so⁵⁵ t͡sz̩³³/
+- 灰塵 — dust
+  - Erahinta: huīchén /xuei⁵⁵ ʈʂʰən³⁵/
+  - Gaolinguese: fui1 can4 /fuːi⁵⁵ t͡sʰɐn²¹/
+  - Jingyian: hŭi-dìng /hui⁵⁵ tiŋ⁵³/
+  - Omashuan: hue1-zen6 /huᴇ⁵⁵ zəɲ³³/
+- 雲 — cloud
+  - Erahinta: yún /yn³⁵/
+  - Gaolinguese: wan4 /wɐn²¹/
+  - Jingyian: hùng /huŋ⁵³/
+  - Omashuan: yun6 /ɦyɪɲ²³/
+- 霧 — fog
+  - Erahinta: wù /u⁵¹/
+  - Gaolinguese: mou6 /mou²²/
+  - Jingyian: ô /ou²⁴²/
+  - Omashuan: vu6 /vu²³/
+- 天空 — sky
+  - Erahinta: tiānkōng /tʰiɛn⁵⁵ kʰʊŋ⁵⁵/
+  - Gaolinguese: tin1 hung1 /tʰiːn⁵⁵ hʊŋ⁵⁵/
+  - Jingyian: tĭng-kŭng /tʰiŋ⁵⁵ kʰuŋ⁵⁵/
+  - Omashuan: thin1-khon1 /tʰɪɲ⁵⁵ kʰoŋ³³/
+- 雪 — snow
+  - Erahinta: xuě /ɕyɛ²¹⁴/
+  - Gaolinguese: syut3 /syːt̚³/
+  - Jingyian: siók /sioʔ²⁴/
+  - Omashuan: shiq7 /ɕiɪʔ⁵⁵/
+- 冰 — ice
+  - Erahinta: bīng /piŋ⁵⁵/
+  - Gaolinguese: bing1 /pɪŋ⁵⁵/
+  - Jingyian: bĭng /piŋ⁵⁵/
+  - Omashuan: pin1 /pɪɲ⁵³/
+- 煙 — smoke
+  - Erahinta: yān /iɛn⁵⁵/
+  - Gaolinguese: jin1 /jiːn⁵⁵/
+  - Jingyian: iĕng /ieŋ⁵⁵/
+  - Omashuan: ie1 /i⁵³/
+- 灰燼 — ash
+  - Erahinta: huījìn /xuei⁵⁵ t͡ɕin⁵¹/
+  - Gaolinguese: fui1 zeon6 /fuːi⁵⁵ t͡sɵn²²/
+  - Jingyian: hŭi-cêng /hui⁵⁵ t͡seiŋ²⁴²/
+  - Omashuan: hue1-zin6 /huᴇ⁵⁵ zɪɲ³³/
+- 燃燒 — to burn
+  - Erahinta: ránshāo /ʐan³⁵ ʂɑu⁵⁵/
+  - Gaolinguese: jin4 siu1 /jiːn²¹ siːu⁵⁵/
+  - Jingyian: iòng-siĕu /ioŋ⁵³ sieu⁵⁵/
+  - Omashuan: zoe6-sau1 /zø²² sɔ⁴⁴/
+- 路 — road
+  - Erahinta: lù /lu⁵¹/
+  - Gaolinguese: lou6 /lou²²/
+  - Jingyian: lô /lou²⁴²/
+  - Omashuan: lu6 /lu²³/
+- 山 — mountain
+  - Erahinta: shān /ʂan⁵⁵/
+  - Gaolinguese: saan1 /saːn⁵⁵/
+  - Jingyian: săng /saŋ⁵⁵/
+  - Omashuan: sae1 /sɛ⁵³/
+- 紅 — red
+  - Erahinta: hóng /xʊŋ³⁵/
+  - Gaolinguese: hung4 /hʊŋ²¹/
+  - Jingyian: è̤ng /øyŋ⁵³/
+  - Omashuan: ghon6 /ɦoŋ²³/
+- 綠 — green
+  - Erahinta: lǜ /ly⁵¹/
+  - Gaolinguese: luk6 /lʊk̚²/
+  - Jingyian: lŭk /luʔ⁵/
+  - Omashuan: loq8 /loʔ¹²/
+- 黃 — yellow
+  - Erahinta: huáng /xuɑŋ³⁵/
+  - Gaolinguese: wong4 /wɔːŋ²¹/
+  - Jingyian: uòng /uoŋ⁵³/
+  - Omashuan: waon6 /wɑ̃²³/
+- 白 — white
+  - Erahinta: bái /pai³⁵/
+  - Gaolinguese: baak6 /paːk̚²/
+  - Jingyian: băh /paʔ⁵/
+  - Omashuan: baq8 /baʔ¹²/
+- 黑 — black
+  - Erahinta: hēi /xei⁵⁵/
+  - Gaolinguese: hak1 /hɐk̚⁵/
+  - Jingyian: háik /haiʔ²⁴/
+  - Omashuan: heq7 /həʔ⁵⁵/
+- 夜晚 — night
+  - Erahinta: yèwǎn /iɛ⁵¹ uan²¹⁴/
+  - Gaolinguese: je6 maan5 /jɛː²² maːn¹³/
+  - Jingyian: iâ-uāng /ia²⁴² uaŋ³³/
+  - Omashuan: ya6-mae6 /ɦia²² mɛ⁴⁴/
+- 白天 — day
+  - Erahinta: báitiān /pai³⁵ tʰiɛn⁵⁵/
+  - Gaolinguese: baak6 tin1 /paːk̚² tʰiːn⁵⁵/
+  - Jingyian: băh-tĭng /paʔ⁵ tʰiŋ⁵⁵/
+  - Omashuan: baq8-thin1 /baʔ¹¹ tʰɪɲ²³/
+- 年 — year
+  - Erahinta: nián /niɛn³⁵/
+  - Gaolinguese: nin4 /niːn²¹/
+  - Jingyian: nièng /nieŋ⁵³/
+  - Omashuan: nyie6 /ȵi²³/
+- 溫暖 — warm
+  - Erahinta: wēnnuǎn /uən⁵⁵ nuan²¹⁴/
+  - Gaolinguese: wan1 nyun5 /wɐn⁵⁵ nyːn¹³/
+  - Jingyian: ŭng-nuāng /uŋ⁵⁵ nuaŋ³³/
+  - Omashuan: uen1-noe6 /uəɲ⁵⁵ nø³³/
+- 冷 — cold
+  - Erahinta: lěng /ləŋ²¹⁴/
+  - Gaolinguese: laang5 /laːŋ¹³/
+  - Jingyian: lēng /leiŋ³³/
+  - Omashuan: lan6 /lã²³/
+- 滿 — full
+  - Erahinta: mǎn /man²¹⁴/
+  - Gaolinguese: mun5 /muːn¹³/
+  - Jingyian: muāng /muaŋ³³/
+  - Omashuan: moe6 /mø²³/
+- 新 — new
+  - Erahinta: xīn /ɕin⁵⁵/
+  - Gaolinguese: san1 /sɐn⁵⁵/
+  - Jingyian: sĭng /siŋ⁵⁵/
+  - Omashuan: sin1 /sɪɲ⁵³/
+- 舊 — old
+  - Erahinta: jiù /t͡ɕiou⁵¹/
+  - Gaolinguese: gau6 /kɐu²²/
+  - Jingyian: gô /kou²⁴²/
+  - Omashuan: jeu6 /dʑɤ²³/
+- 好 — good
+  - Erahinta: hǎo /xɑu²¹⁴/
+  - Gaolinguese: hou2 /hou³⁵/
+  - Jingyian: hō̤ /hɔ³³/
+  - Omashuan: hau5 /hɔ³⁴/
+- 壞 — bad
+  - Erahinta: huài /xuai⁵¹/
+  - Gaolinguese: waai6 /waːi²²/
+  - Jingyian: huâi /huai²⁴²/
+  - Omashuan: wa6 /wa²³/
+- 腐爛 — rotten
+  - Erahinta: fǔlàn /fu²¹⁴ lan⁵¹/
+  - Gaolinguese: fu6 laan6 /fuː²² laːn²²/
+  - Jingyian: hô-lâng /hou²⁴² laŋ²⁴²/
+  - Omashuan: vu6-lae6 /vu²² lɛ⁴⁴/
+- 髒 — dirty
+  - Erahinta: zāng /t͡sɑŋ⁵⁵/
+  - Gaolinguese: zong1 /t͡sɔːŋ⁵⁵/
+  - Jingyian: câung /t͡sauŋ²⁴²/
+  - Omashuan: tsaon1 /t͡sɑ̃⁵³/
+- 直 — straight
+  - Erahinta: zhí /ʈʂɻ̩³⁵/
+  - Gaolinguese: zik6 /t͡sɪk̚²/
+  - Jingyian: dĭk /tiʔ⁵/
+  - Omashuan: zeq8 /zəʔ¹²/
+- 圓 — round
+  - Erahinta: yuán /yɛn³⁵/
+  - Gaolinguese: jyun4 /jyːn²¹/
+  - Jingyian: ièng /ieŋ⁵³/
+  - Omashuan: yoe6 /ɦyø²³/
+- 鋒利 — sharp (as a knife)
+  - Erahinta: fēnglì /fəŋ⁵⁵ li⁵¹/
+  - Gaolinguese: fung1 lei6 /fʊŋ⁵⁵ lei²²/
+  - Jingyian: hŭng-lê /huŋ⁵⁵ lei²⁴²/
+  - Omashuan: fon1-li6 /foŋ⁵⁵ li³³/
+- 鈍 — dull (as a knife)
+  - Erahinta: dùn /tuən⁵¹/
+  - Gaolinguese: deon6 /tɵn²²/
+  - Jingyian: dông /touŋ²⁴²/
+  - Omashuan: den6 /dəɲ²³/
+- 光滑 — smooth
+  - Erahinta: guānghuá /kuɑŋ⁵⁵ xua³⁵/
+  - Gaolinguese: gwong1 waat6 /kwɔːŋ⁵⁵ waːt̚²/
+  - Jingyian: guŏng-guăk /kuoŋ⁵⁵ kuaʔ⁵/
+  - Omashuan: kwaon1-waq8 /kuɑ̃⁵⁵ wɐʔ³³/
+- 濕 — wet
+  - Erahinta: shī /ʂɻ̩⁵⁵/
+  - Gaolinguese: sap1 /sɐp̚⁵/
+  - Jingyian: sék /seiʔ²⁴/
+  - Omashuan: seq7 /səʔ⁵⁵/
+- 乾 — dry
+  - Erahinta: gān /kan⁵⁵/
+  - Gaolinguese: gon1 /kɔːn⁵⁵/
+  - Jingyian: găng /kaŋ⁵⁵/
+  - Omashuan: koe1 /kø⁵³/
+- 正確 — correct
+  - Erahinta: zhèngquè /ʈʂəŋ⁵¹ t͡ɕʰyɛ⁵¹/
+  - Gaolinguese: zing3 kok3 /t͡sɪŋ³³ kʰɔːk̚³/
+  - Jingyian: céng-káuk /t͡seiŋ²¹³ kʰauʔ²⁴/
+  - Omashuan: tsen5-choq7 /t͡səɲ³³ t͡ɕʰoʔ⁴⁴/
+- 近 — near
+  - Erahinta: jìn /t͡ɕin⁵¹/
+  - Gaolinguese: gan6 /kɐn²²/
+  - Jingyian: gê̤ṳng /køyŋ²⁴²/
+  - Omashuan: jin6 /dʑɪɲ²³/
+- 遠 — far
+  - Erahinta: yuǎn /yɛn²¹⁴/
+  - Gaolinguese: jyun5 /jyːn¹³/
+  - Jingyian: huōng /huoŋ³³/
+  - Omashuan: yoe6 /ɦyø²³/
+- 右 — right
+  - Erahinta: yòu /iou⁵¹/
+  - Gaolinguese: jau6 /jɐu²²/
+  - Jingyian: iêu /ieu²⁴²/
+  - Omashuan: yeu6 /ɦɤ²³/
+- 左 — left
+  - Erahinta: zuǒ /t͡suo²¹⁴/
+  - Gaolinguese: zo2 /t͡sɔː³⁵/
+  - Jingyian: cō̤ /t͡sɔ³³/
+  - Omashuan: tsu5 /t͡su³⁴/
+- 在 — at
+  - Erahinta: zài /t͡sai⁵¹/
+  - Gaolinguese: zoi6 /t͡sɔːi²²/
+  - Jingyian: câi /t͡sai²⁴²/
+  - Omashuan: ze6 /zᴇ²³/
+- 裡面 — in
+  - Erahinta: lǐmiàn /li²¹⁴ miɛn⁵¹/
+  - Gaolinguese: leoi5 min6 /lɵy¹³ miːn²²/
+  - Jingyian: diē-miêng /tie³³ mieŋ²⁴²/
+  - Omashuan: li6-mie6 /li²² mi⁴⁴/
+- 與 — with
+  - Erahinta: yǔ /y²¹⁴/
+  - Gaolinguese: jyu5 /jyː¹³/
+  - Jingyian: ṳ̄ /y³³/
+  - Omashuan: yu6 /ɦy²³/
+- 和 — and
+  - Erahinta: hé /xɤ³⁵/
+  - Gaolinguese: wo4 /wɔː²¹/
+  - Jingyian: huò /huo⁵³/
+  - Omashuan: ghu6 /ɦu²³/
+- 如果 — if
+  - Erahinta: rúguǒ /ʐu³⁵ kuo²¹⁴/
+  - Gaolinguese: jyu4 gwo2 /jyː²¹ kwɔː³⁵/
+  - Jingyian: ṳ̀-guō /y⁵³ kuo³³/
+  - Omashuan: zy6-ku5 /zz̩²² ku⁴⁴/
+- 因為 — because
+  - Erahinta: yīnwèi /in⁵⁵ uei⁵¹/
+  - Gaolinguese: jan1 wai6 /jɐn⁵⁵ wɐi²²/
+  - Jingyian: ĭng-ôi /iŋ⁵⁵ uoi²⁴²/
+  - Omashuan: in1-we6 /ɪɲ⁵⁵ uᴇ³³/
+- 名字 — name
+  - Erahinta: míngzi /miŋ³⁵ t͡sz̩/
+  - Gaolinguese: ming4 zi6 /mɪŋ²¹ t͡siː²²/
+  - Jingyian: miàng-cê /miaŋ⁵³ t͡sei²⁴²/
+  - Omashuan: min6-zy6 /mɪɲ²² zz̩⁴⁴/
+- 喝 — to drink
+  - Erahinta: hē /xɤ⁵⁵/
+  - Gaolinguese: hot3 /hɔːt̚³/
+  - Jingyian: hák /haʔ²⁴/
+  - Omashuan: heq7 /həʔ⁵⁵/
 - 吃 — to eat
-  - Erahinta: chī /ʈʂʰʅ⁵⁵/
+  - Erahinta: chī /ʈʂʰɻ̩⁵⁵/
   - Gaolinguese: hek3 /hɛːk̚³/
-  - Jingyian: kiék /kʰieʔ²⁴/
-  - Omashuan: chih7 /tɕʰiɪʔ⁵⁵/
-- 飲 — to drink
-  - Erahinta: yǐn /in²¹⁴/
-  - Gaolinguese: jam2 /jɐm³⁵/
-  - Jingyian: īng /iŋ³³/
-  - Omashuan: in5 /in³⁴/
-- 寫 — to write
-  - Erahinta: xiě /ɕjɛ²¹⁴/
-  - Gaolinguese: se2 /sɛː³⁵/
-  - Jingyian: siā /sia³³/
-  - Omashuan: sia5 /ɕia³⁴/
-- 知道 — to know
-  - Erahinta: zhīdào /ʈʂʅ⁵⁵ tɑʊ⁵¹/
-  - Gaolinguese: zi1 dou6 /tsiː⁵⁵ tou²²/
-  - Jingyian: dĭ-dô̤ /ti⁵⁵ tɔ²⁴²/
-  - Omashuan: tsy1 dau6 /tsɿ⁵³ dɔ²³/
-- 念 — to remember or be mindful of
-  - Erahinta: niàn /njɛn⁵¹/
-  - Gaolinguese: nim6 /niːm²²/
-  - Jingyian: niêng /nieŋ²⁴²/
-  - Omashuan: nyan6 /ɲiã²³/
+  - Jingyian: siăh /siaʔ⁵/
+  - Omashuan: chiq7 /t͡ɕʰiɪʔ⁵⁵/
+- 咬 — to bite
+  - Erahinta: yǎo /iɑu²¹⁴/
+  - Gaolinguese: ngaau5 /ŋaːu¹³/
+  - Jingyian: gâ /ka²⁴²/
+  - Omashuan: ngau6 /ŋɔ²³/
+- 吸 — to suck
+  - Erahinta: xī /ɕi⁵⁵/
+  - Gaolinguese: kap1 /kʰɐp̚⁵/
+  - Jingyian: ngék /ŋeiʔ²⁴/
+  - Omashuan: shiq7 /ɕiɪʔ⁵⁵/
+- 吐 — to spit
+  - Erahinta: tǔ /tʰu²¹⁴/
+  - Gaolinguese: tou3 /tʰou³³/
+  - Jingyian: tū /tʰu³³/
+  - Omashuan: thu5 /tʰu³⁴/
+- 嘔吐 — to vomit
+  - Erahinta: ǒutù /ou²¹⁴ tʰu⁵¹/
+  - Gaolinguese: au2 tou3 /ɐu³⁵ tʰou³³/
+  - Jingyian: ēu-tó /eu³³ tʰou²¹³/
+  - Omashuan: eu5-thu5 /ɤ³³ tʰu⁴⁴/
+- 吹 — to blow
+  - Erahinta: chuī /ʈʂʰuei⁵⁵/
+  - Gaolinguese: ceoi1 /t͡sʰɵy⁵⁵/
+  - Jingyian: chŏi /t͡sʰɔi⁵⁵/
+  - Omashuan: tshy1 /t͡sʰz̩⁵³/
+- 呼吸 — to breathe
+  - Erahinta: hūxī /xu⁵⁵ ɕi⁵⁵/
+  - Gaolinguese: fu1 kap1 /fuː⁵⁵ kʰɐp̚⁵/
+  - Jingyian: hŭ-ngék /hu⁵⁵ ŋeiʔ²⁴/
+  - Omashuan: hu1-shiq7 /hu⁵⁵ ɕiɪʔ³³/
+- 笑 — to laugh
+  - Erahinta: xiào /ɕiɑu⁵¹/
+  - Gaolinguese: siu3 /siːu³³/
+  - Jingyian: chiéu /t͡sʰieu²¹³/
+  - Omashuan: siau5 /ɕiɔ³⁴/
 - 看見 — to see
-  - Erahinta: kànjiàn /kʰan⁵¹ tɕjɛn⁵¹/
+  - Erahinta: kànjiàn /kʰan⁵¹ t͡ɕiɛn⁵¹/
   - Gaolinguese: hon3 gin3 /hɔːn³³ kiːn³³/
   - Jingyian: káng-giéng /kʰaŋ²¹³ kieŋ²¹³/
-  - Omashuan: khoe5 cie5 /kʰø³⁴ tɕi³⁴/
-- 看 — to watch or look at
-  - Erahinta: kàn /kʰan⁵¹/
-  - Gaolinguese: hon3 /hɔːn³³/
-  - Jingyian: káng /kʰaŋ²¹³/
-  - Omashuan: khoe5 /kʰø³⁴/
-- 要 — to want
-  - Erahinta: yào /jɑʊ⁵¹/
-  - Gaolinguese: jiu3 /jiːu³³/
-  - Jingyian: iéu /ieu²¹³/
-  - Omashuan: iau5 /iɔ³⁴/
+  - Omashuan: khoe5-jie6 /kʰø³³ dʑi⁴⁴/
+- 聽見 — to hear
+  - Erahinta: tīngjiàn /tʰiŋ⁵⁵ t͡ɕiɛn⁵¹/
+  - Gaolinguese: teng1 gin3 /tʰɛːŋ⁵⁵ kiːn³³/
+  - Jingyian: tĭng-giéng /tʰiŋ⁵⁵ kieŋ²¹³/
+  - Omashuan: thin1-jie6 /tʰɪɲ⁵⁵ dʑi³³/
+- 知道 — to know
+  - Erahinta: zhīdào /ʈʂɻ̩⁵⁵ tɑu⁵¹/
+  - Gaolinguese: zi1 dou6 /t͡siː⁵⁵ tou²²/
+  - Jingyian: dĭ-dô /ti⁵⁵ tou²⁴²/
+  - Omashuan: tsy1-dau6 /t͡sz̩⁵⁵ dɔ³³/
+- 思考 — to think
+  - Erahinta: sīkǎo /sz̩⁵⁵ kʰɑu²¹⁴/
+  - Gaolinguese: si1 haau2 /siː⁵⁵ haːu³⁵/
+  - Jingyian: sṳ̆-kō̤ /sy⁵⁵ kʰɔ³³/
+  - Omashuan: sy1-khau5 /sz̩⁵⁵ kʰɔ³³/
+- 聞 — to smell
+  - Erahinta: wén /uən³⁵/
+  - Gaolinguese: man4 /mɐn²¹/
+  - Jingyian: ùng /uŋ⁵³/
+  - Omashuan: ven6 /vəɲ²³/
+- 害怕 — to fear
+  - Erahinta: hàipà /xai⁵¹ pʰa⁵¹/
+  - Gaolinguese: hoi6 paa3 /hɔːi²² pʰaː³³/
+  - Jingyian: hâi-pá /hai²⁴² pʰa²¹³/
+  - Omashuan: ghe6-pho5 /ɦᴇ²² pʰo⁴⁴/
+- 睡覺 — to sleep
+  - Erahinta: shuìjiào /ʂuei⁵¹ t͡ɕiɑu⁵¹/
+  - Gaolinguese: seoi6 gaau3 /sɵy²² kaːu³³/
+  - Jingyian: sô̤i-gáuk /sɔi²⁴² kauʔ²⁴/
+  - Omashuan: zoe6-kau5 /zø²² kɔ⁴⁴/
+- 活 — to live
+  - Erahinta: huó /xuo³⁵/
+  - Gaolinguese: wut6 /wuːt̚²/
+  - Jingyian: uăk /uaʔ⁵/
+  - Omashuan: weq8 /uəʔ¹²/
+- 死 — to die
+  - Erahinta: sǐ /sz̩²¹⁴/
+  - Gaolinguese: sei2 /sei³⁵/
+  - Jingyian: sī /si³³/
+  - Omashuan: sy5 /sz̩³⁴/
+- 殺 — to kill
+  - Erahinta: shā /ʂa⁵⁵/
+  - Gaolinguese: saat3 /saːt̚³/
+  - Jingyian: sák /saʔ²⁴/
+  - Omashuan: saq7 /sɐʔ⁵⁵/
+- 打架 — to fight
+  - Erahinta: dǎjià /ta²¹⁴ t͡ɕia⁵¹/
+  - Gaolinguese: daa2 gaa3 /taː³⁵ kaː³³/
+  - Jingyian: dā-gá /ta³³ ka²¹³/
+  - Omashuan: tan5-ka5 /tã³³ ka⁴⁴/
+- 打獵 — to hunt
+  - Erahinta: dǎliè /ta²¹⁴ liɛ⁵¹/
+  - Gaolinguese: daa2 lip6 /taː³⁵ liːp̚²/
+  - Jingyian: dā-lăk /ta³³ laʔ⁵/
+  - Omashuan: tan5-liq8 /tã³³ liɪʔ⁴⁴/
+- 打 — to hit
+  - Erahinta: dǎ /ta²¹⁴/
+  - Gaolinguese: daa2 /taː³⁵/
+  - Jingyian: dā /ta³³/
+  - Omashuan: tan5 /tã³⁴/
+- 切 — to cut
+  - Erahinta: qiē /t͡ɕʰiɛ⁵⁵/
+  - Gaolinguese: cit3 /t͡sʰiːt̚³/
+  - Jingyian: chiék /t͡sʰieʔ²⁴/
+  - Omashuan: chiq7 /t͡ɕʰiɪʔ⁵⁵/
+- 劈開 — to split
+  - Erahinta: pīkāi /pʰi⁵⁵ kʰai⁵⁵/
+  - Gaolinguese: pek3 hoi1 /pʰɛːk̚³ hɔːi⁵⁵/
+  - Jingyian: pék-kŭi /pʰeiʔ²⁴ kʰui⁵⁵/
+  - Omashuan: phiq7-khe1 /pʰiɪʔ⁵⁵ kʰᴇ³³/
+- 刺 — to stab
+  - Erahinta: cì /t͡sʰɻ̩⁵¹/
+  - Gaolinguese: ci3 /t͡sʰiː³³/
+  - Jingyian: ché /t͡sʰei²¹³/
+  - Omashuan: tshy5 /t͡sʰz̩³⁴/
+- 抓 — to scratch
+  - Erahinta: zhuā /ʈʂua⁵⁵/
+  - Gaolinguese: zaau2 /t͡saːu³⁵/
+  - Jingyian: cău /t͡sau⁵⁵/
+  - Omashuan: tso1 /t͡so⁵³/
+- 挖 — to dig
+  - Erahinta: wā /ua⁵⁵/
+  - Gaolinguese: waat3 /waːt̚³/
+  - Jingyian: uák /uaʔ²⁴/
+  - Omashuan: waq7 /wɐʔ⁵⁵/
+- 游泳 — to swim
+  - Erahinta: yóuyǒng /iou³⁵ iʊŋ²¹⁴/
+  - Gaolinguese: jau4 wing6 /jɐu²¹ wɪŋ²²/
+  - Jingyian: iù-êng /iu⁵³ eiŋ²⁴²/
+  - Omashuan: yeu6-yon6 /ɦɤ²² ɦioŋ⁴⁴/
+- 飛 — to fly
+  - Erahinta: fēi /fei⁵⁵/
+  - Gaolinguese: fei1 /fei⁵⁵/
+  - Jingyian: hĭ /hi⁵⁵/
+  - Omashuan: fi1 /fi⁵³/
+- 走 — to walk
+  - Erahinta: zǒu /t͡sou²¹⁴/
+  - Gaolinguese: zau2 /t͡sɐu³⁵/
+  - Jingyian: cēu /t͡seu³³/
+  - Omashuan: tseu5 /t͡sɤ³⁴/
+- 來 — to come
+  - Erahinta: lái /lai³⁵/
+  - Gaolinguese: loi4 /lɔːi²¹/
+  - Jingyian: lài /lai⁵³/
+  - Omashuan: le6 /lᴇ²³/
+- 躺 — to lie (as in a bed)
+  - Erahinta: tǎng /tʰɑŋ²¹⁴/
+  - Gaolinguese: tong2 /tʰɔːŋ³⁵/
+  - Jingyian: tōng /tʰouŋ³³/
+  - Omashuan: thaon5 /tʰɑ̃³⁴/
+- 坐 — to sit
+  - Erahinta: zuò /t͡suo⁵¹/
+  - Gaolinguese: co5 /t͡sʰɔː¹³/
+  - Jingyian: cô̤ /t͡sɔ²⁴²/
+  - Omashuan: zu6 /zu²³/
+- 站 — to stand
+  - Erahinta: zhàn /ʈʂan⁵¹/
+  - Gaolinguese: zaam6 /t͡saːm²²/
+  - Jingyian: câng /t͡saŋ²⁴²/
+  - Omashuan: zae6 /zɛ²³/
+- 轉 — to turn (intransitive)
+  - Erahinta: zhuǎn /ʈʂuan²¹⁴/
+  - Gaolinguese: zyun3 /t͡syːn³³/
+  - Jingyian: diōng /tioŋ³³/
+  - Omashuan: tsoe5 /t͡sø³⁴/
+- 掉落 — to fall
+  - Erahinta: diàoluò /tiɑu⁵¹ luo⁵¹/
+  - Gaolinguese: diu6 lok6 /tiːu²² lɔːk̚²/
+  - Jingyian: dêu-lŏ̤h /tieu²⁴² lɔʔ⁵/
+  - Omashuan: tiau5-loq8 /tiɔ³³ loʔ⁴⁴/
+- 給 — to give
+  - Erahinta: gěi /kei²¹⁴/
+  - Gaolinguese: kap1 /kʰɐp̚⁵/
+  - Jingyian: géik /keiʔ²⁴/
+  - Omashuan: ciq7 /t͡ɕiɪʔ⁵⁵/
+- 握 — to hold
+  - Erahinta: wò /uo⁵¹/
+  - Gaolinguese: ak1 /ɐk̚⁵/
+  - Jingyian: áik /aiʔ²⁴/
+  - Omashuan: oq7 /oʔ⁵⁵/
+- 擠 — to squeeze
+  - Erahinta: jǐ /t͡ɕi²¹⁴/
+  - Gaolinguese: zai1 /t͡sɐi⁵⁵/
+  - Jingyian: cā̤ /t͡sɛ³³/
+  - Omashuan: tsi5 /t͡si³⁴/
+- 擦 — to rub
+  - Erahinta: cā /t͡sʰa⁵⁵/
+  - Gaolinguese: caat3 /t͡sʰaːt̚³/
+  - Jingyian: chák /t͡sʰaʔ²⁴/
+  - Omashuan: tshaq7 /t͡sʰɐʔ⁵⁵/
+- 洗 — to wash
+  - Erahinta: xǐ /ɕi²¹⁴/
+  - Gaolinguese: sai2 /sɐi³⁵/
+  - Jingyian: sā̤ /sɛ³³/
+  - Omashuan: si5 /si³⁴/
+- 抹 — to wipe
+  - Erahinta: mǒ /muo²¹⁴/
+  - Gaolinguese: muut3 /muːt̚³/
+  - Jingyian: muák /muaʔ²⁴/
+  - Omashuan: maq7 /mɐʔ⁵⁵/
+- 拉 — to pull
+  - Erahinta: lā /la⁵⁵/
+  - Gaolinguese: laai1 /laːi⁵⁵/
+  - Jingyian: lă /la⁵⁵/
+  - Omashuan: la1 /la⁵³/
+- 推 — to push
+  - Erahinta: tuī /tʰuei⁵⁵/
+  - Gaolinguese: teoi1 /tʰɵy⁵⁵/
+  - Jingyian: tŭi /tʰui⁵⁵/
+  - Omashuan: the1 /tʰᴇ⁵³/
+- 扔 — to throw
+  - Erahinta: rēng /ʐəŋ⁵⁵/
+  - Gaolinguese: jing4 /jɪŋ²¹/
+  - Jingyian: ĭng /iŋ⁵⁵/
+  - Omashuan: zen6 /zəɲ²³/
+- 綁 — to tie
+  - Erahinta: bǎng /pɑŋ²¹⁴/
+  - Gaolinguese: bong2 /pɔːŋ³⁵/
+  - Jingyian: bōng /pouŋ³³/
+  - Omashuan: paon5 /pɑ̃³⁴/
+- 縫 — to sew
+  - Erahinta: féng /fəŋ³⁵/
+  - Gaolinguese: fung4 /fʊŋ²¹/
+  - Jingyian: hùng /huŋ⁵³/
+  - Omashuan: von6 /voŋ²³/
+- 數 — to count
+  - Erahinta: shǔ /ʂu²¹⁴/
+  - Gaolinguese: sou2 /sou³⁵/
+  - Jingyian: só /sou²¹³/
+  - Omashuan: su5 /su³⁴/
+- 說 — to say
+  - Erahinta: shuō /ʂuo⁵⁵/
+  - Gaolinguese: syut3 /syːt̚³/
+  - Jingyian: siók /sioʔ²⁴/
+  - Omashuan: seq7 /səʔ⁵⁵/
+- 唱歌 — to sing
+  - Erahinta: chànggē /ʈʂʰɑŋ⁵¹ kɤ⁵⁵/
+  - Gaolinguese: coeng3 go1 /t͡sʰœːŋ³³ kɔː⁵⁵/
+  - Jingyian: chióng-gŏ̤ /t͡sʰioŋ²¹³ kɔ⁵⁵/
+  - Omashuan: tshan5-ku1 /t͡sʰã³³ ku⁴⁴/
+- 玩 — to play
+  - Erahinta: wán /uan³⁵/
+  - Gaolinguese: waan2 /waːn³⁵/
+  - Jingyian: uâng /uaŋ²⁴²/
+  - Omashuan: wae6 /wɛ²³/
+- 漂浮 — to float
+  - Erahinta: piāofú /pʰiɑu⁵⁵ fu³⁵/
+  - Gaolinguese: piu1 fau4 /pʰiːu⁵⁵ fɐu²¹/
+  - Jingyian: piĕu-pù /pʰieu⁵⁵ pʰu⁵³/
+  - Omashuan: phiau1-veu6 /pʰiɔ⁵⁵ vɤ³³/
+- 流動 — to flow
+  - Erahinta: liúdòng /liou³⁵ tʊŋ⁵¹/
+  - Gaolinguese: lau4 dung6 /lɐu²¹ tʊŋ²²/
+  - Jingyian: liù-dông /liu⁵³ touŋ²⁴²/
+  - Omashuan: lieu6-don6 /liɤ²² doŋ⁴⁴/
+- 結冰 — to freeze
+  - Erahinta: jiébīng /t͡ɕiɛ³⁵ piŋ⁵⁵/
+  - Gaolinguese: git3 bing1 /kiːt̚³ pɪŋ⁵⁵/
+  - Jingyian: giék-bĭng /kieʔ²⁴ piŋ⁵⁵/
+  - Omashuan: jiq7-pin1 /dʑiɪʔ⁵⁵ pɪɲ³³/
+- 腫脹 — to swell
+  - Erahinta: zhǒngzhàng /ʈʂʊŋ²¹⁴ ʈʂɑŋ⁵¹/
+  - Gaolinguese: zung2 zoeng3 /t͡sʊŋ³⁵ t͡sœːŋ³³/
+  - Jingyian: cṳ̄ng-dióng /t͡syŋ³³ tioŋ²¹³/
+  - Omashuan: tson5-tsan5 /t͡soŋ³³ t͡sã⁴⁴/
 
 ## Watanier
 - **Watanier**, also known as **Polar Tongue**, is the langauge spoken by the people of the Water Tribe. While Watanier preserved the Ancestral Tongue's uvular consonants, voiceless laterals, and split-ergative foundation better than almost any branch, it radically reorganized the proto-language's morphological typology—eliminating nearly all prefixes and turning free serial verbs and incorporated nouns into an exclusively suffixing polysynthetic system.
@@ -677,51 +1791,237 @@ Person | Singular | | Plural | |
 - Watanier marks the subject of a non-specific verb and the object of a specific verb in the same way – the absence of a specific morphological marker – and marks the subject of a specific verb and the object of a non-specific verb with particular morphological elements. This kind of morphosyntactic structure is often called an ergative structure. However, ergativity in its most clearly defined instances is primarily about transitive and intransitive verbs. This dichotomy is not identical to the specific/non-specific verb distinction in Watanier, since Watanier usage is also concerned with the definiteness of the objects of verb. Consequently, the application of the notion of ergativity to Watanier, and to many other languages, is somewhat controversial. Regardless, by analogy with more conventionally ergative languages, the -up, -k, -it endings described above are often called ergative suffixes which are taken to be indicative of the ergative case, while the -mik, -rnik, -nik endings are called accusative. This usage is often seen in linguistics literature describing Watanier, and sometimes in pedagogic literature and dictionaries, but remains a quite foreign vocabulary to most Inuit.
 
 ### Vocabulary
-- ᒪᓕᒃᑎ — disciple
+- ᐅᓇ — this
+- ᑕᐃᓐᓇ — that
+- ᐅᕙᓂ — here
+- ᑕᐃᑲᓂ — there
+- ᑭᓇ — who
+- ᓱᓇ — what
+- ᓇᓂ — where
+- ᖃᖓ — when
+- ᖃᓄᖅ — how
+- ᐋᒃᑲ — not
+- ᑕᒪᕐᒥᒃ — all
+- ᐊᒥᓱᑦ — many
+- ᐃᓚᖏᑦ — some
+- ᐃᑭᑦᑐᑦ — few
+- ᐊᓪᓚ — other
+- ᐊᑕᐅᓯᖅ — one
+- ᒪᕐᕉᒃ — two
+- ᐱᖓᓱᑦ — three
+- ᓯᑕᒪᑦ — four
+- ᑕᓪᓕᒪᑦ — five
+- ᐊᖏᔪᖅ — big
+- ᑕᑭᔪᖅ — long
+- ᓯᓕᒃᑐᖅ — wide
+- ᐃᔾᔪᔪᖅ — thick
+- ᐅᖁᒪᐃᑦᑐᖅ — heavy
+- ᒥᑭᔪᖅ — small
+- ᓇᐃᑦᑐᖅ — short
+- ᐊᒥᑦᑐᖅ — narrow
+- ᓵᑦᑐᖅ — thin
+- ᐊᕐᓇᖅ — woman
+- ᐊᖑᑦ — man (adult male)
+- ᐃᓄᒃ — man (human being)
+- ᓄᑕᕋᖅ — child
+- ᓄᓕᐊᖅ — wife
+- ᐅᐃ — husband
 - ᐊᓈᓇ — mother
 - ᐊᑖᑕ — father
+- ᐆᒪᔪᖅ — animal
+- ᐃᖃᓗᒃ — fish
+- ᑎᖕᒥᐊᖅ — bird
+- ᕿᒻᒥᖅ — dog
+- ᑯᒪᒃ — louse
+- ᖁᐱᕐᕈᐊᕐᔪᒃ — snake
+- ᖁᐱᕐᕈᖅ — worm
+- ᓇᐹᖅᑐᖅ — tree
+- ᓇᐹᖅᑐᓕᒃ — forest
+- ᕿᔪᒃ — stick
+- ᐸᐅᕐᖓᖅ — fruit
+- ᐱᕈᖅᓯᐊᒃᓴᖅ — seed
+- ᐅᖃᐅᔭᖅ — leaf
+- ᐊᒫᖅ — root
+- ᖃᓕᐹᖅ — bark (of a tree)
+- ᐱᕈᖅᓯᐊᖅ — flower
+- ᐃᕕᒃ — grass
+- ᐊᒃᓱᓈᖅ — rope
+- ᐅᕕᓂᒃ — skin
+- ᓂᕿ — meat
+- ᐊᐅᒃ — blood
+- ᓴᐅᓂᖅ — bone
+- ᑐᓐᓄᖅ — fat (noun)
+- ᒪᓐᓂᒃ — egg
+- ᓇᔾᔪᒃ — horn
+- ᐸᒥᐅᖅ — tail
+- ᓱᓗᒃ — feather
+- ᓄᔭᖅ — hair
+- ᓂᐊᖁᖅ — head
+- ᓯᐅᑎ — ear
+- ᐃᔨ — eye
+- ᕿᖓᖅ — nose
+- ᖃᓂᖅ — mouth
+- ᑭᒍᑎ — tooth
+- ᐅᖃᖅ — tongue (organ)
+- ᑯᑭ — fingernail
+- ᐃᑎᒐᖅ — foot
+- ᓂᐅ — leg
+- ᓰᖅᑯᖅ — knee
+- ᐊᒡᒐᒃ — hand
+- ᐃᓴᕈᖅ — wing
+- ᓈᖅ — belly
+- ᐃᕐᕋᕕᒃ — guts
+- ᖁᖓᓯᖅ — neck
+- ᑐᓄ — back
+- ᐃᕕᐊᖏᖅ — breast
+- ᐆᒻᒪᑎ — heart
+- ᑎᖑᒃ — liver
+- ᒪᓕᒃᑎ — disciple
+- ᐊᓈᓇ — mother
+- ᐊᓈᓇᑦᑎᐊᖅ — mother (polite; honorific)
+- ᐊᑖᑕ — father
+- ᐊᑖᑕᑦᑎᐊᖅ — father (polite; honorific)
 - ᐊᓄᕆ — air, wind
-- ᐃᒥᖅ — water
+- ᐃᒪᖅ — water
 - ᓄᓇ — land, earth
 - ᐃᑯᒪ — fire
-- ᓅᑦᑐᖅ — nomad
-  - ᐊᕐᓇᖅ ᓅᑦᑐᖅ — female nomad
+- ᓄᒃᑕᖅᐸᒃᑐᖅ — nomad
+- ᐊᕐᓇᖅ ᓄᒃᑕᖅᐸᒃᑐᖅ — female nomad
 - ᐃᑲᔪᖅᑎ — acolyte
-- ᓄᓇᖃᑎᒌᑦ — tribe
-- ᐊᑕᓐᖑᐃᕕᒃ — kingdom, empire
-- ᓄᓇᖓᑦ — country, nation
-- ᐊᖓᒃᑯᖅ — lama, guru
-- ᑐᒃᓯᐊᕐᕕᖕᒥᐅᑕᖅ — monk
-  - ᑐᒃᓯᐊᕐᕕᖕᒥᐅᑕᖅ ᐊᕐᓇᖅ; ᐊᑦᓴᒃ — female monk; nun; aunt
-- ᐅᑐᖅᑲᖅ — old; older; elder
-- ᓂᐱᖃᖅᑐᖅ — female given name; singer; goddess of learning
+- ᐃᓄᖃᑎᒌᑦ — tribe
+- ᐊᑕᓂᐅᕕᒃ — kingdom, empire
+- ᓄᓇᖃᑎᒌᑦ — country, nation
+- ᐊᔪᕆᖅᓱᐃᔨ — lama, guru
+- ᐊᖑᑦ ᑐᒃᓯᐊᖅᑎ — monk
+- ᐊᕐᓇᖅ ᑐᒃᓯᐊᖅᑎ; ᐊᑦᓴᒃ — female monk; nun; aunt
+- ᐃᓐᓇᖅ — old; older; elder
+- ᓂᐱᓕᒃ — female given name; singer; goddess of learning
 - ᓂᐱ — melodiousness; voice; melody; tone; vowel
-- -ᖃᖅᑐᖅ — possessing; having; subject to
-- ᓴᖏᓂᖅ — power; force; might
-- ᐊᖏᔪᖅ — great; big; large
-- ᓴᖏᓂᕐᔪᐊᖅ — male given name; great power
-- ᑲᑦᑐᕝᕕᒃ — alliance; league; union
-- ᐃᒻᒥᓂᒃ ᐊᐅᓚᑦᓯᓂᖅ — sovereignty
-- ᓇᒻᒥᓂᖅ — freedom; independence
-- ᑲᑎᒪᔾᔪᐊᖅᑐᑦ — general council; assembly
-- ᑲᑎᒪᔨᑦ — council; ministry
-- ᐊᖓᔪᖅᑳᑦ ᑲᑎᒪᔨᑦ — cabinet
-- ᐅᒃᐱᕐᓂᓕᕆᔩᑦ ᑲᑎᒪᔨᑦ — religious council
-- ᐃᓕᓐᓂᐊᖅᑎᑦᓯᔨ — teacher
-- ᐊᔪᕆᖅᓱᐃᔨ — shifu, martial arts instructor
-- -ᐅ- — to be
-- ᐱᑕᖃᖅ- / -ᖃᖅ- — to exist, be located, or have
-- ᐱᓕᕆ- / ᓴᓇ- — to do, make, or perform
-- ᐊᐅᓪᓚᖅ- — to go
-- ᖃᐃ- — to come
-- ᓂᕆ- — to eat
-- ᐃᒥᖅ- — to drink
-- ᑎᑎᕋᖅ- — to write
-- ᖃᐅᔨᒪ- — to know
-- ᐃᖅᑲᐅᒪ- — to remember or be mindful of
-- ᑕᑯ- — to see
-- ᑕᐅᑐᒃ- — to watch or look at
-- ᐱᔪᒪ- — to want
+- -ᓕᒃ — possessing; having; subject to
+- ᓴᓐᖏᓂᖅ — power; force; might
+- -ᕐᔪᐊᖅ — great; big; large
+- ᓴᓐᖏᓂᕐᔪᐊᖅ — male given name; great power
+- ᑲᑐᔾᔨᖃᑎᒌᑦ — alliance; league; union
+- ᓇᖕᒥᓂᖅ ᐊᐅᓚᑦᓯᓂᖅ — sovereignity
+- ᓇᖕᒥᓂᖅ ᐃᓱᒪᖅᓱᕐᓂᖅ — freedom; independence
+- ᑲᑎᒪᔨᕐᔪᐊᑦ — general council; assembly
+- ᑲᑎᒪᔩᑦ — council; ministry
+- ᒥᓂᔅᑕᐃᑦ ᑲᑎᒪᔨᖏᑦ — cabinet
+- ᐅᒃᐱᕐᓂᓕᕆᔩᑦ ᑲᑎᒪᔨᖏᑦ — religious council
+- ᐃᓕᓴᐃᔨ — teacher
+- ᐅᓇᑕᕐᓂᕐᒥᒃ ᐃᓕᓴᐃᔨ — shifu, martial arts instructor
+- ᓯᕿᓂᖅ — sun
+- ᑕᖅᑭᖅ — moon
+- ᐅᓪᓗᕆᐊᖅ — star
+- ᓯᓚᓗᒃ — rain
+- ᑰᒃ — river
+- ᑕᓯᖅ — lake
+- ᑕᕆᐅᖅ — sea
+- ᑕᕆᐅᖅ — salt
+- ᐅᔭᕋᖅ — stone
+- ᓯᐅᕋᖅ — sand
+- ᐳᔪᕋᖅ — dust
+- ᓄᕗᔭ — cloud
+- ᑕᒃᑐ — fog
+- ᕿᓚᒃ — sky
+- ᐊᐳᑎ — snow
+- ᓯᑯ — ice
+- ᐳᔪᖅ — smoke
+- ᐊᕐᔭᖅ — ash
+- ᐃᑯᐊᓪᓚᒃᑐᖅ — to burn
+- ᐊᖅᑯᑎ — road
+- ᖃᖅᑲᖅ — mountain
+- ᐊᐅᐸᖅᑐᖅ — red
+- ᐃᕕᒃᓱᒐᖅ — green
+- ᖁᖅᓱᖅᑕᖅ — yellow
+- ᖃᑯᖅᑕᖅ — white
+- ᕿᕐᓂᖅᑕᖅ — black
+- ᐅᓐᓄᐊᖅ — night
+- ᐅᓪᓗᖅ — day
+- ᐊᕐᕌᒍ — year
+- ᐅᖅᑰᔪᖅ — warm
+- ᓂᒡᓚᓱᒃᑐᖅ — cold
+- ᑕᑕᑦᑐᖅ — full
+- ᓄᑖᖅ — new
+- ᐅᑐᖅᖃᖅ — old
+- ᐱᐅᔪᖅ — good
+- ᐱᐅᓐᖏᑦᑐᖅ — bad
+- ᐊᐅᖕᓂᑯ — rotten
+- ᐃᐱᖅᑐᖅ — dirty
+- ᓇᓚᔪᖅ — straight
+- ᐊᖕᒪᓗᖅᑐᖅ — round
+- ᐃᐱᒃᑐᖅ — sharp (as a knife)
+- ᐃᐱᓐᖏᑦᑐᖅ — dull (as a knife)
+- ᒪᓂᕋᖅ — smooth
+- ᖃᐅᓯᖅᑐᖅ — wet
+- ᐸᓂᖅᑐᖅ — dry
+- ᓱᓕᔪᖅ — correct
+- ᖃᓂᑦᑐᖅ — near
+- ᐅᖓᓯᒃᑐᖅ — far
+- ᑕᓕᖅᐱᒃ — right
+- ᓴᐅᒥᒃ — left
+- -ᒥ — at
+- ᐃᓗᐊᓂ — in
+- ᐃᓚᒋᓪᓗᒍ — with
+- ᐊᒻᒪ — and
+- -ᑉᐸᑦ — if
+- ᐱᔾᔪᑎᒋᓪᓗᒍ — because
+- ᐊᑎᖅ — name
+- ᐃᒥᖅᑐᖅ — to drink
+- ᓂᕆᔪᖅ — to eat
+- ᑮᓯᔪᖅ — to bite
+- ᒥᓪᓗᐊᖅᑐᖅ — to suck
+- ᑎᕝᕗᐊᖅᑐᖅ — to spit
+- ᒥᕆᐊᖅᑐᖅ — to vomit
+- ᓱᐳᖅᑐᖅ — to blow
+- ᐊᓂᖅᓵᖅᑐᖅ — to breathe
+- ᐃᒡᓚᖅᑐᖅ — to laugh
+- ᑕᑯᔪᖅ — to see
+- ᑐᓵᔪᖅ — to hear
+- ᖃᐅᔨᒪᔪᖅ — to know
+- ᐃᓱᒪᔪᖅ — to think
+- ᓇᐃᒪᔪᖅ — to smell
+- ᑲᑉᐱᐊᓱᒃᑐᖅ — to fear
+- ᓯᓂᒃᑐᖅ — to sleep
+- ᐃᓅᔪᖅ — to live
+- ᑐᖁᔪᖅ — to die
+- ᑐᖁᑦᓯᔪᖅ — to kill
+- ᐅᓇᑕᖅᑐᖅ — to fight
+- ᐊᖑᓇᓱᒃᑐᖅ — to hunt
+- ᐊᓇᐅᔪᖅ — to hit
+- ᑭᐱᔪᖅ — to cut
+- ᖁᐱᔪᖅ — to split
+- ᑲᐱᔪᖅ — to stab
+- ᕿᑦᓱᒃᑐᖅ — to scratch
+- ᓴᓕᔪᖅ — to dig
+- ᐳᐃᔾᔪᕋᖅᑐᖅ — to swim
+- ᖃᖓᑕᔪᖅ — to fly
+- ᐱᓱᒃᑐᖅ — to walk
+- ᖃᐃᔪᖅ — to come
+- ᐃᓐᓇᖓᔪᖅ — to lie (as in a bed)
+- ᐃᒃᓯᕙᔪᖅ — to sit
+- ᓇᖏᖅᑐᖅ — to stand
+- ᓵᑉᐳᖅ — to turn (intransitive)
+- ᑲᑕᒃᑐᖅ — to fall
+- ᑐᓂᓯᔪᖅ — to give
+- ᑎᒍᒥᐊᖅᑐᖅ — to hold
+- ᕿᒥᑦᑐᖅ — to squeeze
+- ᐊᓕᒍᖅᑐᖅ — to rub
+- ᐅᐊᓴᖅᑐᖅ — to wash
+- ᐊᓪᓚᖅᑐᐃᔪᖅ — to wipe
+- ᓄᓱᒃᑐᖅ — to pull
+- ᐊᔭᒃᑐᖅ — to push
+- ᐃᒋᑦᓯᔪᖅ — to throw
+- ᕿᓚᒃᓱᐃᔪᖅ — to tie
+- ᒥᖅᓱᖅᑐᖅ — to sew
+- ᓈᓴᐃᔪᖅ — to count
+- ᐅᖃᖅᑐᖅ — to say
+- ᐃᓐᖏᖅᑐᖅ — to sing
+- ᐱᓐᖑᐊᖅᑐᖅ — to play
+- ᐳᒃᑕᓚᔪᖅ — to float
+- ᑰᒃᑐᖅ — to flow
+- ᖁᐊᖅᑐᖅ — to freeze
+- ᐳᕕᑦᑐᖅ — to swell
 
 ## Si Wong
 - **Si Wong** is the principal language of the Siwongian language family that originated in the Si Wong Desert. It is spoken by ethnic Si Wong, and the only official language of the Si Wong Nation.
@@ -787,51 +2087,237 @@ Person | Singular | | Plural | |
 - Si Wong has a complementizer auxiliary verb ge-. ge- literally means 'to say' and in converbal form gej precedes either a psych verb or a verb of saying. As a verbal noun like gedeg (with ni) it can form a subset of complement clauses. As gene it may function as an evidentialis marker. Si Wong clauses tend to be combined paratactically, which sometimes gives rise to sentence structures which are subordinative despite resembling coordinative structures in other languages. In the subordinate clause the subject, if different from the subject of main clause, sometimes has to take accusative or genitive case. There is marginal occurrence of subjects taking ablative case as well. Subjects of attributive clauses in which the head has a function (as is the case for all Nieglsh relative clauses) usually require that if the subject is not the head, then it take the genitive.
 
 ### Vocabulary
-- ᠱᠠᠪᠢ — disciple
-- ᠡᠭᠡᠵᠢ — mother
-- ᠠᠪᠤ — father
-- ᠬᠡᠢ — air, wind
-- ᠤᠰᠤ — water
-- ᠭᠠᠵᠠᠷ — land, earth
-- ᠭᠠᠯ — fire
-- ᠨᠡᠭᠦᠳᠡᠯᠴᠢᠨ — nomad
-  - ᠨᠡᠭᠦᠳᠡᠯᠴᠢᠨ ᠡᠮᠡᠭᠲᠡᠢ — female nomad
-- ᠭᠡᠴᠦᠯ — acolyte
-- ᠠᠶᠢᠮᠠᠭ — tribe
-- ᠬᠠᠭᠠᠨᠲᠤ ᠤᠯᠤᠰ — kingdom, empire
-- ᠤᠯᠤᠰ — country, nation
-- ᠪᠯᠠᠮ᠎ᠠ — lama, guru
-- ᠬᠤᠪᠠᠷᠠᠭ — monk
-  - ᠴᠢᠪᠠᠭᠠᠨᠴᠠ; ᠠᠪᠠᠭ᠎ᠠ ᠡᠭᠡᠴᠢ — female monk; nun; aunt
-- ᠬᠥᠭᠰᠢᠨ; ᠠᠬᠠᠮᠠᠳ — old; older; elder
-- ᠡᠭᠰᠢᠭᠯᠡᠩᠲᠦ — female given name; singer; goddess of learning
-- ᠡᠭᠰᠢᠭ — melodiousness; voice; melody; tone; vowel
-- -ᠲᠤ / -ᠲᠦ — possessing; having; subject to
-- ᠬᠦᠴᠦ — power; force; might
-- ᠶᠡᠬᠡ — great; big; large
-- ᠶᠡᠬᠡ ᠬᠦᠴᠦ — male given name; great power
-- ᠬᠣᠯᠪᠤᠭ᠎ᠠ — alliance; league; union
-- ᠪᠦᠷᠢᠨ ᠡᠷᠬᠡ — sovereignty
-- ᠡᠷᠬᠡ ᠴᠢᠯᠦᠭᠡ; ᠲᠤᠰᠠᠭᠠᠷ ᠲᠣᠭᠲᠠᠨᠢᠯ — freedom; independence
-- ᠬᠤᠷᠠᠯ — general council; assembly
-- ᠶᠠᠮᠤ — council; ministry
-- ᠵᠠᠰᠠᠭ ᠤᠨ ᠭᠠᠵᠠᠷ — cabinet
-- ᠨᠣᠮ ᠤᠨ ᠴᠢᠭᠤᠯᠭᠠᠨ — religious council
-- ᠪᠠᠭᠰᠢ — teacher
-- ᠰᠤᠷᠭᠠᠭᠴᠢ — shifu, martial arts instructor
-- ᠪᠣᠯᠬᠤ — to be
-- ᠪᠠᠶᠢᠬᠤ — to exist, be located, or have
-- ᠬᠢᠬᠦ — to do, make, or perform
-- ᠶᠠᠪᠤᠬᠤ — to go
-- ᠢᠷᠡᠬᠦ — to come
-- ᠢᠳᠡᠬᠦ — to eat
-- ᠤᠤᠭᠤᠬᠤ — to drink
-- ᠪᠢᠴᠢᠬᠦ — to write
-- ᠮᠡᠳᠡᠬᠦ — to know
-- ᠰᠠᠨᠠᠬᠤ — to remember or be mindful of
-- ᠦᠵᠡᠬᠦ — to see
-- ᠬᠠᠷᠠᠬᠤ — to watch or look at
-- ᠬᠦᠰᠡᠬᠦ — to want
+-  ᠡᠨᠡ — this 
+-  ᠲᠡᠷᠡ — that 
+-  ᠡᠨᠳᠡ — here 
+-  ᠲᠡᠨᠳᠡ — there 
+-  ᠬᠡᠨ — who 
+-  ᠶᠠᠭᠤ — what 
+-  ᠬᠠᠮᠢᠭ᠎ᠠ — where 
+-  ᠬᠡᠵᠢᠶ᠎ᠡ — when 
+-  ᠬᠡᠷᠬᠢᠨ — how 
+-  ᠦᠯᠦ — not 
+-  ᠪᠦᠭᠦᠳᠡ — all 
+-  ᠣᠯᠠᠨ — many 
+-  ᠵᠠᠷᠢᠮ — some 
+-  ᠴᠥᠭᠡᠨ — few 
+-  ᠪᠤᠰᠤᠳ — other 
+-  ᠨᠢᠭᠡ — one 
+-  ᠬᠣᠶᠠᠷ — two 
+-  ᠭᠤᠷᠪᠠ — three 
+-  ᠳᠥᠷᠪᠡ — four 
+-  ᠲᠠᠪᠤ — five 
+-  ᠶᠡᠬᠡ — big 
+-  ᠤᠷᠲᠤ — long 
+-  ᠥᠷᠭᠡᠨ — wide 
+-  ᠵᠤᠵᠠᠭᠠᠨ — thick 
+-  ᠬᠦᠨᠳᠦ — heavy 
+-  ᠪᠠᠭ᠎ᠠ — small 
+-  ᠪᠣᠭᠣᠨᠢ — short 
+-  ᠨᠠᠷᠢᠨ — narrow 
+-  ᠨᠢᠮᠭᠡᠨ — thin 
+-  ᠡᠮᠡᠭᠲᠡᠢ — woman 
+-  ᠡᠷᠡᠭᠲᠡᠢ — man (adult male) 
+-  ᠬᠦᠮᠦᠨ — man (human being) 
+-  ᠬᠡᠦᠬᠡᠳ — child 
+-  ᠭᠡᠷᠭᠡᠢ — wife 
+-  ᠨᠥᠬᠥᠷ — husband 
+-  ᠡᠵᠢ — mother 
+-  ᠠᠪᠤ — father 
+-  ᠠᠮᠢᠲᠠᠨ — animal 
+-  ᠵᠢᠭᠠᠰᠤ — fish 
+-  ᠰᠢᠪᠠᠭᠤ — bird 
+-  ᠨᠣᠬᠠᠢ — dog 
+-  ᠪᠥᠭᠡᠰᠦ — louse 
+-  ᠮᠣᠭᠠᠢ — snake 
+-  ᠥᠲᠦ — worm 
+-  ᠮᠣᠳᠤ — tree 
+-  ᠣᠢ — forest 
+-  ᠰᠠᠪᠠᠭ᠎ᠠ — stick 
+-  ᠵᠢᠮᠢᠰ — fruit 
+-  ᠦᠷ᠎ᠡ — seed 
+-  ᠨᠠᠪᠴᠢ — leaf 
+-  ᠦᠨᠳᠦᠰᠦ — root 
+-  ᠬᠣᠯᠲᠤᠰᠤ — bark (of a tree) 
+-  ᠴᠡᠴᠡᠭ — flower 
+-  ᠡᠪᠡᠰᠦ — grass 
+-  ᠳᠡᠭᠡᠰᠦ — rope 
+-  ᠠᠷᠠᠰᠤ — skin 
+-  ᠮᠢᠬ᠎ᠠ — meat 
+-  ᠴᠢᠰᠤ — blood 
+-  ᠶᠠᠰᠤ — bone 
+-  ᠥᠭᠡᠬᠦ — fat (noun) 
+-  ᠥᠨᠳᠡᠭᠡ — egg 
+-  ᠡᠪᠡᠷ — horn 
+-  ᠰᠡᠭᠦᠯ — tail 
+-  ᠥᠳᠦ — feather 
+-  ᠦᠰᠦ — hair 
+-  ᠲᠣᠯᠣᠭᠠᠢ — head 
+-  ᠴᠢᠬᠢ — ear 
+-  ᠨᠢᠳᠦ — eye 
+-  ᠬᠠᠮᠠᠷ — nose 
+-  ᠠᠮᠠ — mouth 
+-  ᠰᠢᠳᠦ — tooth 
+-  ᠬᠡᠯᠡ — tongue (organ) 
+-  ᠬᠢᠮᠤᠰᠤ — fingernail 
+-  ᠬᠥᠯ — foot 
+-  ᠬᠥᠯ — leg 
+-  ᠡᠪᠦᠳᠦᠭ — knee 
+-  ᠭᠠᠷ — hand 
+-  ᠵᠢᠭᠦᠷ — wing 
+-  ᠬᠡᠪᠡᠯᠢ — belly 
+-  ᠭᠡᠳᠡᠰᠦ — guts 
+-  ᠬᠦᠵᠦᠭᠦ — neck 
+-  ᠨᠢᠷᠤᠭᠤ — back 
+-  ᠬᠥᠬᠦ — breast 
+-  ᠵᠢᠷᠦᠬᠡ — heart 
+-  ᠡᠯᠢᠭᠡ — liver 
+-  ᠱᠠᠪᠢ — disciple 
+-  ᠡᠵᠢ — mother 
+-  ᠡᠬᠡ — mother (polite; honorific) 
+-  ᠠᠪᠤ — father 
+-  ᠡᠴᠢᠭᠡ — father (polite; honorific) 
+-  ᠠᠭᠠᠷ᠂ ᠰᠠᠯᠬᠢ — air, wind 
+-  ᠤᠰᠤ — water 
+-  ᠭᠠᠵᠠᠷ — land, earth 
+-  ᠭᠠᠯ — fire 
+-  ᠨᠡᠭᠦᠳᠡᠯᠴᠢᠨ — nomad 
+-  ᠡᠮᠡᠭᠲᠡᠢ ᠨᠡᠭᠦᠳᠡᠯᠴᠢᠨ — female nomad 
+-  ᠭᠡᠴᠦᠯ — acolyte 
+-  ᠠᠢᠮᠠᠭ — tribe 
+-  ᠬᠠᠭᠠᠨᠲᠤ ᠤᠯᠤᠰ — kingdom, empire 
+-  ᠤᠯᠤᠰ — country, nation 
+-  ᠯᠠᠮ᠎ᠠ — lama, guru 
+-  ᠬᠤᠪᠠᠷᠠᠭ — monk 
+-  ᠴᠢᠪᠠᠭᠠᠨᠴᠠ᠂ ᠠᠪᠠᠭ᠎ᠠ ᠡᠭᠡᠴᠢ — female monk; nun; aunt 
+-  ᠠᠬᠠᠮᠠᠳ — old; older; elder 
+-  ᠡᠭᠡᠰᠢᠭᠲᠦ᠂ ᠳᠠᠭᠤᠴᠢᠨ — female given name; singer; goddess of learning 
+-  ᠡᠭᠡᠰᠢᠭ — melodiousness; voice; melody; tone; vowel 
+-  -ᠲᠠᠢ᠂ -ᠲᠤ — possessing; having; subject to 
+-  ᠡᠷᠬᠡ ᠬᠦᠴᠦ — power; force; might 
+-  ᠶᠡᠬᠡ — great; big; large 
+-  ᠶᠡᠬᠡ ᠡᠷᠬᠡ — male given name; great power 
+-  ᠡᠪᠰᠡᠯ᠂ ᠬᠣᠯᠪᠣᠭ᠎ᠠ — alliance; league; union 
+-  ᠪᠦᠷᠢᠨ ᠡᠷᠬᠡ — sovereignity 
+-  ᠡᠷᠬᠡ ᠴᠢᠯᠥᠭᠡ᠂ ᠲᠤᠰᠠᠭᠠᠷ ᠲᠣᠭᠲᠠᠨᠢᠯ — freedom; independence 
+-  ᠶᠡᠬᠡ ᠬᠤᠷᠠᠯ᠂ ᠴᠢᠭᠤᠯᠭᠠᠨ — general council; assembly 
+-  ᠵᠥᠪᠯᠡᠯ᠂ ᠶᠠᠮᠤ — council; ministry 
+-  ᠰᠠᠢᠳ ᠨᠠᠷ ᠤᠨ ᠵᠥᠪᠯᠡᠯ — cabinet 
+-  ᠱᠠᠰᠢᠨ ᠤ ᠴᠢᠭᠤᠯᠭᠠᠨ — religious council 
+-  ᠪᠠᠭᠰᠢ — teacher 
+-  ᠪᠠᠭᠰᠢ᠂ ᠲᠤᠯᠤᠭᠠᠨ ᠤ ᠪᠠᠭᠰᠢ — shifu, martial arts instructor 
+-  ᠨᠠᠷᠠ — sun 
+-  ᠰᠠᠷ᠎ᠠ — moon 
+-  ᠣᠳᠤ — star 
+-  ᠪᠣᠷᠣᠭ᠎ᠠ — rain 
+-  ᠮᠥᠷᠡᠨ — river 
+-  ᠨᠠᠭᠤᠷ — lake 
+-  ᠳᠠᠯᠠᠢ — sea 
+-  ᠳᠠᠪᠤᠰᠤ — salt 
+-  ᠴᠢᠯᠠᠭᠤ — stone 
+-  ᠡᠯᠡᠰᠦ — sand 
+-  ᠲᠣᠭᠣᠰᠤ — dust 
+-  ᠡᠭᠦᠯᠡ — cloud 
+-  ᠮᠠᠨᠠᠨ — fog 
+-  ᠲᠩᠷᠢ — sky 
+-  ᠴᠠᠰᠤ — snow 
+-  ᠮᠥᠰᠦ — ice 
+-  ᠤᠲᠠᠭ᠎ᠠ — smoke 
+-  ᠦᠨᠡᠰᠦ — ash 
+-  ᠱᠠᠲᠠᠬᠤ — to burn 
+-  ᠵᠠᠮ — road 
+-  ᠠᠭᠤᠯᠠ — mountain 
+-  ᠤᠯᠠᠭᠠᠨ — red 
+-  ᠨᠣᠭᠣᠭᠠᠨ — green 
+-  ᠰᠢᠷ᠎ᠠ — yellow 
+-  ᠴᠠᠭᠠᠨ — white 
+-  ᠬᠠᠷ᠎ᠠ — black 
+-  ᠰᠥᠨᠢ — night 
+-  ᠡᠳᠦᠷ — day 
+-  ᠵᠢᠯ — year 
+-  ᠳᠤᠯᠠᠭᠠᠨ — warm 
+-  ᠬᠦᠢᠲᠡᠨ — cold 
+-  ᠳᠦᠭᠦᠷᠡᠩ — full 
+-  ᠰᠢᠨ᠎ᠡ — new 
+-  ᠬᠠᠭᠤᠴᠢᠨ — old 
+-  ᠰᠠᠢᠨ — good 
+-  ᠮᠠᠭᠤ — bad 
+-  ᠢᠯᠵᠢᠷᠠᠭᠰᠠᠨ — rotten 
+-  ᠪᠣᠬᠢᠷ — dirty 
+-  ᠰᠢᠯᠤᠭᠤᠨ — straight 
+-  ᠲᠥᠭᠦᠷᠢᠭ — round 
+-  ᠬᠤᠷᠴᠠ — sharp (as a knife) 
+-  ᠮᠣᠬᠣᠳᠠᠭ — dull (as a knife) 
+-  ᠭᠥᠯᠢᠭᠡᠷ — smooth 
+-  ᠨᠣᠢᠲᠠᠨ — wet 
+-  ᠬᠠᠭᠤᠷᠠᠢ — dry 
+-  ᠵᠥᠪ — correct 
+-  ᠣᠢᠷ᠎ᠠ — near 
+-  ᠬᠣᠯᠠ — far 
+-  ᠪᠠᠷᠠᠭᠤᠨ — right 
+-  ᠵᠡᠭᠦᠨ — left 
+-  -ᠳᠤ᠂ -ᠲᠦ — at 
+-  ᠳᠣᠲᠣᠷ᠎ᠠ — in 
+-  -ᠲᠠᠢ᠂ ᠬᠠᠮᠲᠤ — with 
+-  ᠪᠠ — and 
+-  ᠬᠡᠷᠪᠡ — if 
+-  ᠤᠴᠢᠷ ᠨᠢ — because 
+-  ᠨᠡᠷ᠎ᠡ — name 
+-  ᠤᠤᠭᠤᠬᠤ — to drink 
+-  ᠢᠳᠡᠬᠦ — to eat 
+-  ᠵᠠᠭᠤᠬᠤ — to bite 
+-  ᠰᠣᠷᠣᠬᠤ — to suck 
+-  ᠨᠢᠯᠪᠤᠬᠤ — to spit 
+-  ᠪᠥᠭᠡᠯᠵᠢᠬᠦ — to vomit 
+-  ᠦᠯᠢᠶᠡᠬᠦ — to blow 
+-  ᠠᠮᠢᠰᠬᠤᠬᠤ — to breathe 
+-  ᠢᠨᠢᠶᠡᠬᠦ — to laugh 
+-  ᠦᠵᠡᠬᠦ — to see 
+-  ᠰᠣᠨᠣᠰᠬᠤ — to hear 
+-  ᠮᠡᠳᠡᠬᠦ — to know 
+-  ᠪᠣᠳᠣᠬᠤ — to think 
+-  ᠦᠨᠦᠷᠯᠡᠬᠦ — to smell 
+-  ᠠᠶᠤᠬᠤ — to fear 
+-  ᠤᠨᠲᠠᠬᠤ — to sleep 
+-  ᠠᠮᠢᠳᠤᠷᠠᠬᠤ — to live 
+-  ᠦᠬᠦᠬᠦ — to die 
+-  ᠠᠯᠠᠬᠤ — to kill 
+-  ᠲᠤᠯᠤᠯᠳᠤᠬᠤ — to fight 
+-  ᠠᠩᠨᠠᠬᠤ — to hunt 
+-  ᠴᠣᠬᠢᠬᠤ — to hit 
+-  ᠣᠭᠲᠣᠯᠬᠤ — to cut 
+-  ᠬᠠᠭᠠᠯᠬᠤ — to split 
+-  ᠬᠠᠳᠬᠤᠬᠤ — to stab 
+-  ᠮᠠᠭᠠᠵᠢᠬᠤ — to scratch 
+-  ᠤᠬᠤᠬᠤ — to dig 
+-  ᠤᠮᠪᠠᠬᠤ — to swim 
+-  ᠨᠢᠰᠬᠦ — to fly 
+-  ᠶᠠᠪᠤᠬᠤ — to walk 
+-  ᠢᠷᠡᠬᠦ — to come 
+-  ᠬᠡᠪᠲᠡᠬᠦ — to lie (as in a bed) 
+-  ᠰᠠᠭᠤᠬᠤ — to sit 
+-  ᠵᠣᠭᠰᠣᠬᠤ — to stand 
+-  ᠡᠷᠭᠢᠬᠦ — to turn (intransitive) 
+-  ᠤᠨᠠᠬᠤ — to fall 
+-  ᠥᠭᠬᠦ — to give 
+-  ᠪᠠᠷᠢᠬᠤ — to hold 
+-  ᠰᠢᠬᠠᠬᠤ — to squeeze 
+-  ᠦᠷᠦᠬᠦ — to rub 
+-  ᠤᠭᠢᠶᠠᠬᠤ — to wash 
+-  ᠠᠷᠴᠢᠬᠤ — to wipe 
+-  ᠲᠠᠲᠠᠬᠤ — to pull 
+-  ᠲᠦᠯᠬᠢᠬᠦ — to push 
+-  ᠰᠢᠳᠡᠬᠦ — to throw 
+-  ᠤᠶᠠᠬᠤ — to tie 
+-  ᠣᠶᠣᠬᠤ — to sew 
+-  ᠲᠣᠭᠠᠯᠠᠬᠤ — to count 
+-  ᠬᠡᠯᠡᠬᠦ — to say 
+-  ᠳᠠᠭᠤᠯᠠᠬᠤ — to sing 
+-  ᠨᠠᠭᠠᠳᠬᠤ — to play 
+-  ᠬᠥᠪᠬᠦ — to float 
+-  ᠤᠷᠤᠰᠬᠤ — to flow 
+-  ᠬᠥᠯᠳᠡᠬᠦ — to freeze 
+-  ᠬᠠᠪᠤᠳᠬᠤ — to swell
 
 ## Common Tongue
 - The Common Tongue, also known as Nieglsh, is the principal language of the Common Tongue language family. It is the global lingua franca, spoken in varying degrees of proeficiency by most of the world's population.
