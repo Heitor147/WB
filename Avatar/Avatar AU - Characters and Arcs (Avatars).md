@@ -90,7 +90,7 @@
 * **Orientation**: Homosexual Homoromantic
 - **Ethnicity**: Water Tribe 
 - **Nationality**: Water Tribe
-- **Language**: Watanier, Common Tongue
+- **Language**: Late Old Watanier, Common Tongue
 * **Powers and Abilities**
   * **Avatar Physiology**
     * **Airbending**
