@@ -16,6 +16,7 @@
 ## Relationships and Running Gags
 - **Roku's Great-Grandson**: After Matsuyo realizes that Zuko is Avatar Roku's maternal great-grandson, he constantly teases both Zuko and Aang about it. He repeatedly points out, in increasingly absurd ways, that Zuko spent two years hunting his own great-grandfather, while calling Aang “great-grandpa” or “great-grandfather-in-law”.
 - **Zuko's Attractiveness**: Whenever Matsuyo would tell the story about how he turned on his father and joined Zuko, he would always say how he was unsure of what to do until he saw how hot Zuko was, humorously highlighting that just seeing him shirtless was enough to convince him, even though they didn't have their first time until years later. At first Zuko was annoyed by it, however he eventually started to become amused by it and would accept and enter the joke.
+  - In the Earth Kingdom, something similar happens with Dark Avatar Khando, who was said to be so hot, chraming, and seductive, that he could convince anyone to do anything. While this was largely exaggerated, he was indeed a man that many considered attractive and he was very desireble by many.
 - **“There Is No War in Ba Sing Se”**: After the Hundred Year War is exposed in the post-war period, people humorously use variations of the Dai Li's denial—“There is no war in Ba Sing Se”—whenever they want to deny that something exists.
 
 ## Geography
