@@ -12,8 +12,8 @@
 - All entities described here are or have been sovereign states, nation-states, countries, etc.
 
 ## Fire Nation
-- **Capital**: Imperial City
-- **Largest City**: Imperial City
+- **Capital**: Caldera City
+- **Largest City**: Caldera City
 - **Religions**: Fire Faith
 - **Ethnic Groups**: Fire Nationals, Bhanti
 - **Demonym**: Fire National
@@ -66,8 +66,8 @@
   - Fire Lord Zuko's reign faced resistance from the New Ozai Society, supporters of Ozai who wanted to restore him to the throne. He also faced resistance from a secret society led by his sister Azula. Eventually, Zuko consolidated his reign and ultimately defeated the resistance. Zuko implemented several reforms in the country and reigned until 167 AG, when he abdicated and his daughter Izumi became the Fire Lady, continuing her father's policies.
 
 ### Phoenix Empire
-- **Capital**: Imperial City
-- **Largest City**: Imperial City
+- **Capital**: Caldera City
+- **Largest City**: Caldera City
 - **Ethnic Groups**: Fire Nationals, Earth Kingdomers, Water Tribesmen (intented)
 - **Religions**: Phoenix Faith (intented)
 - **Demonym**: Phoenix Imperial
@@ -140,12 +140,13 @@
   - Inhabitants of Penquan Island believe that the island's famous Hakizashi Geyser has erupted at the same time for thousands of years, relatively undisturbed. The geyser, which is active in the late evening, eventually grew famous in the rest of the Fire Nation. Many families from elsewhere would come to Penquan to see the geyser erupt. 
   - Some time after the Hundred Year War began, the tourist ferries started to dry up. In post-war era, the island was considered a quaint, rural backwater, and it was considered a relic of the "old world". Lord Mitsuri, named by Azulon in 88 AG, ruled the island as a tyrant, and promoted a culture considered extreme even relative to the imperialist Fire Nation, he was arrested after the War, temporarily leaving the island without a leader. 
   - The island, still fiercely loyal to Sozin, Azulon, and Ozai decades after all three are gone from power, were the place of the last provation in the Trial of Vaatu, Dark Avatar Xiang Dai forged a letter by Zuko, implying sweeping sanctions against the island bordering on genocide, which is enough to ignite an uprising on its own, and Azula joining the cause is what turns that uprising into a full revolution. Matsuyo travels to the island alongside Zuko in an attempt to talk the crisis down, and between the two of them it doesn't work, the situation too far gone by the time they arrive for words alone to fix it. Zuko and Azula fight an Agni Kai, but soon after, Matsuyo came upon them in the Phoenix State. The Phoenix King brokers the terms that end the standoff without further bloodshed on either side: the central government withdraws entirely from Penquan, leaving it fully autonomous, in exchange for the island's recognition of Zuko as legitimate Fire Lord and Azula's permanent confinement there, with no path back out for her. 
-  - Both sides take the deal, Azula crowned herself The Fire Queen, and declared the Kingdom of Penquan, a sovereign state independent from the Fire Nation. Queen Azula was a isolationist ruler, she made the already remote Penquan to completely cut off contact with the external world, specially the Fire Nation, and her rule actively refused any contact. She reigned unquestionably for the next decades, until 125 AG, when her son, Crown Prince Takanori (b. 107 AG) defied her oppressive rule in a rebellion supported by Iroh and overthrowned her. While he kept the autocratic structure, he revised her isolationist policies and restablished contact with the external world, creating new ties with the Fire Nation. Despite the reaproximation, both Zuko and Takanori expressed they had no plan or desire to reunite the two countries.
+  - Both sides take the deal, Azula crowned herself The Fire Queen, and declared the Kingdom of Penquan, a sovereign state independent from the Fire Nation. Queen Azula was a isolationist ruler, she made the already remote Penquan to completely cut off contact with the external world, specially the Fire Nation, and her rule actively refused any contact. She reigned unquestionably for the next decades, until 125 AG, when her son, Crown Prince Takanori (b. 107 AG) defied her oppressive rule in a rebellion supported by Iroh and overthrowned her, an event that became known as the Fifteen Minute Revolution. While he kept the autocratic structure, he revised her isolationist policies and restablished contact with the external world, creating new ties with the Fire Nation. Despite the reaproximation, both Zuko and Takanori expressed they had no plan or desire to reunite the two countries.
+  - Fire King Takanori was present in Republic City when Kuvira declared the Earth Empire in 174 AG. Penquan followed the Fire Nation's decision of not recognizing the new state and of not interferring in the conflict. However, he declared that if Kuvira ever were to come anywhere close to Penquan, he would personally turn her armies and mechs into scrap metal.
 
 ## Earth Nation
 ### Earth Kingdom
 - **Official Name**: Earth Kingdom
-- **Capital**: Ba Sing Se (不碎城)
+- **Capital**: Ba Sing Se (不城碎)
 - **Largest City**: Ba Sing Se
 - **Ethnic Groups**: Earth Kingdomers, Yokoyans/Kyoshi Islanders, Si Wong
 - **Religions**: Earth Faith
