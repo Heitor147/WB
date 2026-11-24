@@ -1,0 +1,1236 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Avatar Wiki</sitename>
+    <dbname>avatar</dbname>
+    <base>https://avatar.fandom.com/wiki/Avatar_Wiki</base>
+    <generator>MediaWiki 1.43.10</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Avatar Wiki</namespace>
+      <namespace key="5" case="first-letter">Avatar Wiki talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="110" case="first-letter">Forum</namespace>
+      <namespace key="111" case="first-letter">Forum talk</namespace>
+      <namespace key="112" case="first-letter">Fanon</namespace>
+      <namespace key="113" case="first-letter">Fanon talk</namespace>
+      <namespace key="114" case="first-letter">Film</namespace>
+      <namespace key="115" case="first-letter">Film talk</namespace>
+      <namespace key="116" case="first-letter">Transcript</namespace>
+      <namespace key="117" case="first-letter">Transcript talk</namespace>
+      <namespace key="118" case="first-letter">Netflix</namespace>
+      <namespace key="119" case="first-letter">Netflix talk</namespace>
+      <namespace key="420" case="first-letter">GeoJson</namespace>
+      <namespace key="421" case="first-letter">GeoJson talk</namespace>
+      <namespace key="500" case="first-letter">User blog</namespace>
+      <namespace key="501" case="first-letter">User blog comment</namespace>
+      <namespace key="502" case="first-letter">Blog</namespace>
+      <namespace key="503" case="first-letter">Blog talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1200" case="first-letter">Message Wall</namespace>
+      <namespace key="1201" case="first-letter">Thread</namespace>
+      <namespace key="1202" case="first-letter">Message Wall Greeting</namespace>
+      <namespace key="1203" case="first-letter">Message Wall Greeting Talk</namespace>
+      <namespace key="2000" case="first-letter">Board</namespace>
+      <namespace key="2001" case="first-letter">Board Thread</namespace>
+      <namespace key="2002" case="first-letter">Topic</namespace>
+      <namespace key="2900" case="first-letter">Map</namespace>
+      <namespace key="2901" case="first-letter">Map talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Transcript:Mystery of Penquan Island</title>
+    <ns>116</ns>
+    <id>1421581</id>
+    <revision>
+      <id>2982567</id>
+      <parentid>2982566</parentid>
+      <timestamp>2026-01-30T15:15:11Z</timestamp>
+      <contributor>
+        <username>Dcasawang1</username>
+        <id>1040506</id>
+      </contributor>
+      <origin>2982567</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="41614" sha1="lr1o0vrxjv4uk42drg388htwrm7v32o" xml:space="preserve">{{Icons|real}}
+{{UC}}
+{{TOC|float=left}}
+{{Clear}}
+{|class="wikitable" width="100%"
+|
+|''The story opens with a view of the Republic City police headquarters. A door is left ajar. Through the passageway, the department is busy with officers at work, including Mako. Behind him, three other detectives converse among themselves.''
+|-
+!Detective 1
+|[''Smiling proudly.''] I think it's helping my form, anyway.
+|-
+!Detective 2
+|[''Shocked.''] I'll have to try. Did you see that mover about the dancer that was raised by owl-wolves?
+|-
+|
+|''The detectives walk over to Mako, cheerful. As one detective pats him on the back, Mako looks up from his work, annoyed.''
+|-
+!Detective 2
+|[''Smiling.''] Oi, Mako! Wasn't your brother in the movers? Come here, tell us about it!
+|-
+!Mako
+|[''Turning toward the other detectives unenthusiastically.''] He was, but not anymore. We never really talked about movers.
+|-
+!Detective 2
+|[''Disappointed.''] Too bad, I bet he has some wild stories.
+|-
+!Detective 1
+|[''Laughing.''] You two were pro-benders though, right? You must have some great stories about your days in the ring!
+|-
+!Mako
+|[''Shrugging, uninterested.''] It wasn't really that exciting, just a job.
+|-
+!Detective 2
+|[''Sitting on top of Mako's desk.''] So you never get the itch to do it anymore?
+|-
+!Mako
+|No I'm just trying to focus on this, you know? [''Off screen as the other detectives look to each other, smiling.''] Just being a good detective. That's... what I do now.
+|-
+!Detective 2
+|[''Off screen.''] Well, keep it up and maybe you can solve the case of your missing personality! [''Patting an annoyed Mako on the back as the other detectives laugh.''] Just teasing! No hard feelings, yeah?
+|-
+!Over P.A.
+|''Detective requested in the lobby.''
+|-
+!Mako
+|[''Jumping over the desk.''] I'll take this one! [''The other detectives laugh.'']
+|-
+|
+|''Mako enters the reception room, in which three young children are speaking to the accountant.''
+|-
+!Accountant
+|Ah, here's detective Mako. [''Off screen as the children look at Mako, defensive and fearful.''] Just tell him what the problem is and I'm sure we'll get this figured out.
+|-
+!Mako
+|[''Smiling and motioning behind.''] Let's head back to my desk.
+|-
+|
+|''Mako sits at his desk, with the children in front of him.''
+|-
+!Mako
+|Let me start by getting your names.
+|-
+!Jian
+|[''Sceptical.''] I'm Jian. [''The shot switches to the girl and the baby.''] This is Ming Ming and Kibi--my little sister and brother.
+|-
+!Mako
+|[''Writing down in a notebook.''] And where do you all live?
+|-
+!Jian
+|Sunside Towers.
+|-
+!Mako
+|How old are you, Jian?
+|-
+!Jian
+|Nine.
+|-
+!Mako
+|Where are your parents?
+|-
+!Jian
+|[''Looks away.''] They died, sir. Back in the Fire Nation village where we're from.
+|-
+!Mako
+|[''Visibly touched.''] I'm sorry to hear that. So, who takes care of you?
+|-
+!Jian
+|A family friend named Hisa. We call her Auntie. She brought us to Republic City 'cause our parents always wanted to raise us here.
+|-
+!Mako
+|Where is Hisa now?
+|-
+!Jian
+|[''Awkwardly.''] Uh... At work.
+|-
+!Ming Ming
+|[''Exclaiming.''] '''''She doesn't like cops!'''''
+|-
+!Jian
+|[''To Ming Ming.''] ''Shhh!''
+|-
+!Mako
+|This problem of yours... how serious is it?
+|-
+!Jian
+|Our friend is missing. His name is Hai Jun.
+|-
+!Mako
+|What does he look like?
+|-
+!Jian
+|[''Uses his fingers to mimic glasses.''] He's kinda old, with white hair. And he wears big glasses.
+|-
+!Mako
+|What makes you think he's missing?
+|-
+!Jian
+|We stopped by his room at the Ember Sea Suites, where he's staying. But he wasn't there!
+|-
+!Mako
+|[''Gently smiling.''] Well, there are a lot of reasons someone might not be in their room...
+|-
+!Jian
+|[''Crying.''] But his stuff is all still there, even his dinner is out! And, well, there might be people around who want to hurt him!
+|-
+!Mako
+|[''Seriously.''] What kind of people?
+|-
+!Jian
+|[''Still upset.''] Bad people. Hai Jun is from our old village, too. He helped us move to Republic City, and he was gonna stay for a while. Our Auntie wanted him to stay for good but--
+|-
+|
+|''A woman storms into the room.''
+|-
+!Hisa
+|[''Interrupting angrily.''] '''''Jian!''''' Jian, I told you not to get the police involved! [''Taking Kibi from Ming Ming.''] We're leaving, '''''now'''''.
+|-
+!Jian
+|[''Pleading.''] But, Auntie Hisa--
+|-
+!Mako
+|Hold on, Ma'am. I'd like to help.
+|-
+!Hisa
+|[''Shouting at Mako.''] I am the legal guardian of these children, and I am taking them home.
+|-
+|
+|''Carrying Kibi, Hisa walks away with Jian and Ming Ming in tow. Jian is visibly saddened.''
+|-
+!Mako
+|[''Standing up.''] Jian was just telling me your friend might be missing. Is that true?
+|-
+!Hisa
+|[''Turning around.''] Nothing is wrong, this was a mistake. No one is missing. We'll be on our way.
+|-
+|
+|''Jian silently waves his hand to say goodbye to Mako.''
+|-
+!Hisa
+|[''To Jian.''] '''''NOW.'''''
+|-
+!Mako
+|Wait--
+|-
+!Hisa
+|[''Walking away, without turning around.''] It's best if you just leave us alone.
+|-
+|
+|''Detective 2 leans over from his desk.''
+|-
+!Detective 2
+|[''To Mako, smiling.''] Well, looks like you're off the hook.
+|-
+!Mako
+|[''Upset.''] That didn't seem suspicious to you?
+|-
+!Detective 2
+|[''Shrugging.''] You heard the lady-- no one is missing.
+|-
+!Mako
+|[''Uncomfortably.''] But those kids were obviously upset. Something's up.
+|-
+!Detective 2
+|[''Leaning back with closed eyes, putting his feet on his desk.''] Our job is to close cases. Which is a lot easier when they don't open to begin with.
+|-
+|
+|''Mako leaves the station with a concerned expression. In the next frame, he walks into his apartment, looking down and sad. Bolin playing with Pabu, looks up at him happily as he enters.''
+|-
+!Bolin
+|Hey! You're home earlier than usual!
+|-
+|
+|''As Mako hangs up his coat, still looking sad.''
+|-
+!Bolin
+|I know I said I'd cook tonight, but I keep thinking about that dumpling place we used to go when we were mega broke-- [''Mako suddenly looks up, alert.''] --where the owner would give us free buns, and I figure now that we have some cash we could-- '''''--aaaand''''' you're leaving.
+|-
+!Mako
+|[''Throws back on his coat and quickly runs out the door.''] Sorry, really busy. Be back late.
+|-
+!Bolin
+|[''Sharing a suspicious look with Pabu.''] So rude, right?
+|-
+!Pabu
+|''Squeak.''
+|-
+|
+|''The scene changes to show Mako walking through rundown streets at dusk. He looks up at a sign of a wave with '''EMBER SEA SUITES''' written underneath in Chinese (translated to English in a narrative box). Mako enters the building. The lobby is empty, save for the tired old receptionist. Mako approaches the reception and coughs, as the receptionist barely looks up.''
+|-
+!Mako
+|»Ahem« Excuse me, I'm here regarding one of your guests--a man by the name of Hai Jun. I need access to his room. Now, I can't divulge the details of an open investigation but---
+|-
+!Receptionist
+|[''Tired and uninterested.''] Room 205. [''Hands Mako a key.'']
+|-
+!Mako
+|[''Surprised.''] Yes. Thank you. Good day--uh, night.
+|-
+|
+|''He heads up the stairs and reaches an unkempt corridor. Opening the door numbered 205, he sees Hisa, standing with her back to the door and reading a note. The room is in complete disarray. Hisa turns around.''
+|-
+!Both
+|[''Surprised.''] What are ''you'' doing here?
+|-
+!Hisa
+|[''Angry, clutching the paper.''] I told you to leave us '''''alone.''''' [''She pushes past Mako out of the room.'']
+|-
+!Mako
+|'''''Hold on!'''''
+|-
+|
+|''Hisa runs out of the motel, and Mako follows her.''
+ |-
+!Mako
+|'''''Stop!''''' That's evidence! '''''I'M TRYING TO HELP YOU!'''''
+|-
+|
+|''He reaches out and grabs the paper, which rips in half. Mako watches Hisa run away down the street and clutches his hair in frustration. Suddenly, he raises his head in surprise.''
+ |-
+!Bolin
+|[''Off-screen.''] Aw, tough break.
+|-
+!Mako
+|[''Turning around.''] Bolin?! Were you following me?
+|-
+!Bolin
+|[''Makes tearful eyes, takes Pabu from his shoulders and extends him to Mako.''] Pabu wanted to see where you were going! He's worried about you! [''Mako looks annoyed.''] You've been spending all your time working, so he was hoping you were out with friends! Or even going on a date! [''Bolin pushes Pabu right at Mako.'']
+|-
+!Mako
+|Thanks for your concern, Pabu, but I'm fine.
+|-
+!Pabu
+|''»Twitter squeak!«''
+|-
+!Bolin
+|He says not to worry just 'cause one girl ran out on you. He wants you to know there are plenty of penguin-fish in the sea!
+|-
+|
+|''Mako looks very annoyed as Pabu gets on his shoulders and licks his face. He holds the fire ferret out further from himself. Meanwhile, Bolin crouches to pick up the fallen piece of paper.''
+|-
+!Mako
+|That wasn't my '''''date,''''' and I don't need you or Pabu worrying about me. I'm here on police business--kind of--so you two should go home.
+|-
+!Bolin
+|[''Reading the note.''] "--will bring the children back to the island, or Hai Jun will face more severe consequences than you can imagine. Be wise, Hisa."
+|-
+!Mako
+|Give me that! [''He grabs the note and re-reads it worriedly.'']
+|-
+!Bolin
+|[''Looking over Mako's shoulder.''] That sounds bad. So, was that Hisa you were running after? And who's Hai Jun?
+|-
+!Mako
+|[''Throwing the motel doors open and heading back in.''] He's a guy who went missing. I came here hoping to pick up his trail.
+|-
+!Bolin
+|[''Peeking into room 205 excitedly.''] Ooh! An active investigation! How can I help?
+|-
+!Mako
+|By not interfering. [''Starts inspecting the room.'']
+|-
+!Bolin
+|[''Thoughtful.''] So... What are we looking for?
+|-
+!Mako
+|[''Examining the doorknob and keyhole.''] '''''You're''''' not looking for anything. And don't touch anything or you'll disturb the-- [''Off-screen.''] --crime scene.
+|-
+|
+|''As Mako finishes speaking, Bolin freezes, holding clothes and a small box. Pabu is playing with a stone from the box. Bolin grins in embarrassment and drops the items back on the open suitcase, but Pabu holds the rock in his teeth. Mako exhales, tired.''
+|-
+!Mako
+|»Sigh« [''Clutches his nose bridge.'']
+|-
+!Bolin
+|[''Taking the rock from Pabu.''] Okay, buddy, give it back! We're not supposed to touch. Hold on. [''Mako looks up as Bolin examines the stone.''] I just got déjà vu. This rock feels super familiar.
+|-
+!Mako
+|What do you mean, "feels" familiar?
+|-
+|
+|''The frame shows the rock close up, revealing the details of a carved bird, seemingly enveloping the stone with wings.''
+|-
+!Bolin
+|I don't know, it's weird. It's like I remember holding this exact rock before. [''Lifts the rock slightly above his palm with earthbending.''] This is gonna drive me crazy.
+|-
+!Mako
+|[''Looking at some papers.''] Why don't you think about it back at home, preferably without destroying any evidence on your way out?
+|-
+!Bolin
+|[''Drops the rock back into the suitcase and waves Mako off.''] No need to get snippy, I was just trying to help.
+|-
+!Mako
+|[''Smiling.''] I know, I know, I'm sorry. Look, I'll see you back at the apartment, okay?
+|-
+!Bolin
+|Yeah, okay.
+|-
+|
+|''The scene changes to a view of an industrial district at night, the location of Sunside Towers. Mako is repeatedly knocking on the door of a wooden building, distracting two people who are playing Pai Sho on the porch.''
+|-
+!Mako
+|[''Still knocking.''] Hisa, are you there? I just want to ask you a few questions.
+|-
+!Pai Sho player
+|That woman and her little urchins took off a couple hours ago.
+|-
+!Mako
+|[''Approaching the player.''] Did they say when they'll be back?
+|-
+!Pai Sho player
+|[''Not looking away from the game.''] Not coming back. Packed up in a real hurry.
+|-
+!Mako
+|Did the woman say where they were going? I'm--this is a police matter.
+|-
+!Pai Sho player
+|[''Frowning at Mako over the shoulder.''] She didn't say. Sorry, pal.
+|-
+|
+|''Switch to the outside of the building with Mako and Bolin's apartment. Mako's voice is coming from inside the building.''
+|-
+!Mako
+|Bolin? I'm home. [''In the next frame, he is taking off his coat and frowning sadly.'']
+|-
+!Bolin
+|[''Off-screen.''] How was investigating? Find any good leads?
+|-
+|
+|''Mako enters the kitchen, where Bolin is sitting at the table and stretching. There are two boxes of take-away buns and bowls of rice on the table, but Bolin's are already empty.''
+|-
+!Mako
+|Just that note. [''Sits down, picking chopsticks and smiling.''] Ah, thanks. [''Serious.''] Whoever wrote it really scared Hisa. She took the kids and left town. I'm worried about them.
+|-
+!Bolin
+|Where do you think they went?
+|-
+!Mako
+|I'm not sure. The note mentioned an island. I have a hunch she took them back to the Fire Nation.
+|-
+!Bolin
+|Isn't the Fire Nation a little outside your jurisdiction?
+|-
+!Mako
+|Technically, yes. [''A frame shows concerned Bolin as Mako continues off-screen.''] It's just, this kid and his siblings… they lost their parents, like we did. They reminded me of '''''us''''', you know? [''Switch to show Mako.''] And then one of the only adults they have left, this Hai Jun, disappears and their Auntie gets threatened. They went looking for help and, for whatever reason, found their way to me. I can't just leave them hanging.
+|-
+!Bolin
+|[''Standing up excitedly.''] Hold on-- Fire Nation… island… that's it! [''He runs from the kitchen, making the table and dishes rattle.''] Wait just a sec, lemme find it!
+|-
+!Mako
+|[''Very surprised and confused.''] What?
+|-
+|
+|''Bolin is digging through a large chest, throwing out his pro-bending helmet and all of his Nuktuk clothes and accessories in the process.''
+|-
+!Bolin
+|Our old memory box. I know it's in here somewhere. Here it is!
+|-
+|
+|''With a wide happy grin, Bolin raises a small chest above his head. It is surrounded by stylistic sparkles, reflected in Bolin's eyes. He opens it and takes out a small rock, which looks the same as the one they found in the motel.''
+|-
+!Bolin
+|I knew that rock felt familiar. Mom gave me one just like it when I was little!
+|-
+!Mako
+|[''Smiling and curious.''] She did?
+|-
+|
+|''A close-up frame of Bolin's hand shows the bird design on the stone.''
+|-
+!Bolin
+|Yeah, remember how I used to get really antsy?
+|-
+!Mako
+|Used to…?
+|-
+!Bolin
+|Well, mom gave this to me and let me play with it. It really helped calm me down. After she and dad died, I put it away for safekeeping. I didn't want to risk losing it because mom said it was really rare and hard to replace.
+|-
+!Mako
+|[''Taking the rock and examining it.''] Did she tell you where she got it?
+|-
+!Bolin
+|She said it was from the island where she grew up. I forget the name of it…
+|-
+!Mako
+|Because she never told us. She never did like talking about her past. [''Smiling and clutching the hand with the stone.''] But if I can figure out what island this stone came from, it might lead me to Hisa and the kids.
+|-
+!Bolin
+|One problem--the Fire Nation has like a million islands! Where would you even start?
+|-
+!Mako
+|I have an idea…
+|-
+|
+|''Switch to the next morning. Mako, wearing his civilian clothes, is entering a shop on a street in the Dragon Flats borough. He looks around the assorted Fire Nation items, which include theater masks, figurines, accessories, scrolls, numerous small bowls, a saber-tooth moose lion head mounted on the wall, and ornate colorful lanterns covering the ceiling.''
+|-
+!Shopkeeper
+|[''Off-screen.''] Welcome, welcome! I'll be out in a moment!
+|-
+|
+|''Mako reaches for a painted box on the counter, which turns out to be a music box with a figurine of a Fire Nation soldier. It starts playing a melody.''
+|-
+!Shopkeeper
+|[''Off-screen, singing.''] ''"Little soldier boy…"'' [''Appears in a doorway.''] Apologies, I'm no singer but I can't resist! Are you interested in the music box? Perhaps you have a little one on the way?
+|-
+!Mako
+|Well, no, I was hoping--
+|-
+!Shopkeeper
+|[''Smiling widely.''] --to recapture that sweet scent of home! I have just the thing-- fire lily seeds! [''Stands on a ladder and reaches into one of the many drawers on the wall.'']
+|-
+!Mako
+|[''Awkward.''] Actually, no, that's not why I'm here.
+|-
+!Shopkeeper
+|[''Turns around.''] Of course, of course, it's too late in the season. You must be looking for some karashi! The food here is too bland, I understand completely!
+|-
+!Mako
+|I don't know what karashi is, I just--
+|-
+!Shopkeeper
+|[''Confused.''] You don't know karashi? You're Fire Nation, are you not?
+|-
+!Mako
+|[''Embarrassed.''] My mother was from there, but--
+|-
+!Shopkeeper
+|[''Smiling.''] See, I can always tell. But you don't know karashi?
+|-
+!Mako
+|[''Impatiently thrusts out the carved stone.''] I just have a question about this! [''The shopkeeper takes the stone to take a closer look.''] If you can tell me anything about where this rock came from, I'll buy as much karashi as you want.
+|-
+!Shopkeeper
+|It's a worry stone, a somewhat uncommon trinket, but authentic, surely. [''Squinting at the stone.'''] Its bird shape is very unique. And this type of pumice is very, very rare. In fact, there is only one place in all of the Fire Nation this could have come from-- Penquan Island.
+|-
+!Mako
+|[''Eyes widening.''] I've never heard of it.
+|-
+!Shopkeeper
+|[''Giving back the stone.''] Not surprising. It used to be a popular destination, but that was before the War. Families from across the Fire Nation would go to Penquan to witness the famous geyser Hakizashi in action.
+|-
+!Mako
+|What was it famous for?
+|-
+!Shopkeeper
+|Erupting at the exact same time each day, like clockwork! They say it's quite a sight.
+|-
+!Mako
+|So how would I go about getting to Penquan?
+|-
+!Shopkeeper
+|Today's your lucky day. I happen to know a freight captain who does eastern Fire Island runs and stops in Penquan. Goes by the name Mizono. He dropped off some goods for me just yesterday, so he should still be at the port.
+|-
+!Mako
+|That's very helpful, thank you for your time.
+|-
+!Shopkeeper
+|Not a problem at all! So, how much karashi are you looking to get today?
+|-
+|
+|''The shopkeeper extends hands full of karashi jars to Mako, who looks nervous and embarrassed, and raises his palms defensively between the jars and himself. In the next scene, he returns to the apartment, defeated and clutching seven jars of karashi.''
+|-
+!Mako
+|Bolin?
+|-
+!Bolin
+|[''Off-screen.''] In the kitchen!
+|-
+!Mako
+|[''Dumping the jars on the counter.''] So, I took some time off work.
+|-
+!Bolin
+|[''Cooking at the stove.''] Great! And you even brought me some karashi to make up for being so snippy yesterday!
+|-
+!Mako
+|You know what this stuff is?
+|-
+!Bolin
+|[''Opening a jar. A new angle shows him wearing an apron with a heart.''] Of course, and it's delicious. If you cooked more often maybe you'd know. It's like Fire Nation mustard.
+|-
+!Mako
+|[''With closed eyes.''] I'm heading to the Fire Nation, tonight.
+|-
+!Bolin
+|You're going after those kids, aren't you?
+|-
+!Mako
+|I asked about the stone at a Fire Nation import shop down in Dragon Flats. The owner was sure it came from an island called Penquan.
+|-
+!Bolin
+|[''Smiling.''] So, wait. Do you think that's where mom was from, then?
+|-
+!Mako
+|Seems pretty likely.
+|-
+!Bolin
+|[''Tearing off the apron and running away.''] Then I'm coming too. I'll grab my stuff.
+|-
+!Mako
+|[''Surprised.''] Bolin, it might be dangerous. This is something I have to do on my own.
+|-
+!Bolin
+|[''Stuffing clothes in a sack.''] I know you love playing the brooding, lone detective. But you wouldn't have figured out where to go if I hadn't found that stone. And if Penquan really is where mom is from, I deserve to see it too. [''Slinging the sack over his shoulder and leaning on Mako.''] So, when do we leave?
+|-
+!Mako
+|[''Defeated.''] ''»Sigh«''
+|-
+|
+|''The next frame shows Asami and Korra standing at the docks, loosely half-embracing and waving excitedly. Pabu is sitting on Korra's shoulder. Another frame shows Bolin and Mako standing by a ship's railing and waving back at them.''
+|-
+!Bolin
+|It was nice of them to keep an eye on Pabu while we're gone, huh?
+|-
+|
+|''The ship sails away from the city with the sun on the horizon.''
+|-
+|
+|''Mako and Bolin descend the stairs to the lower deck. Mako keeps one hand on the railing as he steps down. Bolin follows behind, whistling, with a sack slung over his shoulder.''
+|-
+|
+|''They reach a compact room lit from above. Fishing nets filled with gear hang along the walls, and wooden crates are stacked around the space. A middle-aged man with a gray mustache sits at a table in the center. A scar runs down the left side of his face from his forehead to just below his eye. He wears a dark blue, high-collared jacket with light trim. Both of his hands rest on the tabletop. Mako is the first to notice him.''
+|-
+!Captain
+|[''Looking at Mako''] Strange thing, having passengers aboard.
+|-
+|
+|''Mako stands near the table while the captain sits across from him. Bolin is in the background, opening one of the wooden crates and looking inside.''
+|-
+!Mako
+|[''Pulling out a chair, smirking''] We appreciate your willingness to take us.
+|-
+!Captain
+|Not many people wanting to go to Penquan.
+|-
+!Mako
+|Why is that?
+|-
+|
+|''The captain sits with one arm hanging over the back of his chair. Mako is beginning to get more curious. Bolin is in the background, holding a Fire Nation hair ornament in both hands with open palms, wide-eyed, jaw dropped as he examines it.''
+|-
+!Captain
+|Couldn't tell you. It's a pretty place, still known for that big geyser it's got.
+|-
+!Captain
+|But it's remote, not easy to get to, and they don't have tourist ferries there anymore. Guess people got bored starin’ at a big waterspout.
+|-
+!Mako
+|[''Curious''] Penquan doesn't have anything else it’s known for?
+|-
+!Captain
+|Nah, can’t think of nothing. These days the only folks who dock there are traders like me. The island needs rice from the mainland, and they export fancy muds and volcanic rocks.
+|-
+!Mako
+|[''Placing a small round stone on the tabletop''] Rocks like these?
+|-
+!Captain
+|[''Looking at the stone''] Ah, I’ve seen one. They don’t export those though, not that I’ve seen.
+|-
+|
+|''Bolin takes a seat at the table, wearing the hair ornament.''
+|-
+!Bolin
+|[''Adjusting the hair ornament''] Do you think I could pull this off?
+|-
+!Captain
+|[''Glancing at Bolin''] You'd need longer hair to make it work.
+|-
+!Mako
+|[''Looking away in embarrassment''] I don't think we should wear those, no.
+|-
+!Bolin
+|I guess that's true.
+|-
+!Captain
+|Ah, the reefs are coming up. Excuse me. Help yourself to the stew on the stove there.
+|-
+|
+|''Later at night, the sky is filled with stars and scattered clouds. The ship’s windows are lit, casting a warm glow along its midsection as it moves through calm water.''
+|-
+|
+|''In the same lower-deck mess area, Bolin lies on the top bunk eating stew while Mako sits on a crate, holding his bowl in one hand raised slightly.''
+|-
+|
+|''Hisa, holding Kibi, descends the stairs with Jian and Ming Ming following. She spots Mako, startling him.''
+|-
+!Hisa
+|[''Surprised''] You again.
+|-
+|
+|''Mako flinches, causing the bowl in his hand to drop into his lap without spilling.''
+|-
+!Hisa
+|[''Angry''] Did you follow us?!
+|-
+!Mako
+|[''Off-panel''] No!
+|-
+!Mako
+|[''Standing up, brows raised, arms spread''] I swear I didn't know you were going to be on this ship.
+|-
+!Hisa
+|[''Skeptical, clinging onto Kibi, brows narrowed''] Then what are you doing here?
+|-
+|
+|''Ming Ming clings to Hisa’s side, startled by the commotion.''
+|-
+|
+|''In the same lower-deck mess area, Bolin sits on a bed eating stew while listening to the conversation.''
+|-
+!Mako
+|[''Scratching the back of his head in embarrassment, looking away''] It's the only way to Penquan I could find.
+|-
+!Hisa
+|[''Still angry, Kibi in her arms looking bored''] And you're going to Penquan because...?
+|-
+!Mako
+|Well...
+|-
+|
+|''Hisa walks over to the cupboard while Ming Ming clings to her side. Bolin peeks from behind Mako.''
+|-
+!Mako
+|Look, I don't know what kind of trouble you or your friend Hai Jun are in, but I'd like to help.
+|-
+!Hisa
+|[''Turned away, about to open the cupboard''] For the last time, I don't want your help.
+|-
+!Bolin
+|[''Raising a finger and his eyebrows''] Um... there's stew in the pot there.
+|-
+|
+|''Hisa looks down at the pot of stew, slightly blushing as she hides her hunger behind a stoic expression. Ming Ming’s eyes widen in curiosity, while Kibi sleeps soundly with a small snot bubble.''
+|-
+|
+|''Now carrying the pot of stew, Hisa begins making her way up the stairs, her two kids following behind.''
+|-
+!Bolin
+|[''Approaching Jian from the base of the stairs, friendly, hand placed on chest''] I'm Bolin, by the way. Mako's brother. Oh, did he not mention me?
+|-
+|
+|''Jian remains silent but smiles awkwardly. Ming Ming wears a warm smile, while Hisa keeps a sour expression, eyes closed and brows narrowed.''
+|-
+!Bolin
+|[''To Mako, brows raised''] Sheesh. She really does not like you, huh?
+|-
+|
+|''A nervous sweat runs down Mako’s forehead as his expression tightens.''
+|-
+|
+|''Later that night, the lights are off in the mess hall. Mako and Bolin share a bunk bed, while Hisa and her children sleep in two beds a few meters away — Hisa and Kibi sharing one, Ming Ming and Jian sharing the other.''
+|-
+|
+|''The sound of thunder suddenly erupts outside as blue light flashes through the mess hall, startling everyone awake. Kibi begins to cry.'' '''BOOM'''
+|-
+|
+|''The ship rocks back and forth. Mako and Bolin hold onto the walls and bed supports for balance. Hisa grips the bed frame, trying to calm Kibi as tears roll down his cheeks.''
+|-
+!Hisa
+|[''Grabbing onto bed frame''] Shh... Shh...
+|-
+|
+|''Bolin notices Kibi crying and hesitates, considering whether to help Hisa calm him down.''
+|-
+|
+|''Bolin carefully approaches Hisa and Kibi, his arms spread for balance as the ship rocks.''
+|-
+|
+|''As he nears, Hisa clutches Kibi tightly and looks at Bolin with a distrusting expression.''
+|-
+|
+|''Outside, the storm rages with heavy rain and turbulent waves.''
+|-
+!Bolin
+|[''Kneeling beside the bed, smiling, brows raised''] If it's okay, I have something that might help.
+|-
+|
+|''Bolin raises his hand, revealing the small stone from Penquan Island.''
+|-
+|
+|''Kibi continues crying in Hisa’s arms.''
+|-
+!Hisa
+|You're not a cop too, are you?
+|-
+!Bolin
+|[''Grabbing back of head.''] Nope, not anymore. Just a regular ol' ex-actor, ex-pro-bender, current presidential assistant.
+|-
+|
+|''Kibi begins flailing wildly in Hisa’s arms.''
+|-
+!Kibi
+|WAAA WAAA
+|-
+!Hisa
+|[''Wincing.''] Okay, okay!
+|-
+!Hisa
+|[''Positioning Kibi so he can see Bolin''] Kibi, this is Bolin.
+|-
+!Bolin
+|[''Smirking.''] Nice to meet you, Kibi.
+|-
+!Bolin
+|[''Handing Kibi the small stone''] I know storms are scary. But this is a special stone that protects boats. Hold on to this, and it'll be A-Okay!
+|-
+|
+|''Kibi tightly squeezes the small stone with both hands and stops flailing, calming down, though tears still roll down his cheeks.''
+|-
+!Bolin
+|[''Off-panel.''] There you go, just like that.
+|-
+!Hisa
+|[''Relieved.''] Thank you.
+|-
+!Hisa
+|Where did you get a worry stone? Are you from Penquan?
+|-
+|
+|''Kibi gazes teary-eyed at the stone, holding it between his fingertips.''
+|-
+!Bolin
+|[''Smirking, pointing back at Mako, now sitting upright on the bottom bunk''] No, but my mom— '''our''' mom— was. She gave it to me when I was a little older than Kibi.
+|-
+|
+|''Hisa places Kibi, now smiling faintly, on Jian and Ming Ming’s bed between the two children.''
+|-
+!Bolin
+|[''Off-panel.''] That's one reason we're going to Penquan. To see if we have any family left there.
+|-
+|
+|''Hisa hugs Ming Ming and Jian while kissing Kibi’s head. All of them smile, finally at ease.''
+|-
+!Hisa
+|[''Hands on waist, skeptical.''] So your brother... he's really not here as a cop?
+|-
+!Bolin
+|No, he's worried about you and the kids.
+|-
+|
+|''Mako grabs the back of his head, looking to the side with an embarrassed expression.''
+|-
+!Bolin
+|[''Off-panel.''] He's a worrier.
+|-
+!Hisa
+|[''Off-panel.''] Sounds like he could use one of those stones, too.
+|-
+!Hisa
+|[''Hands on waist, skeptical.''] So your brother... he's really not here as a cop?
+|-
+!Bolin
+|No, he's worried about you and the kids.
+|-
+|
+|''Mako grabs the back of his head, looking to the side with an embarrassed expression.''
+|-
+!Bolin
+|[''Off-panel.''] He's a worrier.
+|-
+!Hisa
+|[''Off-panel.''] Sounds like he could use one of those stones, too.
+|-
+|
+|''Bolin and Hisa walk toward Mako. Bolin looks cheerful and relaxed, while Hisa’s expression stays guarded and skeptical.''
+|-
+!Hisa
+|[''Arms crossed, brows narrowed.''] Your brother vouched for you, but I need to hear it from you.
+|-
+|
+|''Bolin sits beside Mako on the bed, wearing an exaggerated grin and raised eyebrows as he listens in on the exchange.''
+|-
+|
+|''Hisa leans forward with one hand on her hip, pointing at Mako with a sharp, skeptical expression. Mako looks comically nervous, a sweat drop forming on his temple, eyebrows raised.''
+|-
+!Hisa
+|What's your angle here? Are you really looking for your family?
+|-
+!Mako
+|[''Off-panel.''] Yes, but I also want to make sure these kids are okay. Bolin and I know what it's like to lose parents.
+|-
+|
+|''Hisa listens closely, her stance still tense, hands remaining on her hips.''
+|-
+!Hisa
+|[''Posture loosening slightly, hands still on hips.''] Well then maybe we are on the same page after all. But listen...
+|-
+|
+|''Mako’s eyes widen slightly, waiting for Hisa to continue.''
+|-
+!Hisa
+|[''Leaning in inches from Mako’s face with a stern expression, one eyebrow raised.''] I am doing what I need to do to keep those kids safe. And I don't think you'll find what you're looking for on the island. My advice—when we get there, stay on the boat and head back to Republic City.
+|-
+!Hisa
+|[''Turning away, fists clenched.''] If your mom left Penquan, she probably had a good reason.
+|-
+|
+|''Mako and Bolin exchange a glance of quiet, weary curiosity.''
+|-
+|
+|''Establishing shot of the ship arriving at Penquan Island, approaching the dock at sunset. The sky glows orange and pink over lush green hills and dense vegetation in the background.''
+|-
+|
+|''The crew begins disembarking and unloading cargo, carrying crates and sacks down the dock. Mako, Bolin, Hisa, and her kids walk along the platform connecting the ship to the dock. Bolin carries his sack slung over his shoulder as other men pass by with supplies.''
+|-
+|
+|''On the dock, Mako and Bolin turn around. Bolin smirks as Hisa gently ushers Kibi toward him, his expression hesitant but softening.''
+|-
+|
+|''Hisa manages a rare smile. Kibi looks up at Bolin, clutching the small stone in his hand.''
+|-
+!Kibi
+|[''Smiling, standing in front of Bolin, holding both hands out to present the small stone.''] Thank you.
+|-
+!Bolin
+|[''Kneeling, smiling''] My pleasure!
+|-
+!Bolin
+|[''Holding the small stone with his fingertips.''] It works like a charm, doesn't it?
+|-
+|
+|''Mako and Hisa stand beside each other on the dockyard as the ship crew continues unloading in the background.''
+|-
+!Hisa
+|[''Hands on hips, raised eyebrow.''] Guess you didn't want to follow my advice.
+|-
+!Mako
+|[''Eyes closed, smirking, arms wide with open palms.''] The island looks like a nice place to visit. I figured I'd do some sightseeing. I hear the geyser is quite a sight. I've got to at least wait for the eruption tonight, right?
+|-
+!Hisa
+|Suit yourself.
+|-
+!Hisa
+|[''Expression softens.''] Good luck finding your family.
+|-
+|
+|''The ship sails away as Hisa and her children step off the dock. Mako and Bolin remain behind, waving goodbye to the departing vessel.''
+|-
+|
+|''A middle-aged dock worker wearing a red tunic and carrying a sack over his shoulder approaches Mako and Bolin.''
+|-
+!Dock Worker
+|You boys miss your boat?
+|-
+!Bolin
+|[''Excited.''] No, we're visiting for a bit!
+|-
+!Dock Worker
+|[''Looking to the side, shifty-eyed.''] Oh. Well, there's not much to visit here, not sure if you got your islands mixed up.
+|-
+!Mako
+|[''Smirking.''] No, we plan to see the geyser, check out the culture.
+|-
+!Bolin
+|[''Joyfully, mouth wide open, eyebrows raised.''] And see about finding our relatives!
+|-
+!Bolin
+|Our mom might have come from here.
+|-
+!Bolin
+|Actually, she'd have been about your age I bet! Her name was Naoki, she would have lived here probably 30 years ago? Did you know her?
+|-
+|
+|''The dock worker points at Bolin with a raised eyebrow.''
+|-
+!Dock Worker
+|Sorry, you're saying your mom was Fire Nation?
+|-
+!Bolin
+|[''Smirking, arm slung around Mako, though Mako maintains a stiff and rigid posture and expression, crossing his arms.''] Yeah, we're brothers! Our mom never told us much about where she came from, so we're trying to find it ourselves.
+|-
+!Dock Worker
+|Sorry, son, you just don't look Fire Nation is all.
+|-
+!Bolin
+|[''His demeanor shifting to embarrassment, grabbing the back of his head.''] Well, our dad was from the Earth Kingdom.
+|-
+!Dock Worker
+|[''Closing eyes, making a dismissive gesture with his hand.''] Oh. Let me guess, you're from one of those mixed families in Republic City.
+|-
+!Mako
+|[''Stern.''] Is that a problem?
+|-
+!Dock Worker
+|No, of course not. But unfortunately for you, Naoki is a pretty common name around here. You can try asking sheriff Panzo-- he knows about everyone's goings-on.
+|-
+|
+|''Bolin looks uncomfortable, one hand still behind his head while the other grabs his arm.''
+|-
+!Dock Worker
+|[''Pointing to a house by the cliffside.''] You can find him there.
+|-
+|
+|''The dock worker walks away as Mako and Bolin remain standing on the dock.''
+|-
+!Bolin
+|[''Deflated mood.''] That guy was a little rude, huh?
+|-
+!Mako
+|Guess people aren't used to seeing many Republic City folks around here.
+|-
+|
+|''Establishing shot of Penquan Village nestled in a lush valley surrounded by green hills and distant mountains. The village consists of wooden houses with brown sloped roofs, connected by dirt paths and small bridges crossing a narrow stream. Fields and gardens line the outskirts, while palm trees and dense vegetation frame the foreground. The scene is lit by the warm glow of sunset, casting soft light across the village and mountains.''
+|-
+!Bolin
+|[''Excited, carrying a sack over his shoulder.''] This place is so quaint!
+|-
+!Mako
+|[''Brows raised.''] Yeah, it's definitely old-world.
+|-
+|
+|''Mako and Bolin walk through the village as locals watch them skeptically, whispering among themselves.''
+|-
+!Bolin
+|[''Still in a good mood.''] See anyone who looks like they could be related to us?
+|-
+!Mako
+|[''Glancing sideways.''] All I see are villagers giving us suspicious stares.
+|-
+|
+|''They approach the house the dock worker pointed out earlier.''
+|-
+!Mako
+|[''While walking with Bolin.''] While we're here, I want to see if the sheriff knows anything about Hai Jun.
+|-
+!Bolin
+|So even though Hisa said she didn't want your help, you're gonna secretly help her anyway?
+|-
+!Mako
+|[''Sliding the entrance door open.''] There's no harm in asking a few questions.
+|-
+|
+|''Upon entering the house, Mako and Bolin’s attention is immediately drawn to a series of portraits hanging on the wall.''
+|-
+!Bolin
+|Is that... a Fire Lord Ozai portrait?
+|-
+!Mako
+|[''Looking at the portraits as he walks.''] Uh, yeah. And Azulon... and Sozin...
+|-
+!Bolin
+|[''Behind Mako, uneasy expression.''] Should we be worried that they are so into homicidal Fire Lords? Where's Zuko or Izumi?
+|-
+!Mako
+|[''Eyebrows raised, dumbfounded.''] It's... weird, I'll give you that. But this place is very traditional. Maybe they just like the art?
+|-
+|
+|''Mako and Bolin approach a desk where a man dressed in Fire Nation soldier attire stands behind it, wearing a helmet that covers his eyes.''
+|-
+!Mako
+|[''To Bolin.''] Okay, play it cool.
+|-
+|
+|''Bolin nods as they stand in front of the desk.''
+|-
+!Penquan Deputy 
+|Can I help you?
+|-
+!Mako
+|I'm here regarding an investigation. You see...
+|-
+!Mako
+|[''Displaying badge as Bolin points to it.''] I'm a detective back in Republic City. We got word about a missing person from Penquan, and I wanted to touch base with your sheriff to clear some things up.
+|-
+|
+|''The Penquan Deputy inspects the badge carefully.''
+|-
+!Penquan Deputy 
+|Wait here.
+|-
+|
+|''The deputy calls out toward the doorway behind him. Mako and Bolin exchange an anticipatory glance as footsteps approach.''
+|-
+|
+|''A strong middle-aged man steps out from the adjoining room, clad in traditional Fire Nation armor, and moves behind the desk.''
+|-
+!Panzo
+|Well, well, well...
+|-
+!Panzo
+|[''Crossing arms, smirking.''] What are a couple of Republic City boys doing on our humble little island?
+|-
+!Bolin
+|[''Nervously waving.''] Well, sir, we are from Republic City. But, our mom might have been from here so it's kind of like we're also from here!
+|-
+!Panzo
+|[''Smirking.''] Sure it is.
+|-
+!Panzo
+|[''Hands clasped behind his back.''] So... my deputy informs me you're here about a missing person?
+|-
+!Mako
+|[''Handing Panzo a flip card.''] Yes, a man by the name of Hai Jun. He's older, white hair, glasses. Does that description ring any bells?
+|-
+!Panzo
+|[''Looking at the card.''] Afraid not.
+|-
+!Mako
+|He's from Penquan and was recently visiting Republic City, but disappeared under suspicious circumstances.
+|-
+!Panzo
+|[''Smirking, eyes closed as he tosses the flip card back to Mako.''] Is that so? Well, this hunk of tin might mean something back in the big city, but it's worthless here.
+|-
+!Panzo
+|[''Stern.''] Now, let me tell you a little about how we do things on Penquan.
+|-
+!Panzo
+|[''Looking at a portrait of Ozai.''] Here, we honor tradition and protect our own. We take pride in delivering justice. And as soon as a boy starts firebending, we train him up and, when he's old enough, we deputize him.
+|-
+!Panzo
+|[''Serious, conjuring fire in his palm.''] Our Firebenders are the law, and that's why we close more cases than any other force in the nation. Probably more than you Republic City jokers, too.
+|-
+|
+|''Bolin looks visibly disturbed, while Mako matches Panzo's stern expression.''
+|-
+!Panzo
+|I take my job very seriously and if one of my citizens has a problem, I'll deal with it.
+|-
+!Panzo
+|Penquan is a nice, peaceful, real Fire Nation community, and we intend to keep it that way.
+|-
+!Panzo
+|[''Walking away from the brothers, leaving a trail of fire from his hand.''] So you best head on back to where you belong.
+|-
+|
+|''Mako and Bolin exchange a confused glance.''
+|-
+|
+|''Scene cuts to Mako and Bolin walking down the village path.''
+|-
+!Bolin
+|[''Walking behind Mako.''] Boy, that guy really didn't want to answer your questions.
+|-
+!Mako
+|[''Frustrated, closed eyes, grabbing hair.''] No kidding. Which means he's obviously hiding something.
+|-
+!Mako
+|I'm gonna ask around. Someone here must know Hai Jun.
+|-
+!Bolin
+|[''Grabs Mako's shoulder with a worried expression.''] Mako, wait.
+|-
+!Bolin
+|Maybe it's best if you drop this case. The kids are okay, right? What if we just use our time here to find our family?
+|-
+!Mako
+|[''Defiant, tense.''] You don't get it. It's my duty to protect people. And if I can't do my job then what else am I supposed to do?
+|-
+!Bolin
+|[''Arms spread.''] Your job isn't who you are!
+|-
+!Mako
+|[''Angry.''] Yes, it is! It's always been my responsibility to look after people-- to look after you.
+|-
+!Bolin
+|[''Teary-eyed.''] I'm not a little kid anymore, you know. And right now, I don't need a protector, I need my brother.
+|-
+|
+|[''Mako responds by turning around and putting some distance between himself and Bolin''.]
+|-
+!Mako
+|I'm sorry, but I need to see this through.
+|-
+!Bolin
+|[''Angry.''] Fine! I'll find mom's family on my own then! Good luck solving your case.
+|-
+!Mako
+|Fine!
+|-
+|
+|[''The two brothers walk off in different directions, Mako looking frustrated. He then places a hand on his temple and sighs, before looking upward.'']
+|-
+!Mako
+|[''Quietly.''] He'll be okay. Just focus on your job.
+|-
+|
+|[''The next panels show Mako entering a food stall and talking to the owner.'']
+|-
+!Mako
+|Excuse me, I'm looking for a man named Hai Jun? Old guy, glasses? Do you know if he lives around here?
+|-
+!Food stall owner
+|[''Looking away nervously.''] No, never heard of him. Please, if you're not going to buy anything, please leave.
+|-
+|
+|[''Mako exits the stall with a suspicious look on his face. He is then shown unsuccessfully attempting to question a farmer, a fruit stand runner and finally an old woman, each of whom declines to talk. Finally, Mako is shown questioning a fisherman hanging a selection of fish on a rack.'']
+|-
+!Fisherman
+|No! Nobody by that name, not here.
+|-
+!Mako
+|It's funny... whenever I mention Hai Jun's name, people get very nervous. Do you know why that might be?
+|-
+!Fisherman
+|[''Nervous.''] Nervous? No, no reason to be nervous. We don't get a lot of outsiders here is all!
+
+|}
+
+== Cast ==
+{{Transcript navigation|previous=The Bounty Hunter and the Tea Brewer|next=Ashes of the Academy}}
+{|
+| style="vertical-align:top; width:50%;" |
+* Accountant
+* [[Asami Sato]] &lt;small&gt;(no lines)&lt;/small&gt;
+* [[Bolin]]
+* Dock Worker
+* Penquan Deputy
+* Ember Sea Suites receptionist
+* [[Hai Jun]]
+* [[Hisa]]
+* Jian
+* Kibi
+* [[Korra]] &lt;small&gt;(no lines)&lt;/small&gt;
+| style="vertical-align:top; width:50%;" |
+* [[Mako]]
+* Ming Ming
+* Mizono
+* [[Pabu]]
+* Pai Sho player
+* [[Panzo]]
+* Penquan Islanders
+* Panzo's [[Domestic Forces|deputies]]
+* [[Republic City Police]] detectives
+* Shopkeeper
+|}
+
+== Locations ==
+* [[Fire Islands]]
+** [[Penquan Island]]
+* [[Republic City]]
+** Ember Sea Suites
+** [[Dragon Flats borough|Fire Nation import shop]]
+** [[Mako and Bolin's apartment]]
+** [[Police headquarters]]
+** Sunside Towers
+
+== See also ==
+* ''[[Mystery of Penquan Island]]''
+
+[[Category:A to Z]]
+[[Category:Comic transcripts]]
+[[Category:Graphic novel transcripts]]
+[[Category:Mystery of Penquan Island]]</text>
+      <sha1>lr1o0vrxjv4uk42drg388htwrm7v32o</sha1>
+    </revision>
+  </page>
+</mediawiki>
