@@ -10,6 +10,7 @@
 - **Marriage**: 106 AG, to Suki
 - **Died**: 159 AG
 - **Temperament**: Passionate 
+- **Contextual Sensitivity**: Tulip
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Bisexual Biromantic
 - **Ethnicity**: Southerner Tribesman with Northerner heritage 
@@ -66,6 +67,7 @@
 - **Marriage**: 81 AG, to Kya
 - **Died**: 134 AG 
 - **Temperament**: Unshakable
+- **Contextual Sensitivity**: Dandelion
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Heterosexual Heteroromantic
 - **Ethnicity**: Southerner Tribesman with Northerner heritage 

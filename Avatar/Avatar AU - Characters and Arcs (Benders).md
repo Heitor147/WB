@@ -6,6 +6,8 @@
 - **Born**: 55 AG, Fire Nation
 - **Marriage**: 95 AG, to Fire Lord Ozai, until 100 AG.
 - **Died**: 116 AG, Penquan Island
+- **Temperament**: Passionate
+- **Contextual Sensitivity**: Dandelion
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Not specified
 - **Ethnicity**: Fire National 
@@ -78,10 +80,12 @@
 -   **Status**: Deceased
 -   **Born**: 5030 BG
 -   **Died**: 112 AG
+-   **Temperament**: Passionate
+-   **Contextual Sensitivity**: Orchid
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Achilean
-- **Ethnicity**: Air Nomad 
-- **Nationality**: Air Union
+-   **Ethnicity**: Air Nomad 
+-   **Nationality**: Air Union
 - **Language**: Classical Arimonda
 -   **Powers and Abilities**
     -   **Airbending**: Originally a non-bender, Tagah was bestowed with Airbending by Avatar Sonam. Due to his abnormally high chi, Tagah immediately become a powerful airbender, quickly evolving. Under Sonam's direct guidance, Tagah became a master airbender and received his tattoos. He employs a lethal Bagua-based fighting style characterized by aggressive, octagonal elbow-first movements. He can read air currents to navigate ancient sky paths without a map, and used airbending while falling amid mountain debris to guide Aang safely during the collapse of Mount Baihu.
@@ -137,11 +141,13 @@
 -   **Status**: Deceased
 -   **Born**: 91 AG
 -   **Died**: 158 AG
+-   **Temperament**: Passionate
+-   **Contextual Sensitivity**: Tulip 
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Gay
-- **Ethnicity**: Mixed (Fire National and Earth Kingdomer) 
-- **Nationality**: None
-- **Language**: Finera, Common Tongue
+-   **Ethnicity**: Mixed (Fire National and Earth Kingdomer) 
+-   **Nationality**: None
+-   **Language**: Finera, Common Tongue
 -   **Powers and Abilities**
     -   **Airbending**: Originally a nonbender, Damien was bestowed with airbending by Tagah. Unlike the airbending Tagah granted to the other Denied, which was conditional, his was permanent and unconditional, so it did not depend on Tagah's life and he kept it after Tagah's death. His chi was normal, so his mastery came from training and dedication rather than natural talent.
         -   **Vacuum Creation**: Damien developed a specific application of this ability, vacuum asphyxiation, which pairs the creation of a vacuum around a target's head with Breath Manipulation, removing the air from the target's lungs. Until then, each method had been used on its own. Avatar Yangchen, whose technique inspired him, used only the vacuum: she removed all the air from a room to suffocate a person, but stopped before the person died. Damien does not stop. Used on a victim, it causes loss of consciousness within about 9 to 12 seconds and death within 1 to 2 minutes, and it leaves obvious signs of asphyxia and hypoxia in the body, signs that only an airbender could have caused. He used it for the first time to kill Yorikage in 110 AG, and later to kill Ozai in 113 AG. He also taught how it worked to Zaheer, who could only put it into practice after his airbending awakened in the Harmonic Convergence of 171 AG, and who, like Damien, used it to kill: Earth Queen Hou-Ting, and then in an attempt to kill Korra in the Avatar State.
@@ -170,6 +176,8 @@
 - **Status**: Deceased
 - **Born**: 18 AG, Wolf Cave, Southern Water Tribe
 - **Died**: 115 AG, Wolf Cave, Southern Water Tribe
+- **Temperament**: Passionate
+- **Contextual Sensitivity**: Tulip
 - **Gender Identity**: Cisgender Woman
 - **Ethnicity**: Southerner Tribeswoman 
 - **Nationality**: Southern Water Tribe
@@ -229,6 +237,7 @@
 - **Born**: 128 AG
 - **Died**: 171 AG 
 - **Temperament**: Unshakable 
+- **Contextual Sensitivity**: Dandelion
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Heterosexual Heteroromantic
 - **Ethnicity**: Northerner Tribesman 
@@ -288,6 +297,7 @@
 - **Born**: 85 AG, Wolf Cove
 - **Marriage**: After 110 AG, to Aang
 - **Died**: 196 AG, Wolf Cove
+- **Contextual Sensitivity**: Tulip
 - **Temperament**: Passionate
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Heterosexual Heteroromantic
@@ -366,6 +376,7 @@
 - **Marriage**: 105 AG, to Sasaki Togashi
 - **Died**: 169 AG, Penquan
 - **Temperament**: Volatile
+- **Contextual Sensitivity**: Orchid
 - **Gender Identity**: Cisgender Woman
 - **Ethnicity**: Fire National
 - **Nationality**: Penquan, Fire Nation (formerly)

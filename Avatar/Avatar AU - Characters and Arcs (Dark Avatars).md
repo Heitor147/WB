@@ -7,6 +7,8 @@
 -   **Born**: 12 BG, Earth Kingdom
 -   **Died**: 153 AG, same day as Aang, several minutes apart
 -   **Counterpart**: Avatar Aang (Air)
+- **Temperament**: Disciplinated
+- **Contextual Sensitivity**: Tulip
 -   **Gender Identity**: Cisgender Woman
 -   **Orientation**: Homosexual Homoromantic (Lesbian)
 - **Ethnicity**: Earth Kingdomer 
@@ -61,6 +63,8 @@
 -   **Born**: 82 BG, Northern Water Tribe
 -   **Died**: 12 BG, roughly three hours before Roku
 -   **Counterpart**: Avatar Roku (Fire)
+- **Temperament**: Methodic
+- **Contextual Sensitivity**: Dandelion
 -   **Gender Identity**: Transgender Woman
 -   **Orientation**: Asexual Aromantic
 - **Ethnicity**: Northerner Tribeswoman
@@ -100,6 +104,8 @@
 -   **Born**: 312 BG, Eastern Air Temple
 -   **Died**: 82 BG, Jingyi
 -   **Counterpart**: Avatar Kyoshi (Earth)
+- **Temperament**: Centered
+- **Contextual Sensitivity**: Tulip
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Bisexual Biromantic
 -   **Ethnicity**: Air Nomad 
@@ -151,6 +157,8 @@
 -   **Status**: Alive
 -   **Born**: 153 AG, Fire Nation
 -   **Counterpart**: Avatar Korra (Water)
+- **Temperament**: Volatile
+- **Contextual Sensitivity**: Orchid
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Pansexual Panromantic
 - **Ethnicity**: Fire Natioanl 
@@ -200,6 +208,8 @@
 -   **Status**: Deceased
 -   **Born**: 440 BG, Kolau Mountain Range, Earth Kingdom
 -   **Died**: 345 BG
+- **Contextual Sensitivity**: Analytical
+- **Contextual Sensitivity**: Tulip
 -   **Counterpart**: Avatar Yangchen (Air)
 -   **Gender Identity**: Cisgender Man
 - **Ethnicity**: Earth Kingdomer 

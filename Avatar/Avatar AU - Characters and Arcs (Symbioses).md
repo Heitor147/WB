@@ -7,6 +7,7 @@
 - **Marriage**: To Zuko, 110 AG
 - **Died**: 132 AG, Earth Kingdom
 - **Temperament**: Restless
+- **Contextual Sensitivity**: Tulip
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Homosexual Homoromantic
 - **Ethnicity**: Fire National with Sun Warrior heritage 
@@ -48,6 +49,7 @@
 - **Born**: 132 AG
 - **Died**: 205 AG 
 - **Temperament**: Passionate
+- **Contextual Sensitivity**: Orchid
 - **Gender Identity**: Cisgender Woman (Butch)
 - **Orientation**: Pansexual Panromantic
 - **Ethnicity**: Fire National 
@@ -87,6 +89,8 @@
 - **Status**: Deceased
 - **Born**: 104 AG, United Republic of Nations
 - **Died**: 160 AG, natural causes
+- **Temperament**: Serene
+- **Contextual Sensitivity**: Dandelion
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Asexual Aromantic
 - **Ethnicity**: Air Acolyte with Air Nomad heritage
@@ -118,6 +122,7 @@
 - **Marriage**: 178 AG, to Kai
 - **Died**: 248 AG, Feather Mountain
 - **Temperament**: Methodic
+- **Contextual Sensitivity**: Dandelion
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Heterosexual Heteroromantic
 - **Ethnicity**: Air Acolyte with Air Nomad heritage 
@@ -183,6 +188,7 @@
 -   **Marriage**: 112 AG, to Taktuq
 -   **Died**: 145 AG, Northern Water Tribe
 -   **Temperament**: Decisive
+- **Contextual Sensitivity**: Dandelion
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Achilean
 - **Ethnicity**: Northerner Tribesman 
@@ -222,6 +228,7 @@
 -   **Marriage**: 112 AG, to Atka
 -   **Died**: 149 AG, Northern Water Tribe
 -  **Temperament**: Centered
+- **Contextual Sensitivity**: Dandelion
 -  **Gender Identity**: Cisgender Man
 -  **Orientation**: Homosexual Homoromantic
 - **Ethnicity**: Southerner Tribesman 
@@ -256,6 +263,7 @@
 -   **Born**: 108 AG, rural property in the Republic City's metropolitan area, United Republic of Nations
 -   **Died**: 150 AG, Earth Kingdom
 -   **Temperament**: Volatile
+- **Contextual Sensitivity**: Tulip
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Heterosexual Heteroromantic
 - **Ethnicity**: Mixed (Southerner Tribesman and Kyoshi Islander; Northerner Tribesman and Earth Kingdomer heritage) 
@@ -302,8 +310,9 @@
 ## Zayaat
 -   **Role**: Overlord of Land (2nd Overlord cycle position — Earth Kingdom)
 -   **Status**: Alive
--   **Born**: 150 AG, Upper Ring of Ba Sing Se, into an old-money noble/bourgeois family
+-   **Born**: 150 AG, Upper Ring of Ba Sing Se
 -   **Temperament**: Disciplinated
+- **Contextual Sensitivity**: Tulip
 -   **Gender Identity**: Cisgender Man
 -   **Orientation**: Demisexual Demiromantic (Achilean)
 - **Ethnicity**: Earth Kingdomer 

@@ -10,6 +10,7 @@
 - **Died**:
 - **Counterpart**: 
 - **Temperament**: 
+- **Contextual Sensitivity**: 
 - **Gender Identity**: 
 - **Orientation**: sexual orientation
 - **Ethnicity**: 

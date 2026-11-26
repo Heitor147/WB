@@ -8,6 +8,7 @@
 - **Died**: 9779 BG
 - **Counterpart**: Dark Avatar Amisut (Water)
 - **Temperament**: Decisive
+- **Contextual Sensitivity**: Dandelion
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Bisexual Biromantic
 - **Ethnicity**: Unclear 
@@ -50,6 +51,7 @@
 - **Born**: 4960 BG
 - **Died**: 5000 BG
 - **Counterpart**: Dark Avatar Xialing (Earth)
+- **Contextual Sensitivity**: Tulip
 - **Temperament**: Unshakable
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Sapphic
@@ -85,6 +87,7 @@
 * **Born**: 1490 BG
 * **Died**: 1440 BG
 * **Counterpart**: Dark Avatar Sanada (Fire)
+- **Contextual Sensitivity**: Orchid
 * **Temperament**: Irascible
 * **Gender Identity**: Cisgender Man
 * **Orientation**: Homosexual Homoromantic
@@ -167,6 +170,7 @@
 - **Born**: 440 BG, Western Air Temple
 - **Died**: 345 BG
 - **Counterpart**: Dark Avatar Liao (Earth)
+- **Contextual Sensitivity**: Dandelion
 - **Temperament**: Meticulous
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Heterosexual Heteroromantic
@@ -270,6 +274,7 @@
 - **Born**: 345 BG, Northern Water Tribe
 - **Died**: 312 BG, Northern Water Tribe
 - **Counterpart**: Dark Avatar Mitsuyo (Fire)
+- **Contextual Sensitivity**: Orchid
 - **Temperament**: Volatile
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Heterosexual Heteroromantic
@@ -315,6 +320,7 @@
 - **Died**: 82 BG
 - **Counterpart**: Dark Avatar Khando (Air)
 - **Temperament**: Passionate
+- **Contextual Sensitivity**: Tulip
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Bisexual Biromantic
 - **Ethnicity**: Mixed (Air Nomad and Earth Kingdomer) 
@@ -414,6 +420,7 @@
 - **Died**: 12 BG
 - **Counterpart**: Dark Avatar Pikatti (Water) 
 - **Temperament**: Centered
+- **Contextual Sensitivity**: Dandelion
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Heterosexual Heteroromantic
 - **Ethnicity**: Fire National 
@@ -494,6 +501,7 @@
 - **Died**: 153 AG
 - **Counterpart**: Dark Avatar Xiang Dai (Earth)
 - **Temperament**: Spontaneous
+- **Contextual Sensitivity**: Tulip
 - **Gender Identity**: Cisgender Man
 - **Orientation**: Pansexual Panromantic
 - **Ethnicity**: Air Nomad 
@@ -586,6 +594,7 @@
 - **Died**: 200 AG
 - **Counterpart**: Dark Avatar Kiyoteru (Fire)
 - **Temperament**: Volatile
+- **Contextual Sensitivity**: Orchid
 - **Gender Identity**: Cisgender Woman
 - **Orientation**: Bisexual Biromantic
 - **Ethnicity**: Southerner Tribeswoman with Northerner heritage
