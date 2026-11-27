@@ -2381,3 +2381,838 @@ Person | Singular | | Plural | |
   <div class="image-label"></div>
     <img src="../.offline-markdown-preview/remote-images/Avatarian2.png" alt="AvatarianTwo">
 </div>
+
+## Fineric
+- The **Fineric** language family is a branch descended from the Eastern Tongue, spoken primarily across the Fire Islands archipelago and Penquan Island. It comprises two main branches: **Finera** (spoken across the Fire Nation) and **Penquanese** (spoken on Penquan Island). Although both branches share a common Fineric ancestor, independent phonological and morphological developments have rendered them mutually unintelligible.
+
+### Finera
+- **Finera** is the principal language of the Fineric family and the official language of the Fire Nation. Spoken across the Fire Islands, its standard prestige variety is based on the dialect of Caldera City.
+- Typologically, Finera is an agglutinative, mora-timed, pitch-accent language with strict head-final (SOV) word order, topic-comment sentence structure, and an extensive grammaticalized honorific system.
+
+#### Phonology
+- Finera features a compact phoneme inventory paired with strict phonotactic constraints and a lexical pitch-accent system.
+- **Consonants**: /m/, /n/, /ɴ/, /p/, /b/, /t/, /d/, /k/, /ɡ/, /t͡s/, /d͡z/, /t͡ɕ/, /d͡ʑ/, /ɸ/, /s/, /z/, /ɕ/, /ʑ/, /ç/, /h/, /ɾ/, /j/, /w/
+  - **Allophony**: The glottal fricative /h/ is realized as a voiceless bilabial fricative [ɸ] before /u/ (*fu*) and as a voiceless palatal fricative [ç] before /i/ and /j/ (*hi*, *hy-*). The voiced velar stop /ɡ/ is frequently realized as a velar nasal [ŋ] intervocalically in conservative Caldera City speech. The alveolar tap /ɾ/ varies freely with a lateral flap [ɺ] word-initially.
+  - **Moraic Consonants**: Finera permits two non-initial moraic consonants in syllable codas: the **moraic nasal** /N/ (written ん/ン), which assimilates in place of articulation to a following consonant ([m] before bilabials, [n] before alveolars, [ɲ] before palatals, [ŋ] before velars) or surfaces as a uvular/nasalized vowel [ɴ] utterance-finally; and the **moraic obstruent** /Q/ (*sokuon*, written っ/ッ), which surfaces as gemination of a following voiceless obstruent (/pː, tː, kː, sː, ɕː, t͡sː, t͡ɕː/).
+- **Vowels**: /a/, /i/, /u/, /e/, /o/, /aː/, /iː/, /uː/, /eː/, /oː/
+  - Phonetically, /a/ is central [ä], /e/ and /o/ are mid [e̞] and [o̞], and /u/ is a high back unrounded vowel with lip compression [ɯᵝ].
+  - **Vowel Length**: Vowel length is phonemic across all five vowel qualities (e.g., *obasan* "aunt" vs. *obāsan* "grandmother"; *tori* "bird" vs. *tōri* "street").
+  - **High-Vowel Devoicing**: In unaccented morae, the high vowels /i/ and /u/ regularly devoice ([i̥], [ɯ̥ᵝ]) between voiceless consonants or word-finally after a voiceless consonant (e.g., *hito* [çi̥to̞] "person", *desu* [de̞sɯ̥ᵝ] copula).
+- **Syllable and Moraic Structure**: `(C)(j)V(V)(N/Q)`. Finera prosody is organized around the **mora** (*haku*) rather than the syllable. Every short open `(C)(j)V` sequence counts as one mora; a long vowel, diphthong, moraic nasal /N/, or geminate obstruent /Q/ adds a second mora.
+
+##### Pitch Accent
+- Unlike Erahinta or Arimonda, which employ syllable-level contour or register tones, Finera uses a lexical **pitch-accent** system based on binary High (`H`) and Low (`L`) moraic pitch targets.
+- Words fall into two prosodic classes: **unaccented** (*heiban*), which maintain a high pitch across the word and onto following grammatical particles without a drop, and **accented** (*kifuku*), which feature a sharp pitch fall (**downstep**) immediately after the accented mora.
+- In standard Caldera City Finera, words not accented on their first mora exhibit an automatic pitch rise between the first and second morae (`L-H...`), whereas initial-accented words start high and drop immediately (`H-L...`). Minimal pairs distinguished solely by downstep position include *hashi* (`H-L` "chopsticks", `L-H(L)` "bridge", `L-H(H)` "edge") and *ame* (`H-L` "rain", `L-H` "candy").
+
+#### Orthography
+- Finera is written in a mixed logographic-syllabic system that combines **kanji** with two moraic syllabaries, **hiragana** and **katakana**. Texts are written either vertically in columns from top to bottom and right to left, or horizontally from left to right.
+- **Kanji**: Logographic characters adapted from Erahinta script, used primarily for lexical roots (nouns, verb stems, adjective stems, and proper names). Most kanji possess two reading strata: native Fineric readings (*kun'yomi*) and Erahinta-derived readings (*on'yomi*).
+- **Hiragana**: A cursive moraic syllabary used for inflectional endings (*okurigana*), case and discourse particles (*joshi*), native function words, and words lacking standard kanji. Small hiragana (*furigana*) are also printed above or beside kanji to gloss rare or ambiguous readings.
+- **Katakana**: An angular moraic syllabary used for foreign loanwords (*gairaigo* borrowed from Common Tongue, Si Wong, Watanier, and Arimonda), onomatopoeia, technical or scientific vocabulary, and stylistic emphasis.
+- **Syllabary Conventions**:
+  - Diacritics modify voiceless obstruent kana into voiced obstruents (*dakuten* ゛: *k* → *g*, *s* → *z*, *t* → *d*, *h* → *b*) and voiceless bilabial stops (*handakuten* ゜: *h* → *p*).
+  - Palatalized onsets (*yōon*) are written by pairing an *-i* row kana with a reduced *ya*, *yu*, or *yo* (ゃ/ャ, ゅ/ュ, ょ/ョ).
+  - Long vowels are written with a following vowel kana in hiragana (e.g., おおきい *ōkii* "big") and with the lengthening bar ー (*chōonpu*) in katakana (e.g., ラーメン *rāmen*).
+
+| Row | -a | -i | -u | -e | -o | Palatalized (*yōon*) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Ø** | あ / ア (*a*) | い / イ (*i*) | う / ウ (*u*) | え / エ (*e*) | お / オ (*o*) | — |
+| **K** | か / カ (*ka*) | き / キ (*ki*) | く / ク (*ku*) | け / ケ (*ke*) | こ / コ (*ko*) | きゃ / キャ (*kya*), きゅ / キュ (*kyu*), きょ / キョ (*kyo*) |
+| **S** | さ / サ (*sa*) | し / シ (*shi*) | す / ス (*su*) | せ / セ (*se*) | そ / ソ (*so*) | しゃ / シャ (*sha*), しゅ / シュ (*shu*), しょ / ショ (*sho*) |
+| **T** | た / タ (*ta*) | ち / チ (*chi*) | つ / ツ (*tsu*) | て / テ (*te*) | と / ト (*to*) | ちゃ / チャ (*cha*), ちゅ / チュ (*chu*), ちょ / チョ (*cho*) |
+| **N** | な / ナ (*na*) | に / ニ (*ni*) | ぬ / ヌ (*nu*) | ね / ネ (*ne*) | の / ノ (*no*) | にゃ / ニャ (*nya*), にゅ / ニュ (*nyu*), にょ / ニョ (*nyo*) |
+| **H** | は / ハ (*ha*) | ひ / ヒ (*hi*) | ふ / フ (*fu*) | へ / ヘ (*he*) | ほ / ホ (*ho*) | ひゃ / ヒャ (*hya*), ひゅ / ヒュ (*hyu*), ひょ / ヒョ (*hyo*) |
+| **M** | ま / マ (*ma*) | み / ミ (*mi*) | む / ム (*mu*) | め / メ (*me*) | も / モ (*mo*) | みゃ / ミャ (*mya*), みゅ / ミュ (*myu*), みょ / ミョ (*myo*) |
+| **Y** | や / ヤ (*ya*) | — | ゆ / ユ (*yu*) | — | よ / ヨ (*yo*) | — |
+| **R** | ら / ラ (*ra*) | り / リ (*ri*) | る / ル (*ru*) | れ / レ (*re*) | ろ / ロ (*ro*) | りゃ / リャ (*rya*), りゅ / リュ (*ryu*), りょ / リョ (*ryo*) |
+| **W** | わ / ワ (*wa*) | — | — | — | を / ヲ (*o/wo*) | — |
+| **N (moraic)** | ん / ン (*n*) | — | — | — | — | — |
+
+#### Grammar
+- **Typology & Word Order**: Finera is strictly head-final (**Subject–Object–Verb**, SOV) and left-branching. Adjectives, demonstratives, possessives, and participial relative clauses precede their head noun without relative pronouns, while postpositions, auxiliaries, and modal particles follow their heads. Alignment is nominative-accusative across all tenses, and discourse relies heavily on **topic-comment** structure and context-driven argument omission (pro-drop).
+- **Nouns, Particles & Classifiers**:
+  - Nouns lack grammatical gender, articles, and obligatory plural marking. Continuing Ancestral Tongue transnumerality, bare nouns denote general concepts regardless of number, while associative/collective suffixes (*-tachi* たち, *-ra* ら) attach optionally to human or animate referents.
+  - Grammatical roles and spatial relations are encoded by postpositional **particles** (*joshi*):
+    - **Topic**: は (*wa*)
+    - **Nominative (Subject)**: が (*ga*)
+    - **Accusative (Direct Object)**: を (*o* / *wo*)
+    - **Dative / Locative (Existence) / Goal**: に (*ni*)
+    - **Locative (Action) / Instrumental**: で (*de*)
+    - **Allative (Direction)**: へ (*e* / *he*)
+    - **Genitive / Attributive**: の (*no*)
+    - **Comitative / Quotative / Exhaustive "and"**: と (*to*)
+    - **Ablative / Causal**: から (*kara*)
+    - **Terminative ("until")**: まで (*made*)
+    - **Inclusive Focus ("also")**: も (*mo*)
+  - **Numeral Classifiers** (*josūshi*): Numerals require an intervening classifier conditioned by semantic category or shape before modifying a noun (e.g., *-nin* 人 for people, *-hiki* 匹 for small animals, *-hon* 本 for long cylindrical objects, *-mai* 枚 for flat objects, and the general native counter *-tsu* つ).
+- **Pronouns & Register**:
+  - Finera personal pronouns function grammatically as nouns and vary according to social hierarchy, intimacy, age, and speaker gender rather than purely grammatical person. In natural speech, pronouns are routinely omitted in favor of titles, kinship terms, or honorific verb forms.
+
+| Person | Formal / Polite | Neutral / Plain | Familiar / Blunt | Plural |
+| :--- | :--- | :--- | :--- | :--- |
+| **1st person** | 私 (*watakushi*) | 私 (*watashi*) | 僕 (*boku* — masc.), 俺 (*ore* — masc. blunt), あたし (*atashi* — fem.) | 私たち (*watashitachi*), 僕ら (*bokura*) |
+| **2nd person** | あなた (*anata*) | 君 (*kimi*) | お前 (*omae* — blunt), 貴様 (*kisama* — hostile) | あなたたち (*anatatachi*), 君たち (*kimitachi*) |
+| **3rd person** | あの方 (*ano kata*) | 彼 (*kare* — masc.), 彼女 (*kanojo* — fem.) | あいつ (*aitsu* — colloquial) | 彼ら (*karera*), 彼女たち (*kanojotachi*) |
+
+- **Adjectives**:
+  - Finera divides adjectives into two morphological classes:
+    1. **Verbal adjectives** (*i*-adjectives, ending in *-i* い): Inflect directly for tense and polarity without a copula (e.g., 高い *takai* "is high" → 高かった *takakatta* "was high", 高くない *takakunai* "is not high").
+    2. **Nominal adjectives** (*na*-adjectives): Take the attributive particle *na* な before nouns (静かな海 *shizuka na umi* "quiet sea") and require the copula *da* / *desu* predicatively (静かだ *shizuka da* "is quiet").
+- **Verbs, Clause Chaining & Honorifics**:
+  - Finite verbs inflect agglutinatively for **non-past** (present/future) and **past** (perfective), **affirmative** vs. **negative**, **plain** vs. **polite** (*-masu*) register, and derived voice/mood suffixes (causative *-(s)aseru*, passive/potential *-(r)areru*, desiderative *-tai*, conditional *-eba / -tara*, imperative).
+  - Verbs belong to three inflectional classes: **consonant-stem** (*godan* 五段, whose stem-final consonant alternates across all five vowels), **vowel-stem** (*ichidan* 一段, with an invariant stem ending in *-i* or *-e*), and the two **irregular verbs** する (*suru* "to do") and 来る (*kuru* "to come").
+
+| Class | Lemma | Non-Past Plain | Non-Past Polite | Past Plain | Negative Plain | Converb (*-te*) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Consonant-stem (*godan*)** | 書く (*kaku* "write") | 書く (*kaku*) | 書きます (*kakimasu*) | 書いた (*kaita*) | 書かない (*kakanai*) | 書いて (*kaite*) |
+| **Vowel-stem (*ichidan*)** | 食べる (*taberu* "eat") | 食べる (*taberu*) | 食べます (*tabemasu*) | 食べた (*tabeta*) | 食べない (*tabenai*) | 食べて (*tabete*) |
+| **Irregular** | する (*suru* "do") | する (*suru*) | します (*shimasu*) | した (*shita*) | しない (*shinai*) | して (*shite*) |
+| **Irregular** | 来る (*kuru* "come") | 来る (*kuru*) | 来ます (*kimasu*) | 来た (*kita*) | 来ない (*konai*) | 来て (*kite*) |
+
+  - **Converb Clause Chaining**: Continuing the Ancestral Tongue converb strategy, non-final predicates take the **-te** て converb ending to chain sequential events, manner, or cause before a sentence-final tensed verb, or combine with aspectual auxiliaries (*-te iru* progressive/resultative, *-te shimau* completive, *-te oku* preparatory).
+  - **Honorifics (*Keigo*)**: Finera grammaticalizes social deference across three distinct axes: **respectful language** (*sonkeigo*, elevating the actions or state of an honored subject), **humble language** (*kenjōgo*, lowering the speaker's own actions in relation to an honored recipient), and **polite language** (*teineigo*, marking addressee deference via *desu*/*masu* endings and *o-*/*go-* prefixes).
+
+### Penquanese
+- **Penquanese** is a Fineric language (and closely related dialect continuum) spoken on Penquan Island, off the southern periphery of the Fire Nation. Having diverged early from the ancestral Fineric stock that produced Finera, Penquanese retains archaic Fineric grammatical structures while exhibiting substantial phonological innovations, making it mutually unintelligible with Standard Finera.
+- The prestige standard is based on the historical court speech of Penquan Island's central settlements.
+
+#### Phonology
+- Penquanese displays a reduced vowel inventory paired with a richer set of glottalized and palatalized consonant contrasts than Finera.
+- **Vowels**: /a/, /i/, /u/, /aː/, /iː/, /uː/, (/e/, /o/, /eː/, /oː/)
+  - Penquanese underwent systematic **mid-vowel raising**, merging Proto-Fineric *e into /i/ (Finera *ame* "rain" vs. Penquanese *ami*; Finera *te* "hand" vs. Penquanese *tii*) and *o into /u/ (Finera *kumo* "cloud" vs. Penquanese *kumu*; Finera *kokoro* "heart" vs. Penquanese *kukuru*).
+  - Surface mid vowels /eː/ and /oː/ arise secondarily from the monophthongization of diphthongs (/ai, ae/ → /eː/; /au, ao/ → /oː/) or appear in recent Finera loanwords.
+- **Consonants**: /m/, /n/, /ɴ/, /p/, /b/, /t/, /d/, /k/, /ɡ/, /ʔ/, /t͡s/, /d͡z/, /t͡ɕ/, /d͡ʑ/, /ɸ/, /s/, /z/, /ɕ/, /ʑ/, /ç/, /h/, /ɾ/, /j/, /w/
+  - **Glottalized Onsets**: Word-initial vowels are preceded by a phonemic glottal stop /ʔ/ (e.g., *ʔami* "rain", *ʔinu* "dog"), contrasting with glottalized sonorants and glides (/ʔw/, /ʔj/, /ʔm/, /ʔn/) formed through historical high-vowel syncope (e.g., Finera *ume* "plum" vs. Penquanese *ʔnmi*; Finera *uo* "fish" vs. Penquanese *ʔyu*).
+  - **Palatalization**: Proto-Fineric velars *k and *g palatalized to alveolo-palatal affricates /t͡ɕ/ and /d͡ʑ/ before high front *i (Finera *kimo* "liver" vs. Penquanese *chimu*; Finera *kiri* "fog" vs. Penquanese *chiri*; Finera *migi* "right" vs. Penquanese *nijiri*).
+  - **Labial Conservatism**: Conservative Penquanese varieties preserve bilabial /ɸ/ or /p/ in words where Finera shifted initial *p > /h/ (e.g., Finera *hi* "fire" vs. Penquanese *fii*; Finera *hige* "beard" vs. Penquanese *piji*).
+- **Word-Tone System**: Unlike Finera's downstep pitch-accent system, Penquanese assigns a binary **word tone** (**Register A**: high-level/falling vs. **Register B**: low-rising) across the entire phonological word.
+
+#### Orthography
+- Penquanese is written using **kanji** combined with **hiragana** or **katakana**, supplemented by specialized kana digraphs to represent phonemes absent from Standard Finera:
+  - Glottalized onsets are marked with small *tsu* before a vowel or sonorant kana (e.g., っあ *ʔa*, っわ *ʔwa*, っや *ʔya*, っんみ *ʔnmi*).
+  - Labialized velars /kʷ/ and /ɡʷ/ are written くゎ (*kwa*) and ぐゎ (*gwa*).
+  - Non-palatalized alveolar stops and affricates before high vowels are written with small vowel kana: てぃ (*ti*), でぃ (*di*), とぅ (*tu*), どぅ (*du*), つぃ (*tsi*).
+
+#### Grammar
+- **Syntax & Particles**: Penquanese shares Finera's head-final SOV syntax, topic-comment structure, and prenominal modifiers, but employs distinct postpositional particles:
+  - **Topic**: や (*-ya*, fusing with stem-final vowels into *-a*, *-e*, *-o*, or *-u*, corresponding to Finera *wa*)
+  - **Nominative / Genitive**: が (*-ga*) and ぬ (*-nu*, corresponding to Finera *no*)
+  - **Accusative**: usually unmarked (*-Ø*) or marked by ゆ (*-yu*, corresponding to Finera *o*)
+  - **Dative / Locative / Allative**: に (*-ni*) and んかい (*-nkai* "to, toward")
+  - **Instrumental / Locative of Action**: さあに (*-saani*) and うてぃ (*-wuti*)
+  - **Comitative / Quotative**: とぅ (*-tu*) and んでぃ (*-ndi*)
+- **Pronouns**:
+
+| Person | Singular | Plural |
+| :--- | :--- | :--- |
+| **1st person** | わん (*wan* — nom.), わあ (*waa* — gen.) | わったあ (*wattaa*) |
+| **2nd person** | やあ (*yaa* — familiar), うんじゅ (*unju* — polite) | やったあ (*yattaa* — familiar), うんじゅなあ (*unjunaa* — polite) |
+| **3rd person** | あり (*ari* — distal), うり (*uri* — medial), くり (*kuri* — proximal) | あったあ (*attaa*), うったあ (*uttaa*), くったあ (*kuttaa*) |
+
+- **Verbal & Adjectival Morphology**:
+  - Penquanese preserves an archaic Fineric finite verb paradigm built by fusing verb stems with the existential auxiliary うん (*wun* / *un* "to be"), producing the characteristic conclusive suffix **-un** / **-in** rather than Finera's *-u / -ru*:
+    - *kachun* ("writes", Finera *kaku*)
+    - *kamun* ("eats", Finera *taberu* / archaic *kamu*)
+    - *nūjun* ("sees", Finera *miru*)
+    - *chūn* ("comes", Finera *kuru*)
+    - *sun* ("does", Finera *suru*)
+  - **Negation** is marked by *-an* / *-ran* (*kakan* "does not write", *kaman* "does not eat"), and **past tense** by *-tan* / *-chan* (*kachan* "wrote", *kadan* "ate").
+  - **Adjectives** inflect as verbal stems ending in **-san** (derived from the nominalizer *-sa* + *ari* "to be", e.g., *takasan* "is high/tall", *achisan* "is hot", *fīsan* "is cold").
+
+---
+
+### Vocabulary
+- これ — this
+  - Finera: これ (*kore*) /ko̞ɾe̞/
+  - Penquanese: くり (*kuri*) /kuɾi/
+- それ — that
+  - Finera: それ (*sore*) /so̞ɾe̞/
+  - Penquanese: うり (*uri*) /ʔuɾi/
+- ここ — here
+  - Finera: ここ (*koko*) /ko̞ko̞/
+  - Penquanese: くま (*kuma*) /kuma/
+- そこ — there
+  - Finera: そこ (*soko*) /so̞ko̞/
+  - Penquanese: うま (*uma*) /ʔuma/
+- 誰 — who
+  - Finera: 誰 (*dare*) /däɾe̞/
+  - Penquanese: たあ (*taa*) /taː/
+- 何 — what
+  - Finera: 何 (*nani*) /näni/
+  - Penquanese: ぬう (*nū*) /nuː/
+- どこ — where
+  - Finera: どこ (*doko*) /do̞ko̞/
+  - Penquanese: まあ (*maa*) /maː/
+- いつ — when
+  - Finera: いつ (*itsu*) /it͡sɯᵝ/
+  - Penquanese: いち (*ichi*) /ʔit͡ɕi/
+- どう — how
+  - Finera: どう (*dō*) /do̞ː/
+  - Penquanese: ちゃあ (*chaa*) /t͡ɕaː/
+- ない — not
+  - Finera: ない (*nai*) /näi/
+  - Penquanese: ねえん (*nēn*) /neːɴ/
+- 全て — all
+  - Finera: 全て (*subete*) /sɯᵝbe̞te̞/
+  - Penquanese: むる (*muru*) /muɾu/
+- 多い — many
+  - Finera: 多い (*ōi*) /o̞ːi/
+  - Penquanese: うふさん (*ufusan*) /ʔuɸusaɴ/
+- いくつか — some
+  - Finera: いくつか (*ikutsuka*) /ikɯᵝt͡sɯᵝkä/
+  - Penquanese: いくちか (*ikuchika*) /ʔikut͡ɕika/
+- 少ない — few
+  - Finera: 少ない (*sukunai*) /sɯᵝkɯᵝnäi/
+  - Penquanese: いきらさん (*ikirasan*) /ʔikiɾasaɴ/
+- 他の — other
+  - Finera: 他の (*hoka no*) /ho̞kä no̞/
+  - Penquanese: ふかぬ (*fuka nu*) /ɸuka nu/
+- 一 — one
+  - Finera: 一 (*ichi*) /it͡ɕi/; 一つ (*hitotsu*) /çi̥to̞t͡sɯᵝ/
+  - Penquanese: ひとつぃ (*hitotsi*) /çi̥tot͡si/; てぃいち (*tīchi*) /tiːt͡ɕi/
+- 二 — two
+  - Finera: 二 (*ni*) /ni/; 二つ (*futatsu*) /ɸɯᵝtät͡sɯᵝ/
+  - Penquanese: ふたつぃ (*futatsi*) /ɸutat͡si/; たあち (*taachi*) /taːt͡ɕi/
+- 三 — three
+  - Finera: 三 (*san*) /säɴ/; 三つ (*mittsu*) /mit̚t͡sɯᵝ/
+  - Penquanese: みっつぃ (*mittsi*) /mitt͡si/; みいち (*mīchi*) /miːt͡ɕi/
+- 四 — four
+  - Finera: 四 (*yon* / *shi*) /jo̞ɴ/ ~ /ɕi/; 四つ (*yottsu*) /jo̞t̚t͡sɯᵝ/
+  - Penquanese: ゆっつぃ (*yuttsi*) /jutt͡si/; ゆうち (*yūchi*) /juːt͡ɕi/
+- 五 — five
+  - Finera: 五 (*go*) /ɡo̞/; 五つ (*itsutsu*) /it͡sɯᵝt͡sɯᵝ/
+  - Penquanese: いつぃつぃ (*itsitsi*) /ʔit͡sit͡si/; いちち (*ichichi*) /ʔit͡ɕit͡ɕi/
+- 大きい — big
+  - Finera: 大きい (*ōkii*) /o̞ːkiː/
+  - Penquanese: うふさん (*ufusan*) /ʔuɸusaɴ/
+- 長い — long
+  - Finera: 長い (*nagai*) /näɡäi/
+  - Penquanese: ながさん (*nagasan*) /naɡasaɴ/
+- 広い — wide
+  - Finera: 広い (*hiroi*) /çiɾo̞i/
+  - Penquanese: ふぃるさん (*firusan*) /ɸiɾusaɴ/
+- 厚い — thick
+  - Finera: 厚い (*atsui*) /ät͡sɯᵝi/
+  - Penquanese: あちさん (*achisan*) /ʔat͡ɕisaɴ/
+- 重い — heavy
+  - Finera: 重い (*omoi*) /o̞mo̞i/
+  - Penquanese: んぶさん (*nbusan*) /ʔmbusaɴ/
+- 小さい — small
+  - Finera: 小さい (*chiisai*) /t͡ɕiːsäi/
+  - Penquanese: いなさん (*inasan*) /ʔinasaɴ/
+- 短い — short
+  - Finera: 短い (*mijikai*) /mid͡ʑikäi/
+  - Penquanese: いんちゃさん (*inchasan*) /ʔint͡ɕasaɴ/
+- 狭い — narrow
+  - Finera: 狭い (*semai*) /se̞mäi/
+  - Penquanese: いばさん (*ibasan*) /ʔibasaɴ/
+- 薄い — thin
+  - Finera: 薄い (*usui*) /ɯᵝsɯᵝi/
+  - Penquanese: うっさん (*ussan*) /ʔussaɴ/
+- 女 — woman
+  - Finera: 女 (*onna*) /o̞ɴnä/
+  - Penquanese: いなぐ (*inagu*) /ʔinaɡu/
+- 男 — man (adult male)
+  - Finera: 男 (*otoko*) /o̞to̞ko̞/
+  - Penquanese: いきが (*ikiga*) /ʔikiɡa/
+- 人 — man (human being)
+  - Finera: 人 (*hito*) /çi̥to̞/
+  - Penquanese: っちゅ (*tchu*) /tt͡ɕu/
+- 子供 — child
+  - Finera: 子供 (*kodomo*) /ko̞do̞mo̞/
+  - Penquanese: わらび (*warabi*) /waɾabi/
+- 妻 — wife
+  - Finera: 妻 (*tsuma*) /t͡sɯᵝmä/
+  - Penquanese: とぅじ (*tuji*) /tud͡ʑi/
+- 夫 — husband
+  - Finera: 夫 (*otto*) /o̞t̚to̞/
+  - Penquanese: うとぅ (*utu*) /ʔutu/
+- 母 — mother
+  - Finera: 母 (*haha*) /häha/
+  - Penquanese: あんまあ (*anmaa*) /ʔammaː/
+- 父 — father
+  - Finera: 父 (*chichi*) /t͡ɕit͡ɕi/
+  - Penquanese: たありい (*taarii*) /taːɾiː/
+- 動物 — animal
+  - Finera: 動物 (*dōbutsu*) /do̞ːbɯᵝt͡sɯᵝ/
+  - Penquanese: いちむし (*ichimushi*) /ʔit͡ɕimuɕi/
+- 魚 — fish
+  - Finera: 魚 (*sakana*) /säkänä/
+  - Penquanese: いゆ (*iyu*) /ʔiju/
+- 鳥 — bird
+  - Finera: 鳥 (*tori*) /to̞ɾi/
+  - Penquanese: とぅい (*tui*) /tui/
+- 犬 — dog
+  - Finera: 犬 (*inu*) /inɯᵝ/
+  - Penquanese: いん (*in*) /ʔiɴ/
+- 虱 — louse
+  - Finera: 虱 (*shirami*) /ɕiɾämi/
+  - Penquanese: っさん (*ssan*) /ssaɴ/
+- 蛇 — snake
+  - Finera: 蛇 (*hebi*) /he̞bi/
+  - Penquanese: ぱぶ (*pabu*) /pabu/
+- 虫 — worm
+  - Finera: 虫 (*mushi*) /mɯᵝɕi/
+  - Penquanese: むし (*mushi*) /muɕi/
+- 木 — tree
+  - Finera: 木 (*ki*) /ki/
+  - Penquanese: きい (*kii*) /kiː/
+- 森 — forest
+  - Finera: 森 (*mori*) /mo̞ɾi/
+  - Penquanese: むい (*mui*) /mui/
+- 棒 — stick
+  - Finera: 棒 (*bō*) /bo̞ː/
+  - Penquanese: ぼう (*bō*) /boː/
+- 果物 — fruit
+  - Finera: 果物 (*kudamono*) /kɯᵝdämo̞no̞/
+  - Penquanese: くだむん (*kudamun*) /kudamuɴ/
+- 種 — seed
+  - Finera: 種 (*tane*) /täne̞/
+  - Penquanese: たに (*tani*) /tani/
+- 葉 — leaf
+  - Finera: 葉 (*ha*) /hä/
+  - Penquanese: ふぁあ (*faa*) /ɸaː/
+- 根 — root
+  - Finera: 根 (*ne*) /ne̞/
+  - Penquanese: にい (*nii*) /niː/
+- 樹皮 — bark (of a tree)
+  - Finera: 樹皮 (*juhi*) /d͡ʑɯᵝçi/
+  - Penquanese: きいぬかあ (*kii nu kaa*) /kiː nu kaː/
+- 花 — flower
+  - Finera: 花 (*hana*) /hänä/
+  - Penquanese: はな (*hana*) /hana/
+- 草 — grass
+  - Finera: 草 (*kusa*) /kɯᵝsä/
+  - Penquanese: くさ (*kusa*) /kusa/
+- 縄 — rope
+  - Finera: 縄 (*nawa*) /näwä/
+  - Penquanese: ちな (*china*) /t͡ɕina/
+- 皮膚 — skin
+  - Finera: 皮膚 (*hifu*) /çiɸɯᵝ/
+  - Penquanese: かあ (*kaa*) /kaː/
+- 肉 — meat
+  - Finera: 肉 (*niku*) /nikɯᵝ/
+  - Penquanese: しし (*shishi*) /ɕiɕi/
+- 血 — blood
+  - Finera: 血 (*chi*) /t͡ɕi/
+  - Penquanese: ちい (*chii*) /t͡ɕiː/
+- 骨 — bone
+  - Finera: 骨 (*hone*) /ho̞ne̞/
+  - Penquanese: ふに (*funi*) /ɸuni/
+- 脂肪 — fat (noun)
+  - Finera: 脂肪 (*shibō*) /ɕibo̞ː/
+  - Penquanese: あんだ (*anda*) /ʔanda/
+- 卵 — egg
+  - Finera: 卵 (*tamago*) /tämäɡo̞/
+  - Penquanese: くうが (*kūga*) /kuːɡa/
+- 角 — horn
+  - Finera: 角 (*tsuno*) /t͡sɯᵝno̞/
+  - Penquanese: ちぬ (*chinu*) /t͡ɕinu/
+- 尾 — tail
+  - Finera: 尾 (*o*) /o̞/; 尻尾 (*shippo*) /ɕip̚po̞/
+  - Penquanese: じゅう (*jū*) /d͡ʑuː/
+- 羽 — feather
+  - Finera: 羽 (*hane*) /häne̞/
+  - Penquanese: はに (*hani*) /hani/
+- 髪 — hair
+  - Finera: 髪 (*kami*) /kämi/
+  - Penquanese: からじ (*karaji*) /kaɾad͡ʑi/
+- 頭 — head
+  - Finera: 頭 (*atama*) /ätämä/
+  - Penquanese: ちぶる (*chiburu*) /t͡ɕibuɾu/
+- 耳 — ear
+  - Finera: 耳 (*mimi*) /mimi/
+  - Penquanese: みみ (*mimi*) /mimi/
+- 目 — eye
+  - Finera: 目 (*me*) /me̞/
+  - Penquanese: みい (*mii*) /miː/
+- 鼻 — nose
+  - Finera: 鼻 (*hana*) /hänä/
+  - Penquanese: はな (*hana*) /hana/
+- 口 — mouth
+  - Finera: 口 (*kuchi*) /kɯᵝt͡ɕi/
+  - Penquanese: くち (*kuchi*) /kut͡ɕi/
+- 歯 — tooth
+  - Finera: 歯 (*ha*) /hä/
+  - Penquanese: はあ (*haa*) /haː/
+- 舌 — tongue (organ)
+  - Finera: 舌 (*shita*) /ɕi̥tä/
+  - Penquanese: しば (*shiba*) /ɕiba/
+- 爪 — fingernail
+  - Finera: 爪 (*tsume*) /t͡sɯᵝme̞/
+  - Penquanese: ちみ (*chimi*) /t͡ɕimi/
+- 足 — foot
+  - Finera: 足 (*ashi*) /äɕi/
+  - Penquanese: ふぃさ (*fisa*) /ɸisa/
+- 脚 — leg
+  - Finera: 脚 (*ashi*) /äɕi/
+  - Penquanese: ふぃさ (*fisa*) /ɸisa/
+- 膝 — knee
+  - Finera: 膝 (*hiza*) /çizä/
+  - Penquanese: ちんし (*chinshi*) /t͡ɕiɴɕi/
+- 手 — hand
+  - Finera: 手 (*te*) /te̞/
+  - Penquanese: てぃい (*tii*) /tiː/
+- 翼 — wing
+  - Finera: 翼 (*tsubasa*) /t͡sɯᵝbäsä/
+  - Penquanese: はに (*hani*) /hani/
+- 腹 — belly
+  - Finera: 腹 (*hara*) /häɾä/
+  - Penquanese: わた (*wata*) /wata/
+- 腸 — guts
+  - Finera: 腸 (*chō*) /t͡ɕo̞ː/; はらわた (*harawata*) /häɾäwätä/
+  - Penquanese: わた (*wata*) /wata/
+- 首 — neck
+  - Finera: 首 (*kubi*) /kɯᵝbi/
+  - Penquanese: くび (*kubi*) /kubi/
+- 背中 — back
+  - Finera: 背中 (*senaka*) /se̞näkä/
+  - Penquanese: ながい (*nagai*) /naɡai/
+- 胸 — breast
+  - Finera: 胸 (*mune*) /mɯᵝne̞/
+  - Penquanese: むに (*muni*) /muni/
+- 心臓 — heart
+  - Finera: 心臓 (*shinzō*) /ɕiɴzo̞ː/
+  - Penquanese: くくる (*kukuru*) /kukuɾu/
+- 肝臓 — liver
+  - Finera: 肝臓 (*kanzō*) /käɴzo̞ː/; 肝 (*kimo*) /kimo̞/
+  - Penquanese: ちむ (*chimu*) /t͡ɕimu/
+- 弟子 — disciple
+  - Finera: 弟子 (*deshi*) /de̞ɕi/
+  - Penquanese: でぃし (*dishi*) /diɕi/
+- 母 — mother
+  - Finera: 母 (*haha*) /häha/
+  - Penquanese: あんまあ (*anmaa*) /ʔammaː/
+  - お母さん — mother (polite; honorific)
+    - Finera: お母さん (*okāsan*) /o̞kaːsäɴ/
+    - Penquanese: あやあ (*ayaa*) /ʔajaː/
+- 父 — father
+  - Finera: 父 (*chichi*) /t͡ɕit͡ɕi/
+  - Penquanese: たありい (*taarii*) /taːɾiː/
+  - お父さん — father (polite; honorific)
+    - Finera: お父さん (*otōsan*) /o̞to̞ːsäɴ/
+    - Penquanese: すう (*sū*) /suː/
+- 風 — air, wind
+  - Finera: 風 (*kaze*) /käze̞/
+  - Penquanese: かじ (*kaji*) /kad͡ʑi/
+- 水 — water
+  - Finera: 水 (*mizu*) /mizɯᵝ/
+  - Penquanese: みじ (*miji*) /mid͡ʑi/
+- 大地 — land, earth
+  - Finera: 大地 (*daichi*) /däit͡ɕi/; 土 (*tsuchi*) /t͡sɯᵝt͡ɕi/
+  - Penquanese: じい (*jii*) /d͡ʑiː/; んちゃ (*ncha*) /ʔnt͡ɕa/
+- 火 — fire
+  - Finera: 火 (*hi*) /çi/
+  - Penquanese: ふぃい (*fii*) /ɸiː/
+- 遊牧民 — nomad
+  - Finera: 遊牧民 (*yūbokumin*) /jɯᵝːbo̞kɯᵝmiɴ/
+  - Penquanese: 遊牧民 (*yūbukumin*) /juːbukumiɴ/
+  - 女遊牧民 — female nomad
+    - Finera: 女遊牧民 (*onna yūbokumin*) /o̞ɴnä jɯᵝːbo̞kɯᵝmiɴ/
+    - Penquanese: いなぐ遊牧民 (*inagu yūbukumin*) /ʔinaɡu juːbukumiɴ/
+- 侍者 — acolyte
+  - Finera: 侍者 (*jisha*) /d͡ʑiɕä/; 沙弥 (*shami*) /ɕämi/
+  - Penquanese: 沙弥 (*shami*) /ɕami/
+- 部族 — tribe
+  - Finera: 部族 (*buzoku*) /bɯᵝzo̞kɯᵝ/
+  - Penquanese: 部族 (*buzuku*) /bud͡zuku/
+- 王国 — kingdom, empire
+  - Finera: 王国 (*ōkoku*) /o̞ːko̞kɯᵝ/
+  - Penquanese: 王国 (*ōkuku*) /ʔoːkuku/
+- 国 — country, nation
+  - Finera: 国 (*kuni*) /kɯᵝni/
+  - Penquanese: くに (*kuni*) /kuni/
+- 導師 — lama, guru
+  - Finera: 導師 (*dōshi*) /do̞ːɕi/
+  - Penquanese: 導師 (*dūshi*) /duːɕi/
+- 僧侶 — monk
+  - Finera: 僧侶 (*sōryo*) /so̞ːɾʲo̞/
+  - Penquanese: ぼうじ (*bōji*) /boːd͡ʑi/
+  - 尼 — female monk; nun; aunt
+    - Finera: 尼 (*ama*) /ämä/; 尼僧 (*nisō*) /niso̞ː/
+    - Penquanese: あま (*ama*) /ʔama/
+- 年長 — old; older; elder
+  - Finera: 年長 (*nenchō*) /ne̞ɴt͡ɕo̞ː/; 長老 (*chōrō*) /t͡ɕo̞ːɾo̞ː/
+  - Penquanese: うふっちゅ (*ufutchu*) /ʔuɸutt͡ɕu/
+- 妙音 — female given name; singer; goddess of learning
+  - Finera: 妙音 (*Myōon*) /mʲo̞ːo̞ɴ/
+  - Penquanese: 妙音 (*Myōun*) /mjoːʔuɴ/
+- 音韻 — melodiousness; voice; melody; tone; vowel
+  - Finera: 音韻 (*on'in*) /o̞ɴiɴ/; 声 (*koe*) /ko̞e̞/
+  - Penquanese: くい (*kui*) /kui/
+- 具有 — possessing; having; subject to
+  - Finera: 具有 (*guyū*) /ɡɯᵝjɯᵝː/; ～持ち (*-mochi*) /-mo̞t͡ɕi/
+  - Penquanese: むち (*muchi*) /mut͡ɕi/
+- 威力 — power; force; might
+  - Finera: 威力 (*iryoku*) /iɾʲo̞kɯᵝ/; 力 (*chikara*) /t͡ɕikäɾä/
+  - Penquanese: ちから (*chikara*) /t͡ɕikaɾa/
+- 偉大 — great; big; large
+  - Finera: 偉大 (*idai*) /idäi/; 大 (*dai*) /däi/
+  - Penquanese: うふ (*ufu*) /ʔuɸu/
+- 大威 — male given name; great power
+  - Finera: 大威 (*Daii*) /däii/
+  - Penquanese: 大威 (*Daii*) /daiʔi/
+- 同盟 — alliance; league; union
+  - Finera: 同盟 (*dōmei*) /do̞ːme̞ː/; 連合 (*rengō*) /ɾe̞ɴɡo̞ː/
+  - Penquanese: 同盟 (*dūmī*) /duːmiː/
+- 主権 — sovereignity
+  - Finera: 主権 (*shuken*) /ɕɯᵝke̞ɴ/
+  - Penquanese: 主権 (*shukin*) /ɕukiɴ/
+- 独立 — freedom; independence
+  - Finera: 独立 (*dokuritsu*) /do̞kɯᵝɾit͡sɯᵝ/; 自由 (*jiyū*) /d͡ʑijɯᵝː/
+  - Penquanese: 自由 (*jiyū*) /d͡ʑijuː/
+- 大会 — general council; assembly
+  - Finera: 大会 (*taikai*) /täikäi/; 評議会 (*hyōgikai*) /ço̞ːɡikäi/
+  - Penquanese: 大会 (*taikwai*) /taikwai/
+- 委員会 — council; ministry
+  - Finera: 委員会 (*iinkai*) /iiɴkäi/; 省 (*shō*) /ɕo̞ː/
+  - Penquanese: 委員会 (*iinkwai*) /ʔiːŋkwai/
+- 内閣 — cabinet
+  - Finera: 内閣 (*naikaku*) /näikäkɯᵝ/
+  - Penquanese: 内閣 (*naikaku*) /naikaku/
+- 法会 — religious council
+  - Finera: 法会 (*hōe*) /ho̞ːe̞/; 聖職者会議 (*seishokusha kaigi*) /se̞ːɕo̞kɯᵝɕä käiɡi/
+  - Penquanese: 法会 (*hūi*) /ɸuːi/
+- 先生 — teacher
+  - Finera: 先生 (*sensei*) /se̞ɴse̞ː/
+  - Penquanese: しんしい (*shinshii*) /ɕiɴɕiː/
+- 師範 — shifu, martial arts instructor
+  - Finera: 師範 (*shihan*) /ɕihäɴ/; 師父 (*shifu*) /ɕiɸɯᵝ/
+  - Penquanese: しふぁん (*shifan*) /ɕiɸaɴ/
+- 太陽 — sun
+  - Finera: 太陽 (*taiyō*) /täijo̞ː/
+  - Penquanese: てぃいだ (*tīda*) /tiːda/
+- 月 — moon
+  - Finera: 月 (*tsuki*) /t͡sɯᵝki/
+  - Penquanese: ちち (*chichi*) /t͡ɕit͡ɕi/
+- 星 — star
+  - Finera: 星 (*hoshi*) /ho̞ɕi/
+  - Penquanese: ふし (*fushi*) /ɸuɕi/
+- 雨 — rain
+  - Finera: 雨 (*ame*) /äme̞/
+  - Penquanese: あみ (*ami*) /ʔami/
+- 川 — river
+  - Finera: 川 (*kawa*) /käwä/
+  - Penquanese: かあら (*kaara*) /kaːɾa/
+- 湖 — lake
+  - Finera: 湖 (*mizuumi*) /mizɯᵝːmi/
+  - Penquanese: くむい (*kumui*) /kumui/
+- 海 — sea
+  - Finera: 海 (*umi*) /ɯᵝmi/
+  - Penquanese: うみ (*umi*) /ʔumi/
+- 塩 — salt
+  - Finera: 塩 (*shio*) /ɕio̞/
+  - Penquanese: まあす (*maasu*) /maːsu/
+- 石 — stone
+  - Finera: 石 (*ishi*) /iɕi/
+  - Penquanese: いし (*ishi*) /ʔiɕi/
+- 砂 — sand
+  - Finera: 砂 (*suna*) /sɯᵝnä/
+  - Penquanese: しな (*shina*) /ɕina/
+- 埃 — dust
+  - Finera: 埃 (*hokori*) /ho̞ko̞ɾi/
+  - Penquanese: ふくい (*fukui*) /ɸukui/
+- 雲 — cloud
+  - Finera: 雲 (*kumo*) /kɯᵝmo̞/
+  - Penquanese: くむ (*kumu*) /kumu/
+- 霧 — fog
+  - Finera: 霧 (*kiri*) /kiɾi/
+  - Penquanese: ちり (*chiri*) /t͡ɕiɾi/
+- 空 — sky
+  - Finera: 空 (*sora*) /so̞ɾä/
+  - Penquanese: すら (*sura*) /suɾa/
+- 雪 — snow
+  - Finera: 雪 (*yuki*) /jɯᵝki/
+  - Penquanese: ゆち (*yuchi*) /jut͡ɕi/
+- 氷 — ice
+  - Finera: 氷 (*kōri*) /ko̞ːɾi/
+  - Penquanese: くうり (*kūri*) /kuːɾi/
+- 煙 — smoke
+  - Finera: 煙 (*kemuri*) /ke̞mɯᵝɾi/
+  - Penquanese: きぶし (*kibushi*) /kibuɕi/
+- 灰 — ash
+  - Finera: 灰 (*hai*) /häi/
+  - Penquanese: ふぇえ (*fē*) /ɸeː/
+- 燃える — to burn
+  - Finera: 燃える (*moeru*) /mo̞e̞ɾɯᵝ/
+  - Penquanese: むいゆん (*muiyun*) /muijuɴ/
+- 道 — road
+  - Finera: 道 (*michi*) /mit͡ɕi/
+  - Penquanese: みち (*michi*) /mit͡ɕi/
+- 山 — mountain
+  - Finera: 山 (*yama*) /jämä/
+  - Penquanese: やま (*yama*) /jama/
+- 赤い — red
+  - Finera: 赤い (*akai*) /äkäi/
+  - Penquanese: あかさん (*akasan*) /ʔakasaɴ/
+- 緑 — green
+  - Finera: 緑 (*midori*) /mido̞ɾi/
+  - Penquanese: おおるう (*ōrū*) /ʔoːɾuː/
+- 黄色い — yellow
+  - Finera: 黄色い (*kiiroi*) /kiːɾo̞i/
+  - Penquanese: ちいるさん (*chīrusan*) /t͡ɕiːɾusaɴ/
+- 白い — white
+  - Finera: 白い (*shiroi*) /ɕiɾo̞i/
+  - Penquanese: しるさん (*shirusan*) /ɕiɾusaɴ/
+- 黒い — black
+  - Finera: 黒い (*kuroi*) /kɯᵝɾo̞i/
+  - Penquanese: くるさん (*kurusan*) /kuɾusaɴ/
+- 夜 — night
+  - Finera: 夜 (*yoru*) /jo̞ɾɯᵝ/
+  - Penquanese: ゆる (*yuru*) /juɾu/
+- 昼 — day
+  - Finera: 昼 (*hiru*) /çiɾɯᵝ/; 日 (*hi*) /çi/
+  - Penquanese: ふぃる (*firu*) /ɸiɾu/
+- 年 — year
+  - Finera: 年 (*toshi*) /to̞ɕi/
+  - Penquanese: とぅし (*tushi*) /tuɕi/
+- 暖かい — warm
+  - Finera: 暖かい (*atatakai*) /ätätäkäi/
+  - Penquanese: ぬくさん (*nukusan*) /nukusaɴ/
+- 寒い — cold
+  - Finera: 寒い (*samui*) /sämɯᵝi/; 冷たい (*tsumetai*) /t͡sɯᵝme̞täi/
+  - Penquanese: ふぃいさん (*fīsan*) /ɸiːsaɴ/
+- いっぱい — full
+  - Finera: いっぱい (*ippai*) /ip̚päi/; 満ちた (*michita*) /mit͡ɕi̥tä/
+  - Penquanese: みちゅん (*michun*) /mit͡ɕuɴ/
+- 新しい — new
+  - Finera: 新しい (*atarashii*) /ätäɾäɕiː/
+  - Penquanese: みいさん (*mīsan*) /miːsaɴ/
+- 古い — old
+  - Finera: 古い (*furui*) /ɸɯᵝɾɯᵝi/
+  - Penquanese: ふるさん (*furusan*) /ɸuɾusaɴ/
+- 良い — good
+  - Finera: 良い (*yoi* / *ii*) /jo̞i/ ~ /iː/
+  - Penquanese: ゆたさん (*yutasan*) /jutasaɴ/
+- 悪い — bad
+  - Finera: 悪い (*warui*) /wäɾɯᵝi/
+  - Penquanese: わっさん (*wassan*) /wassaɴ/
+- 腐った — rotten
+  - Finera: 腐った (*kusatta*) /kɯᵝsät̚tä/
+  - Penquanese: くさてぃん (*kusatin*) /kusatiɴ/
+- 汚い — dirty
+  - Finera: 汚い (*kitanai*) /ki̥tänäi/
+  - Penquanese: っぴるさん (*ppirusan*) /ppiɾusaɴ/
+- まっすぐ — straight
+  - Finera: まっすぐ (*massugu*) /mäs̚sɯᵝɡɯᵝ/
+  - Penquanese: まっすぐ (*massugu*) /massuɡu/
+- 丸い — round
+  - Finera: 丸い (*marui*) /mäɾɯᵝi/
+  - Penquanese: まるさん (*marusan*) /maɾusaɴ/
+- 鋭い — sharp (as a knife)
+  - Finera: 鋭い (*surudoi*) /sɯᵝɾɯᵝdo̞i/
+  - Penquanese: しるどぅさん (*shirudusan*) /ɕiɾudusaɴ/
+- 鈍い — dull (as a knife)
+  - Finera: 鈍い (*nibui*) /nibɯᵝi/
+  - Penquanese: にぶさん (*nibusan*) /nibusaɴ/
+- 滑らか — smooth
+  - Finera: 滑らか (*nameraka*) /näme̞ɾäkä/
+  - Penquanese: なみらか (*namiraka*) /namiɾaka/
+- 濡れた — wet
+  - Finera: 濡れた (*nureta*) /nɯᵝɾe̞tä/
+  - Penquanese: ぬりてぃん (*nuritin*) /nuɾitiɴ/
+- 乾いた — dry
+  - Finera: 乾いた (*kawaita*) /käwäitä/
+  - Penquanese: からきてぃん (*karakitin*) /kaɾakitiɴ/
+- 正しい — correct
+  - Finera: 正しい (*tadashii*) /tädäɕiː/
+  - Penquanese: ただしさん (*tadashisan*) /tadaɕisaɴ/
+- 近い — near
+  - Finera: 近い (*chikai*) /t͡ɕi̥käi/
+  - Penquanese: ちかさん (*chikasan*) /t͡ɕikasaɴ/
+- 遠い — far
+  - Finera: 遠い (*tōi*) /to̞ːi/
+  - Penquanese: とぅうさん (*tūsan*) /tuːsaɴ/
+- 右 — right
+  - Finera: 右 (*migi*) /miɡi/
+  - Penquanese: にじり (*nijiri*) /nid͡ʑiɾi/
+- 左 — left
+  - Finera: 左 (*hidari*) /çidäɾi/
+  - Penquanese: ふぃじゃい (*fijai*) /ɸid͡ʑai/
+- で / に — at
+  - Finera: で (*de*) /de̞/; に (*ni*) /ni/
+  - Penquanese: に (*ni*) /ni/; うてぃ (*wuti*) /wuti/
+- 中に — in
+  - Finera: 中に (*naka ni*) /näkä ni/
+  - Penquanese: なかに (*naka ni*) /naka ni/
+- と — with
+  - Finera: と (*to*) /to̞/
+  - Penquanese: とぅ (*tu*) /tu/
+- そして / と — and
+  - Finera: そして (*soshite*) /so̞ɕi̥te̞/; と (*to*) /to̞/
+  - Penquanese: とぅ (*tu*) /tu/; あんし (*anshi*) /ʔaɴɕi/
+- もし — if
+  - Finera: もし (*moshi*) /mo̞ɕi/
+  - Penquanese: むし (*mushi*) /muɕi/
+- なぜなら — because
+  - Finera: なぜなら (*nazenara*) /näze̞näɾä/; から (*kara*) /käɾä/
+  - Penquanese: くとぅ (*kutu*) /kutu/
+- 名前 — name
+  - Finera: 名前 (*namae*) /nämäe̞/
+  - Penquanese: なあ (*naa*) /naː/
+- 飲む — to drink
+  - Finera: 飲む (*nomu*) /no̞mɯᵝ/
+  - Penquanese: ぬむん (*numun*) /numuɴ/
+- 食べる — to eat
+  - Finera: 食べる (*taberu*) /täbe̞ɾɯᵝ/
+  - Penquanese: かむん (*kamun*) /kamuɴ/
+- 噛む — to bite
+  - Finera: 噛む (*kamu*) /kämɯᵝ/
+  - Penquanese: くうゆん (*kūyun*) /kuːjuɴ/
+- 吸う — to suck
+  - Finera: 吸う (*suu*) /sɯᵝː/
+  - Penquanese: すうゆん (*sūyun*) /suːjuɴ/
+- 吐く — to spit
+  - Finera: 吐く (*haku*) /häkɯᵝ/
+  - Penquanese: ふぁくん (*fakun*) /ɸakuɴ/
+- 嘔吐する — to vomit
+  - Finera: 嘔吐する (*ōto suru*) /o̞ːto̞ sɯᵝɾɯᵝ/; 吐く (*haku*) /häkɯᵝ/
+  - Penquanese: ふぁくん (*fakun*) /ɸakuɴ/
+- 吹く — to blow
+  - Finera: 吹く (*fuku*) /ɸɯᵝkɯᵝ/
+  - Penquanese: ふくん (*fukun*) /ɸukuɴ/
+- 呼吸する — to breathe
+  - Finera: 呼吸する (*kokyū suru*) /ko̞kʲɯᵝː sɯᵝɾɯᵝ/
+  - Penquanese: いいちゅん (*īchun*) /ʔiːt͡ɕuɴ/
+- 笑う — to laugh
+  - Finera: 笑う (*warau*) /wäɾäɯᵝ/
+  - Penquanese: わらゆん (*warayun*) /waɾajuɴ/
+- 見る — to see
+  - Finera: 見る (*miru*) /miɾɯᵝ/
+  - Penquanese: ぬうじゅん (*nūjun*) /nuːd͡ʑuɴ/
+- 聞く — to hear
+  - Finera: 聞く (*kiku*) /kikɯᵝ/
+  - Penquanese: ちくん (*chikun*) /t͡ɕikuɴ/
+- 知る — to know
+  - Finera: 知る (*shiru*) /ɕiɾɯᵝ/
+  - Penquanese: しゆん (*shiyun*) /ɕijuɴ/
+- 思う / 考える — to think
+  - Finera: 思う (*omou*) /o̞mo̞ɯᵝ/; 考える (*kangaeru*) /käɴɡäe̞ɾɯᵝ/
+  - Penquanese: うむゆん (*umuyun*) /ʔumujuɴ/
+- 嗅ぐ — to smell
+  - Finera: 嗅ぐ (*kagu*) /käɡɯᵝ/
+  - Penquanese: かばしゃすん (*kabashasun*) /kabaɕasuɴ/
+- 恐れる — to fear
+  - Finera: 恐れる (*osoreru*) /o̞so̞ɾe̞ɾɯᵝ/
+  - Penquanese: うとぅるしゃすん (*uturushasun*) /ʔutuɾuɕasuɴ/
+- 眠る — to sleep
+  - Finera: 眠る (*nemuru*) /ne̞mɯᵝɾɯᵝ/; 寝る (*neru*) /ne̞ɾɯᵝ/
+  - Penquanese: にんじゅん (*ninjun*) /niɴd͡ʑuɴ/
+- 生きる — to live
+  - Finera: 生きる (*ikiru*) /ikiɾɯᵝ/
+  - Penquanese: いちゆん (*ichiyun*) /ʔit͡ɕijuɴ/
+- 死ぬ — to die
+  - Finera: 死ぬ (*shinu*) /ɕinɯᵝ/
+  - Penquanese: しぬん (*shinun*) /ɕinuɴ/
+- 殺す — to kill
+  - Finera: 殺す (*korosu*) /ko̞ɾo̞sɯᵝ/
+  - Penquanese: くるすん (*kurusun*) /kuɾusuɴ/
+- 戦う — to fight
+  - Finera: 戦う (*tatakau*) /tätäkäɯᵝ/
+  - Penquanese: たたかゆん (*tatakayun*) /tatakajuɴ/
+- 狩る — to hunt
+  - Finera: 狩る (*karu*) /käɾɯᵝ/
+  - Penquanese: かゆん (*kayun*) /kajuɴ/
+- 打つ — to hit
+  - Finera: 打つ (*utsu*) /ɯᵝt͡sɯᵝ/
+  - Penquanese: うちゅん (*uchun*) /ʔut͡ɕuɴ/
+- 切る — to cut
+  - Finera: 切る (*kiru*) /kiɾɯᵝ/
+  - Penquanese: ちゆん (*chiyun*) /t͡ɕijuɴ/
+- 割る — to split
+  - Finera: 割る (*waru*) /wäɾɯᵝ/
+  - Penquanese: わゆん (*wayun*) /wajuɴ/
+- 刺す — to stab
+  - Finera: 刺す (*sasu*) /säsɯᵝ/
+  - Penquanese: さすん (*sasun*) /sasuɴ/
+- 掻く — to scratch
+  - Finera: 掻く (*kaku*) /käkɯᵝ/
+  - Penquanese: かちゅん (*kachun*) /kat͡ɕuɴ/
+- 掘る — to dig
+  - Finera: 掘る (*horu*) /ho̞ɾɯᵝ/
+  - Penquanese: ふゆん (*fuyun*) /ɸujuɴ/
+- 泳ぐ — to swim
+  - Finera: 泳ぐ (*oyogu*) /o̞jo̞ɡɯᵝ/
+  - Penquanese: ういじゅん (*uijun*) /ʔuid͡ʑuɴ/
+- 飛ぶ — to fly
+  - Finera: 飛ぶ (*tobu*) /to̞bɯᵝ/
+  - Penquanese: とぅぶん (*tubun*) /tubuɴ/
+- 歩く — to walk
+  - Finera: 歩く (*aruku*) /äɾɯᵝkɯᵝ/
+  - Penquanese: あっちゅん (*atchun*) /ʔatt͡ɕuɴ/
+- 来る — to come
+  - Finera: 来る (*kuru*) /kɯᵝɾɯᵝ/
+  - Penquanese: ちゅうん (*chūn*) /t͡ɕuːɴ/
+- 横たわる — to lie (as in a bed)
+  - Finera: 横たわる (*yokotawaru*) /jo̞ko̞täwäɾɯᵝ/; 寝る (*neru*) /ne̞ɾɯᵝ/
+  - Penquanese: ゆくなゆん (*yukunayun*) /jukunajuɴ/
+- 座る — to sit
+  - Finera: 座る (*suwaru*) /sɯᵝwäɾɯᵝ/
+  - Penquanese: いゆん (*iyun*) /ʔijuɴ/
+- 立つ — to stand
+  - Finera: 立つ (*tatsu*) /tät͡sɯᵝ/
+  - Penquanese: たちゅん (*tachun*) /tat͡ɕuɴ/
+- 回る — to turn (intransitive)
+  - Finera: 回る (*mawaru*) /mäwäɾɯᵝ/
+  - Penquanese: まわゆん (*mawayun*) /mawajuɴ/
+- 落ちる — to fall
+  - Finera: 落ちる (*ochiru*) /o̞t͡ɕiɾɯᵝ/
+  - Penquanese: うてぃゆん (*utiyun*) /ʔutijuɴ/
+- 与える — to give
+  - Finera: 与える (*ataeru*) /ätäe̞ɾɯᵝ/; あげる (*ageru*) /äɡe̞ɾɯᵝ/
+  - Penquanese: くぃゆん (*kwiyun*) /kwijuɴ/
+- 持つ — to hold
+  - Finera: 持つ (*motsu*) /mo̞t͡sɯᵝ/
+  - Penquanese: むちゅん (*muchun*) /mut͡ɕuɴ/
+- 絞る — to squeeze
+  - Finera: 絞る (*shiboru*) /ɕibo̞ɾɯᵝ/
+  - Penquanese: しぶゆん (*shibuyun*) /ɕibujuɴ/
+- 擦る — to rub
+  - Finera: 擦る (*kosuru*) /ko̞sɯᵝɾɯᵝ/
+  - Penquanese: くすゆん (*kusuyun*) /kusujuɴ/
+- 洗う — to wash
+  - Finera: 洗う (*arau*) /äɾäɯᵝ/
+  - Penquanese: あらゆん (*arayun*) /ʔaɾajuɴ/
+- 拭く — to wipe
+  - Finera: 拭く (*fuku*) /ɸɯᵝkɯᵝ/
+  - Penquanese: ふくん (*fukun*) /ɸukuɴ/
+- 引く — to pull
+  - Finera: 引く (*hiku*) /çikɯᵝ/
+  - Penquanese: ふぃくん (*fikun*) /ɸikuɴ/
+- 押す — to push
+  - Finera: 押す (*osu*) /o̞sɯᵝ/
+  - Penquanese: うすん (*usun*) /ʔusuɴ/
+- 投げる — to throw
+  - Finera: 投げる (*nageru*) /näɡe̞ɾɯᵝ/
+  - Penquanese: なぎゆん (*nagiyun*) /naɡijuɴ/
+- 結ぶ — to tie
+  - Finera: 結ぶ (*musubu*) /mɯᵝsɯᵝbɯᵝ/
+  - Penquanese: むすぶん (*musubun*) /musubuɴ/
+- 縫う — to sew
+  - Finera: 縫う (*nuu*) /nɯᵝː/
+  - Penquanese: ぬうゆん (*nūyun*) /nuːjuɴ/
+- 数える — to count
+  - Finera: 数える (*kazoeru*) /käzo̞e̞ɾɯᵝ/
+  - Penquanese: ゆむん (*yumun*) /jumuɴ/
+- 言う — to say
+  - Finera: 言う (*iu*) /iɯᵝ/
+  - Penquanese: いゆん (*iyun*) /ʔijuɴ/
+- 歌う — to sing
+  - Finera: 歌う (*utau*) /ɯᵝtäɯᵝ/
+  - Penquanese: うたゆん (*utayun*) /ʔutajuɴ/
+- 遊ぶ — to play
+  - Finera: 遊ぶ (*asobu*) /äso̞bɯᵝ/
+  - Penquanese: あしぶん (*ashibun*) /ʔaɕibuɴ/
+- 浮く — to float
+  - Finera: 浮く (*uku*) /ɯᵝkɯᵝ/
+  - Penquanese: うくん (*ukun*) /ʔukuɴ/
+- 流れる — to flow
+  - Finera: 流れる (*nagareru*) /näɡäɾe̞ɾɯᵝ/
+  - Penquanese: ながりゆん (*nagariyun*) /naɡaɾijuɴ/
+- 凍る — to freeze
+  - Finera: 凍る (*kōru*) /ko̞ːɾɯᵝ/
+  - Penquanese: くうゆん (*kūyun*) /kuːjuɴ/
+- 腫れる — to swell
+  - Finera: 腫れる (*hareru*) /häɾe̞ɾɯᵝ/
+  - Penquanese: ふぁりゆん (*fariyun*) /ɸaɾijuɴ/
