@@ -191,13 +191,14 @@
     - Vaatu (वतु; yin)
     - Raava (रव; yang)
     - Tui (推; the Moon)
-    - La (拉; the ocean)/Bian (变; water)
+    - Bian (变; water), mostly known as La (拉; the Ocean)
     - Shao (烧; fire)
     - Weichi (维持; earth)
     - Chui (吹; air)
     - Taiyang (太陽; the Sun)
     - Zhidao (知道; knowledge, wisdom and memory)
     - Mother of Faces (identity and uniqueness)
+    - Guoshi (過世; death, the dead, the afterlife, and reincarnation)
 -   All spirits are composed of pure energy, making every spirit capable of at least some degree of energybending, with the exact scope and limits determined by the spirit's intrinsic nature and domain. Common spirits are numerous and are further classified into a wide array of distinct subgroups.
 
 ### Spiritual Nature, Polarity, and Power
