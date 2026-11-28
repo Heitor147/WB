@@ -102,7 +102,7 @@
 - **Largest City**: Bitol 
 - **Religions**: Sun Sages
 - **Ethnic Groups**: Sun Warriors
-- **Languages**: Sunera (official), Finera (recognized minority)
+- **Languages**: Sunera (official), Finera
 - **Government**: Tribal chiefdom
 - **Head of State**: Chief
 - **Head of Government**: Chief
