@@ -17,7 +17,7 @@
 - **Religions**: Fire Faith
 - **Ethnic Groups**: Fire Nationals, Bhanti
 - **Demonym**: Fire National
-- **Languages**: Finera (official)
+- **Languages**: Finera (official), Insular Fineric languages
 - **Government**: 
   - Autocratic absolute hereditary monarchy
   - Semi-constitutional hereditary monarchy (formerly)
@@ -102,7 +102,7 @@
 - **Largest City**: Bitol 
 - **Religions**: Sun Sages
 - **Ethnic Groups**: Sun Warriors
-- **Languages**: Sunera (official)
+- **Languages**: Sunera (official), Finera (recognized minority)
 - **Government**: Tribal chiefdom
 - **Head of State**: Chief
 - **Head of Government**: Chief
@@ -126,7 +126,7 @@
 - **Largest City**: Hakizashi
 - **Ethnic Groups**: Fire Natioanls
 - **Demonym**: Penquanese
-- **Languages**: Finera (official)
+- **Languages**: Penquanese and Finera (official)
 - **Government**: 
   - Autocratic absolute authoritarian hereditary monarchy
   - Autocratic absolute totalitarian authoritarian hereditary monarchy(during Azula's reign)
