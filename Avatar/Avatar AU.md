@@ -188,17 +188,18 @@
 ## Spirits
 -   Spirits can be broadly summarized into two categories: Great Spirits and common spirits. Great Spirits are the oldest and most powerful among all spirits, and nearly all of them are the personification of abstract concepts and/or forces and elements of nature. Common spirits hold far less power and are generally restricted in their nature, scope of influence, and so on.
 -   The Great Spirits include: 
-    - Vaatu (वतु; yin)
-    - Raava (रव; yang)
-    - Tui (推; the Moon)
-    - Bian (变; water), mostly known as La (拉; the Ocean)
-    - Shao (烧; fire)
-    - Weichi (维持; earth)
-    - Chui (吹; air)
+    - Yin (陰; yin polarity), mostly known as Vaatu (वतु; silence)
+    - Yang (陽; yang polarity), mostly known as Raava (रव; sound)
+    - Yue (月; the Moon), mostly known as Tui (推; pull)
+    - Shui (水; water), mostly known as Bian (变; change) or La (拉; push)
+    - Huo (火; fire), mostly known as Shao (烧; burn)
+    - Di (地; earth), mostly known as Weichi (维持; maintain)
+    - Kongqi (空气; air), mostly known as Chui (吹; blow)
     - Taiyang (太陽; the Sun)
-    - Zhidao (知道; knowledge, wisdom and memory)
+    - Zhishi (知識; knowledge, wisdom and memory), mostly known as Zhidao (知道)
     - Mother of Faces (identity and uniqueness)
-    - Guoshi (過世; death, the dead, the afterlife, and reincarnation)
+    - Si (死; death, the dead, the afterlife, and reincarnation), mostly known as Guoshi (過世; passing away)
+    - In _Musubi-Ṛta_, the Great Spirits are mostly known by their actions than their true names, which is why The Moon Spirit is called Tui (pull) instead of Yue (Moon). However, the Great Spirits answer by both names.
 -   All spirits are composed of pure energy, making every spirit capable of at least some degree of energybending, with the exact scope and limits determined by the spirit's intrinsic nature and domain. Common spirits are numerous and are further classified into a wide array of distinct subgroups.
 
 ### Spiritual Nature, Polarity, and Power

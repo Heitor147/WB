@@ -1,10 +1,11 @@
 ﻿#  Avatar AU - Characters and Arcs (Spirits)
 ## Tui
+- **Real Name**: Yue
 - **Species**: Great Spirit
 - **Role**: Embodiment of the Moon
 - **Status**: Alive
 - **Born**: Dawn of Time
-- **Died**: 100 AG (revived by Yue soon after)
+- **Died**: 100 AG (revived by Princess Yue soon after)
 - **Counterpart**: Bian/La
 - **Gender Identity**: Non-Binary (female appearance & voice) 
 - **Powers and Abilities**
@@ -23,7 +24,7 @@
   - **Physical Form**: If Tui takes on a physical form, it becomes vulnerable to harm and damage.
   - **Beacon State**: When the Beacon of the Tides enters the Beacon State, Tui becomes vulnerable to harm and damage.
 - **History and Arcs**
-  - Tui was one of the many Great Spirits born at the beginning of time. After the era of Raava ended and the Avatar Cycle begun, Tui and La were among the first to cross the barrier between the worlds. Tui and La chose to manifest themselves in the mortal world to benefit mankind and took up residence in an alcove within Agna Qel'a. They lived within this spiritual center of the North Pole and took the form of two koi fish. Thereafter, the Spirit Oasis became the city's most treasured landmark. 
+  - Yue was one of the many Great Spirits born at the beginning of time, the embodiment of the Moon. After the era of Raava ended and the Avatar Cycle begun, Yue became known as Tui, as its main function in _Musubi-Ṛta_ was to "push", acting as a cosmic gravitation force alongside La, the name given to Shui, the Water Spirit. Tui and La were among the first to cross the barrier between the worlds. Tui and La chose to manifest themselves in the mortal world to benefit mankind and took up residence in an alcove within Agna Qel'a. They lived within this spiritual center of the North Pole and took the form of two koi fish. Thereafter, the Spirit Oasis became the city's most treasured landmark. 
   - In the early days of human presence in the North Pole, Tui and La decided to form symbiotic bonds with humans, creating guardians that would assist the Avatar and the Dark Avatar in maintaining balance. Tui bonded with Qajak, and she became the first Beacon of the Tides, and her death spawned a reincarnation cycle, in which the Beacon Spirit—the merge between Tui's spirit and Qajak's soul— would repeatdly be born within the Northern Water Trible, being in charge of mantaining local balance, as well as addressing and containing crisis beofre they could escalate into worldwide international conflicts. In 696 BG, Beacon of the Tides Qannik was targeted by the Red Lotus and murdered while in the Beacon State, bringing the Beacon Cycle to an end. Tui was greatly weakened, but it eventually regenerated and healed through a combined ritual performed by the Avatar and Northern High Sages.
   - Avatar Yangchen observed Tui and La swimming in an endless loop as she meditated in the Spirit Oasis, hoping to find her sister, Jetsun, in the Spirit World. She would manage to physically cross over from the material world during meditation. Kavik and Ayunerak eventually came to the oasis to search for the Avatar. When Yangchen returned, a desperate Kavik pulled sacred water from Tui and La's pond to fight off the Fog of Lost Souls as part of the spirit had followed the Avatar back to the physical world. Kavik nearly caught one of the eternal koi in a bubble, wincing as it flopped back into its home. When Yangchen and Kavik returned to the oasis after the Taku convocation, part of the fog spirit managed to put Kavik under its control, forcing Yangchen to bend water from the sacred pool to fight the spirit, just as Kavik had done for her.
   - When Princess Yue was born, she was gravely ill and on the brink of death, so her father, Chief Arnook, and mother brought her to the Spirit Oasis and prayed for the spirits to save her life. Tui answered their prayers and saved the princess by passing on some of its own life force. Although Tui had saved Yue, Chief Arnook had a dream that his daughter would one day have to share Tui's place as the Moon Spirit.
@@ -31,7 +32,7 @@
   - Tui's death lead to a lapse in spiritual balance, and waterbending ceased to exist. Taking the slain koi fish into his hands, Iroh realized that Yue held some of Tui's life energy inside her. Yue then understood she had the choice and responsibility to return this energy to Tui, thus sacrificing herself in order to resurrect it. After Tui had returned to life and the Moon was restored, Yue's physical form vanished from Sokka's arms. Yue's soul and self was preserved within the Moon Spirit, becoming the main form the spirit would chose to manifest in the mortal world.
 
 ## La
-- **Real Name**: Bian
+- **Real Name**: Shui
 - **Species**: Great Spirit
 - **Role**: Embodiment of Water
 - **Status**: Alive
@@ -55,7 +56,7 @@
   - **Physical Form**: If La takes on a physical form, it becomes vulnerable to harm and damage.
   - **Vortex State**: When the Vortex of the Tides enters the Vortex State, La becomes vulnerable to harm and damage.
 - **History and Arcs**
-  - Bian was one of the many Great Spirits born at the beginning of time, and since the ocean is the largest natural source of water, Bian was also identified as La, the Ocean Spirit. After the era of Raava ended and the Avatar Cycle begun, Tui and La were among the first to cross the barrier between the worlds. Tui and La chose to manifest themselves in the mortal world to benefit mankind and took up residence in an alcove within Agna Qel'a. They lived within this spiritual center of the North Pole and took the form of two koi fish. Thereafter, the Spirit Oasis became the city's most treasured landmark. 
+  - Shui was one of the many Great Spirits born at the beginning of time, the embodiment of the element of water. After the era of Raava ended and the Avatar Cycle begun, Shui became known as Bian, as in _Musubi-Ṛta_ water is associated with change; it also became known as La (pull), acting as a cosmic gravitation force alongside Tui, the name given to Yue, the Moon Spirit. After the era of Raava ended and the Avatar Cycle begun, Tui and La were among the first to cross the barrier between the worlds. Tui and La chose to manifest themselves in the mortal world to benefit mankind and took up residence in an alcove within Agna Qel'a. They lived within this spiritual center of the North Pole and took the form of two koi fish. Thereafter, the Spirit Oasis became the city's most treasured landmark. 
   - In the early days of human presence in the North Pole, Tui and La decided to form symbiotic bonds with humans, creating guardians that would assist the Avatar and the Dark Avatar in maintaining balance. La bonded with Nukka, and he became the first Vortex of the Tides, and his death spawned a reincarnation cycle, in which the Vortex Spirit—the merge between La's spirit and Nukka's soul— would repeatdly be born within the Southern Water Trible, being in charge of mantaining local balance, as well as addressing and containing crisis beofre they could escalate into worldwide international conflicts. In 696 BG, Vortex of the Tides Aguta was targeted by the Red Lotus and murdered while in the Vortex State, bringing the Vortex Cycle to an end. La was greatly weakened, but it eventually regenerated and healed through a combined ritual performed by the Avatar and Northern High Sages.
   - Avatar Yangchen observed La and Tui swimming in an endless loop as she meditated in the Spirit Oasis hoping to find her sister, Jetsun, in the Spirit World. She would manage to physically cross over from the material world during meditation. Kavik and Ayunerak eventually came to the oasis to search for the Avatar. When Yangchen returned, a desperate Kavik pulled sacred water from Tui and La's pond to fight off the Fog of Lost Souls as part of the spirit had followed the Avatar back to the physical world. Kavik nearly caught one of the eternal koi in a bubble, wincing as it flopped back into its home. When Yangchen and Kavik returned to the oasis after the Taku convocation, part of the fog spirit managed to put Kavik under its control, forcing Yangchen to bend water from the sacred pool to fight the spirit, just as Kavik had done for her.
   - Much later, the Fire Nation initiated a siege on the Northern Water Tribe in 100 AG, during which Admiral Zhao captured and killed Tui, the Moon Spirit. With its companion gone, La was left swimming around frantically in the pool. Making eye contact with La, Aang entered the Avatar State and walked into the water of the Spirit Oasis, where the Ocean Spirit started swimming around him. The two fused to form Raava-La, a colossal fish-like figure, and quickly annihilated the Fire Nation land forces and navy fleet with their superior waterbending.
@@ -94,7 +95,7 @@
 ## Mother of Faces
 - **Real Name**: Unknown
 - **Species**: Great Spirit
-- **Role**: Embodiment of Identity
+- **Role**: Embodiment of Identity and Singuality
 - **Status**: Alive
 - **Born**: Dawn of Time
 - **Gender Identity**: Non-Binary (female appearance & voice)
@@ -147,7 +148,7 @@
   - Aang appealed to Koh for information regarding the Moon and Ocean Spirits, Tui and La, when Koh warned the Avatar of impending danger the spirits faced. Aang asked for their location in the mortal world, but the spirit would not provide a clear answer and merely stated that they were opposites, forever revolving. When he told Aang that the boy had already met the spirits, the Face Stealer barely missed Aang's expression of epiphany when he realized that the identities of Tui and La were the koi fish in the Spirit Oasis. Before Aang left, Koh stated they would meet again.
 
 ## Wan Shi Tong
-- **Species**: Spirit
+- **Species**: Emanation Spirit
 - **Role**: Knowledge spirit
 - **Status**: Alive 
 - **Gender Identity**: Non-Binary (male voice)
@@ -172,9 +173,9 @@
   - **Biological**
     - **Physical Form**: If Wan Shi Tong takes on a physical form, he becomes vulnerable to harm and damage.
 - **History and Arcs**
-  - Wan Shi Tong came to be at some point during the era of Raava as a knowledge spirit. He worked directly under Zhidao, the Great Spirit of Knowledge, Wisdom, and Memory. At some point, Zhidao granted him his own library.
+  - Wan Shi Tong came to be at some point during the era of Raava as a knowledge spirit. He worked directly under Zhishi, the Great Spirit of Knowledge, Wisdom, and Memory. At some point, Zhishi granted him his own library.
   - For eons, Wan Shi Tong kept his spirit library, considered a true wonder of the world since the time of its creation. The library was originally located in the Spirit World, where he collected knowledge. His servants, the Knowledge Seekers, were capable and cunning fox spirits, and regularly passed from the Spirit World to the physical world in order to collect books and tomes written by mortals and bring them to the library.
-  - A few thousand years before the Harmonic Convergence of 171 AG, Wan Shi Tong decided to bring his magnificent library to the Physical World in an area that would later be known as the Si Wong Desert in the Earth Kingdom because he believed his knowledge could improve humanity. Part of the reason was to make it easier for the Knowledge Seekers to find and bring back learnings. After obtaining Zhidao's approval, Wan Shi Tong brought his library to the Physical World.
+  - A few thousand years before the Harmonic Convergence of 171 AG, Wan Shi Tong decided to bring his magnificent library to the Physical World in an area that would later be known as the Si Wong Desert in the Earth Kingdom because he believed his knowledge could improve humanity. Part of the reason was to make it easier for the Knowledge Seekers to find and bring back learnings. After obtaining Zhishi's approval, Wan Shi Tong brought his library to the Physical World.
   - For a time, Wan Shi Tong also welcomed all mortals to the library. Anyone could access the library and its vast stores of information as long as they brought some knowledge in return. Wan Shi Tong forbade the use of the library for destructive and violent behavior, and forbade anything that threatened the knowledge stored there, but otherwise the exchange of knowledge was the single most important rule for any visitor of the library.
   - For eons, the relationship was beneficial and more or less stable for both Wan Shi Tong and the mortals who sought the library. There were those who sought to abuse Wan Shi Tong's hospitality, but they were relatively few and far between, and easily dealt with by the spirit's talons. Across the eons, the world was wild and spread out enough that most who came to the library either lived near it and had an interest in a stable relationship with the spirit, or were in sync with Wan Shi Tong's own beliefs. Wan Shi Tong often traded the most with the nearby Si Wong tribespeople, who delivered valuable texts and knowledge to him in exchange for access to the library's archives and its useful information.
   - During the life of Avatar Kyoshi, Wan Shi Tong was left infuriated after a daofei group known as the Paper Knives successfully stole a tome of great importance from his library. He dispatched his knowledge seekers to find the Paper Knives, and to alert the Avatar. Kyoshi had no time to rescue a book while dealing with many other human crises at the time, so she used her network of friends and allies to find people willing to carry out the task on her behalf. In general, Wan Shi Tong regarded the times of Kyoshi as being fascinating, and despite the aformentioned thievery, the spirit regarded the daofei as quite interesting, seeing them as not being truly criminals despite their outlaw behavior, regarding their ways as unique and acknowledging some of them could even be considered noble.
