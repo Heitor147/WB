@@ -2,73 +2,73 @@
 ## Ancestral Tongue
 - The Ancestral Tongue is the original language of the Avatar world, spoken by the first humans. It is a complex language with a rich history, and it is the shared ancestor of all languages. The Ancestral Tongue is no longer widely spoken, but it is still studied by scholars and linguists. The Ancestral Tongue did not have a written form.
 - The Ancestral Tongue was spoken until the Harmonic Convergence of 9829 BG, where humanity left the lion turtle cities, and the langauge gradually splitted into four main daughter proto-languages and evolved into all the different languages spoken in the world today. Its main descendants are:
-  - **Southern Tongue**
-    - **Erahi-Arimonda Family**: The family that originated Erahinta, Arimonda, and all langauges related to it.
-  - **Western Tongue**
-    - **Fasirian-Bhantian Family**: The family that originated the Common Tongue, Fasir, Bhanti, and all languages related to it.
-    - **Acabrionic Family**: The family that originated the Acabri language and all languages related to it.
-  - **Northern Tongue**
-    - **Sunerianic Family**
-    - **Watanieriac Family**
-  - **Eastern Tongue**
-    - **Siwongian Family**
-    - **Fineric Family**
+   - **Southern Tongue**
+     - **Erahi-Arimonda Family**: The family that originated Erahinta, Arimonda, and all langauges related to it.
+   - **Western Tongue**
+     - **Fasirian-Bhantian Family**: The family that originated the Common Tongue, Fasir, Bhanti, and all languages related to it.
+     - **Acabrionic Family**: The family that originated the Acabri language and all languages related to it.
+   - **Northern Tongue**
+     - **Sunerianic Family**
+     - **Watanieriac Family**
+   - **Eastern Tongue**
+     - **Siwongian Family**
+     - **Fineric Family**
 - It is important to notice that the evolutionary process that gave origin to all those languages took thousands of years to take place, and many changes weren't exclusively caused by natural evolution, but some were also motivated by political, social, cultural, and even economic reasons. 
 
 ### Phonology
 - The Ancestral Tongue possessed a dense consonant inventory paired with a symmetrical six-vowel system governed by tongue-root harmony. Descendant branches simplified this inventory along divergent typological paths, preserving different subsets of the original contrasts.
-  - **Consonants**: *p, *t, *ts, *tɬ, *c, *k, *kʷ, *q, *ʔ, *b, *d, *dz, *dɮ, *ɟ, *g, *gʷ, *ɢ, *pʼ, *tʼ, *tsʼ, *tɬʼ, *cʼ, *kʼ, *kʷʼ, *qʼ, *ɸ, *s, *z, *ɬ, *ɕ, *x, *xʷ, *χ, *ʁ, *ħ, *ʕ, *h, *m, *n, *r, *l, *ɲ, *ŋ,*j, *w
-  - **Vowels**: *i, *u, *e, *o, *a, *ə
-  - Two features of this system account for major phonological splits across its descendants. First, the uvulars (*q, *ɢ, *qʼ) and pharyngeals (*ħ, *ʕ) survived intact in Acabri and Watanier, backed adjacent vowels in early Common Tongue and Si Wong, and merged into plain velars in Erahinta, Finera, and the Common Tongue. Second, the voiceless lateral obstruents (*ɬ, *tɬ, *tɬʼ) remained distinct in Watanier (/ɬ/) and Sunera (/tɬ/), whereas Eurasian branches shifted them to plain /l/, /s/, or interdental /θ/. 
-  - The vowel inventory contrasted six qualities (*i, *u, *e, *o, *a, *ə) alongside phonemic length and an Advanced Tongue Root (+ATR vs. -ATR) harmony rule across polysyllabic words. the Ancestral Tongue was atonal. Lexical tone and pitch accent developed independently in Erahinta, Jharana Arimoda, and Finera after the loss of syllable-final laryngeals (*-ʔ, *-h) and the devoicing of initial obstruents, which depressed fundamental frequency on following vowels.
+   - **Consonants**: *p, *t, *ts, *tɬ, *c, *k, *kʷ, *q, *ʔ, *b, *d, *dz, *dɮ, *ɟ, *g, *gʷ, *ɢ, *pʼ, *tʼ, *tsʼ, *tɬʼ, *cʼ, *kʼ, *kʷʼ, *qʼ, *ɸ, *s, *z, *ɬ, *ɕ, *x, *xʷ, *χ, *ʁ, *ħ, *ʕ, *h, *m, *n, *r, *l, *ɲ, *ŋ,*j, *w
+   - **Vowels**: *i, *u, *e, *o, *a, *ə
+   - Two features of this system account for major phonological splits across its descendants. First, the uvulars (*q, *ɢ, *qʼ) and pharyngeals (*ħ, *ʕ) survived intact in Acabri and Watanier, backed adjacent vowels in early Common Tongue and Si Wong, and merged into plain velars in Erahinta, Finera, and the Common Tongue. Second, the voiceless lateral obstruents (*ɬ, *tɬ, *tɬʼ) remained distinct in Watanier (/ɬ/) and Sunera (/tɬ/), whereas Eurasian branches shifted them to plain /l/, /s/, or interdental /θ/. 
+   - The vowel inventory contrasted six qualities (*i, *u, *e, *o, *a, *ə) alongside phonemic length and an Advanced Tongue Root (+ATR vs. -ATR) harmony rule across polysyllabic words. the Ancestral Tongue was atonal. Lexical tone and pitch accent developed independently in Erahinta, Jharana Arimoda, and Finera after the loss of syllable-final laryngeals (*-ʔ, *-h) and the devoicing of initial obstruents, which depressed fundamental frequency on following vowels.
 
 ### Grammar
 - The Ancestral Tongue distinguished between stressed independent pronouns used for core arguments and unstressed preverbal clitics (*mi=, *ti=, *na=) that indexed subjects and objects on the verb. In the first and second persons, the pronominal system also preserved suppletive stems conditioned by ergative versus absolutive-oblique case alignment.
-  - 1SG (Ergative / Tonic) — *ŋa
-  - 1SG (Oblique / Clitic) — *mi / *mi=
-  - 2SG (Absolutive / Clitic) — *ti / *ti=
-  - 2SG (Oblique / Possessive) — *kʷə
-  - 3SG / Animate Dem. — *sa
-  - 3SG / Inanimate Dem. — *ta
-  - 1PL (Inclusive / Exclusive) — *na / *man
+   - 1SG (Ergative / Tonic) — *ŋa
+   - 1SG (Oblique / Clitic) — *mi / *mi=
+   - 2SG (Absolutive / Clitic) — *ti / *ti=
+   - 2SG (Oblique / Possessive) — *kʷə
+   - 3SG / Animate Dem. — *sa
+   - 3SG / Inanimate Dem. — *ta
+   - 1PL (Inclusive / Exclusive) — *na / *man
 - Verbal roots followed a canonical *CVC shape and alternated between e-grade (imperfective/durative), o-grade (perfective/resultative), and zero-grade (derived and nominalized stems). Aspect and voice were marked by a compact set of outer suffixes, primarily *-t (durative/imperfective), *-s or *-k (perfective/aorist), and *-n (participle/gerund):
-  - **Imperfective clause**: *mi=gʷem-t ("I am going / I go" -> preverbal clitic + e-grade root + durative suffix)
-  - **Perfective clause**: *ŋa-k gʷom-s ("I went" -> ergative subject + o-grade root + perfective suffix)
+   - **Imperfective clause**: *mi=gʷem-t ("I am going / I go" -> preverbal clitic + e-grade root + durative suffix)
+   - **Perfective clause**: *ŋa-k gʷom-s ("I went" -> ergative subject + o-grade root + perfective suffix)
 - Over time, Sunera and Acabri fused the preverbal clitics directly onto the verb stem as inflectional prefixes (ni-, ti- and y-, t-, n-), while Watanier, Si Wong, and Finera dropped the proclitics and grammaticalized auxiliary verbs into complex suffixal chains.
 - The Ancestral Tongue nouns lacked grammatical gender and obligatory plural marking. Instead, nominal morphology revolved around split-ergative case alignment, a collective-singulative number contrast, and a distinction between alienable and inalienable possession. In imperfective and durative clauses, the Ancestral Tongue aligned nominatively (treating transitive and intransitive subjects alike against the object). In perfective and resultative clauses, it shifted to ergative-absolutive alignment, marking the transitive agent with an instrumental-ergative suffix while leaving both the transitive patient and intransitive subject unmarked.
-  - Absolutive — *-Ø
-  - Ergative-Instrumental — *-k / *-s
-  - Accusative-Dative — *-m / *-n
-  - Genitive-Locative — *-i / *-ŋ
-  - Ablative-Partitive — *-tə
+   - Absolutive — *-Ø
+   - Ergative-Instrumental — *-k / *-s
+   - Accusative-Dative — *-m / *-n
+   - Genitive-Locative — *-i / *-ŋ
+   - Ablative-Partitive — *-tə
 - Bare nouns in the Ancestral Tongue were transnumeral: *qʷar denoted "stone" as a substance, a single rock, or a pile of stones depending on context. When speakers needed to individuate a single unit from a mass or group, they attached the singulative suffix *-tɬ, whereas *-kʷə or *-lar marked a distributive or associative plural ("X and those with X").
 - This asymmetry explains several divergent developments across Eurasia and the Americas:
-  - Erahinta, Finera, and Arimonda retained the transnumeral bare noun, relying on optional mensural nouns that later grammaticalized into numeral classifiers.
-  - Sunera: The singulative suffix *-tɬ fused onto virtually all singular nouns as the obligatory absolutive ending -tl / -tli (tetl "stone"), which drops whenever a plural or possessive affix is added.
-  - Acabri preserved the singulative system directly (using -at to single out one item from a collective noun) alongside internal ablaut plurals, while the Fasirian-Bhantian languages reanalyzed collective stems in *-h₂ (< *-ħ / *-ʕ) as neuter plurals and feminine singulars.
+   - Erahinta, Finera, and Arimonda retained the transnumeral bare noun, relying on optional mensural nouns that later grammaticalized into numeral classifiers.
+   - Sunera: The singulative suffix *-tɬ fused onto virtually all singular nouns as the obligatory absolutive ending -tl / -tli (tetl "stone"), which drops whenever a plural or possessive affix is added.
+   - Acabri preserved the singulative system directly (using -at to single out one item from a collective noun) alongside internal ablaut plurals, while the Fasirian-Bhantian languages reanalyzed collective stems in *-h₂ (< *-ħ / *-ʕ) as neuter plurals and feminine singulars.
 - Kinship terms, body parts, and spatial relations were inalienably possessed and required a pronominal prefix or suffix directly attached to the stem (for example, *mi-nəm-h "my name", *ti-tɬak "your hand"). Alienable items like tools or animals could not take direct affixes and instead required a linking classifier noun meaning "property" or "thing" (*kʷer-n "crafted item"), a split preserved robustly in Sunera and Watanier.
 - **Verbal System**: The Ancestral Tongue finite verb followed a rigid five-slot template: [Subject/Object Proclitic=] + [Valency Prefix-] + ROOT(Ablaut) + [-Aspect/Mood] + [=Enclitic]. Before the root, a closed set of three consonantal prefixes altered argument structure and voice:
-  - *s- (Causative / Transitivizer): Turned intransitive or stative roots into active causatives (*gʷem- "go" -> *s-gʷem- "send, make go"). This prefix survives in Written Arimonda causative s-, Old Erahinta *s- prefixes (which later triggered voiceless sonorants and aspirated initials in Erahinta), Acabri's family Š-stem causatives (*ša-), and the Common Tongue's family s-mobile.
-  - *m- (Stative / Middle / Intransitive): Detransitivized active roots into states or self-directed actions (*kʷer- "cut/make" -> *m-kʷer- "be cut, become"). It left behind Written Arimonda m- prefixes, Old Erahinta stative *m-, Acabri's family N- and M-stem medio-passives, and the Common Tongue's family middle endings (*-mai, *-medha).
-  - *t- (Reflexive / Reciprocal): Indicated mutual action or action turning back on the agent, later surfacing in Acabri Form V, VI, and VIII infixes (ta- / -t-), Sunera indefinite object tla-, and Watanier passive-reflexive suffixes.
+   - *s- (Causative / Transitivizer): Turned intransitive or stative roots into active causatives (*gʷem- "go" -> *s-gʷem- "send, make go"). This prefix survives in Written Arimonda causative s-, Old Erahinta *s- prefixes (which later triggered voiceless sonorants and aspirated initials in Erahinta), Acabri's family Š-stem causatives (*ša-), and the Common Tongue's family s-mobile.
+   - *m- (Stative / Middle / Intransitive): Detransitivized active roots into states or self-directed actions (*kʷer- "cut/make" -> *m-kʷer- "be cut, become"). It left behind Written Arimonda m- prefixes, Old Erahinta stative *m-, Acabri's family N- and M-stem medio-passives, and the Common Tongue's family middle endings (*-mai, *-medha).
+   - *t- (Reflexive / Reciprocal): Indicated mutual action or action turning back on the agent, later surfacing in Acabri Form V, VI, and VIII infixes (ta- / -t-), Sunera indefinite object tla-, and Watanier passive-reflexive suffixes.
 - The Ancestral Tongue permitted direct objects to incorporate immediately before the verb root when the action was habitual or generic (*qʷar-kʷer- "stone-cutting" vs. *qʷar-m kʷer- "cutting the specific stone"). Watanier and Sunera expanded this mechanism into full polysynthesis, absorbing entire nominal phrases into the verb complex. Conversely, when two verbs occurred in sequence without a subordinating suffix, the second verb acted as an auxiliary conveying direction, completion, or benefaction (*bher- gʷem- "carry-come" = "bring"). In Fasir and Bhanti, this pattern crystallized into complex light-verb predicates (kardan, karnā "to do/make"), while Erahinta grammaticalized the secondary verbs into aspectual particles and coverbs (bǎ, gěi, -le).
 - **Syntax**: The Ancestral Tongue syntax was strictly head-final (SOV) and left-branching:
-  - Modifiers, demonstratives, and genitives always preceded their head noun.
-  - Spatial relations were expressed by postpositions derived from body-part nouns (such as *qʷar-i "stone-GEN" + *ʔod "head/top" = "on top of the stone"), a system preserved almost intact in Finera, Si Wong, Arimonda, Bhanti, and Sunera.
-  - The Ancestral Tongue had no relative pronouns (such as the Common Tongue who or which) and no finite subordinate conjunctions (such as because or although).
+   - Modifiers, demonstratives, and genitives always preceded their head noun.
+   - Spatial relations were expressed by postpositions derived from body-part nouns (such as *qʷar-i "stone-GEN" + *ʔod "head/top" = "on top of the stone"), a system preserved almost intact in Finera, Si Wong, Arimonda, Bhanti, and Sunera.
+   - The Ancestral Tongue had no relative pronouns (such as the Common Tongue who or which) and no finite subordinate conjunctions (such as because or although).
 - Instead, complex sentences were built through converb chaining and participial nominalization. Non-final verbs in a narrative took a converb suffix (*-tə for sequential action, *-n for simultaneous state) and lacked person agreement, deferring tense and subject marking to the final main verb of the sentence.
-  - **Ancestrsl Tongue Clause Chaining**: *mi=mərʔ-m kʷer-tə, ʔed-t | 1SG.CL=water-ACC make-CVB, eat-DUR | "Having fetched water, I am eating."
-  - This single syntactic strategy accounts for Finera -te verb chaining, Si Wong converbs (-ju, -ged), Bhanti conjunctive participles (-kar), and Watanier participial moods. Similarly, relative clauses were formed by placing a nominalized verb (*-n or *-kʷə) directly before the head noun, the exact structure still used in Finera, Si Wong, Erahinta (with de), and Arimonda.
-  - To see how split-ergativity, ablaut, and valency prefixes interacted in connected speech, compare a transitive imperfective clause with its perfective counterpart:
-    - **Imperfective (Nominative-Accusative Alignment, e-grade root)**: *ti=qʷar-m s-bher-t | 2SG.CL=stone-ACC CAUS-carry-DUR | "You are making [someone] carry the stone." (The subject is indexed by the proclitic *ti=, the object takes accusative *-m, and the root stays in the e-grade *bher-.)
-    - **Perfective (Ergative-Absolutive Alignment, o-grade root)**: *ŋa-k qʷar-Ø s-bhor-s | 1SG.ERG stone-ABS CAUS-carry.PFV-PFV | "I made [someone] carry the stone." (The agent takes the ergative suffix *-k, the patient drops to the unmarked absolutive *-Ø, and the root shifts to o-grade *bhor- with the perfective suffix *-s.)
+   - **Ancestrsl Tongue Clause Chaining**: *mi=mərʔ-m kʷer-tə, ʔed-t | 1SG.CL=water-ACC make-CVB, eat-DUR | "Having fetched water, I am eating."
+   - This single syntactic strategy accounts for Finera -te verb chaining, Si Wong converbs (-ju, -ged), Bhanti conjunctive participles (-kar), and Watanier participial moods. Similarly, relative clauses were formed by placing a nominalized verb (*-n or *-kʷə) directly before the head noun, the exact structure still used in Finera, Si Wong, Erahinta (with de), and Arimonda.
+   - To see how split-ergativity, ablaut, and valency prefixes interacted in connected speech, compare a transitive imperfective clause with its perfective counterpart:
+     - **Imperfective (Nominative-Accusative Alignment, e-grade root)**: *ti=qʷar-m s-bher-t | 2SG.CL=stone-ACC CAUS-carry-DUR | "You are making [someone] carry the stone." (The subject is indexed by the proclitic *ti=, the object takes accusative *-m, and the root stays in the e-grade *bher-.)
+     - **Perfective (Ergative-Absolutive Alignment, o-grade root)**: *ŋa-k qʷar-Ø s-bhor-s | 1SG.ERG stone-ABS CAUS-carry.PFV-PFV | "I made [someone] carry the stone." (The agent takes the ergative suffix *-k, the patient drops to the unmarked absolutive *-Ø, and the root shifts to o-grade *bhor- with the perfective suffix *-s.)
 
 ### Morphology
 - Lexical roots in the Ancestral Tongue adhered to a biconsonantal *CVC (occasionally *CVCC) canonical shape modulated by qualitative and quantitative ablaut (*e ~ *o ~ *Ø). Each daughter family reinterpreted this root template differently:
-  - Afroasiatic abstracted the two root consonants (C₁-C₂) into discontinuous consonantal skeletons, absorbing fossilized derivational prefixes and suffixes as third radicals to construct triconsonantal patterns.
-  - The Fasirian-Bhantian languages preserved both the *CVC stem and internal ablaut as primary markers of tense, aspect, and nominal derivation.
-  - Arimoda fused productive derivational prefixes (*s- causative, *m- stative) directly onto roots, producing the dense initial clusters attested in Written Arimoda (bsgrubs) that Old and Middle Erahinta later eroded into open CV(N) syllables compensated by tone.
-  - Finera enforced strict open-syllable constraints (CVCV), deleting codas or inserting epenthetic vowels to convert heavy roots into light moraic stems.
+   - Afroasiatic abstracted the two root consonants (C₁-C₂) into discontinuous consonantal skeletons, absorbing fossilized derivational prefixes and suffixes as third radicals to construct triconsonantal patterns.
+   - The Fasirian-Bhantian languages preserved both the *CVC stem and internal ablaut as primary markers of tense, aspect, and nominal derivation.
+   - Arimoda fused productive derivational prefixes (*s- causative, *m- stative) directly onto roots, producing the dense initial clusters attested in Written Arimoda (bsgrubs) that Old and Middle Erahinta later eroded into open CV(N) syllables compensated by tone.
+   - Finera enforced strict open-syllable constraints (CVCV), deleting codas or inserting epenthetic vowels to convert heavy roots into light moraic stems.
 - Morphologically, the Ancestral Tongue was suffix-dominant and mildly agglutinative, encoding nominal case, number, and tense-aspect through transparent postposed morphemes while indexing subject and object arguments via unstressed preverbal pronominal clitics. Those proclitics grammaticalized into verbal prefixes in Sunera (ni-, ti-) and imperfective person prefixes in Acabri (y-, t-, n-), whereas Watanier and Si Wong shed the clitics and expanded the suffixal chain. Noun incorporation and serial verb constructions were optional stylistic devices in the proto-language; Watanier and Sunera expanded incorporation into full polysynthesis, while Fasir, Bhanti, and Erahinta grammaticalized serial verbs into light-verb predicates (kardan, karnā) and aspectual coverbs (bǎ, -le).
 - Clause syntax followed Subject-Object-Verb (SOV) order with postpositions, prenominal modifiers, and no distinct adjective class (properties were expressed as stative verbs). Alignment was split-ergative: transitive agents took an ergative-instrumental suffix (*-k or *-s) in perfective clauses, while imperfective clauses operated on a nominative-accusative basis. Watanier, Arimoda, and Bhanti retained this ergativity directly, whereas the Common Tongue, Finera, Si Wong, Acabri, and Erahinta generalized nominative-accusative alignment across all tenses.
 
@@ -183,12 +183,12 @@
 #### Grammar
 - Nouns are not usually marked for grammatical gender or number. Natural gender may be conveyed through the lexicon. In human or animate nouns, gender may be indicated through suffixes. These suffixes are generally: པ་ (pa) or པོ་ (po) "male", མ་ (ma) or མོ་ (mo) "female".
 - Number is never marked in inanimate nouns or animals. Even human nouns can only take the plural marker ཚོ་ (tsho) if they are specified or definite. Arimonda does not mark definiteness, and such a meaning would be left to be deduced from the context. Arimonda nouns are marked for six cases: absolutive, agentive, genitive, ablative, associative and oblique. Particles are attached to entire noun phrases, not to individual nouns. Case suffixes are attached to the noun phrase as a whole, while the actual noun remains unchanged. The form taken by the suffix depends on the final sound of the word to which the suffix is attached.
-  - **Absolutive case**: The unmarked form of the noun, which may be used as the subject of an intransitive verb, the object of a transitive verb or the experiencer of an emotion.
-  - **Genitive case**: Marks possession and is often translated as "of". The form of the genitive suffix depends on the last sound of the noun: if the last sound is a vowel or འ་ ('a) then the suffix is འི་ ('i); if the last sound is ག་ (-g) or ང་ (-ng) then the suffix is གི་ (gi); if the last sound is ད་ (-d), བ་ (-b), ས་ (-s) or one of the secondary sound suffixes then the genitive suffix is ཀྱི་ (kyi); if the last sound is ན་ (-n), མ་ (-m), ར་ (-r) or ལ་ (-l) then the suffix is གྱི་ (gyi). The genitive is also used to form relative clauses. Here, the genitive suffix is attached to the verb and is translated as "that" or "who".
-  - **Agentive case**: Formally the agentive (or ergative) case is built upon the genitive by adding ས་ (-s) to the latter; consequently: if the last sound is a vowel or འ་ ('a) then the suffix is ས་ (-s); if the last sound is ག་ (-g) or ང་ (-ng) then the suffix is གིས་ (gis); if the last sound is ད་ (-d), བ་ (-b), ས་ (-s) or one of the secondary sound suffixes then the genitive suffix is ཀྱིས་ (kyis); if the last sound is ན་ (-n), མ་ (-m), ར་ (-r) or ལ་ (-l) then the suffix is གྱིས་ (gyis). The agentive is used for ergative and instrumental functions. The ergative function occurs with the subject, agent or causer of transitive verbs, the agent of "mental" and "verbal" actions and the perceiver of a sensation.
-  - **Ablative case**: Always suffixed with ནས་ (nas). It marks direction away from the noun. Like the agentive case, the ablative can also take the ergative role marking the agent of an action.
-  - **Associative case**: Marked by the suffix དང་ (dang), which may be translated as "and" but also as "with", "against" or have no translation at all. When speaking, after the associative suffix is used, a pause is inserted. The associative suffix cannot combine with other case or plural markers on the same noun or noun phrase.
-  - **Oblique case**: The oblique suffix fulfills the functions of both the dative and locative cases. The dative case marks the indirect object of an action and can be translated as "to". The locative case marks place, with or without movement, or time, and can be translated as "on", "in", "at" or "to". There are two varieties of the suffix, one of which is dependent on the final sound of the noun and one that is not. The form –ར་ -r is found only after vowels and འ་ 'a whereas –ལ་ -la can be found after all sounds including vowels and <'a>. The <-r> form is rarely used to mark the dative with monosyllabic words except the personal pronouns and demonstrative and interrogative adjectives.
+   - **Absolutive case**: The unmarked form of the noun, which may be used as the subject of an intransitive verb, the object of a transitive verb or the experiencer of an emotion.
+   - **Genitive case**: Marks possession and is often translated as "of". The form of the genitive suffix depends on the last sound of the noun: if the last sound is a vowel or འ་ ('a) then the suffix is འི་ ('i); if the last sound is ག་ (-g) or ང་ (-ng) then the suffix is གི་ (gi); if the last sound is ད་ (-d), བ་ (-b), ས་ (-s) or one of the secondary sound suffixes then the genitive suffix is ཀྱི་ (kyi); if the last sound is ན་ (-n), མ་ (-m), ར་ (-r) or ལ་ (-l) then the suffix is གྱི་ (gyi). The genitive is also used to form relative clauses. Here, the genitive suffix is attached to the verb and is translated as "that" or "who".
+   - **Agentive case**: Formally the agentive (or ergative) case is built upon the genitive by adding ས་ (-s) to the latter; consequently: if the last sound is a vowel or འ་ ('a) then the suffix is ས་ (-s); if the last sound is ག་ (-g) or ང་ (-ng) then the suffix is གིས་ (gis); if the last sound is ད་ (-d), བ་ (-b), ས་ (-s) or one of the secondary sound suffixes then the genitive suffix is ཀྱིས་ (kyis); if the last sound is ན་ (-n), མ་ (-m), ར་ (-r) or ལ་ (-l) then the suffix is གྱིས་ (gyis). The agentive is used for ergative and instrumental functions. The ergative function occurs with the subject, agent or causer of transitive verbs, the agent of "mental" and "verbal" actions and the perceiver of a sensation.
+   - **Ablative case**: Always suffixed with ནས་ (nas). It marks direction away from the noun. Like the agentive case, the ablative can also take the ergative role marking the agent of an action.
+   - **Associative case**: Marked by the suffix དང་ (dang), which may be translated as "and" but also as "with", "against" or have no translation at all. When speaking, after the associative suffix is used, a pause is inserted. The associative suffix cannot combine with other case or plural markers on the same noun or noun phrase.
+   - **Oblique case**: The oblique suffix fulfills the functions of both the dative and locative cases. The dative case marks the indirect object of an action and can be translated as "to". The locative case marks place, with or without movement, or time, and can be translated as "on", "in", "at" or "to". There are two varieties of the suffix, one of which is dependent on the final sound of the noun and one that is not. The form –ར་ -r is found only after vowels and འ་ 'a whereas –ལ་ -la can be found after all sounds including vowels and <'a>. The <-r> form is rarely used to mark the dative with monosyllabic words except the personal pronouns and demonstrative and interrogative adjectives.
 - Pronouns have between one and three registers and three numbers: singular, dual and plural.
 
 | Person | Register | Gender | singular | dual | plural |
@@ -303,22 +303,22 @@
 - མཆིན་པ་ — liver
 - སློབ་མ — disciple
 - ཨ་མ་ — mother
-  - ཨ་མ་ལགས་ — mother (polite; honorific)
+   - ཨ་མ་ལགས་ — mother (polite; honorific)
 - ཨ་པ་ — father
-  - པ་ལགས་ — father (polite; honorific)
-- རླུང - air, wind
+   - པ་ལགས་ — father (polite; honorific)
+- རླུང  - air, wind
 - ཆུ — water
 - ས་གཞི། — land, earth
 - མེ — fire
 - འབྲོག་པ — nomad
-  - འབྲོག་མོ — female nomad
+   - འབྲོག་མོ — female nomad
 - དགེ་ཚུལ་ — acolyte
 - ཚོ་པ་ — tribe
 - རྒྱལ་ཁམས — kingdom, empire
 - རྒྱལ་ཁབ — country, nation
 - བླ་མ — lama, guru
 - གྲྭ་པ — monk
-  - ཨ་ནི — female monk; nun; aunt
+   - ཨ་ནི — female monk; nun; aunt
 - རྒན་པ — old; older; elder
 - དབྱངས་ཅན — female given name; singer; goddess of learning
 - དབྱངས — melodiousness; voice; melody; tone; vowel
@@ -451,20 +451,20 @@
 ### Erahinta
 - Erahinta is the largest branch of the Erahitic languages, which are a branch of the Erahi-Arimonda family. Most Erahinta varieties have four lexical tones, alongside unstressed syllables commonly described as having a neutral tone.
 - Contrary to popular belief, Erahinta is not a single language, but rather a group of closely related languages and dialects, and despite their close relation, most of them are mutually unintelligible. Historically, the Earth Kingdom has considered all of them as dialects of the same language, but the scholar consensus is that they actually classify as separate languages.
-  - Middle Erahinta is widely considered as the last common ancestor of all varieties.
+   - Middle Erahinta is widely considered as the last common ancestor of all varieties.
 
 #### Evolution Process
 - **Proto-Erahi-Arimonda to Proto-Erahi** (8040 BG — 6520 BG): Sesquisyllabic presyllables lose their schwa (*Cə-CVC > *CCVC), packing initial prefixes and root consonants into tight clusters (*s-k-, *m-t-, *r-p-, *l-k-). Clusters of *s- plus voiceless stop begin generating aspirated stops (*s-p- > *pʰ-, *s-t- > *tʰ-, *s-k- > *kʰ-), establishing a three-way laryngeal contrast (*p, *pʰ, *b). Final stops become unreleased (*-p̚, *-t̚, *-k̚), and complex codas simplify (*-ks > *-h, *-ts > *-h, *-ps > *-ts > *-h). Intervocalic and prefix-conditioned *d lateralizes to *l in core stems (shifting Ancestral Tongue *ʔed- "eat" to *mə-lət, which later velarizes its coda to *mə-lək). All verbal person and number agreement disappears. The old Ancestral Tongue proclitics (*mi=, *ti=) vanish, leaving uninflected independent pronouns (*ŋa 1SG, *na 2SG). Derivational morphology narrows to prefixes (*s-, *m-, *N-, *k-, *t-) and two productive outer suffixes: *-s (exoactive, perfective, and nominalizing, combining old PB *-s and converb *-tə) and *-ʔ (stative, vocative, and diminutive, generalized from PB laryngeal codas). Serial verb constructions reanalyze the first transitive verb (carrying the object) as a preverbal coverb or preposition (the ancestor of 以 and 把). Full noun-phrase objects lock into postverbal SVO position, while archaic SOV order survives only as a syntactic fossil when pronominal objects appear in negated or interrogative clauses (Neg + Pronoun + Verb). Split-ergativity collapses into nominative-accusative alignment, leaving residual active-stative semantics in *m- (stative) versus *s- (causative) verb pairs.
 - **Proto-Erahi to Old Erahinta** (6520 BG — 5000 BG): Spoken during the Hao dynasty. Consolidates into an atonal, monosyllabic canon *(C)(C)(r)V(C)(s/ʔ). Every syllable belongs to either Type A (pharyngealized onset *Cˤ-, descended directly from Ancestral Tongue -ATR harmony and uvular/pharyngeal backing) or Type B (plain onset *C-, descended from Ancestral Tongue +ATR harmony). Preserves the six-vowel inventory (*i, *u, *e, *o, *a, *ə) inherited from Ancestral Tongue. Final *-ʔ and *-s (> *-h) remain segmental consonants rather than pitch contours; they will only trigger Middle Chinese tonogenesis (rising and departing tones) centuries later after dropping out. Monosyllabic root-and-affix derivation reaches peak lexicalization: Causative *s- versus stative *m-: *s-lək "feed" vs. *mə-lək "eat" (both from Ancestral Tongue *ʔed-). Intransitive nasal *N-: *N-kˤrak "be broken" vs. *kˤrak "break". Exoactive/nominalizing *-s: *m-tək-s "be seen" vs. *tək "see"; *tsʰək-s "measure (noun)" vs. *tsʰək "measure (verb)". Analytical SVO syntax dominates across main and subordinate clauses. Serial verbs grammaticalize into prepositions (于, 以) and aspectual auxiliaries, while Ancestral Tongue demonstratives (*ta, *sa) erode into sentence-final modal particles (*jə, *hə). Optional mensural nouns (個, 枚) crystallize between numerals and transnumeral nouns, initiating the modern Erahinta numeral classifier system.
 - **Old Erahinta to Middle Erahinta** (5000 BG — 2500 BG): Between the Hao dynasty and the Hou-Ting transition, Old Erahinta underwent a sweeping structural shift that eliminated consonant clusters and gave birth to lexical tone. Unstressed minor syllables fused entirely with the root initial. Clusters containing medial *-r- merged into retroflex stops and affricates, while front vowels and palatal glides triggered palatalization. The Ancestral Tongue's syllable-final glottal stop (*-ʔ) and perfective/nominalizing suffix (*-s, which weakened to *-h) had survived into Old Erahinta as segmental consonants. As speakers dropped final *-ʔ, the accompanying glottal tension raised the pitch at the end of the syllable, producing the Rising tone (shǎngshēng). When final *-s/*-h eroded away, its breathy release lowered pitch at the syllable's end, creating the Departing tone (qùshēng). Syllables ending in plain vowels or nasals (*-m, *-n, *-ŋ) defaulted to the Level tone (píngshēng), while syllables ending in oral stops (*-p, *-t, *-k) formed the checked Entering tone (rùshēng).
 - Now, we get to the point where the family diverges into multiple branches, all having Middle Erahinta as their last common ancestor, with the exception of Jingyian and Yokoyan, that descend from Old Erahinta instead.
-  - **Middle Erahinta to Modern Erahinta** (2500 BG — 1440 BG): From the Hou-Ting dynasty onwards, northern dialects experienced rapid phonological leveling that produced Modern Standard Erahinta. Ancestral Tongue's voiced obstruents (*b, *d, *g, *dz) had survived intact into Middle Erahinta, naturally depressing the pitch of following vowels. When northern dialects devoiced all voiced obstruents, that pitch difference became phonemic: the Level tone split into high-level yīnpíng (from voiceless initials) and rising yángpíng (from voiced initials). Voiced obstruents in the Rising tone shifted into the Departing tone, yielding Erahinta's four-tone system. Final -p, -t, -k disappeared completely, scattering Entering tone words across the remaining tones. Final -m merged into -n, leaving Erahinta with only two permissible syllable codas (-n and -ŋ). Later, velars (k, kʰ, x) and alveolar sibilants (ts, tsʰ, s) palatalized before high front vowels (i, y), creating the modern alveolo-palatal series (j, q, x in Pinyin). Losing prefixes, clusters, and stop codas generated massive homophony. To keep words distinct, Erahinta paired monosyllabic roots into disyllabic compounds. With Ancestral Tongue's case suffixes and verbal affixes gone, grammar relied on word order and grammaticalized serial verbs: Ancestral Tongue's serial verb constructions evolved into aspect markers like -le (from a verb meaning "to finish") and object-fronting coverbs like bǎ ("to grasp"), while optional Ancestral Tongue mensural nouns solidified into obligatory numeral classifiers.
-  - **Middle Erahinta to Gaolinguese** (5000 BG — 3600 BG): Following the southward migrations of Erahitic speakers, Gaoling dialects diverged from northern Erahinta varieties along two defining lines: tonal splitting and coda conservatism. In Middle Erahinta, initial stops and fricatives still contrasted voiced (*b, *d, *g, *z) against voiceless (*p, *t, *k, *s). When Gaolinguese devoiced its initial obstruents, voiced initials merged with voiceless ones (typically becoming aspirated in the level tone and unaspirated elsewhere). Because voiced consonants naturally lower vocal fold vibration, syllables that once began with a voiced consonant split into a lower pitch register (Yang), while historically voiceless initials remained in the upper register (Yin). This split doubled Middle Erahinta's four tonal categories into Gaolinguese's classic six contour tones (plus three checked tones on -p, -t, -k syllables). While Erahinta deleted all final stops (-p, -t, -k) and merged -m into -n, Gaolinguese kept all six Ancestral Tongue coda consonants intact (-p, -t, -k, -m, -n, -ŋ). A Gaolinguese speaker saying 三 or 食 still pronounces the exact bilabial nasal or velar stop coda that closed the syllable four thousand years earlier. Ancestral Tongue's serial verb constructions completed their transformation into Gaolinguese's post-verbal aspect suffixes. Verbs meaning "finish," "pass," and "arrive" attached directly after main verbs to mark completion and experience, producing modern forms like 食咗 and 去過.
-  - **Old Erahinta to Old Jingyian** (5000 BG — 3000 BG): Cut off from the northern plains before Middle Erahinta innovations took hold, Old Jingyian underwent tonogenesis directly from Old Erahinta laryngeal and suffixal codas. Open syllables and plain sonorant codas (*-m, *-n, *-ŋ, *-r) yielded the Ping (Level) tone. Ancestral Tongue's syllable-final glottal stop (*-ʔ) creaked the preceding vowel and dropped, producing the Shang (Rising) tone. Ancestral Tongue's final *-h and perfective/causative *-s suffix merged into post-coda *-s > *-h, creating the Qu (Departing) tone. Syllables ending in voiceless stops (*-p, *-t, *-k) formed the checked Ru (Entering) tone. Ancestral Tongue's voicing contrast in initial obstruents (*b, *d, *g vs. *p, *t, *k) split all four tones into a high Yin register (voiceless initials) and a low Yang register (voiced initials), establishing an eight-tone system before voiced stops devoiced. Unlike Mandarin, Old Jingyian resisted dentilabialization (keeping Ancestral Tongue bilabials *p, *b intact before rounded vowels instead of shifting them to f-) and resisted velar palatalization (keeping *k, *g as velars before front vowels). Where Old Erahinta retained a unstressed prefix from Ancestral Tongue (*m- or *s-), the following root initial weakened intervocalically into Old Jingyian's characteristic softened stops (*-p, *-t, *-k), which later lenited to fricatives, liquids, or zero in Modern Jingyian.
-    - **Old Jingyian to Modern Jingyian** (3000 BG — 840 BG): Old Jingyian developed three radical phonological processes that define Modern Jingyian today: Lingering laryngeal tension from Ancestral Tongue *-h/*-s and glottalized codas caused vowels to split by tone. Under high, unconstricted tones (Yin Ping, Yang Ping, Yin Shang), close vowels (i, u, y) remained high. Under glottalized or contour tones (Yin Qu, Yang Qu, Yin Ru), they lowered into diphthongs (ei, ou, øy), while mid vowels (e, o, ø) opened to (a, ɔ, œ). Inside compound words and phrases, non-initial syllables undergo systematic intervocalic lenition: labial stops (p, pʰ) soften to [β], alveolar stops and sibilants (t, tʰ, s, ts, tsʰ) soften to [l] or [ʒ], and velars (k, kʰ, h) soften to [ɣ] or drop completely. Ancestral Tongue's varied coda consonants (*-m, *-n, *-ŋ, *-p, *-t, *-k, *-r) collapsed entirely into two segments in Modern Jingyian: all nasals merged into -ŋ, and all oral stops merged into a single glottal stop -ʔ, returning the syllable coda full circle to Ancestral Tongue's glottal stop.
-  - **Old Erahinta to Old Yokoyan** (5000 BG — 4400 BG): Old Yokoyan retained Old Erahinta bilabial stops (*p, *pʰ, *b) before rounded vowels where northern dialects later shifted them to labiodental f- (keeping *bher- > OC *bək as an oral bilabial stop rather than Erahinta f-). Similarly, it kept alveolar stops (*t, *tʰ, *d) intact where Middle Erahinta palatalized them into retroflexes. Where an old Ancestral Tongue/Old Erahinta prefix (*Cə-) had once stood before a root stop, Old Yokoyan developed a distinct series of lenited or prenasalized stops (*-p, *-t, *-k, *-b, *-d, *-g), preserving the ghost of Ancestral Tongue's prefixal syllable structure long after the prefix vowel vanished. Syllable-final laryngeals dropped out and conditioned pitch contours on the preceding vowel: Open and nasal codas yielded the Level (Píng) tone. Final *-ʔ glottalized the vowel and produced the Rising (Shǎng) tone. Final *-s (< PB *-h / *-s) caused breathy voice and pitch drop, creating the Departing (Qù) tone. Final stops (*-p, *-t, *-k) formed the checked Entering (Rù) tone. Old Yokoyan retained core Old Erahinta and Ancestral Tongue vocabulary that northern dialects replaced, including lâng ('person', < *nəŋ), tiāⁿ ('wok/cauldron'), kōaⁿ ('cold'), and chhù ('house'). Mensural nouns became mandatory numeral classifiers between numbers and nouns.
-    - **Old Yokoyan to Modern Yokoyan** (4400 BG — present): Voiced initial obstruents (*b, *d, *g, *dz) devoiced, splitting each of Old Yokoyan's four tones into a high Yin register (from voiceless initials) and a low Yang register (from voiced initials). Yokoyan developed an intricate system of circular tone sandhi in which every non-final syllable in a phonological phrase shifts its tone according to a fixed chain, preserving the final syllable in its citation tone. This prosodic grouping mirrors Ancestral Tongue's multi-syllabic word phrasing at a tonal level. Old nasal codas (*-m, *-n, *-ŋ) frequently eroded into contrastive nasalized vowels (ã, ẽ, ĩ, õ, uã), while plain voiced nasal initials (*m-, *n-, *ŋ-) denasalized into voiced oral stops (b-, l-/d-, g-) whenever followed by an oral vowel. Unlike Erahinta, which lost all stop codas, Yokoyan kept unreleased final -p, -t, -k as well as a glottal stop coda -ʔ (which often directly continues Ancestral Tongue/Old Erahinta final *-ʔ or reduced stop codas). Waves of Hao and Hou-Ting dynasty Middle Erahinta prestige readings layered over native Old Yokoyan words, creating systematic doublets where the colloquial layer reflects the direct Ancestral Tongue/Old Erahinta descent and the literary layer reflects medieval northern loans. With zero inflectional affixes left, Yokoyan relies on disyllabic compounding, triplication of stative verbs/adjectives for vivid intensity (e.g., âng-âng-âng 'bright crimson'), and productive derivational suffixes such as the diminutive/nominalizer -á (derived from Old Erahinta *ʔjaʔ 'child', functionally replacing Ancestral Tongue's lost singulative *-tɬ). Yokoyan rebuilt its personal pronouns from Old Erahinta/Ancestral Tongue roots (góa 'I' < *ŋa; lí / lú 'you' < *nəʔ; i 'he/she/it' < *ʔjə), adding -n (< lâng 'person') for plurals. Notably, Yokoyan restored an inclusive vs. exclusive first-person plural contrast (lán 'we inclusive' vs. gún / góan 'we exclusive'), recapitulating Ancestral Tongue's original *na vs. *man distinction. Modern Yokoyan is strictly SVO, but marks fronted definite objects using the preverbal coverb kā (共, 'with/to', parallel to Erahinta bǎ), reintroducing an SOV surface order for affected patients. Ancestral Tongue's serial verb chains live on as postverbal directional and phase complements (-khì 'go/away', -lâi 'come/toward', -liáu 'finish/completive', -tio̍h 'hit/attain') and the passive/causative marker hō͘ (予, 'give').
-  - **Middle Erahinta to Omashuan** (5000 BG — 2600 BG): Unlike Erahinta, which devoiced all Middle Erahinta voiced obstruents (*b > p/pʰ), Omashuanpreserved the original Ancestral Tongue/Middle Erahinta three-way split (*p vs. *pʰ vs. *b). In modern Omashuan, voiced stops and fricatives (/b, d, g, v, z, dz, ɦ/) are pronounced with breathy or slack voice utterance-initially and modal voicing between vowels. All three Middle Erahinta oral stop codas (*-p, *-t, *-k) neutralized into a single glottal stop (-ʔ), preserving the checked Rù syllable structure that Erahinta lost entirely. Final nasals (*-m, *-n, *-ŋ) merged into velar -ŋ or dropped after nasalizing and fronting the preceding vowel (turning Middle Erahinta *an into Omashuan /ø/ or /ẽ/). Lost codas and medial glides triggered widespread vowel splitting, expanding the six-vowel Ancestral Tongue system into over a dozen Omashuan monophthongs, including front rounded /y/ and /ø/. Omashuan collapsed the eight Middle Erahinta tone categories into five isolated citation tones, then subordinated syllable tones to phonological words. Inside compounds and phrases, the tone of the initial syllable spreads rightward across all subsequent syllables, turning lexical tone into a word-level pitch-accent system. All remnants of Ancestral Tongue root ablaut, split-ergative case suffixes, and preverbal pronominal clitics vanished. Grammatical roles rely strictly on SVO order, disyllabic compounding, and analytic function words. The Ancestral Tongue serial-verb mechanism survived in new grammaticalized forms: postverbal ləʔ (了) for perfective aspect, ku (过) for experiential aspect, preverbal nɔ (拿) for object fronting (performing the role of Erahinta bǎ), and pəʔ (拨) for passive and dative marking. Ancestral Tongue's transnumeral nouns and optional unit nouns crystallized into an obligatory numeral classifier system anchored by the general classifier kəʔ (个). In the pronominal system, Ancestral Tongue 1SG ergative *ŋa survived directly as Omashuan ŋu (我, retaining the initial velar nasal that Erahinta lost in wǒ), while 2SG was replaced by the polite noun nɔŋ (侬, originally "person") and 3SG by the distal demonstrative ɦi (伊).
+   - **Middle Erahinta to Modern Erahinta** (2500 BG — 1440 BG): From the Hou-Ting dynasty onwards, northern dialects experienced rapid phonological leveling that produced Modern Standard Erahinta. Ancestral Tongue's voiced obstruents (*b, *d, *g, *dz) had survived intact into Middle Erahinta, naturally depressing the pitch of following vowels. When northern dialects devoiced all voiced obstruents, that pitch difference became phonemic: the Level tone split into high-level yīnpíng (from voiceless initials) and rising yángpíng (from voiced initials). Voiced obstruents in the Rising tone shifted into the Departing tone, yielding Erahinta's four-tone system. Final -p, -t, -k disappeared completely, scattering Entering tone words across the remaining tones. Final -m merged into -n, leaving Erahinta with only two permissible syllable codas (-n and -ŋ). Later, velars (k, kʰ, x) and alveolar sibilants (ts, tsʰ, s) palatalized before high front vowels (i, y), creating the modern alveolo-palatal series (j, q, x in Pinyin). Losing prefixes, clusters, and stop codas generated massive homophony. To keep words distinct, Erahinta paired monosyllabic roots into disyllabic compounds. With Ancestral Tongue's case suffixes and verbal affixes gone, grammar relied on word order and grammaticalized serial verbs: Ancestral Tongue's serial verb constructions evolved into aspect markers like -le (from a verb meaning "to finish") and object-fronting coverbs like bǎ ("to grasp"), while optional Ancestral Tongue mensural nouns solidified into obligatory numeral classifiers.
+   - **Middle Erahinta to Gaolinguese** (5000 BG — 3600 BG): Following the southward migrations of Erahitic speakers, Gaoling dialects diverged from northern Erahinta varieties along two defining lines: tonal splitting and coda conservatism. In Middle Erahinta, initial stops and fricatives still contrasted voiced (*b, *d, *g, *z) against voiceless (*p, *t, *k, *s). When Gaolinguese devoiced its initial obstruents, voiced initials merged with voiceless ones (typically becoming aspirated in the level tone and unaspirated elsewhere). Because voiced consonants naturally lower vocal fold vibration, syllables that once began with a voiced consonant split into a lower pitch register (Yang), while historically voiceless initials remained in the upper register (Yin). This split doubled Middle Erahinta's four tonal categories into Gaolinguese's classic six contour tones (plus three checked tones on -p, -t, -k syllables). While Erahinta deleted all final stops (-p, -t, -k) and merged -m into -n, Gaolinguese kept all six Ancestral Tongue coda consonants intact (-p, -t, -k, -m, -n, -ŋ). A Gaolinguese speaker saying 三 or 食 still pronounces the exact bilabial nasal or velar stop coda that closed the syllable four thousand years earlier. Ancestral Tongue's serial verb constructions completed their transformation into Gaolinguese's post-verbal aspect suffixes. Verbs meaning "finish," "pass," and "arrive" attached directly after main verbs to mark completion and experience, producing modern forms like 食咗 and 去過.
+   - **Old Erahinta to Old Jingyian** (5000 BG — 3000 BG): Cut off from the northern plains before Middle Erahinta innovations took hold, Old Jingyian underwent tonogenesis directly from Old Erahinta laryngeal and suffixal codas. Open syllables and plain sonorant codas (*-m, *-n, *-ŋ, *-r) yielded the Ping (Level) tone. Ancestral Tongue's syllable-final glottal stop (*-ʔ) creaked the preceding vowel and dropped, producing the Shang (Rising) tone. Ancestral Tongue's final *-h and perfective/causative *-s suffix merged into post-coda *-s > *-h, creating the Qu (Departing) tone. Syllables ending in voiceless stops (*-p, *-t, *-k) formed the checked Ru (Entering) tone. Ancestral Tongue's voicing contrast in initial obstruents (*b, *d, *g vs. *p, *t, *k) split all four tones into a high Yin register (voiceless initials) and a low Yang register (voiced initials), establishing an eight-tone system before voiced stops devoiced. Unlike Mandarin, Old Jingyian resisted dentilabialization (keeping Ancestral Tongue bilabials *p, *b intact before rounded vowels instead of shifting them to f-) and resisted velar palatalization (keeping *k, *g as velars before front vowels). Where Old Erahinta retained a unstressed prefix from Ancestral Tongue (*m- or *s-), the following root initial weakened intervocalically into Old Jingyian's characteristic softened stops (*-p, *-t, *-k), which later lenited to fricatives, liquids, or zero in Modern Jingyian.
+     - **Old Jingyian to Modern Jingyian** (3000 BG — 840 BG): Old Jingyian developed three radical phonological processes that define Modern Jingyian today: Lingering laryngeal tension from Ancestral Tongue *-h/*-s and glottalized codas caused vowels to split by tone. Under high, unconstricted tones (Yin Ping, Yang Ping, Yin Shang), close vowels (i, u, y) remained high. Under glottalized or contour tones (Yin Qu, Yang Qu, Yin Ru), they lowered into diphthongs (ei, ou, øy), while mid vowels (e, o, ø) opened to (a, ɔ, œ). Inside compound words and phrases, non-initial syllables undergo systematic intervocalic lenition: labial stops (p, pʰ) soften to [β], alveolar stops and sibilants (t, tʰ, s, ts, tsʰ) soften to [l] or [ʒ], and velars (k, kʰ, h) soften to [ɣ] or drop completely. Ancestral Tongue's varied coda consonants (*-m, *-n, *-ŋ, *-p, *-t, *-k, *-r) collapsed entirely into two segments in Modern Jingyian: all nasals merged into -ŋ, and all oral stops merged into a single glottal stop -ʔ, returning the syllable coda full circle to Ancestral Tongue's glottal stop.
+   - **Old Erahinta to Old Yokoyan** (5000 BG — 4400 BG): Old Yokoyan retained Old Erahinta bilabial stops (*p, *pʰ, *b) before rounded vowels where northern dialects later shifted them to labiodental f- (keeping *bher- > OC *bək as an oral bilabial stop rather than Erahinta f-). Similarly, it kept alveolar stops (*t, *tʰ, *d) intact where Middle Erahinta palatalized them into retroflexes. Where an old Ancestral Tongue/Old Erahinta prefix (*Cə-) had once stood before a root stop, Old Yokoyan developed a distinct series of lenited or prenasalized stops (*-p, *-t, *-k, *-b, *-d, *-g), preserving the ghost of Ancestral Tongue's prefixal syllable structure long after the prefix vowel vanished. Syllable-final laryngeals dropped out and conditioned pitch contours on the preceding vowel: Open and nasal codas yielded the Level (Píng) tone. Final *-ʔ glottalized the vowel and produced the Rising (Shǎng) tone. Final *-s (< PB *-h / *-s) caused breathy voice and pitch drop, creating the Departing (Qù) tone. Final stops (*-p, *-t, *-k) formed the checked Entering (Rù) tone. Old Yokoyan retained core Old Erahinta and Ancestral Tongue vocabulary that northern dialects replaced, including lâng ('person', < *nəŋ), tiāⁿ ('wok/cauldron'), kōaⁿ ('cold'), and chhù ('house'). Mensural nouns became mandatory numeral classifiers between numbers and nouns.
+     - **Old Yokoyan to Modern Yokoyan** (4400 BG — present): Voiced initial obstruents (*b, *d, *g, *dz) devoiced, splitting each of Old Yokoyan's four tones into a high Yin register (from voiceless initials) and a low Yang register (from voiced initials). Yokoyan developed an intricate system of circular tone sandhi in which every non-final syllable in a phonological phrase shifts its tone according to a fixed chain, preserving the final syllable in its citation tone. This prosodic grouping mirrors Ancestral Tongue's multi-syllabic word phrasing at a tonal level. Old nasal codas (*-m, *-n, *-ŋ) frequently eroded into contrastive nasalized vowels (ã, ẽ, ĩ, õ, uã), while plain voiced nasal initials (*m-, *n-, *ŋ-) denasalized into voiced oral stops (b-, l-/d-, g-) whenever followed by an oral vowel. Unlike Erahinta, which lost all stop codas, Yokoyan kept unreleased final -p, -t, -k as well as a glottal stop coda -ʔ (which often directly continues Ancestral Tongue/Old Erahinta final *-ʔ or reduced stop codas). Waves of Hao and Hou-Ting dynasty Middle Erahinta prestige readings layered over native Old Yokoyan words, creating systematic doublets where the colloquial layer reflects the direct Ancestral Tongue/Old Erahinta descent and the literary layer reflects medieval northern loans. With zero inflectional affixes left, Yokoyan relies on disyllabic compounding, triplication of stative verbs/adjectives for vivid intensity (e.g., âng-âng-âng 'bright crimson'), and productive derivational suffixes such as the diminutive/nominalizer -á (derived from Old Erahinta *ʔjaʔ 'child', functionally replacing Ancestral Tongue's lost singulative *-tɬ). Yokoyan rebuilt its personal pronouns from Old Erahinta/Ancestral Tongue roots (góa 'I' < *ŋa; lí / lú 'you' < *nəʔ; i 'he/she/it' < *ʔjə), adding -n (< lâng 'person') for plurals. Notably, Yokoyan restored an inclusive vs. exclusive first-person plural contrast (lán 'we inclusive' vs. gún / góan 'we exclusive'), recapitulating Ancestral Tongue's original *na vs. *man distinction. Modern Yokoyan is strictly SVO, but marks fronted definite objects using the preverbal coverb kā (共, 'with/to', parallel to Erahinta bǎ), reintroducing an SOV surface order for affected patients. Ancestral Tongue's serial verb chains live on as postverbal directional and phase complements (-khì 'go/away', -lâi 'come/toward', -liáu 'finish/completive', -tio̍h 'hit/attain') and the passive/causative marker hō͘ (予, 'give').
+   - **Middle Erahinta to Omashuan** (5000 BG — 2600 BG): Unlike Erahinta, which devoiced all Middle Erahinta voiced obstruents (*b > p/pʰ), Omashuanpreserved the original Ancestral Tongue/Middle Erahinta three-way split (*p vs. *pʰ vs. *b). In modern Omashuan, voiced stops and fricatives (/b, d, g, v, z, dz, ɦ/) are pronounced with breathy or slack voice utterance-initially and modal voicing between vowels. All three Middle Erahinta oral stop codas (*-p, *-t, *-k) neutralized into a single glottal stop (-ʔ), preserving the checked Rù syllable structure that Erahinta lost entirely. Final nasals (*-m, *-n, *-ŋ) merged into velar -ŋ or dropped after nasalizing and fronting the preceding vowel (turning Middle Erahinta *an into Omashuan /ø/ or /ẽ/). Lost codas and medial glides triggered widespread vowel splitting, expanding the six-vowel Ancestral Tongue system into over a dozen Omashuan monophthongs, including front rounded /y/ and /ø/. Omashuan collapsed the eight Middle Erahinta tone categories into five isolated citation tones, then subordinated syllable tones to phonological words. Inside compounds and phrases, the tone of the initial syllable spreads rightward across all subsequent syllables, turning lexical tone into a word-level pitch-accent system. All remnants of Ancestral Tongue root ablaut, split-ergative case suffixes, and preverbal pronominal clitics vanished. Grammatical roles rely strictly on SVO order, disyllabic compounding, and analytic function words. The Ancestral Tongue serial-verb mechanism survived in new grammaticalized forms: postverbal ləʔ (了) for perfective aspect, ku (过) for experiential aspect, preverbal nɔ (拿) for object fronting (performing the role of Erahinta bǎ), and pəʔ (拨) for passive and dative marking. Ancestral Tongue's transnumeral nouns and optional unit nouns crystallized into an obligatory numeral classifier system anchored by the general classifier kəʔ (个). In the pronominal system, Ancestral Tongue 1SG ergative *ŋa survived directly as Omashuan ŋu (我, retaining the initial velar nasal that Erahinta lost in wǒ), while 2SG was replaced by the polite noun nɔŋ (侬, originally "person") and 3SG by the distal demonstrative ɦi (伊).
 
 #### Phonology
 - The phonology of Standard Erahinta has historically derived from the Ba Sing Se dialect. However, pronunciation varies widely among speakers, who may introduce elements of their local varieties. Television and radio announcers are chosen for their ability to affect a standard accent. The sound system has not only segments—i.e. vowels and consonants—but also tones, and each syllable has one. In addition to the four main tones, there is a neutral tone that appears on weak syllables.
@@ -496,1156 +496,1387 @@ Person | Singular | | Plural | |
   - Gaolinguese: ze2 /t͡sɛː³⁵/
   - Jingyian: ciā /t͡sia³³/
   - Omashuan: tse5 /t͡sᴇ³⁴/
+  - Yokoyan: che /t͡se⁴⁴/
 - 那 — that
   - Erahinta: nà /na⁵¹/
   - Gaolinguese: naa5 /naː¹³/
   - Jingyian: nā /na³³/
   - Omashuan: na6 /na²³/
+  - Yokoyan: he /he⁴⁴/
 - 這裡 — here
   - Erahinta: zhèlǐ /ʈʂɤ⁵¹ li²¹⁴/
   - Gaolinguese: ze2 leoi5 /t͡sɛː³⁵ lɵy¹³/
   - Jingyian: ciā-diē /t͡sia³³ lie³³/
   - Omashuan: tse5-li6 /t͡sᴇ³³ li⁴⁴/
+  - Yokoyan: chia /t͡ɕia⁴⁴/
 - 那裡 — there
   - Erahinta: nàlǐ /na⁵¹ li²¹⁴/
   - Gaolinguese: naa5 leoi5 /naː¹³ lɵy¹³/
   - Jingyian: nā-diē /na³³ lie³³/
   - Omashuan: na6-li6 /na²² li⁴⁴/
+  - Yokoyan: hia /hia⁴⁴/
 - 誰 — who
   - Erahinta: shéi /ʂei³⁵/
   - Gaolinguese: seoi4 /sɵy²¹/
   - Jingyian: sùi /suoi⁵³/
   - Omashuan: zoe6 /zø²³/
+  - Yokoyan: siáng /ɕiaŋ²⁴/
 - 什麼 — what
   - Erahinta: shénme /ʂən³⁵ mə/
   - Gaolinguese: sam6 mo1 /sɐm²² mɔː⁵⁵/
   - Jingyian: sié-nó̤h /sie²¹ nɔʔ²⁴/
   - Omashuan: sa6-meq8 /sa²² məʔ⁴⁴/
+  - Yokoyan: siáⁿ-mih /ɕiã⁵³ miʔ³²/
 - 哪裡 — where
   - Erahinta: nǎlǐ /na²¹⁴ li²¹⁴/
   - Gaolinguese: naa5 leoi5 /naː¹³ lɵy¹³/
   - Jingyian: nā-diē /na³³ lie³³/
   - Omashuan: na6-li6 /na²² li⁴⁴/
+  - Yokoyan: tó-ūi /to⁵³ ui³³/
 - 何時 — when
   - Erahinta: héshí /xɤ³⁵ ʂɻ̩³⁵/
   - Gaolinguese: ho4 si4 /hɔː²¹ siː²¹/
   - Jingyian: hò̤-sì /hɔ⁵³ si⁵³/
   - Omashuan: ghu6-zy6 /ɦu²² zz̩⁴⁴/
+  - Yokoyan: tang-sî /taŋ⁴⁴ ɕi²⁴/
 - 如何 — how
   - Erahinta: rúhé /ʐu³⁵ xɤ³⁵/
   - Gaolinguese: jyu4 ho4 /jyː²¹ hɔː²¹/
   - Jingyian: ṳ̀-hò̤ /y⁵³ hɔ⁵³/
   - Omashuan: zy6-ghu6 /zz̩²² ɦu⁴⁴/
+  - Yokoyan: án-chóaⁿ /an⁵³ t͡suã⁵³/
 - 不 — not
   - Erahinta: bù /pu⁵¹/
   - Gaolinguese: bat1 /pɐt̚⁵/
   - Jingyian: bók /pouʔ²⁴/
   - Omashuan: peq7 /pəʔ⁵⁵/
+  - Yokoyan: m̄ /m̩³³/
 - 全部 — all
   - Erahinta: quánbù /t͡ɕʰyɛn³⁵ pu⁵¹/
   - Gaolinguese: cyun4 bou6 /t͡sʰyːn²¹ pou²²/
   - Jingyian: ciòng-buô /t͡sioŋ⁵³ puo²⁴²/
   - Omashuan: zie6-bu6 /ʑi²² bu⁴⁴/
+  - Yokoyan: choân-pō͘ /t͡suan²⁴ pɔ³³/
 - 多 — many
   - Erahinta: duō /tuo⁵⁵/
   - Gaolinguese: do1 /tɔː⁵⁵/
   - Jingyian: dŏ̤ /tɔ⁵⁵/
   - Omashuan: tu1 /tu⁵³/
+  - Yokoyan: chōe /t͡sue³³/
 - 一些 — some
   - Erahinta: yīxiē /i⁵⁵ ɕiɛ⁵⁵/
   - Gaolinguese: jat1 se1 /jɐt̚⁵ sɛː⁵⁵/
   - Jingyian: ék-siă /eiʔ²⁴ sia⁵⁵/
   - Omashuan: iq7-sia1 /iɪʔ⁵⁵ sia³³/
+  - Yokoyan: chi̍t-kóa /t͡ɕit̚⁴ kua⁵³/
 - 少 — few
   - Erahinta: shǎo /ʂɑu²¹⁴/
   - Gaolinguese: siu2 /siːu³⁵/
   - Jingyian: ciēu /t͡sieu³³/
   - Omashuan: sau5 /sɔ³⁴/
+  - Yokoyan: chió /t͡ɕio⁵³/
 - 其他 — other
   - Erahinta: qítā /t͡ɕʰi³⁵ tʰa⁵⁵/
   - Gaolinguese: kei4 taa1 /kʰei²¹ tʰaː⁵⁵/
   - Jingyian: gì-tă /ki⁵³ tʰa⁵⁵/
   - Omashuan: ji6-tha1 /dʑi²² tʰa⁴⁴/
+  - Yokoyan: kî-thaⁿ /ki²⁴ tʰã⁴⁴/
 - 一 — one
   - Erahinta: yī /i⁵⁵/
   - Gaolinguese: jat1 /jɐt̚⁵/
   - Jingyian: ék /eiʔ²⁴/
   - Omashuan: iq7 /iɪʔ⁵⁵/
+  - Yokoyan: it /it̚³²/
 - 二 — two
   - Erahinta: èr /ɑɻ⁵¹/
   - Gaolinguese: ji6 /jiː²²/
   - Jingyian: nê /nei²⁴²/
   - Omashuan: nyi6 /ȵi²³/
+  - Yokoyan: jī /d͡ʑi³³/
 - 三 — three
   - Erahinta: sān /san⁵⁵/
   - Gaolinguese: saam1 /saːm⁵⁵/
   - Jingyian: săng /saŋ⁵⁵/
   - Omashuan: sae1 /sɛ⁵³/
+  - Yokoyan: saⁿ /sã⁴⁴/
 - 四 — four
   - Erahinta: sì /sɻ̩⁵¹/
   - Gaolinguese: sei3 /sei³³/
   - Jingyian: sé /sei²¹³/
   - Omashuan: sy5 /sz̩³⁴/
+  - Yokoyan: sì /ɕi²¹/
 - 五 — five
   - Erahinta: wǔ /u²¹⁴/
   - Gaolinguese: ng5 /ŋ̍¹³/
   - Jingyian: ngū /ŋu³³/
   - Omashuan: ng6 /ŋ̍²³/
+  - Yokoyan: gō͘ /ɡɔ³³/
 - 大 — big
   - Erahinta: dà /ta⁵¹/
   - Gaolinguese: daai6 /taːi²²/
   - Jingyian: dâi /tai²⁴²/
   - Omashuan: du6 /du²³/
+  - Yokoyan: tōa /tua³³/
 - 長 — long
   - Erahinta: cháng /ʈʂʰɑŋ³⁵/
   - Gaolinguese: coeng4 /t͡sʰœːŋ²¹/
   - Jingyian: dòng /touŋ⁵³/
   - Omashuan: zan6 /zã²³/
+  - Yokoyan: tn̂g /tŋ̍²⁴/
 - 寬 — wide
   - Erahinta: kuān /kʰuan⁵⁵/
   - Gaolinguese: fun1 /fuːn⁵⁵/
   - Jingyian: kuăng /kʰuaŋ⁵⁵/
   - Omashuan: khoe1 /kʰuø⁵³/
+  - Yokoyan: khoah /kʰuaʔ³²/
 - 厚 — thick
   - Erahinta: hòu /xou⁵¹/
   - Gaolinguese: hau5 /hɐu¹³/
   - Jingyian: gâu /kau²⁴²/
   - Omashuan: gheu6 /ɦɤ²³/
+  - Yokoyan: kāu /kau³³/
 - 重 — heavy
   - Erahinta: zhòng /ʈʂʊŋ⁵¹/
   - Gaolinguese: cung5 /t͡sʰʊŋ¹³/
   - Jingyian: dâe̤ng /tøyŋ²⁴²/
   - Omashuan: zon6 /zoŋ²³/
+  - Yokoyan: tāng /taŋ³³/
 - 小 — small
   - Erahinta: xiǎo /ɕiɑu²¹⁴/
   - Gaolinguese: siu2 /siːu³⁵/
   - Jingyian: siēu /sieu³³/
   - Omashuan: siau5 /ɕiɔ³⁴/
+  - Yokoyan: sòe /sue²¹/
 - 短 — short
   - Erahinta: duǎn /tuan²¹⁴/
   - Gaolinguese: dyun2 /tyːn³⁵/
   - Jingyian: dōi /tɔi³³/
   - Omashuan: toe5 /tø³⁴/
+  - Yokoyan: té /te⁵³/
 - 窄 — narrow
   - Erahinta: zhǎi /ʈʂai²¹⁴/
   - Gaolinguese: zaak3 /t͡saːk̚³/
   - Jingyian: cáh /t͡saʔ²⁴/
   - Omashuan: tsaq7 /t͡saʔ⁵⁵/
+  - Yokoyan: oe̍h /ueʔ⁴/
 - 薄 — thin
   - Erahinta: báo /pɑu³⁵/
   - Gaolinguese: bok6 /pɔːk̚²/
   - Jingyian: bŏ̤h /pɔʔ⁵/
   - Omashuan: boq8 /boʔ¹²/
+  - Yokoyan: po̍h /poʔ⁴/
 - 女人 — woman
   - Erahinta: nǚrén /ny²¹⁴ ʐən³⁵/
   - Gaolinguese: neoi5 jan4 /nɵy¹³ jɐn²¹/
   - Jingyian: nū-nèng /ny³³ neiŋ⁵³/
   - Omashuan: nyu6-nyin6 /ȵy²² ȵɪɲ⁴⁴/
+  - Yokoyan: cha-bó͘-lâng /t͡sa⁴⁴ bɔ⁵³ laŋ²⁴/
 - 男人 — man (adult male)
   - Erahinta: nánrén /nan³⁵ ʐən³⁵/
   - Gaolinguese: naam4 jan4 /naːm²¹ jɐn²¹/
   - Jingyian: nàng-nèng /naŋ⁵³ neiŋ⁵³/
   - Omashuan: noe6-nyin6 /nø²² ȵɪɲ⁴⁴/
+  - Yokoyan: cha-po͘-lâng /t͡sa⁴⁴ pɔ⁴⁴ laŋ²⁴/
 - 人 — man (human being)
   - Erahinta: rén /ʐən³⁵/
   - Gaolinguese: jan4 /jɐn²¹/
   - Jingyian: nèng /neiŋ⁵³/
   - Omashuan: nyin6 /ȵɪɲ²³/
+  - Yokoyan: lâng /laŋ²⁴/
 - 孩子 — child
   - Erahinta: háizi /xai³⁵ t͡sz̩/
   - Gaolinguese: haai4 zi2 /haːi²¹ t͡siː³⁵/
   - Jingyian: hài-cṳ̄ /hai⁵³ t͡sy³³/
   - Omashuan: ghe6-tsy5 /ɦᴇ²² t͡sz̩⁴⁴/
+  - Yokoyan: gín-á /ɡin⁵³ a⁵³/
 - 妻子 — wife
   - Erahinta: qīzi /t͡ɕʰi⁵⁵ t͡sz̩/
   - Gaolinguese: cai1 zi2 /t͡sʰɐi⁵⁵ t͡siː³⁵/
   - Jingyian: chă-cṳ̄ /t͡sʰa⁵⁵ t͡sy³³/
   - Omashuan: chi1-tsy5 /t͡ɕʰi⁵⁵ t͡sz̩³³/
+  - Yokoyan: bó͘ /bɔ⁵³/
 - 丈夫 — husband
   - Erahinta: zhàngfu /ʈʂɑŋ⁵¹ fu/
   - Gaolinguese: zoeng6 fu1 /t͡sœːŋ²² fuː⁵⁵/
   - Jingyian: diông-hŭ /tioŋ²⁴² hu⁵⁵/
   - Omashuan: zan6-fu1 /zã²² fu⁴⁴/
+  - Yokoyan: ang /aŋ⁴⁴/
 - 母親 — mother
   - Erahinta: mǔqīn /mu²¹⁴ t͡ɕʰin⁵⁵/
   - Gaolinguese: mou5 can1 /mou¹³ t͡sʰɐn⁵⁵/
   - Jingyian: mū-chĭng /mu³³ t͡sʰiŋ⁵⁵/
   - Omashuan: mu6-chin1 /mu²² t͡ɕʰɪɲ⁴⁴/
+  - Yokoyan: bú-chhin /bu⁵³ t͡ɕʰin⁴⁴/
 - 父親 — father
   - Erahinta: fùqīn /fu⁵¹ t͡ɕʰin⁵⁵/
   - Gaolinguese: fu6 can1 /fuː²² t͡sʰɐn⁵⁵/
   - Jingyian: hô-chĭng /hou²⁴² t͡sʰiŋ⁵⁵/
   - Omashuan: vu6-chin1 /vu²² t͡ɕʰɪɲ⁴⁴/
+  - Yokoyan: hū-chhin /hu³³ t͡ɕʰin⁴⁴/
 - 動物 — animal
   - Erahinta: dòngwù /tʊŋ⁵¹ u⁵¹/
   - Gaolinguese: dung6 mat6 /tʊŋ²² mɐt̚²/
   - Jingyian: dông-ŭk /touŋ²⁴² uʔ⁵/
   - Omashuan: don6-veq8 /doŋ²² vəʔ⁴⁴/
+  - Yokoyan: tōng-bu̍t /tɔŋ³³ but̚⁴/
 - 魚 — fish
   - Erahinta: yú /y³⁵/
   - Gaolinguese: jyu4 /jyː²¹/
   - Jingyian: ngṳ̀ /ŋy⁵³/
   - Omashuan: ng6 /ŋ̍²³/
+  - Yokoyan: hî /hi²⁴/
 - 鳥 — bird
   - Erahinta: niǎo /niɑu²¹⁴/
   - Gaolinguese: niu5 /niːu¹³/
   - Jingyian: cēu /t͡seu³³/
   - Omashuan: nyiau5 /ȵiɔ³⁴/
+  - Yokoyan: chiáu /t͡ɕiau⁵³/
 - 狗 — dog
   - Erahinta: gǒu /kou²¹⁴/
   - Gaolinguese: gau2 /kɐu³⁵/
   - Jingyian: kēng /kʰeiŋ³³/
   - Omashuan: keu5 /kɤ³⁴/
+  - Yokoyan: káu /kau⁵³/
 - 蝨子 — louse
   - Erahinta: shīzi /ʂɻ̩⁵⁵ t͡sz̩/
   - Gaolinguese: sat1 zi2 /sɐt̚⁵ t͡siː³⁵/
   - Jingyian: sáik-cṳ̄ /saiʔ²⁴ t͡sy³³/
   - Omashuan: seq7-tsy5 /səʔ⁵⁵ t͡sz̩³³/
+  - Yokoyan: sat-bú /sat̚³² bu⁵³/
 - 蛇 — snake
   - Erahinta: shé /ʂɤ³⁵/
   - Gaolinguese: se4 /sɛː²¹/
   - Jingyian: siè /sie⁵³/
   - Omashuan: zo6 /zo²³/
+  - Yokoyan: chôa /t͡sua²⁴/
 - 蟲 — worm
   - Erahinta: chóng /ʈʂʰʊŋ³⁵/
   - Gaolinguese: cung4 /t͡sʰʊŋ²¹/
   - Jingyian: tè̤ng /tʰøyŋ⁵³/
   - Omashuan: zon6 /zoŋ²³/
+  - Yokoyan: thâng /tʰaŋ²⁴/
 - 樹 — tree
   - Erahinta: shù /ʂu⁵¹/
   - Gaolinguese: syu6 /syː²²/
   - Jingyian: chéu /t͡sʰieu²¹³/
   - Omashuan: zy6 /zz̩²³/
+  - Yokoyan: chhiū /t͡ɕʰiu³³/
 - 森林 — forest
   - Erahinta: sēnlín /sən⁵⁵ lin³⁵/
   - Gaolinguese: sam1 lam4 /sɐm⁵⁵ lɐm²¹/
   - Jingyian: sĕng-lìng /seiŋ⁵⁵ liŋ⁵³/
   - Omashuan: sen1-lin6 /səɲ⁵⁵ lɪɲ³³/
+  - Yokoyan: sim-lîm /ɕim⁴⁴ lim²⁴/
 - 木棍 — stick
   - Erahinta: mùgùn /mu⁵¹ kuən⁵¹/
   - Gaolinguese: muk6 gwan3 /mʊk̚² kwɐn³³/
   - Jingyian: mŭk-góng /muʔ⁵ kouŋ²¹³/
   - Omashuan: moq8-kuen5 /moʔ¹¹ kuəɲ²³/
+  - Yokoyan: chhâ-kùn /t͡sʰa²⁴ kun²¹/
 - 水果 — fruit
   - Erahinta: shuǐguǒ /ʂuei²¹⁴ kuo²¹⁴/
   - Gaolinguese: seoi2 gwo2 /sɵy³⁵ kwɔː³⁵/
   - Jingyian: cūi-guō /t͡suoi³³ kuo³³/
   - Omashuan: sy5-ku5 /sz̩³³ ku⁴⁴/
+  - Yokoyan: chúi-kó /t͡sui⁵³ ko⁵³/
 - 種子 — seed
   - Erahinta: zhǒngzi /ʈʂʊŋ²¹⁴ t͡sz̩/
   - Gaolinguese: zung2 zi2 /t͡sʊŋ³⁵ t͡siː³⁵/
   - Jingyian: cṳ̄ng-cṳ̄ /t͡syŋ³³ t͡sy³³/
   - Omashuan: tson5-tsy5 /t͡soŋ³³ t͡sz̩⁴⁴/
+  - Yokoyan: chéng-chí /t͡ɕiŋ⁵³ t͡ɕi⁵³/
 - 葉子 — leaf
   - Erahinta: yèzi /iɛ⁵¹ t͡sz̩/
   - Gaolinguese: jip6 zi2 /jiːp̚² t͡siː³⁵/
   - Jingyian: niŏ̤h-cṳ̄ /nɔʔ⁵ t͡sy³³/
   - Omashuan: yiq8-tsy5 /ɦiɪʔ¹¹ t͡sz̩²³/
+  - Yokoyan: hio̍h-á /hioʔ⁴ a⁵³/
 - 根 — root
   - Erahinta: gēn /kən⁵⁵/
   - Gaolinguese: gan1 /kɐn⁵⁵/
   - Jingyian: gṳ̆ng /kyŋ⁵⁵/
   - Omashuan: ken1 /kəɲ⁵³/
+  - Yokoyan: kun /kun⁴⁴/
 - 樹皮 — bark (of a tree)
   - Erahinta: shùpí /ʂu⁵¹ pʰi³⁵/
   - Gaolinguese: syu6 pei4 /syː²² pʰei²¹/
   - Jingyian: chéu-puòi /t͡sʰieu²¹³ pʰuoi⁵³/
   - Omashuan: zy6-bi6 /zz̩²² bi⁴⁴/
+  - Yokoyan: chhiū-phôe /t͡ɕʰiu³³ pʰue²⁴/
 - 花 — flower
   - Erahinta: huā /xua⁵⁵/
   - Gaolinguese: faa1 /faː⁵⁵/
   - Jingyian: huă /hua⁵⁵/
   - Omashuan: ho1 /ho⁵³/
+  - Yokoyan: hoe /hue⁴⁴/
 - 草 — grass
   - Erahinta: cǎo /t͡sʰɑu²¹⁴/
   - Gaolinguese: cou2 /t͡sʰou³⁵/
   - Jingyian: chō̤ /t͡sʰɔ³³/
   - Omashuan: tshau5 /t͡sʰɔ³⁴/
+  - Yokoyan: chháu /t͡sʰau⁵³/
 - 繩子 — rope
   - Erahinta: shéngzi /ʂəŋ³⁵ t͡sz̩/
   - Gaolinguese: sing4 zi2 /sɪŋ²¹ t͡siː³⁵/
   - Jingyian: sìng-cṳ̄ /siŋ⁵³ t͡sy³³/
   - Omashuan: zen6-tsy5 /zəɲ²² t͡sz̩⁴⁴/
+  - Yokoyan: soh-á /soʔ³² a⁵³/
 - 皮膚 — skin
   - Erahinta: pífū /pʰi³⁵ fu⁵⁵/
   - Gaolinguese: pei4 fu1 /pʰei²¹ fuː⁵⁵/
   - Jingyian: puòi-hŭ /pʰuoi⁵³ hu⁵⁵/
   - Omashuan: bi6-fu1 /bi²² fu⁴⁴/
+  - Yokoyan: phôe-hu /pʰue²⁴ hu⁴⁴/
 - 肉 — meat
   - Erahinta: ròu /ʐou⁵¹/
   - Gaolinguese: juk6 /jʊk̚²/
   - Jingyian: nṳ̆k /nyʔ⁵/
   - Omashuan: nyoq8 /ȵioʔ¹²/
+  - Yokoyan: bah /baʔ³²/
 - 血 — blood
   - Erahinta: xuè /ɕyɛ⁵¹/
   - Gaolinguese: hyut3 /hyːt̚³/
   - Jingyian: háik /haiʔ²⁴/
   - Omashuan: shiuq7 /ɕyɪʔ⁵⁵/
+  - Yokoyan: hoeh /hueʔ³²/
 - 骨頭 — bone
   - Erahinta: gǔtou /ku²¹⁴ tʰou/
   - Gaolinguese: gwat1 tau4 /kwɐt̚⁵ tʰɐu²¹/
   - Jingyian: gáuk-tàu /kauʔ²⁴ tʰau⁵³/
   - Omashuan: kueq7-deu6 /kuəʔ⁵⁵ dɤ³³/
+  - Yokoyan: kut-thâu /kut̚³² tʰau²⁴/
 - 脂肪 — fat (noun)
   - Erahinta: zhīfáng /ʈʂɻ̩⁵⁵ fɑŋ³⁵/
   - Gaolinguese: zi1 fong1 /t͡siː⁵⁵ fɔːŋ⁵⁵/
   - Jingyian: ciĕ-huòng /t͡sie⁵⁵ huoŋ⁵³/
   - Omashuan: tsy1-vaon6 /t͡sz̩⁵⁵ vɑ̃³³/
+  - Yokoyan: chi-hông /t͡ɕi⁴⁴ hɔŋ²⁴/
 - 蛋 — egg
   - Erahinta: dàn /tan⁵¹/
   - Gaolinguese: daan6 /taːn²²/
   - Jingyian: dâng /taŋ²⁴²/
   - Omashuan: dae6 /dɛ²³/
+  - Yokoyan: nn̄g /nŋ̍³³/
 - 角 — horn
   - Erahinta: jiǎo /t͡ɕiɑu²¹⁴/
   - Gaolinguese: gok3 /kɔːk̚³/
   - Jingyian: gáuk /kauʔ²⁴/
   - Omashuan: koq7 /koʔ⁵⁵/
+  - Yokoyan: kak /kak̚³²/
 - 尾巴 — tail
   - Erahinta: wěiba /uei²¹⁴ pa/
   - Gaolinguese: mei5 baa1 /mei¹³ paː⁵⁵/
   - Jingyian: muōi-bă /muoi³³ pa⁵⁵/
   - Omashuan: nyi6-po1 /ȵi²² po⁴⁴/
+  - Yokoyan: bóe-liu /bue⁵³ liu⁴⁴/
 - 羽毛 — feather
   - Erahinta: yǔmáo /y²¹⁴ mɑu³⁵/
   - Gaolinguese: jyu5 mou4 /jyː¹³ mou²¹/
   - Jingyian: ṳ̄-mò̤ /y³³ mɔ⁵³/
   - Omashuan: yu6-mau6 /ɦy²² mɔ⁴⁴/
+  - Yokoyan: ú-mô͘ /u⁵³ mɔ⁴⁴/
 - 頭髮 — hair
   - Erahinta: tóufa /tʰou³⁵ fa/
   - Gaolinguese: tau4 faat3 /tʰɐu²¹ faːt̚³/
   - Jingyian: tàu-huák /tʰau⁵³ huaʔ²⁴/
   - Omashuan: deu6-faq7 /dɤ²² fɐʔ⁴⁴/
+  - Yokoyan: thâu-mn̂g /tʰau²⁴ mŋ̍²⁴/
 - 頭 — head
   - Erahinta: tóu /tʰou³⁵/
   - Gaolinguese: tau4 /tʰɐu²¹/
   - Jingyian: tàu /tʰau⁵³/
   - Omashuan: deu6 /dɤ²³/
+  - Yokoyan: thâu /tʰau²⁴/
 - 耳朵 — ear
   - Erahinta: ěrduo /ɑɻ²¹⁴ tuo/
   - Gaolinguese: ji5 do2 /jiː¹³ tɔː³⁵/
   - Jingyian: ngī-dō̤ /ŋi³³ tɔ³³/
   - Omashuan: nyi6-tu5 /ȵi²² tu⁴⁴/
+  - Yokoyan: hī-á /hi³³ a⁵³/
 - 眼睛 — eye
   - Erahinta: yǎnjing /iɛn²¹⁴ t͡ɕiŋ/
   - Gaolinguese: ngaan5 zing1 /ŋaːn¹³ t͡sɪŋ⁵⁵/
   - Jingyian: ngāng-cĭng /ŋaŋ³³ t͡siŋ⁵⁵/
   - Omashuan: ngae6-tsin1 /ŋɛ²² t͡sɪɲ⁴⁴/
+  - Yokoyan: ba̍k-chiu /bak̚⁴ t͡ɕiu⁴⁴/
 - 鼻子 — nose
   - Erahinta: bízi /pi³⁵ t͡sz̩/
   - Gaolinguese: bei6 zi2 /pei²² t͡siː³⁵/
   - Jingyian: pê-cṳ̄ /pʰei²⁴² t͡sy³³/
   - Omashuan: biq8-tsy5 /biɪʔ¹¹ t͡sz̩²³/
+  - Yokoyan: phīⁿ /pʰĩ³³/
 - 嘴 — mouth
   - Erahinta: zuǐ /t͡suei²¹⁴/
   - Gaolinguese: zeoi2 /t͡sɵy³⁵/
   - Jingyian: chói /t͡sʰɔi²¹³/
   - Omashuan: tsy5 /t͡sz̩³⁴/
+  - Yokoyan: chhùi /t͡sʰui²¹/
 - 牙齒 — tooth
   - Erahinta: yáchǐ /ia³⁵ ʈʂʰɻ̩²¹⁴/
   - Gaolinguese: ngaa4 ci2 /ŋaː²¹ t͡sʰiː³⁵/
   - Jingyian: ngà-chī /ŋa⁵³ t͡sʰi³³/
   - Omashuan: nga6-tshy5 /ŋa²² t͡sʰz̩⁴⁴/
+  - Yokoyan: chhùi-khí /t͡sʰui²¹ kʰi⁵³/
 - 舌頭 — tongue (organ)
   - Erahinta: shétou /ʂɤ³⁵ tʰou/
   - Gaolinguese: sit6 tau4 /siːt̚² tʰɐu²¹/
   - Jingyian: siĕk-tàu /sieʔ⁵ tʰau⁵³/
   - Omashuan: zeq8-deu6 /zəʔ¹¹ dɤ²³/
+  - Yokoyan: chi̍h /t͡ɕiʔ⁴/
 - 指甲 — fingernail
   - Erahinta: zhǐjia /ʈʂɻ̩²¹⁴ t͡ɕia/
   - Gaolinguese: zi2 gaap3 /t͡siː³⁵ kaːp̚³/
   - Jingyian: cī-gák /t͡si³³ kaʔ²⁴/
   - Omashuan: tsy5-kaq7 /t͡sz̩³³ kɐʔ⁴⁴/
+  - Yokoyan: chéng-kah /t͡ɕiŋ⁵³ kaʔ³²/
 - 腳 — foot
   - Erahinta: jiǎo /t͡ɕiɑu²¹⁴/
   - Gaolinguese: goek3 /kœːk̚³/
   - Jingyian: kă /kʰa⁵⁵/
   - Omashuan: ciaq7 /t͡ɕiɐʔ⁵⁵/
+  - Yokoyan: kha /kʰa⁴⁴/
 - 腿 — leg
   - Erahinta: tuǐ /tʰuei²¹⁴/
   - Gaolinguese: teoi2 /tʰɵy³⁵/
   - Jingyian: tōi /tʰɔi³³/
   - Omashuan: the5 /tʰᴇ³⁴/
+  - Yokoyan: thúi /tʰui⁵³/
 - 膝蓋 — knee
   - Erahinta: xīgài /ɕi⁵⁵ kai⁵¹/
   - Gaolinguese: sat1 goi3 /sɐt̚⁵ kɔːi³³/
   - Jingyian: chék-gái /t͡sʰeiʔ²⁴ kai²¹³/
   - Omashuan: chiq7-ke5 /t͡ɕʰiɪʔ⁵⁵ kᴇ³³/
+  - Yokoyan: kha-thâu-u /kʰa⁴⁴ tʰau²⁴ u⁴⁴/
 - 手 — hand
   - Erahinta: shǒu /ʂou²¹⁴/
   - Gaolinguese: sau2 /sɐu³⁵/
   - Jingyian: chiū /t͡sʰiu³³/
   - Omashuan: seu5 /sɤ³⁴/
+  - Yokoyan: chhiú /t͡ɕʰiu⁵³/
 - 翅膀 — wing
   - Erahinta: chìbǎng /ʈʂʰɻ̩⁵¹ pɑŋ²¹⁴/
   - Gaolinguese: ci3 bong2 /t͡sʰiː³³ pɔːŋ³⁵/
   - Jingyian: chié-bōng /t͡sʰie²¹³ pouŋ³³/
   - Omashuan: tshy5-paon5 /t͡sʰz̩³³ pɑ̃⁴⁴/
+  - Yokoyan: si̍t-á /ɕit̚⁴ a⁵³/
 - 肚子 — belly
   - Erahinta: dùzi /tu⁵¹ t͡sz̩/
   - Gaolinguese: tou5 zi2 /tʰou¹³ t͡siː³⁵/
   - Jingyian: dô-cṳ̄ /tou²⁴² t͡sy³³/
   - Omashuan: du6-tsy5 /du²² t͡sz̩⁴⁴/
+  - Yokoyan: pak-tó͘ /pak̚³² tɔ⁵³/
 - 腸子 — guts
   - Erahinta: chángzi /ʈʂʰɑŋ³⁵ t͡sz̩/
   - Gaolinguese: coeng4 zi2 /t͡sʰœːŋ²¹ t͡siː³⁵/
   - Jingyian: dòng-cṳ̄ /touŋ⁵³ t͡sy³³/
   - Omashuan: zan6-tsy5 /zã²² t͡sz̩⁴⁴/
+  - Yokoyan: tn̂g-á /tŋ̍²⁴ a⁵³/
 - 脖子 — neck
   - Erahinta: bózi /puo³⁵ t͡sz̩/
   - Gaolinguese: but6 zi2 /puːt̚² t͡siː³⁵/
   - Jingyian: buŏk-cṳ̄ /puoʔ⁵ t͡sy³³/
   - Omashuan: boq8-tsy5 /boʔ¹¹ t͡sz̩²³/
+  - Yokoyan: ām-kún /am³³ kun⁵³/
 - 背 — back
   - Erahinta: bèi /pei⁵¹/
   - Gaolinguese: bui3 /puːi³³/
   - Jingyian: buói /puɔi²¹³/
   - Omashuan: pe5 /pᴇ³⁴/
+  - Yokoyan: pòe /pue²¹/
 - 乳房 — breast
   - Erahinta: rǔfáng /ʐu²¹⁴ fɑŋ³⁵/
   - Gaolinguese: jyu5 fong4 /jyː¹³ fɔːŋ²¹/
   - Jingyian: ṳ̄-bùng /y³³ puŋ⁵³/
   - Omashuan: zy6-vaon6 /zz̩²² vɑ̃⁴⁴/
+  - Yokoyan: leng-pâng /liŋ⁴⁴ paŋ²⁴/
 - 心臟 — heart
   - Erahinta: xīnzàng /ɕin⁵⁵ t͡sɑŋ⁵¹/
   - Gaolinguese: sam1 zong6 /sɐm⁵⁵ t͡sɔːŋ²²/
   - Jingyian: sĭng-câung /siŋ⁵⁵ t͡sauŋ²⁴²/
   - Omashuan: sin1-zaon6 /sɪɲ⁵⁵ zɑ̃³³/
+  - Yokoyan: sim-chōng /ɕim⁴⁴ t͡sɔŋ³³/
 - 肝臟 — liver
   - Erahinta: gānzàng /kan⁵⁵ t͡sɑŋ⁵¹/
   - Gaolinguese: gon1 zong6 /kɔːn⁵⁵ t͡sɔːŋ²²/
   - Jingyian: găng-câung /kaŋ⁵⁵ t͡sauŋ²⁴²/
   - Omashuan: koe1-zaon6 /kø⁵⁵ zɑ̃³³/
+  - Yokoyan: koaⁿ-chōng /kuã⁴⁴ t͡sɔŋ³³/
 - 弟子 — disciple
   - Erahinta: dìzi /ti⁵¹ t͡sz̩/
   - Gaolinguese: dai6 zi2 /tɐi²² t͡siː³⁵/
   - Jingyian: dâ̤-cṳ̄ /tɛ²⁴² t͡sy³³/
   - Omashuan: di6-tsy5 /di²² t͡sz̩⁴⁴/
+  - Yokoyan: tē-chú /te³³ t͡su⁵³/
 - 母親 — mother
   - Erahinta: mǔqīn /mu²¹⁴ t͡ɕʰin⁵⁵/
   - Gaolinguese: mou5 can1 /mou¹³ t͡sʰɐn⁵⁵/
   - Jingyian: mū-chĭng /mu³³ t͡sʰiŋ⁵⁵/
   - Omashuan: mu6-chin1 /mu²² t͡ɕʰɪɲ⁴⁴/
+  - Yokoyan: a-bú /a⁴⁴ bu⁵³/
   - 令堂 — mother (polite; honorific)
-    - Erahinta: lìngtáng /liŋ⁵¹ tʰɑŋ³⁵/
-    - Gaolinguese: ling6 tong4 /lɪŋ²² tʰɔːŋ²¹/
-    - Jingyian: lêng-dòng /leiŋ²⁴² touŋ⁵³/
-    - Omashuan: lin6-daon6 /lɪɲ²² dɑ̃⁴⁴/
+  - Erahinta: lìngtáng /liŋ⁵¹ tʰɑŋ³⁵/
+  - Gaolinguese: ling6 tong4 /lɪŋ²² tʰɔːŋ²¹/
+  - Jingyian: lêng-dòng /leiŋ²⁴² touŋ⁵³/
+  - Omashuan: lin6-daon6 /lɪɲ²² dɑ̃⁴⁴/
+  - Yokoyan: lēng-tông /liŋ³³ tɔŋ²⁴/
 - 父親 — father
   - Erahinta: fùqīn /fu⁵¹ t͡ɕʰin⁵⁵/
   - Gaolinguese: fu6 can1 /fuː²² t͡sʰɐn⁵⁵/
   - Jingyian: hô-chĭng /hou²⁴² t͡sʰiŋ⁵⁵/
   - Omashuan: vu6-chin1 /vu²² t͡ɕʰɪɲ⁴⁴/
+  - Yokoyan: a-pā /a⁴⁴ pa³³/
   - 令尊 — father (polite; honorific)
-    - Erahinta: lìngzūn /liŋ⁵¹ t͡suən⁵⁵/
-    - Gaolinguese: ling6 zyun1 /lɪŋ²² t͡syːn⁵⁵/
-    - Jingyian: lêng-cŏng /leiŋ²⁴² t͡souŋ⁵⁵/
-    - Omashuan: lin6-tsen1 /lɪɲ²² t͡səɲ⁴⁴/
+  - Erahinta: lìngzūn /liŋ⁵¹ t͡suən⁵⁵/
+  - Gaolinguese: ling6 zyun1 /lɪŋ²² t͡syːn⁵⁵/
+  - Jingyian: lêng-cŏng /leiŋ²⁴² t͡souŋ⁵⁵/
+  - Omashuan: lin6-tsen1 /lɪɲ²² t͡səɲ⁴⁴/
+  - Yokoyan: lēng-chun /liŋ³³ t͡sun⁴⁴/
 - 風 — air, wind
   - Erahinta: fēng /fəŋ⁵⁵/
   - Gaolinguese: fung1 /fʊŋ⁵⁵/
   - Jingyian: hŭng /huŋ⁵⁵/
   - Omashuan: fon1 /foŋ⁵³/
+  - Yokoyan: hong /hɔŋ⁴⁴/
 - 水 — water
   - Erahinta: shuǐ /ʂuei²¹⁴/
   - Gaolinguese: seoi2 /sɵy³⁵/
   - Jingyian: cūi /t͡suoi³³/
   - Omashuan: sy5 /sz̩³⁴/
+  - Yokoyan: chúi /t͡sui⁵³/
 - 大地 — land, earth
   - Erahinta: dàdì /ta⁵¹ ti⁵¹/
   - Gaolinguese: daai6 dei6 /taːi²² tei²²/
   - Jingyian: dâi-dê /tai²⁴² tei²⁴²/
   - Omashuan: du6-di6 /du²² di⁴⁴/
+  - Yokoyan: tōa-tōe /tua³³ tue³³/
 - 火 — fire
   - Erahinta: huǒ /xuo²¹⁴/
   - Gaolinguese: fo2 /fɔː³⁵/
   - Jingyian: huōi /huɔi³³/
   - Omashuan: hu5 /hu³⁴/
+  - Yokoyan: hóe /hue⁵³/
 - 牧民 — nomad
   - Erahinta: mùmín /mu⁵¹ min³⁵/
   - Gaolinguese: muk6 man4 /mʊk̚² mɐn²¹/
   - Jingyian: mŭk-mìng /muʔ⁵ miŋ⁵³/
   - Omashuan: moq8-min6 /moʔ¹¹ mɪɲ²³/
+  - Yokoyan: bo̍k-bîn /bɔk̚⁴ bin²⁴/
   - 女牧民 — female nomad
-    - Erahinta: nǚ mùmín /ny²¹⁴ mu⁵¹ min³⁵/
-    - Gaolinguese: neoi5 muk6 man4 /nɵy¹³ mʊk̚² mɐn²¹/
-    - Jingyian: nū mŭk-mìng /ny³³ muʔ⁵ miŋ⁵³/
-    - Omashuan: nyu6 moq8-min6 /ȵy²³ moʔ¹¹ mɪɲ²³/
+  - Erahinta: nǚ mùmín /ny²¹⁴ mu⁵¹ min³⁵/
+  - Gaolinguese: neoi5 muk6 man4 /nɵy¹³ mʊk̚² mɐn²¹/
+  - Jingyian: nū mŭk-mìng /ny³³ muʔ⁵ miŋ⁵³/
+  - Omashuan: nyu6 moq8-min6 /ȵy²³ moʔ¹¹ mɪɲ²³/
+  - Yokoyan: lú bo̍k-bîn /lu⁵³ bɔk̚⁴ bin²⁴/
 - 沙彌 — acolyte
   - Erahinta: shāmí /ʂa⁵⁵ mi³⁵/
   - Gaolinguese: saa1 nei4 /saː⁵⁵ nei²¹/
   - Jingyian: să-nì /sa⁵⁵ ni⁵³/
   - Omashuan: so1-mi6 /so⁵⁵ mi³³/
+  - Yokoyan: sa-nî /sa⁴⁴ ni²⁴/
 - 部落 — tribe
   - Erahinta: bùluò /pu⁵¹ luo⁵¹/
   - Gaolinguese: bou6 lok6 /pou²² lɔːk̚²/
   - Jingyian: buô-lŏ̤h /puo²⁴² lɔʔ⁵/
   - Omashuan: bu6-loq8 /bu²² loʔ⁴⁴/
+  - Yokoyan: pō͘-lo̍h /pɔ³³ loʔ⁴/
 - 王國 — kingdom, empire
   - Erahinta: wángguó /uɑŋ³⁵ kuo³⁵/
   - Gaolinguese: wong4 gwok3 /wɔːŋ²¹ kwɔːk̚³/
   - Jingyian: uòng-guók /uoŋ⁵³ kuoʔ²⁴/
   - Omashuan: waon6-koq7 /wɑ̃²² koʔ⁴⁴/
+  - Yokoyan: ông-kok /ɔŋ²⁴ kɔk̚³²/
 - 國家 — country, nation
   - Erahinta: guójiā /kuo³⁵ t͡ɕia⁵⁵/
   - Gaolinguese: gwok3 gaa1 /kwɔːk̚³ kaː⁵⁵/
   - Jingyian: guók-gă /kuoʔ²⁴ ka⁵⁵/
   - Omashuan: koq7-ka1 /koʔ⁵⁵ ka³³/
+  - Yokoyan: kok-ka /kɔk̚³² ka⁴⁴/
 - 喇嘛 — lama, guru
   - Erahinta: lǎma /la²¹⁴ ma/
   - Gaolinguese: laa3 maa1 /laː³³ maː⁵⁵/
   - Jingyian: lā-mă /la³³ ma⁵⁵/
   - Omashuan: la6-ma1 /la²² ma⁴⁴/
+  - Yokoyan: lá-mah /la⁵³ maʔ³²/
 - 僧侶 — monk
   - Erahinta: sēnglǚ /səŋ⁵⁵ ly²¹⁴/
   - Gaolinguese: zang1 leoi5 /t͡sɐŋ⁵⁵ lɵy¹³/
   - Jingyian: cĕng-lṳ̄ /t͡seiŋ⁵⁵ ly³³/
   - Omashuan: sen1-lyu6 /səɲ⁵⁵ ly³³/
+  - Yokoyan: cheng-lū /t͡ɕiŋ⁴⁴ lu³³/
   - 尼姑 — female monk; nun; aunt
-    - Erahinta: nígū /ni³⁵ ku⁵⁵/
-    - Gaolinguese: nei4 gu1 /nei²¹ kuː⁵⁵/
-    - Jingyian: nì-gŭ /ni⁵³ ku⁵⁵/
-    - Omashuan: nyi6-ku1 /ȵi²² ku⁴⁴/
+  - Erahinta: nígū /ni³⁵ ku⁵⁵/
+  - Gaolinguese: nei4 gu1 /nei²¹ kuː⁵⁵/
+  - Jingyian: nì-gŭ /ni⁵³ ku⁵⁵/
+  - Omashuan: nyi6-ku1 /ȵi²² ku⁴⁴/
+  - Yokoyan: nî-ko͘ /ni²⁴ kɔ⁴⁴/
 - 年長 — old; older; elder
   - Erahinta: niánzhǎng /niɛn³⁵ ʈʂɑŋ²¹⁴/
   - Gaolinguese: nin4 zoeng2 /niːn²¹ t͡sœːŋ³⁵/
   - Jingyian: nièng-diōng /nieŋ⁵³ tioŋ³³/
   - Omashuan: nyie6-tsan5 /ȵi²² t͡sã⁴⁴/
+  - Yokoyan: nî-tióng /ni²⁴ tiɔŋ⁵³/
 - 妙音 — female given name; singer; goddess of learning
   - Erahinta: miàoyīn /miɑu⁵¹ in⁵⁵/
   - Gaolinguese: miu6 jam1 /miːu²² jɐm⁵⁵/
   - Jingyian: miêu-ĭng /mieu²⁴² iŋ⁵⁵/
   - Omashuan: miau6-in1 /miɔ²² ɪɲ⁴⁴/
+  - Yokoyan: biāu-im /biau³³ im⁴⁴/
 - 音韻 — melodiousness; voice; melody; tone; vowel
   - Erahinta: yīnyùn /in⁵⁵ yn⁵¹/
   - Gaolinguese: jam1 wan6 /jɐm⁵⁵ wɐn²²/
   - Jingyian: ĭng-ông /iŋ⁵⁵ ouŋ²⁴²/
   - Omashuan: in1-yun6 /ɪɲ⁵⁵ ɦyɪɲ³³/
+  - Yokoyan: im-ūn /im⁴⁴ un³³/
 - 具有 — possessing; having; subject to
   - Erahinta: jùyǒu /t͡ɕy⁵¹ iou²¹⁴/
   - Gaolinguese: geoi6 jau5 /kɵy²² jɐu¹³/
   - Jingyian: gê̤ṳ-iū /køy²⁴² iu³³/
   - Omashuan: ju6-yeu6 /dʑy²² ɦɤ⁴⁴/
+  - Yokoyan: kū-iú /ku³³ iu⁵³/
 - 威力 — power; force; might
   - Erahinta: wēilì /uei⁵⁵ li⁵¹/
   - Gaolinguese: wai1 lik6 /wɐi⁵⁵ lɪk̚²/
   - Jingyian: ŭi-lĭk /ui⁵⁵ liʔ⁵/
   - Omashuan: ue1-liq8 /uᴇ⁵⁵ liɪʔ³³/
+  - Yokoyan: ui-le̍k /ui⁴⁴ lik̚⁴/
 - 宏大 — great; big; large
   - Erahinta: hóngdà /xʊŋ³⁵ ta⁵¹/
   - Gaolinguese: wang4 daai6 /wɐŋ²¹ taːi²²/
   - Jingyian: hèng-dâi /heiŋ⁵³ tai²⁴²/
   - Omashuan: ghon6-du6 /ɦoŋ²² du⁴⁴/
+  - Yokoyan: hông-tāi /hɔŋ²⁴ tai³³/
 - 大威 — male given name; great power
   - Erahinta: dàwēi /ta⁵¹ uei⁵⁵/
   - Gaolinguese: daai6 wai1 /taːi²² wɐi⁵⁵/
   - Jingyian: dâi-ŭi /tai²⁴² ui⁵⁵/
   - Omashuan: du6-ue1 /du²² uᴇ⁴⁴/
+  - Yokoyan: tāi-ui /tai³³ ui⁴⁴/
 - 聯盟 — alliance; league; union
   - Erahinta: liánméng /liɛn³⁵ məŋ³⁵/
   - Gaolinguese: lyun4 mang4 /lyːn²¹ mɐŋ²¹/
   - Jingyian: lièng-mèng /lieŋ⁵³ meiŋ⁵³/
   - Omashuan: lie6-man6 /li²² mã⁴⁴/
+  - Yokoyan: liân-bêng /lian²⁴ biŋ²⁴/
 - 主權 — sovereignity
   - Erahinta: zhǔquán /ʈʂu²¹⁴ t͡ɕʰyɛn³⁵/
   - Gaolinguese: zyu2 kyun4 /t͡syː³⁵ kʰyːn²¹/
   - Jingyian: ciō-guòng /t͡sio³³ kuoŋ⁵³/
   - Omashuan: tsy5-jie6 /t͡sz̩³³ dʑi⁴⁴/
+  - Yokoyan: chú-khoân /t͡su⁵³ kʰuan²⁴/
 - 獨立 — freedom; independence
   - Erahinta: dúlì /tu³⁵ li⁵¹/
   - Gaolinguese: duk6 laap6 /tʊk̚² laːp̚²/
   - Jingyian: dŭk-lĭk /tuʔ⁵ liʔ⁵/
   - Omashuan: doq8-liq8 /doʔ¹¹ liɪʔ²³/
+  - Yokoyan: to̍k-li̍p /tɔk̚⁴ lip̚⁴/
 - 大會 — general council; assembly
   - Erahinta: dàhuì /ta⁵¹ xuei⁵¹/
   - Gaolinguese: daai6 wui2 /taːi²² wuːi³⁵/
   - Jingyian: dâi-huôi /tai²⁴² huɔi²⁴²/
   - Omashuan: du6-we6 /du²² uᴇ⁴⁴/
+  - Yokoyan: tāi-hōe /tai³³ hue³³/
 - 委員會 — council; ministry
   - Erahinta: wěiyuánhuì /uei²¹⁴ yɛn³⁵ xuei⁵¹/
   - Gaolinguese: wai2 jyun4 wui2 /wɐi³⁵ jyːn²¹ wuːi³⁵/
   - Jingyian: ūi-uòng-huôi /ui³³ uoŋ⁵³ huɔi²⁴²/
   - Omashuan: ue5-yoe6-we6 /uᴇ³³ ɦyø⁴⁴ uᴇ⁴⁴/
+  - Yokoyan: úi-oân-hōe /ui⁵³ uan²⁴ hue³³/
 - 內閣 — cabinet
   - Erahinta: nèigé /nei⁵¹ kɤ³⁵/
   - Gaolinguese: noi6 gok3 /nɔːi²² kɔːk̚³/
   - Jingyian: nô̤i-góh /nɔi²⁴² koʔ²⁴/
   - Omashuan: ne6-koq7 /nᴇ²² koʔ⁴⁴/
+  - Yokoyan: lōe-koh /lue³³ koʔ³²/
 - 法會 — religious council
   - Erahinta: fǎhuì /fa²¹⁴ xuei⁵¹/
   - Gaolinguese: faat3 wui2 /faːt̚³ wuːi³⁵/
   - Jingyian: huák-huôi /huaʔ²⁴ huɔi²⁴²/
   - Omashuan: faq7-we6 /fɐʔ⁵⁵ uᴇ³³/
+  - Yokoyan: hoat-hōe /huat̚³² hue³³/
 - 老師 — teacher
   - Erahinta: lǎoshī /lɑu²¹⁴ ʂɻ̩⁵⁵/
   - Gaolinguese: lou5 si1 /lou¹³ siː⁵⁵/
   - Jingyian: lō̤-sṳ̆ /lɔ³³ sy⁵⁵/
   - Omashuan: lau6-sy1 /lɔ²² sz̩⁴⁴/
+  - Yokoyan: lāu-su /lau³³ su⁴⁴/
 - 師父 — shifu, martial arts instructor
   - Erahinta: shīfu /ʂɻ̩⁵⁵ fu/
   - Gaolinguese: si1 fu2 /siː⁵⁵ fuː³⁵/
   - Jingyian: sṳ̆-hô /sy⁵⁵ hou²⁴²/
   - Omashuan: sy1-vu6 /sz̩⁵⁵ vu³³/
+  - Yokoyan: sai-hū /sai⁴⁴ hu³³/
 - 太陽 — sun
   - Erahinta: tàiyáng /tʰai⁵¹ iɑŋ³⁵/
   - Gaolinguese: taai3 joeng4 /tʰaːi³³ jœːŋ²¹/
   - Jingyian: tái-iòng /tʰai²¹³ ioŋ⁵³/
   - Omashuan: tha5-yan6 /tʰa³³ ɦiã⁴⁴/
+  - Yokoyan: ji̍t-thâu /d͡ʑit̚⁴ tʰau²⁴/
 - 月亮 — moon
   - Erahinta: yuèliang /yɛ⁵¹ liɑŋ/
   - Gaolinguese: jyut6 loeng6 /jyːt̚² lœːŋ²²/
   - Jingyian: nguŏk-liông /ŋuoʔ⁵ lioŋ²⁴²/
   - Omashuan: yiq8-lian6 /ɦiɪʔ¹¹ liã²³/
+  - Yokoyan: goe̍h-niû /ɡueʔ⁴ niũ²⁴/
 - 星星 — star
   - Erahinta: xīngxing /ɕiŋ⁵⁵ ɕiŋ/
   - Gaolinguese: sing1 sing1 /sɪŋ⁵⁵ sɪŋ⁵⁵/
   - Jingyian: sĭng-sĭng /siŋ⁵⁵ siŋ⁵⁵/
   - Omashuan: sin1-sin1 /sɪɲ⁵⁵ sɪɲ³³/
+  - Yokoyan: chhiⁿ /t͡ɕʰĩ⁴⁴/
 - 雨 — rain
   - Erahinta: yǔ /y²¹⁴/
   - Gaolinguese: jyu5 /jyː¹³/
   - Jingyian: ṳ̄ /y³³/
   - Omashuan: yu6 /ɦy²³/
+  - Yokoyan: hō͘ /hɔ³³/
 - 河流 — river
   - Erahinta: héliú /xɤ³⁵ liou³⁵/
   - Gaolinguese: ho4 lau4 /hɔː²¹ lɐu²¹/
   - Jingyian: ò̤-liù /ɔ⁵³ liu⁵³/
   - Omashuan: ghu6-lieu6 /ɦu²² liɤ⁴⁴/
+  - Yokoyan: hô-liû /ho²⁴ liu²⁴/
 - 湖 — lake
   - Erahinta: hú /xu³⁵/
   - Gaolinguese: wu4 /wuː²¹/
   - Jingyian: hù /hu⁵³/
   - Omashuan: ghu6 /ɦu²³/
+  - Yokoyan: ô͘ /ɔ²⁴/
 - 海 — sea
   - Erahinta: hǎi /xai²¹⁴/
   - Gaolinguese: hoi2 /hɔːi³⁵/
   - Jingyian: hāi /hai³³/
   - Omashuan: he5 /hᴇ³⁴/
+  - Yokoyan: hái /hai⁵³/
 - 鹽 — salt
   - Erahinta: yán /iɛn³⁵/
   - Gaolinguese: jim4 /jiːm²¹/
   - Jingyian: sièng /sieŋ⁵³/
   - Omashuan: yie6 /ɦi²³/
+  - Yokoyan: iâm /iam²⁴/
 - 石頭 — stone
   - Erahinta: shítou /ʂɻ̩³⁵ tʰou/
   - Gaolinguese: sek6 tau4 /sɛːk̚² tʰɐu²¹/
   - Jingyian: siŏh-tàu /sioʔ⁵ tʰau⁵³/
   - Omashuan: zaq8-deu6 /zɐʔ¹¹ dɤ²³/
+  - Yokoyan: chio̍h-thâu /t͡ɕioʔ⁴ tʰau²⁴/
 - 沙子 — sand
   - Erahinta: shāzi /ʂa⁵⁵ t͡sz̩/
   - Gaolinguese: saa1 zi2 /saː⁵⁵ t͡siː³⁵/
   - Jingyian: săi-cṳ̄ /sai⁵⁵ t͡sy³³/
   - Omashuan: so1-tsy5 /so⁵⁵ t͡sz̩³³/
+  - Yokoyan: soa /sua⁴⁴/
 - 灰塵 — dust
   - Erahinta: huīchén /xuei⁵⁵ ʈʂʰən³⁵/
   - Gaolinguese: fui1 can4 /fuːi⁵⁵ t͡sʰɐn²¹/
   - Jingyian: hŭi-dìng /hui⁵⁵ tiŋ⁵³/
   - Omashuan: hue1-zen6 /huᴇ⁵⁵ zəɲ³³/
+  - Yokoyan: he-tîn /he⁴⁴ tin²⁴/
 - 雲 — cloud
   - Erahinta: yún /yn³⁵/
   - Gaolinguese: wan4 /wɐn²¹/
   - Jingyian: hùng /huŋ⁵³/
   - Omashuan: yun6 /ɦyɪɲ²³/
+  - Yokoyan: hûn /hun²⁴/
 - 霧 — fog
   - Erahinta: wù /u⁵¹/
   - Gaolinguese: mou6 /mou²²/
   - Jingyian: ô /ou²⁴²/
   - Omashuan: vu6 /vu²³/
+  - Yokoyan: bū /bu³³/
 - 天空 — sky
   - Erahinta: tiānkōng /tʰiɛn⁵⁵ kʰʊŋ⁵⁵/
   - Gaolinguese: tin1 hung1 /tʰiːn⁵⁵ hʊŋ⁵⁵/
   - Jingyian: tĭng-kŭng /tʰiŋ⁵⁵ kʰuŋ⁵⁵/
   - Omashuan: thin1-khon1 /tʰɪɲ⁵⁵ kʰoŋ³³/
+  - Yokoyan: thiⁿ-khong /tʰĩ⁴⁴ kʰɔŋ⁴⁴/
 - 雪 — snow
   - Erahinta: xuě /ɕyɛ²¹⁴/
   - Gaolinguese: syut3 /syːt̚³/
   - Jingyian: siók /sioʔ²⁴/
   - Omashuan: shiq7 /ɕiɪʔ⁵⁵/
+  - Yokoyan: seh /seʔ³²/
 - 冰 — ice
   - Erahinta: bīng /piŋ⁵⁵/
   - Gaolinguese: bing1 /pɪŋ⁵⁵/
   - Jingyian: bĭng /piŋ⁵⁵/
   - Omashuan: pin1 /pɪɲ⁵³/
+  - Yokoyan: peng /piŋ⁴⁴/
 - 煙 — smoke
   - Erahinta: yān /iɛn⁵⁵/
   - Gaolinguese: jin1 /jiːn⁵⁵/
   - Jingyian: iĕng /ieŋ⁵⁵/
   - Omashuan: ie1 /i⁵³/
+  - Yokoyan: ian /ian⁴⁴/
 - 灰燼 — ash
   - Erahinta: huījìn /xuei⁵⁵ t͡ɕin⁵¹/
   - Gaolinguese: fui1 zeon6 /fuːi⁵⁵ t͡sɵn²²/
   - Jingyian: hŭi-cêng /hui⁵⁵ t͡seiŋ²⁴²/
   - Omashuan: hue1-zin6 /huᴇ⁵⁵ zɪɲ³³/
+  - Yokoyan: hu-sīn /hu⁴⁴ ɕin³³/
 - 燃燒 — to burn
   - Erahinta: ránshāo /ʐan³⁵ ʂɑu⁵⁵/
   - Gaolinguese: jin4 siu1 /jiːn²¹ siːu⁵⁵/
   - Jingyian: iòng-siĕu /ioŋ⁵³ sieu⁵⁵/
   - Omashuan: zoe6-sau1 /zø²² sɔ⁴⁴/
+  - Yokoyan: jiân-sio /d͡ʑian²⁴ ɕio⁴⁴/
 - 路 — road
   - Erahinta: lù /lu⁵¹/
   - Gaolinguese: lou6 /lou²²/
   - Jingyian: lô /lou²⁴²/
   - Omashuan: lu6 /lu²³/
+  - Yokoyan: lō͘ /lɔ³³/
 - 山 — mountain
   - Erahinta: shān /ʂan⁵⁵/
   - Gaolinguese: saan1 /saːn⁵⁵/
   - Jingyian: săng /saŋ⁵⁵/
   - Omashuan: sae1 /sɛ⁵³/
+  - Yokoyan: soaⁿ /suã⁴⁴/
 - 紅 — red
   - Erahinta: hóng /xʊŋ³⁵/
   - Gaolinguese: hung4 /hʊŋ²¹/
   - Jingyian: è̤ng /øyŋ⁵³/
   - Omashuan: ghon6 /ɦoŋ²³/
+  - Yokoyan: âng /aŋ²⁴/
 - 綠 — green
   - Erahinta: lǜ /ly⁵¹/
   - Gaolinguese: luk6 /lʊk̚²/
   - Jingyian: lŭk /luʔ⁵/
   - Omashuan: loq8 /loʔ¹²/
+  - Yokoyan: le̍k /lik̚⁴/
 - 黃 — yellow
   - Erahinta: huáng /xuɑŋ³⁵/
   - Gaolinguese: wong4 /wɔːŋ²¹/
   - Jingyian: uòng /uoŋ⁵³/
   - Omashuan: waon6 /wɑ̃²³/
+  - Yokoyan: n̂g /ŋ̍²⁴/
 - 白 — white
   - Erahinta: bái /pai³⁵/
   - Gaolinguese: baak6 /paːk̚²/
   - Jingyian: băh /paʔ⁵/
   - Omashuan: baq8 /baʔ¹²/
+  - Yokoyan: pe̍h /peʔ⁴/
 - 黑 — black
   - Erahinta: hēi /xei⁵⁵/
   - Gaolinguese: hak1 /hɐk̚⁵/
   - Jingyian: háik /haiʔ²⁴/
   - Omashuan: heq7 /həʔ⁵⁵/
+  - Yokoyan: o͘ /ɔ⁴⁴/
 - 夜晚 — night
   - Erahinta: yèwǎn /iɛ⁵¹ uan²¹⁴/
   - Gaolinguese: je6 maan5 /jɛː²² maːn¹³/
   - Jingyian: iâ-uāng /ia²⁴² uaŋ³³/
   - Omashuan: ya6-mae6 /ɦia²² mɛ⁴⁴/
+  - Yokoyan: àm-mî /am²¹ mĩ²⁴/
 - 白天 — day
   - Erahinta: báitiān /pai³⁵ tʰiɛn⁵⁵/
   - Gaolinguese: baak6 tin1 /paːk̚² tʰiːn⁵⁵/
   - Jingyian: băh-tĭng /paʔ⁵ tʰiŋ⁵⁵/
   - Omashuan: baq8-thin1 /baʔ¹¹ tʰɪɲ²³/
+  - Yokoyan: pe̍h-thiⁿ /peʔ⁴ tʰĩ⁴⁴/
 - 年 — year
   - Erahinta: nián /niɛn³⁵/
   - Gaolinguese: nin4 /niːn²¹/
   - Jingyian: nièng /nieŋ⁵³/
   - Omashuan: nyie6 /ȵi²³/
+  - Yokoyan: nî /ni²⁴/
 - 溫暖 — warm
   - Erahinta: wēnnuǎn /uən⁵⁵ nuan²¹⁴/
   - Gaolinguese: wan1 nyun5 /wɐn⁵⁵ nyːn¹³/
   - Jingyian: ŭng-nuāng /uŋ⁵⁵ nuaŋ³³/
   - Omashuan: uen1-noe6 /uəɲ⁵⁵ nø³³/
+  - Yokoyan: un-loán /un⁴⁴ luan⁵³/
 - 冷 — cold
   - Erahinta: lěng /ləŋ²¹⁴/
   - Gaolinguese: laang5 /laːŋ¹³/
   - Jingyian: lēng /leiŋ³³/
   - Omashuan: lan6 /lã²³/
+  - Yokoyan: kôaⁿ /kuã²⁴/
 - 滿 — full
   - Erahinta: mǎn /man²¹⁴/
   - Gaolinguese: mun5 /muːn¹³/
   - Jingyian: muāng /muaŋ³³/
   - Omashuan: moe6 /mø²³/
+  - Yokoyan: móa /muã⁵³/
 - 新 — new
   - Erahinta: xīn /ɕin⁵⁵/
   - Gaolinguese: san1 /sɐn⁵⁵/
   - Jingyian: sĭng /siŋ⁵⁵/
   - Omashuan: sin1 /sɪɲ⁵³/
+  - Yokoyan: sin /ɕin⁴⁴/
 - 舊 — old
   - Erahinta: jiù /t͡ɕiou⁵¹/
   - Gaolinguese: gau6 /kɐu²²/
   - Jingyian: gô /kou²⁴²/
   - Omashuan: jeu6 /dʑɤ²³/
+  - Yokoyan: kū /ku³³/
 - 好 — good
   - Erahinta: hǎo /xɑu²¹⁴/
   - Gaolinguese: hou2 /hou³⁵/
   - Jingyian: hō̤ /hɔ³³/
   - Omashuan: hau5 /hɔ³⁴/
+  - Yokoyan: hó /ho⁵³/
 - 壞 — bad
   - Erahinta: huài /xuai⁵¹/
   - Gaolinguese: waai6 /waːi²²/
   - Jingyian: huâi /huai²⁴²/
   - Omashuan: wa6 /wa²³/
+  - Yokoyan: pháiⁿ /pʰãĩ⁵³/
 - 腐爛 — rotten
   - Erahinta: fǔlàn /fu²¹⁴ lan⁵¹/
   - Gaolinguese: fu6 laan6 /fuː²² laːn²²/
   - Jingyian: hô-lâng /hou²⁴² laŋ²⁴²/
   - Omashuan: vu6-lae6 /vu²² lɛ⁴⁴/
+  - Yokoyan: hú-nōa /hu⁵³ nuã³³/
 - 髒 — dirty
   - Erahinta: zāng /t͡sɑŋ⁵⁵/
   - Gaolinguese: zong1 /t͡sɔːŋ⁵⁵/
   - Jingyian: câung /t͡sauŋ²⁴²/
   - Omashuan: tsaon1 /t͡sɑ̃⁵³/
+  - Yokoyan: lah-sap /laʔ³² sap̚³²/
 - 直 — straight
   - Erahinta: zhí /ʈʂɻ̩³⁵/
   - Gaolinguese: zik6 /t͡sɪk̚²/
   - Jingyian: dĭk /tiʔ⁵/
   - Omashuan: zeq8 /zəʔ¹²/
+  - Yokoyan: ti̍t /tit̚⁴/
 - 圓 — round
   - Erahinta: yuán /yɛn³⁵/
   - Gaolinguese: jyun4 /jyːn²¹/
   - Jingyian: ièng /ieŋ⁵³/
   - Omashuan: yoe6 /ɦyø²³/
+  - Yokoyan: îⁿ /ĩ²⁴/
 - 鋒利 — sharp (as a knife)
   - Erahinta: fēnglì /fəŋ⁵⁵ li⁵¹/
   - Gaolinguese: fung1 lei6 /fʊŋ⁵⁵ lei²²/
   - Jingyian: hŭng-lê /huŋ⁵⁵ lei²⁴²/
   - Omashuan: fon1-li6 /foŋ⁵⁵ li³³/
+  - Yokoyan: hong-lāi /hɔŋ⁴⁴ lai³³/
 - 鈍 — dull (as a knife)
   - Erahinta: dùn /tuən⁵¹/
   - Gaolinguese: deon6 /tɵn²²/
   - Jingyian: dông /touŋ²⁴²/
   - Omashuan: den6 /dəɲ²³/
+  - Yokoyan: tūn /tun³³/
 - 光滑 — smooth
   - Erahinta: guānghuá /kuɑŋ⁵⁵ xua³⁵/
   - Gaolinguese: gwong1 waat6 /kwɔːŋ⁵⁵ waːt̚²/
   - Jingyian: guŏng-guăk /kuoŋ⁵⁵ kuaʔ⁵/
   - Omashuan: kwaon1-waq8 /kuɑ̃⁵⁵ wɐʔ³³/
+  - Yokoyan: kng-ku̍t /kŋ̍⁴⁴ kut̚⁴/
 - 濕 — wet
   - Erahinta: shī /ʂɻ̩⁵⁵/
   - Gaolinguese: sap1 /sɐp̚⁵/
   - Jingyian: sék /seiʔ²⁴/
   - Omashuan: seq7 /səʔ⁵⁵/
+  - Yokoyan: tâm /tam²⁴/
 - 乾 — dry
   - Erahinta: gān /kan⁵⁵/
   - Gaolinguese: gon1 /kɔːn⁵⁵/
   - Jingyian: găng /kaŋ⁵⁵/
   - Omashuan: koe1 /kø⁵³/
+  - Yokoyan: ta /ta⁴⁴/
 - 正確 — correct
   - Erahinta: zhèngquè /ʈʂəŋ⁵¹ t͡ɕʰyɛ⁵¹/
   - Gaolinguese: zing3 kok3 /t͡sɪŋ³³ kʰɔːk̚³/
   - Jingyian: céng-káuk /t͡seiŋ²¹³ kʰauʔ²⁴/
   - Omashuan: tsen5-choq7 /t͡səɲ³³ t͡ɕʰoʔ⁴⁴/
+  - Yokoyan: chèng-khak /t͡ɕiŋ²¹ kʰak̚³²/
 - 近 — near
   - Erahinta: jìn /t͡ɕin⁵¹/
   - Gaolinguese: gan6 /kɐn²²/
   - Jingyian: gê̤ṳng /køyŋ²⁴²/
   - Omashuan: jin6 /dʑɪɲ²³/
+  - Yokoyan: kūn /kun³³/
 - 遠 — far
   - Erahinta: yuǎn /yɛn²¹⁴/
   - Gaolinguese: jyun5 /jyːn¹³/
   - Jingyian: huōng /huoŋ³³/
   - Omashuan: yoe6 /ɦyø²³/
+  - Yokoyan: hn̄g /hŋ̍³³/
 - 右 — right
   - Erahinta: yòu /iou⁵¹/
   - Gaolinguese: jau6 /jɐu²²/
   - Jingyian: iêu /ieu²⁴²/
   - Omashuan: yeu6 /ɦɤ²³/
+  - Yokoyan: chiàⁿ /t͡ɕiã²¹/
 - 左 — left
   - Erahinta: zuǒ /t͡suo²¹⁴/
   - Gaolinguese: zo2 /t͡sɔː³⁵/
   - Jingyian: cō̤ /t͡sɔ³³/
   - Omashuan: tsu5 /t͡su³⁴/
+  - Yokoyan: tò /to²¹/
 - 在 — at
   - Erahinta: zài /t͡sai⁵¹/
   - Gaolinguese: zoi6 /t͡sɔːi²²/
   - Jingyian: câi /t͡sai²⁴²/
   - Omashuan: ze6 /zᴇ²³/
+  - Yokoyan: tī /ti³³/
 - 裡面 — in
   - Erahinta: lǐmiàn /li²¹⁴ miɛn⁵¹/
   - Gaolinguese: leoi5 min6 /lɵy¹³ miːn²²/
   - Jingyian: diē-miêng /tie³³ mieŋ²⁴²/
   - Omashuan: li6-mie6 /li²² mi⁴⁴/
+  - Yokoyan: lāi-bīn /lai³³ bin³³/
 - 與 — with
   - Erahinta: yǔ /y²¹⁴/
   - Gaolinguese: jyu5 /jyː¹³/
   - Jingyian: ṳ̄ /y³³/
   - Omashuan: yu6 /ɦy²³/
+  - Yokoyan: kap /kap̚³²/
 - 和 — and
   - Erahinta: hé /xɤ³⁵/
   - Gaolinguese: wo4 /wɔː²¹/
   - Jingyian: huò /huo⁵³/
   - Omashuan: ghu6 /ɦu²³/
+  - Yokoyan: kah /kaʔ³²/
 - 如果 — if
   - Erahinta: rúguǒ /ʐu³⁵ kuo²¹⁴/
   - Gaolinguese: jyu4 gwo2 /jyː²¹ kwɔː³⁵/
   - Jingyian: ṳ̀-guō /y⁵³ kuo³³/
   - Omashuan: zy6-ku5 /zz̩²² ku⁴⁴/
+  - Yokoyan: nā-sī /na³³ ɕi³³/
 - 因為 — because
   - Erahinta: yīnwèi /in⁵⁵ uei⁵¹/
   - Gaolinguese: jan1 wai6 /jɐn⁵⁵ wɐi²²/
   - Jingyian: ĭng-ôi /iŋ⁵⁵ uoi²⁴²/
   - Omashuan: in1-we6 /ɪɲ⁵⁵ uᴇ³³/
+  - Yokoyan: in-ūi /in⁴⁴ ui³³/
 - 名字 — name
   - Erahinta: míngzi /miŋ³⁵ t͡sz̩/
   - Gaolinguese: ming4 zi6 /mɪŋ²¹ t͡siː²²/
   - Jingyian: miàng-cê /miaŋ⁵³ t͡sei²⁴²/
   - Omashuan: min6-zy6 /mɪɲ²² zz̩⁴⁴/
+  - Yokoyan: miâ /miã²⁴/
 - 喝 — to drink
   - Erahinta: hē /xɤ⁵⁵/
   - Gaolinguese: hot3 /hɔːt̚³/
   - Jingyian: hák /haʔ²⁴/
   - Omashuan: heq7 /həʔ⁵⁵/
+  - Yokoyan: lim /lim⁴⁴/
 - 吃 — to eat
   - Erahinta: chī /ʈʂʰɻ̩⁵⁵/
   - Gaolinguese: hek3 /hɛːk̚³/
   - Jingyian: siăh /siaʔ⁵/
   - Omashuan: chiq7 /t͡ɕʰiɪʔ⁵⁵/
+  - Yokoyan: chia̍h /t͡ɕiaʔ⁴/
 - 咬 — to bite
   - Erahinta: yǎo /iɑu²¹⁴/
   - Gaolinguese: ngaau5 /ŋaːu¹³/
   - Jingyian: gâ /ka²⁴²/
   - Omashuan: ngau6 /ŋɔ²³/
+  - Yokoyan: kā /ka³³/
 - 吸 — to suck
   - Erahinta: xī /ɕi⁵⁵/
   - Gaolinguese: kap1 /kʰɐp̚⁵/
   - Jingyian: ngék /ŋeiʔ²⁴/
   - Omashuan: shiq7 /ɕiɪʔ⁵⁵/
+  - Yokoyan: suh /suʔ³²/
 - 吐 — to spit
   - Erahinta: tǔ /tʰu²¹⁴/
   - Gaolinguese: tou3 /tʰou³³/
   - Jingyian: tū /tʰu³³/
   - Omashuan: thu5 /tʰu³⁴/
+  - Yokoyan: phùi /pʰui²¹/
 - 嘔吐 — to vomit
   - Erahinta: ǒutù /ou²¹⁴ tʰu⁵¹/
   - Gaolinguese: au2 tou3 /ɐu³⁵ tʰou³³/
   - Jingyian: ēu-tó /eu³³ tʰou²¹³/
   - Omashuan: eu5-thu5 /ɤ³³ tʰu⁴⁴/
+  - Yokoyan: áu-thò͘ /au⁵³ tʰɔ²¹/
 - 吹 — to blow
   - Erahinta: chuī /ʈʂʰuei⁵⁵/
   - Gaolinguese: ceoi1 /t͡sʰɵy⁵⁵/
   - Jingyian: chŏi /t͡sʰɔi⁵⁵/
   - Omashuan: tshy1 /t͡sʰz̩⁵³/
+  - Yokoyan: chhe /t͡sʰe⁴⁴/
 - 呼吸 — to breathe
   - Erahinta: hūxī /xu⁵⁵ ɕi⁵⁵/
   - Gaolinguese: fu1 kap1 /fuː⁵⁵ kʰɐp̚⁵/
   - Jingyian: hŭ-ngék /hu⁵⁵ ŋeiʔ²⁴/
   - Omashuan: hu1-shiq7 /hu⁵⁵ ɕiɪʔ³³/
+  - Yokoyan: ho͘-khip /hɔ⁴⁴ kʰip̚³²/
 - 笑 — to laugh
   - Erahinta: xiào /ɕiɑu⁵¹/
   - Gaolinguese: siu3 /siːu³³/
   - Jingyian: chiéu /t͡sʰieu²¹³/
   - Omashuan: siau5 /ɕiɔ³⁴/
+  - Yokoyan: chhiò /t͡ɕʰio²¹/
 - 看見 — to see
   - Erahinta: kànjiàn /kʰan⁵¹ t͡ɕiɛn⁵¹/
   - Gaolinguese: hon3 gin3 /hɔːn³³ kiːn³³/
   - Jingyian: káng-giéng /kʰaŋ²¹³ kieŋ²¹³/
   - Omashuan: khoe5-jie6 /kʰø³³ dʑi⁴⁴/
+  - Yokoyan: khòaⁿ-kìⁿ /kʰuã²¹ kĩ²¹/
 - 聽見 — to hear
   - Erahinta: tīngjiàn /tʰiŋ⁵⁵ t͡ɕiɛn⁵¹/
   - Gaolinguese: teng1 gin3 /tʰɛːŋ⁵⁵ kiːn³³/
   - Jingyian: tĭng-giéng /tʰiŋ⁵⁵ kieŋ²¹³/
   - Omashuan: thin1-jie6 /tʰɪɲ⁵⁵ dʑi³³/
+  - Yokoyan: thiaⁿ-kìⁿ /tʰiã⁴⁴ kĩ²¹/
 - 知道 — to know
   - Erahinta: zhīdào /ʈʂɻ̩⁵⁵ tɑu⁵¹/
   - Gaolinguese: zi1 dou6 /t͡siː⁵⁵ tou²²/
   - Jingyian: dĭ-dô /ti⁵⁵ tou²⁴²/
   - Omashuan: tsy1-dau6 /t͡sz̩⁵⁵ dɔ³³/
+  - Yokoyan: chai-iáⁿ /t͡sai⁴⁴ iã⁵³/
 - 思考 — to think
   - Erahinta: sīkǎo /sz̩⁵⁵ kʰɑu²¹⁴/
   - Gaolinguese: si1 haau2 /siː⁵⁵ haːu³⁵/
   - Jingyian: sṳ̆-kō̤ /sy⁵⁵ kʰɔ³³/
   - Omashuan: sy1-khau5 /sz̩⁵⁵ kʰɔ³³/
+  - Yokoyan: su-khó /su⁴⁴ kʰo⁵³/
 - 聞 — to smell
   - Erahinta: wén /uən³⁵/
   - Gaolinguese: man4 /mɐn²¹/
   - Jingyian: ùng /uŋ⁵³/
   - Omashuan: ven6 /vəɲ²³/
+  - Yokoyan: phīⁿ /pʰĩ³³/
 - 害怕 — to fear
   - Erahinta: hàipà /xai⁵¹ pʰa⁵¹/
   - Gaolinguese: hoi6 paa3 /hɔːi²² pʰaː³³/
   - Jingyian: hâi-pá /hai²⁴² pʰa²¹³/
   - Omashuan: ghe6-pho5 /ɦᴇ²² pʰo⁴⁴/
+  - Yokoyan: kiaⁿ /kiã⁴⁴/
 - 睡覺 — to sleep
   - Erahinta: shuìjiào /ʂuei⁵¹ t͡ɕiɑu⁵¹/
   - Gaolinguese: seoi6 gaau3 /sɵy²² kaːu³³/
   - Jingyian: sô̤i-gáuk /sɔi²⁴² kauʔ²⁴/
   - Omashuan: zoe6-kau5 /zø²² kɔ⁴⁴/
+  - Yokoyan: khùn /kʰun²¹/
 - 活 — to live
   - Erahinta: huó /xuo³⁵/
   - Gaolinguese: wut6 /wuːt̚²/
   - Jingyian: uăk /uaʔ⁵/
   - Omashuan: weq8 /uəʔ¹²/
+  - Yokoyan: oa̍h /uaʔ⁴/
 - 死 — to die
   - Erahinta: sǐ /sz̩²¹⁴/
   - Gaolinguese: sei2 /sei³⁵/
   - Jingyian: sī /si³³/
   - Omashuan: sy5 /sz̩³⁴/
+  - Yokoyan: sí /ɕi⁵³/
 - 殺 — to kill
   - Erahinta: shā /ʂa⁵⁵/
   - Gaolinguese: saat3 /saːt̚³/
   - Jingyian: sák /saʔ²⁴/
   - Omashuan: saq7 /sɐʔ⁵⁵/
+  - Yokoyan: thâi /tʰai²⁴/
 - 打架 — to fight
   - Erahinta: dǎjià /ta²¹⁴ t͡ɕia⁵¹/
   - Gaolinguese: daa2 gaa3 /taː³⁵ kaː³³/
   - Jingyian: dā-gá /ta³³ ka²¹³/
   - Omashuan: tan5-ka5 /tã³³ ka⁴⁴/
+  - Yokoyan: sio-phah /ɕio⁴⁴ pʰaʔ³²/
 - 打獵 — to hunt
   - Erahinta: dǎliè /ta²¹⁴ liɛ⁵¹/
   - Gaolinguese: daa2 lip6 /taː³⁵ liːp̚²/
   - Jingyian: dā-lăk /ta³³ laʔ⁵/
   - Omashuan: tan5-liq8 /tã³³ liɪʔ⁴⁴/
+  - Yokoyan: phah-la̍h /pʰaʔ³² laʔ⁴/
 - 打 — to hit
   - Erahinta: dǎ /ta²¹⁴/
   - Gaolinguese: daa2 /taː³⁵/
   - Jingyian: dā /ta³³/
   - Omashuan: tan5 /tã³⁴/
+  - Yokoyan: phah /pʰaʔ³²/
 - 切 — to cut
   - Erahinta: qiē /t͡ɕʰiɛ⁵⁵/
   - Gaolinguese: cit3 /t͡sʰiːt̚³/
   - Jingyian: chiék /t͡sʰieʔ²⁴/
   - Omashuan: chiq7 /t͡ɕʰiɪʔ⁵⁵/
+  - Yokoyan: chhiat /t͡ɕʰiat̚³²/
 - 劈開 — to split
   - Erahinta: pīkāi /pʰi⁵⁵ kʰai⁵⁵/
   - Gaolinguese: pek3 hoi1 /pʰɛːk̚³ hɔːi⁵⁵/
   - Jingyian: pék-kŭi /pʰeiʔ²⁴ kʰui⁵⁵/
   - Omashuan: phiq7-khe1 /pʰiɪʔ⁵⁵ kʰᴇ³³/
+  - Yokoyan: phòa-khui /pʰua²¹ kʰui⁴⁴/
 - 刺 — to stab
   - Erahinta: cì /t͡sʰɻ̩⁵¹/
   - Gaolinguese: ci3 /t͡sʰiː³³/
   - Jingyian: ché /t͡sʰei²¹³/
   - Omashuan: tshy5 /t͡sʰz̩³⁴/
+  - Yokoyan: chhì /t͡ɕʰi²¹/
 - 抓 — to scratch
   - Erahinta: zhuā /ʈʂua⁵⁵/
   - Gaolinguese: zaau2 /t͡saːu³⁵/
   - Jingyian: cău /t͡sau⁵⁵/
   - Omashuan: tso1 /t͡so⁵³/
+  - Yokoyan: jiàu /d͡ʑiau³³/
 - 挖 — to dig
   - Erahinta: wā /ua⁵⁵/
   - Gaolinguese: waat3 /waːt̚³/
   - Jingyian: uák /uaʔ²⁴/
   - Omashuan: waq7 /wɐʔ⁵⁵/
+  - Yokoyan: ó͘ /ɔ⁵³/
 - 游泳 — to swim
   - Erahinta: yóuyǒng /iou³⁵ iʊŋ²¹⁴/
   - Gaolinguese: jau4 wing6 /jɐu²¹ wɪŋ²²/
   - Jingyian: iù-êng /iu⁵³ eiŋ²⁴²/
   - Omashuan: yeu6-yon6 /ɦɤ²² ɦioŋ⁴⁴/
+  - Yokoyan: siû-chúi /ɕiu²⁴ t͡sui⁵³/
 - 飛 — to fly
   - Erahinta: fēi /fei⁵⁵/
   - Gaolinguese: fei1 /fei⁵⁵/
   - Jingyian: hĭ /hi⁵⁵/
   - Omashuan: fi1 /fi⁵³/
+  - Yokoyan: poe /pue⁴⁴/
 - 走 — to walk
   - Erahinta: zǒu /t͡sou²¹⁴/
   - Gaolinguese: zau2 /t͡sɐu³⁵/
   - Jingyian: cēu /t͡seu³³/
   - Omashuan: tseu5 /t͡sɤ³⁴/
+  - Yokoyan: kiâⁿ /kiã²⁴/
 - 來 — to come
   - Erahinta: lái /lai³⁵/
   - Gaolinguese: loi4 /lɔːi²¹/
   - Jingyian: lài /lai⁵³/
   - Omashuan: le6 /lᴇ²³/
+  - Yokoyan: lâi /lai²⁴/
 - 躺 — to lie (as in a bed)
   - Erahinta: tǎng /tʰɑŋ²¹⁴/
   - Gaolinguese: tong2 /tʰɔːŋ³⁵/
   - Jingyian: tōng /tʰouŋ³³/
   - Omashuan: thaon5 /tʰɑ̃³⁴/
+  - Yokoyan: tó /to⁵³/
 - 坐 — to sit
   - Erahinta: zuò /t͡suo⁵¹/
   - Gaolinguese: co5 /t͡sʰɔː¹³/
   - Jingyian: cô̤ /t͡sɔ²⁴²/
   - Omashuan: zu6 /zu²³/
+  - Yokoyan: chē /t͡se³³/
 - 站 — to stand
   - Erahinta: zhàn /ʈʂan⁵¹/
   - Gaolinguese: zaam6 /t͡saːm²²/
   - Jingyian: câng /t͡saŋ²⁴²/
   - Omashuan: zae6 /zɛ²³/
+  - Yokoyan: khiā /kʰia³³/
 - 轉 — to turn (intransitive)
   - Erahinta: zhuǎn /ʈʂuan²¹⁴/
   - Gaolinguese: zyun3 /t͡syːn³³/
   - Jingyian: diōng /tioŋ³³/
   - Omashuan: tsoe5 /t͡sø³⁴/
+  - Yokoyan: tńg /tŋ̍⁵³/
 - 掉落 — to fall
   - Erahinta: diàoluò /tiɑu⁵¹ luo⁵¹/
   - Gaolinguese: diu6 lok6 /tiːu²² lɔːk̚²/
   - Jingyian: dêu-lŏ̤h /tieu²⁴² lɔʔ⁵/
   - Omashuan: tiau5-loq8 /tiɔ³³ loʔ⁴⁴/
+  - Yokoyan: lak-lo̍h /lak̚³² loʔ⁴/
 - 給 — to give
   - Erahinta: gěi /kei²¹⁴/
   - Gaolinguese: kap1 /kʰɐp̚⁵/
   - Jingyian: géik /keiʔ²⁴/
   - Omashuan: ciq7 /t͡ɕiɪʔ⁵⁵/
+  - Yokoyan: hō͘ /hɔ³³/
 - 握 — to hold
   - Erahinta: wò /uo⁵¹/
   - Gaolinguese: ak1 /ɐk̚⁵/
   - Jingyian: áik /aiʔ²⁴/
   - Omashuan: oq7 /oʔ⁵⁵/
+  - Yokoyan: ak /ak̚³²/
 - 擠 — to squeeze
   - Erahinta: jǐ /t͡ɕi²¹⁴/
   - Gaolinguese: zai1 /t͡sɐi⁵⁵/
   - Jingyian: cā̤ /t͡sɛ³³/
   - Omashuan: tsi5 /t͡si³⁴/
+  - Yokoyan: chiⁿ /t͡ɕĩ⁴⁴/
 - 擦 — to rub
   - Erahinta: cā /t͡sʰa⁵⁵/
   - Gaolinguese: caat3 /t͡sʰaːt̚³/
   - Jingyian: chák /t͡sʰaʔ²⁴/
   - Omashuan: tshaq7 /t͡sʰɐʔ⁵⁵/
+  - Yokoyan: chhat /t͡sʰat̚³²/
 - 洗 — to wash
   - Erahinta: xǐ /ɕi²¹⁴/
   - Gaolinguese: sai2 /sɐi³⁵/
   - Jingyian: sā̤ /sɛ³³/
   - Omashuan: si5 /si³⁴/
+  - Yokoyan: sóe /sue⁵³/
 - 抹 — to wipe
   - Erahinta: mǒ /muo²¹⁴/
   - Gaolinguese: muut3 /muːt̚³/
   - Jingyian: muák /muaʔ²⁴/
   - Omashuan: maq7 /mɐʔ⁵⁵/
+  - Yokoyan: chhit /t͡ɕʰit̚³²/
 - 拉 — to pull
   - Erahinta: lā /la⁵⁵/
   - Gaolinguese: laai1 /laːi⁵⁵/
   - Jingyian: lă /la⁵⁵/
   - Omashuan: la1 /la⁵³/
+  - Yokoyan: giú /ɡiu⁵³/
 - 推 — to push
   - Erahinta: tuī /tʰuei⁵⁵/
   - Gaolinguese: teoi1 /tʰɵy⁵⁵/
   - Jingyian: tŭi /tʰui⁵⁵/
   - Omashuan: the1 /tʰᴇ⁵³/
+  - Yokoyan: sak /sak̚³²/
 - 扔 — to throw
   - Erahinta: rēng /ʐəŋ⁵⁵/
   - Gaolinguese: jing4 /jɪŋ²¹/
   - Jingyian: ĭng /iŋ⁵⁵/
   - Omashuan: zen6 /zəɲ²³/
+  - Yokoyan: tàn /tan²¹/
 - 綁 — to tie
   - Erahinta: bǎng /pɑŋ²¹⁴/
   - Gaolinguese: bong2 /pɔːŋ³⁵/
   - Jingyian: bōng /pouŋ³³/
   - Omashuan: paon5 /pɑ̃³⁴/
+  - Yokoyan: pa̍k /pak̚⁴/
 - 縫 — to sew
   - Erahinta: féng /fəŋ³⁵/
   - Gaolinguese: fung4 /fʊŋ²¹/
   - Jingyian: hùng /huŋ⁵³/
   - Omashuan: von6 /voŋ²³/
+  - Yokoyan: thīⁿ /tʰĩ³³/
 - 數 — to count
   - Erahinta: shǔ /ʂu²¹⁴/
   - Gaolinguese: sou2 /sou³⁵/
   - Jingyian: só /sou²¹³/
   - Omashuan: su5 /su³⁴/
+  - Yokoyan: sǹg /sŋ̍²¹/
 - 說 — to say
   - Erahinta: shuō /ʂuo⁵⁵/
   - Gaolinguese: syut3 /syːt̚³/
   - Jingyian: siók /sioʔ²⁴/
   - Omashuan: seq7 /səʔ⁵⁵/
+  - Yokoyan: kóng /kɔŋ⁵³/
 - 唱歌 — to sing
   - Erahinta: chànggē /ʈʂʰɑŋ⁵¹ kɤ⁵⁵/
   - Gaolinguese: coeng3 go1 /t͡sʰœːŋ³³ kɔː⁵⁵/
   - Jingyian: chióng-gŏ̤ /t͡sʰioŋ²¹³ kɔ⁵⁵/
   - Omashuan: tshan5-ku1 /t͡sʰã³³ ku⁴⁴/
+  - Yokoyan: chhiùⁿ-koa /t͡ɕʰiũ²¹ kua⁴⁴/
 - 玩 — to play
   - Erahinta: wán /uan³⁵/
   - Gaolinguese: waan2 /waːn³⁵/
   - Jingyian: uâng /uaŋ²⁴²/
   - Omashuan: wae6 /wɛ²³/
+  - Yokoyan: thit-thô /tʰit̚³² tʰo²⁴/
 - 漂浮 — to float
   - Erahinta: piāofú /pʰiɑu⁵⁵ fu³⁵/
   - Gaolinguese: piu1 fau4 /pʰiːu⁵⁵ fɐu²¹/
   - Jingyian: piĕu-pù /pʰieu⁵⁵ pʰu⁵³/
   - Omashuan: phiau1-veu6 /pʰiɔ⁵⁵ vɤ³³/
+  - Yokoyan: phiau-phû /pʰiau⁴⁴ pʰu²⁴/
 - 流動 — to flow
   - Erahinta: liúdòng /liou³⁵ tʊŋ⁵¹/
   - Gaolinguese: lau4 dung6 /lɐu²¹ tʊŋ²²/
   - Jingyian: liù-dông /liu⁵³ touŋ²⁴²/
   - Omashuan: lieu6-don6 /liɤ²² doŋ⁴⁴/
+  - Yokoyan: liû-tōng /liu²⁴ tɔŋ³³/
 - 結冰 — to freeze
   - Erahinta: jiébīng /t͡ɕiɛ³⁵ piŋ⁵⁵/
   - Gaolinguese: git3 bing1 /kiːt̚³ pɪŋ⁵⁵/
   - Jingyian: giék-bĭng /kieʔ²⁴ piŋ⁵⁵/
   - Omashuan: jiq7-pin1 /dʑiɪʔ⁵⁵ pɪɲ³³/
+  - Yokoyan: kiat-peng /kiat̚³² piŋ⁴⁴/
 - 腫脹 — to swell
   - Erahinta: zhǒngzhàng /ʈʂʊŋ²¹⁴ ʈʂɑŋ⁵¹/
   - Gaolinguese: zung2 zoeng3 /t͡sʊŋ³⁵ t͡sœːŋ³³/
   - Jingyian: cṳ̄ng-dióng /t͡syŋ³³ tioŋ²¹³/
   - Omashuan: tson5-tsan5 /t͡soŋ³³ t͡sã⁴⁴/
+  - Yokoyan: chéng-tiòng /t͡ɕiŋ⁵³ tiɔŋ²¹/
 
 ## Watanier
 - **Watanier**, also known as **Polar Tongue**, is the langauge spoken by the people of the Water Tribe. While Watanier preserved the Ancestral Tongue's uvular consonants, voiceless laterals, and split-ergative foundation better than almost any branch, it radically reorganized the proto-language's morphological typology—eliminating nearly all prefixes and turning free serial verbs and incorporated nouns into an exclusively suffixing polysynthetic system.
@@ -1660,7 +1891,7 @@ Person | Singular | | Plural | |
 ### Phonology
 - **Consonants**: /m/, /p/, /v/, /n/, /t/, /s/, /ɬ/, /ɟ/, /l/, /j/, /k/, /ɣ/, /q/, /h/, /ʁ/
 - **Vowels**: /a/, /a:/, /i/, /i:/, /u/, /u:/
-  - ":" indicates a long vowel
+   - ":" indicates a long vowel
 - **Syllabic Structure**: (C)V(V)(C)
 - **Regressive Assimilation**: Where two consonants meet at a morpheme boundary, the first consonant assimilates the *manner* of articulation of the second, provided both belong to the same articulatory family (point of articulation). Consonants from different families do not assimilate.
 
@@ -1692,8 +1923,8 @@ Person | Singular | | Plural | |
 
 - Watanier uses a split-ergative structure, marking the subject of a non-specific verb and the object of a specific verb in the same way – the absence of a specific morphological marker – and marks the subject of a specific verb and the object of a non-specific verb with particular morphological elements. This kind of morphosyntactic structure is often called an ergative structure. However, ergativity in its most clearly defined instances is primarily about transitive and intransitive verbs. This dichotomy is not identical to the specific/non-specific verb distinction in Watanier, since Watanier usage is also concerned with the definiteness of the objects of verb. Consequently, the application of the notion of ergativity to Watanier, and to many other languages, is somewhat controversial. Regardless, by analogy with more conventionally ergative languages, the -up, -k, -it endings described above are often called ergative suffixes which are taken to be indicative of the ergative case, while the -mik, -rnik, -nik endings are called accusative. This usage is often seen in linguistics literature describing Watanier, and sometimes in pedagogic literature and dictionaries, but remains a quite foreign vocabulary to most Inuit. The Watanier language also uses the ergative and the accusative cases in different forms: the ergative also appears as a genitive, marking the possessor of a noun. This ergative-genitive case is required to be used for the relation between two nouns. However, it is identical to the nominative in the dual and plural. The locative cases (locative, ablative, allative, and prolative) correspond roughly to the Common Tongue prepositions in/on, from, to, and through/by. The equative case is most similar to the preposition like/as; hence the language name of Watanier, "like the people."
 - Watanier verbs fall into two major categories with different morphological properties: non-specific verbs and specific verbs. Many verbs belong in both categories, and can take either set of endings depending on the type of information about the verb's arguments that speakers intend to communicate. Others are restricted to one category or require a morphological change in order to move between categories. Every fully inflected Watanier verb can act alone as a proposition. No other words are required to form a syntactically correct sentence. This section will only cover two of the most common sets of endings for these two verb classes and a small selection of verbal modifiers. Watanier has a large and diverse set of verbal inflections, of which this article can only cover a small portion designed to give some sense of how the Watanier language works.
-  - **Non-specific verbs**: Non-specific verbs are verbs that either are intransitive (they have no direct object), or have an indefinite noun as their object. In the Common Tongue, an indefinite noun is marked by the lack of the article the or, if the noun is singular (and countable) the article a(n). In Watanier, when it is the object of a verb, it is distinguished by the use of a non-specific verb and particular suffix described below. A definite noun, in contrast, requires the use of a specific verb when it is the object of a verb. As a general rule, a correctly formed Watanier verb must start with a root and end with a suffix that indicates the grammatical person of its subject. The indicative is the simplest form of the verb in Watanier, and for state verbs – verbs indicating a condition or a situation – this form indicates the present tense: The condition or situation is presently the case. For action verbs, it indicates that the action has recently been completed, mixing tense and aspect. Watanier verbs are divided into state verbs and action verbs. However, the distinction may not match how non-Watanier speakers would categorise verbs. For example, the verb root pisuk-, meaning "to be walking" – is a state verb in Watanier. 
-  - When the verb root ends in a consonant, the suffixes that indicate the grammatical person all begin with t:
+   - **Non-specific verbs**: Non-specific verbs are verbs that either are intransitive (they have no direct object), or have an indefinite noun as their object. In the Common Tongue, an indefinite noun is marked by the lack of the article the or, if the noun is singular (and countable) the article a(n). In Watanier, when it is the object of a verb, it is distinguished by the use of a non-specific verb and particular suffix described below. A definite noun, in contrast, requires the use of a specific verb when it is the object of a verb. As a general rule, a correctly formed Watanier verb must start with a root and end with a suffix that indicates the grammatical person of its subject. The indicative is the simplest form of the verb in Watanier, and for state verbs – verbs indicating a condition or a situation – this form indicates the present tense: The condition or situation is presently the case. For action verbs, it indicates that the action has recently been completed, mixing tense and aspect. Watanier verbs are divided into state verbs and action verbs. However, the distinction may not match how non-Watanier speakers would categorise verbs. For example, the verb root pisuk-, meaning "to be walking" – is a state verb in Watanier. 
+   - When the verb root ends in a consonant, the suffixes that indicate the grammatical person all begin with t:
 
   | | Singular | Dual | Plural |
   | --- | --- | --- | --- |
@@ -1701,7 +1932,7 @@ Person | Singular | | Plural | |
   | 2nd person | -**tutit** | -**tusik** | -**tusi** |
   | 3rd person | -**tuq** | -**tuuk** | -**tut** |
 
-  - Verb roots that end in a vowel have suffixes that start with a j:
+   - Verb roots that end in a vowel have suffixes that start with a j:
 
   | | Singular | Dual | Plural |
   | --- | --- | --- | --- |
@@ -1709,7 +1940,7 @@ Person | Singular | | Plural | |
   | 2nd person | -**jutit** | -**jusik** | -**jusi** |
   | 3rd person | -**juq** | -**juuk** | -**jut** |
 
-  - **Interrogative**: There are additional p/v forms used to indicate interrogative statements – asking questions – although they may indicate other subtle distinctions of aspect. When they are used to ask questions, the last vowel may be doubled to indirectly indicate rising pitch. 
+   - **Interrogative**: There are additional p/v forms used to indicate interrogative statements – asking questions – although they may indicate other subtle distinctions of aspect. When they are used to ask questions, the last vowel may be doubled to indirectly indicate rising pitch. 
 
   | Ending in Consonant | Singular | Dual | Plural |
   | --- | --- | --- | --- |
@@ -1723,7 +1954,7 @@ Person | Singular | | Plural | |
   | 2nd person | -**vit** | -**visik** | -**visi** |
   | 3rd person | -**va** | -**vak** | -**vat** |
 
-  - This way, one can very compactly pose and answer simple yes/no questions. The subject of a non-specific verb has no special morphological mark. The object of a non-specific verb must end in a suffix that indicates its syntactic role. The object of a non-specific verb takes one of the suffixes below, depending on its number:
+   - This way, one can very compactly pose and answer simple yes/no questions. The subject of a non-specific verb has no special morphological mark. The object of a non-specific verb must end in a suffix that indicates its syntactic role. The object of a non-specific verb takes one of the suffixes below, depending on its number:
   **Indefinite suffixes**
 
   | Number | Sufix | Note |
@@ -1732,8 +1963,8 @@ Person | Singular | | Plural | |
   | Dual | -rnik | deletes any preceding consonant and doubles the length of the preceding vowel |
   | Plural | -nik | /n/ nasalises a preceding consonant |
   
-  - **Specific verbs**: Specific verbs – verbs whose objects are definite as opposed to indefinite – take suffixes that indicate the grammatical person and number of both the subject and the object.
-  - **Suffixes after vowels**
+   - **Specific verbs**: Specific verbs – verbs whose objects are definite as opposed to indefinite – take suffixes that indicate the grammatical person and number of both the subject and the object.
+   - **Suffixes after vowels**
 
   | Object | 1st sg. | 2nd sg. | 3rd sg. | 1st du. | 2nd du. | 3rd du. | 1st pl. | 2nd pl. | 3rd pl. |
   | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1746,9 +1977,9 @@ Person | Singular | | Plural | |
   | **1st pl.** | | ᔭᑦᑎᒍᑦ<br>*-jattigut* | ᔮᑎᒍᑦ<br>*-jaatigut* | | ᔭᑦᑎᒍᑦ<br>*-jattigut* | ᔮᑎᒍᑦ<br>*-jaatigut* | | ᔭᑦᑎᒍᑦ<br>*-jattigut* | ᔮᑎᒍᑦ<br>*-jaatigut* |
   | **2nd pl.** | ᔭᔅᓯ<br>*-jassi* | | ᔮᓯ<br>*-jaasi* | ᔭᔅᓯ<br>*-jassi* | | ᔮᓯ<br>*-jaasi* | ᔭᔅᓯ<br>*-jassi* | | ᔮᓯ<br>*-jaasi* |
   | **3rd pl.** | ᔭᒃᑲ<br>*-jakka* | ᔭᑎᑦ<br>*-jatit* | ᔭᖏᑦ<br>*-jangit* | ᔭᕗᑦ<br>*-javut* | ᔭᓯ<br>*-jasi* | ᔭᖏᑦ<br>*-jangit* | ᔭᕗᑦ<br>*-javut* | ᔭᓯ<br>*-jasi* | ᔭᖏᑦ<br>*-jangit* |
-    - When the verb ends in a consonant, the suffixes will begin with a "t" instead.
+     - When the verb ends in a consonant, the suffixes will begin with a "t" instead.
   
-  - **Interrogative suffixes**:
+   - **Interrogative suffixes**:
   
   | Object | 1st sg. | 2nd sg. | 3rd sg. | 1st du. | 2nd du. | 3rd du. | 1st pl. | 2nd pl. | 3rd pl. |
   | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1761,8 +1992,8 @@ Person | Singular | | Plural | |
   | **1st pl.** | | ᕕᑦᑎᒍᑦ<br>*-vittigut* | ᕚᑎᒍᑦ<br>*-vaatigut* | | ᕕᑎᒍᑦ<br>*-vitigut* | ᕚᑎᒍᑦ<br>*-vaatigut* | | ᕕᑎᒍᑦ<br>*-vitigut* | ᕚᑎᒍᑦ<br>*-vaatigut* |
   | **2nd pl.** | ᕙᔅᓯ<br>*-vassi* | | ᕚᓯ<br>*-vaasi* | ᕙᔅᓯ<br>*-vassi* | | ᕚᓯ<br>*-vaasi* | ᕙᔅᓯ<br>*-vassi* | | ᕚᓯ<br>*-vaasi* |
   | **3rd pl.** | ᕙᒃᑲ<br>*-vakka* | ᕕᒋᑦ<br>*-vigit* | ᕙᖏᑦ<br>*-vangit* | ᕙᕗᑦ<br>*-vavut* | ᕕᓯᐅᒃ<br>*-visiuk* | ᕙᖏᑦ<br>*-vangit* | ᕙᕗᑦ<br>*-vavut* | ᕕᓯᐅᒃ<br>*-visiuk* | ᕙᖏᑦ<br>*-vangit
-    - When the verb ends in a consonant, the suffixes will begin with a "p" instead.
-  - The subject of a specific verb requires a specific suffix to indicate its syntactic role. The subject of a specific verb takes the following suffixes, depending on its grammatical number:
+     - When the verb ends in a consonant, the suffixes will begin with a "p" instead.
+   - The subject of a specific verb requires a specific suffix to indicate its syntactic role. The subject of a specific verb takes the following suffixes, depending on its grammatical number:
 
   | Number | Sufix | Note |
   | --- | --- | --- |
@@ -1770,8 +2001,8 @@ Person | Singular | | Plural | |
   | Dual | -k | doubles the preceding vowel, if it is not already double |
   | Plural | -it | /i/ disappears when it is preceded by a double vowel |
 
-  - All of the suffixes above delete any consonant that immediately precedes them.  The object of a specific verb needs no particular suffix at all. Some verbs are automatically both specific and non-specific verbs, depending only on which suffixes they receive. The verb taku- – to see – is one example. However, other verbs require an additional suffix to shift classes. Many action verbs that specifically involve an actor performing an action on another are specific verbs that take the suffix -si- in order to become non-specific verbs. Many verbs of emotion alternate between the suffixes -suk- and -gi- to change whether or not they are specific. This is important when attributing an emotion to a person without designating the cause. To do so, Watanier always uses the non-specific form.
-  - **Reflexive verb**: A reflexive verb is a verb which must have both an object and a subject, but where, in some context, both the object and the subject are identical. In Watanier, this situation is expressed by using a specific verb but by affixing a non-specific ending to it.
+   - All of the suffixes above delete any consonant that immediately precedes them.  The object of a specific verb needs no particular suffix at all. Some verbs are automatically both specific and non-specific verbs, depending only on which suffixes they receive. The verb taku- – to see – is one example. However, other verbs require an additional suffix to shift classes. Many action verbs that specifically involve an actor performing an action on another are specific verbs that take the suffix -si- in order to become non-specific verbs. Many verbs of emotion alternate between the suffixes -suk- and -gi- to change whether or not they are specific. This is important when attributing an emotion to a person without designating the cause. To do so, Watanier always uses the non-specific form.
+   - **Reflexive verb**: A reflexive verb is a verb which must have both an object and a subject, but where, in some context, both the object and the subject are identical. In Watanier, this situation is expressed by using a specific verb but by affixing a non-specific ending to it.
 - In addition to root verb morphemes and inflexions to indicate the number and person of the arguments, Watanier has a large inventory of morphemes that modify the verb and may be placed between the root morpheme and inflexions, or at the end of the inflected verb. In pedagogic and linguistic literature on Watanier, these infix morphemes are often called verb chunks. These modifiers indicate tense, aspect, manner and a variety of functions that in Common Tongue require auxiliary verbs, adverbs, or other structures. This section can only list a small selection of the many verb chunks, in order to give a sense for how the system works
 
 | Infix | Role | Note |
@@ -2044,10 +2275,10 @@ Person | Singular | | Plural | |
 - **Vowels**: /a/, /a:/, /e:/, /ɵ/, /i/, /i:/, /ɔ/, /ɔ:/, /o:/, /ʊ/, /ʊ:/, /u/, /u:/
 - **Vowel Harmony System**: ![alt text](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mongolian_vowel_harmony_Venn_diagram.svg/1280px-Mongolian_vowel_harmony_Venn_diagram.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 - **Syllable Structure**: CVVCCC, where the last C is a word-final suffix. A single short vowel rarely appears in syllable-final position. If a word was monosyllabic historically, *CV has become CVV. In native words, the following consonants do not occur word-initially: /w̜/, /ɮ/, /r/, /w̜ʲ/, /ɮʲ/, /rʲ/, /tʰʲ/, and /tʲ/. [ŋ] is restricted to codas (else it becomes [n]), and /p/ and /pʲ/ do not occur in codas for historical reasons. For two-consonant clusters, the following restrictions obtain:
-  - a palatalized consonant can be preceded only by another palatalized consonant or sometimes by /ɢ/ and /ʃ/
-  - /ŋ/ may precede only /ʃ, x, ɡ, ɡʲ/ and /ɢ/
-  - /j/ does not seem to appear in second position
-  - /p/ and /pʲ/ do not occur as first consonant and as second consonant only if preceded by /m/ or /ɮ/ or their palatalized counterparts.
+   - a palatalized consonant can be preceded only by another palatalized consonant or sometimes by /ɢ/ and /ʃ/
+   - /ŋ/ may precede only /ʃ, x, ɡ, ɡʲ/ and /ɢ/
+   - /j/ does not seem to appear in second position
+   - /p/ and /pʲ/ do not occur as first consonant and as second consonant only if preceded by /m/ or /ɮ/ or their palatalized counterparts.
 - Clusters that do not conform to these restrictions will be broken up by an epenthetic nonphonemic vowel in a syllabification that takes place from right to left. For instance, хоёр (khoyor) 'two', ажил (ajil) 'work', and саармаг (saarmag) 'neutral' are, phonemically, /xɔjr/, /atʃɮ/, and /saːrmɡ/ respectively. In such cases, an epenthetic vowel is inserted to prevent disallowed consonant clusters. Thus, in the examples given above, the words are phonetically [ˈxɔjɔ̆r], [ˈatʃĭɮ], and [ˈsaːrmăɢ]. The phonetic form of the epenthetic vowel follows from vowel harmony triggered by the vowel in the preceding syllable. Usually it is a centralized version of the same sound, with the following exceptions: preceding /u/ produces [e]; /i/ will be ignored if there is a nonneutral vowel earlier in the word; and a postalveolar or palatalized consonant will be followed by an epenthetic [i], as in [ˈatʃĭɮ].
 
 ### Ortography
@@ -2056,10 +2287,10 @@ Person | Singular | | Plural | |
 ### Grammar
 - Modern Si Wong is an agglutinative—almost exclusively suffixing—language, with the only exception being reduplication. Si Wong also does not have gendered nouns, or definite articles like "the". Most of the suffixes consist of a single morpheme. There are many derivational morphemes. For example, the word (baiguullagiinkh) consists of the root bai 'to be', an epenthetic ‑g‑, the causative ‑uul‑ (hence 'to cause to be', to found), the derivative suffix ‑laga that forms nouns created by the action (like -ation in organisation) and the complex suffix ‑iinkh denoting something that belongs to the modified word (‑iin would be genitive). Nominal compounds are quite frequent. Some derivational verbal suffixes are rather productive, e.g. (yarikh) 'to speak', (yarilc) 'to speak with each other'. Formally, the independent words derived using verbal suffixes can roughly be divided into three classes: final verbs, which can only be used sentence-finally, i.e. ‑na (mainly future or generic statements) or ‑ö (second person imperative); participles (often called "verbal nouns"), which can be used clause-finally or attributively, i.e. ‑san (perfect-past) or ‑maar 'want to'; and converbs, which can link clauses or function adverbially, i.e. ‑j (qualifies for any adverbial function or neutrally connects two sentences) or ‑tal (the action of the main clause takes place until the action expressed by the suffixed verb begins). 
 - Roughly speaking, Si Wong has between seven and nine cases: nominative (unmarked), genitive, dative-locative, accusative, ablative, instrumental, comitative, privative and directive, though the final two are not always considered part of the case paradigm. If a direct object is definite, it must take the accusative, while it must take the nominative if it is indefinite. In addition to case, a number of postpositions exist that usually govern the genitive, dative-locative, comitative and privative cases, including a marked form of the nominative (which can itself then take further case forms). There is also a possible attributive case (when a noun is used attributively), which is unmarked in most nouns but takes the suffix (‑n) when the stem has an unstable nasal. Nouns can also take a reflexive-possessive suffix, indicating that the marked noun is possessed by the subject of the sentence: bi naiz-aa avar-san I friend-reflexive-possessive save-perfect 'I saved my friend'. However, there are also somewhat noun-like adjectives to which case suffixes seemingly cannot be attached directly unless there is ellipsis.
-  - **Nominative case**: The nominative case is used when a noun (or other part of speech acting as one) is the subject of the sentence, and the agent of whatever action (not just physically) takes place in the sentence. In Si Wong, the nominative case does not have an ending.
-  - **Accusative case**: The accusative case is used when a noun acts as a direct object (or just "object"), and receives action from a transitive verb. It is formed by: (‑g) after stems ending in long vowels or diphthongs, or when a stem ending in (n) has an unstable velar (unstable g). (‑iig) after back vowel stems ending in unpalatalized consonants (except g and k), short vowels (except i) or iotated vowels. (‑iig) after front vowel stems ending in consonants, short vowels or iotated vowels; and after all stems ending in the palatalized consonants (j), (ch) and (sh), as well as (g), (k), (i). If the stem ends in a short vowel or (i), it is replaced by the suffix.
-  - **Genitive case**: The genitive case is used to show possession of something. For regular stems, it is formed by: (‑n) after stems ending in the diphthongs (ai), (oi), (ei), (yai), (yoi) or (yei), or the long vowel (ii). (‑ii) after back vowel stems ending in (n). (‑ii) after front vowel stems ending in (n). (‑iin) after back vowel stems ending in unpalatalized consonants (except n, g and k), short vowels (except и) or iotated vowels. (‑iin) after front vowel stems ending in consonants (other than n), short vowels or iotated vowels; and after all stems ending in the palatalized consonants (j), (ch) and (sh), as well as (g), (k), (i). (‑giin) after stems ending in a long vowel (other than ii), or after the diphthongs  (ia), (io) or (iu). Note: If the stem ends in a short vowel or (i), it is replaced by the suffix. For stems with an unstable nasal (unstable n), it is formed by: (‑nii) after back vowel stems (other than those ending in i). (‑nii) after front vowel stems (other than those ending in i). (‑inii) after back vowel stems ending in (i). (‑inii) after front vowel stems ending in (i). Note: If the stem ends in (i), it is replaced by the suffix. For stems with an unstable velar (unstable g), it is formed by (‑giin).
-  - **Dative-locative case**: The dative-locative case is used to show the location of something, or to specify that something is in something else. For regular stems or those with an unstable velar (unstable g), it is formed by: (‑d) after stems ending in vowels or the vocalized consonants (l), (m) and (n), and a small number of stems ending in (v) and (r). (‑t) after stems ending in (g) and (k), most stems ending in (v) and (r), and stems ending in (s) when it is preceded by a vowel. (‑id) after stems ending in the palatalized consonants (j), (ch) and (sh). (‑ad), (‑od), (‑öd) or (‑ed) after all other stems (depending on the vowel harmony of the stem). For stems with an unstable nasal (unstable n), it is formed by: (‑nd) after stems ending in vowels. (‑ind) after stems ending in the palatalized consonants (j), (ch) and (sh). (‑and), (‑ond), (‑önd) or (‑end) after all other stems (depending on the vowel harmony of the stem).
+   - **Nominative case**: The nominative case is used when a noun (or other part of speech acting as one) is the subject of the sentence, and the agent of whatever action (not just physically) takes place in the sentence. In Si Wong, the nominative case does not have an ending.
+   - **Accusative case**: The accusative case is used when a noun acts as a direct object (or just "object"), and receives action from a transitive verb. It is formed by: (‑g) after stems ending in long vowels or diphthongs, or when a stem ending in (n) has an unstable velar (unstable g). (‑iig) after back vowel stems ending in unpalatalized consonants (except g and k), short vowels (except i) or iotated vowels. (‑iig) after front vowel stems ending in consonants, short vowels or iotated vowels; and after all stems ending in the palatalized consonants (j), (ch) and (sh), as well as (g), (k), (i). If the stem ends in a short vowel or (i), it is replaced by the suffix.
+   - **Genitive case**: The genitive case is used to show possession of something. For regular stems, it is formed by: (‑n) after stems ending in the diphthongs (ai), (oi), (ei), (yai), (yoi) or (yei), or the long vowel (ii). (‑ii) after back vowel stems ending in (n). (‑ii) after front vowel stems ending in (n). (‑iin) after back vowel stems ending in unpalatalized consonants (except n, g and k), short vowels (except и) or iotated vowels. (‑iin) after front vowel stems ending in consonants (other than n), short vowels or iotated vowels; and after all stems ending in the palatalized consonants (j), (ch) and (sh), as well as (g), (k), (i). (‑giin) after stems ending in a long vowel (other than ii), or after the diphthongs  (ia), (io) or (iu). Note: If the stem ends in a short vowel or (i), it is replaced by the suffix. For stems with an unstable nasal (unstable n), it is formed by: (‑nii) after back vowel stems (other than those ending in i). (‑nii) after front vowel stems (other than those ending in i). (‑inii) after back vowel stems ending in (i). (‑inii) after front vowel stems ending in (i). Note: If the stem ends in (i), it is replaced by the suffix. For stems with an unstable velar (unstable g), it is formed by (‑giin).
+   - **Dative-locative case**: The dative-locative case is used to show the location of something, or to specify that something is in something else. For regular stems or those with an unstable velar (unstable g), it is formed by: (‑d) after stems ending in vowels or the vocalized consonants (l), (m) and (n), and a small number of stems ending in (v) and (r). (‑t) after stems ending in (g) and (k), most stems ending in (v) and (r), and stems ending in (s) when it is preceded by a vowel. (‑id) after stems ending in the palatalized consonants (j), (ch) and (sh). (‑ad), (‑od), (‑öd) or (‑ed) after all other stems (depending on the vowel harmony of the stem). For stems with an unstable nasal (unstable n), it is formed by: (‑nd) after stems ending in vowels. (‑ind) after stems ending in the palatalized consonants (j), (ch) and (sh). (‑and), (‑ond), (‑önd) or (‑end) after all other stems (depending on the vowel harmony of the stem).
 - Plurality may be left unmarked, but there are overt plurality markers, some of which are restricted to humans. A noun that is modified by a numeral usually does not take any plural affix. There are many ways of forming plurals in Si Wong: Some plurals are formed by adding -nuud or -nüüd. If the last vowel of the previous word is (a), (y), or (o), then -nüüd is used; If the last vowel of the previous word is e, ө, ü, or i then -nüüd is used. In other plurals, just -uud or -üüd is added without the "n"; Also -chuud or -chüÜd is used sometimes; Plus -d is used if the word ends in "unstable n" or vowel; Another way of forming plurals is by adding -nar; The -chuul or -chüÜl suffix is used rarely in some words; Adding to that, -s is used in few words.
 - **Pronouns**:
 
@@ -2076,16 +2307,16 @@ Person | Singular | | Plural | |
 
 - Negation is mostly expressed by -güi after participles and by the negation particle bish after nouns and adjectives; negation particles preceding the verb (for example in converbal constructions) exist, but tend to be replaced by analytical constructions. When asking questions in Si Wong, a question marker is used to show a question is being asked. There are different question markers for yes/no questions and for information questions. For yes/no questions, uu and üü are used when the last word ends in a short vowel or a consonant, and their use depends on the vowel harmony of the previous word. When the last word ends in a long vowel or a diphthong, then юу and юү are used (again depending on vowel harmony). For information questions (questions asking for information with an interrogative word like who, what, when, where, why, etc.), the question particles are ve and be, depending on the last sound in the previous word.
 - In Si Wong, verbs have a stem and an ending:
-  - Past Tense (-san/-son/-sen/-sön)
-  - Informed Past Tense (any point in past) (-v)
-  - Informed Past Tense (not long ago) (-laa/-loo/-lee/-löö)
-  - Non-Informed Past Tense (generally a slightly to relatively more distant past) (-jee/-chee)
-  - Present Perfect Tense (-dag/-dog/-deg/-dög)
-  - Present Progressive Tense (-j/-ch baina)
-  - (Reflective) Present Progressive Tense (-aa/-oo/-ee/-öö)
-  - Simple Present Tense (-na/-no/-ne/-nö)
-  - Simple Future (-h (bolno))
-  - Infinitive (-h)
+   - Past Tense (-san/-son/-sen/-sön)
+   - Informed Past Tense (any point in past) (-v)
+   - Informed Past Tense (not long ago) (-laa/-loo/-lee/-löö)
+   - Non-Informed Past Tense (generally a slightly to relatively more distant past) (-jee/-chee)
+   - Present Perfect Tense (-dag/-dog/-deg/-dög)
+   - Present Progressive Tense (-j/-ch baina)
+   - (Reflective) Present Progressive Tense (-aa/-oo/-ee/-öö)
+   - Simple Present Tense (-na/-no/-ne/-nö)
+   - Simple Future (-h (bolno))
+   - Infinitive (-h)
 - **Differential case marking**: Si Wong uses differential case marking, being a regular differential object marking (DOM) language. DOM emerges from a complicated interaction of factors such as referentiality, animacy and topicality. Si Wong also exhibits a specific type of differential subject marking (DSM), in which the subjects of embedded clauses (including adverbial clauses) occur with accusative case.
 - The noun phrase has the order: demonstrative pronoun/numeral, adjective, noun. Attributive sentences precede the whole NP. Titles or occupations of people, low numerals indicating groups, and focus clitics are put behind the head noun. Possessive pronouns (in different forms) may either precede or follow the NP. The verbal phrase consists of the predicate in the center, preceded by its complements and by the adverbials modifying it and followed (mainly if the predicate is sentence-final) by modal particles. Most often, of course, the predicate consists of a verb. However, there are several types of nominal predicative constructions, with or without a copula. Auxiliaries that express direction and aktionsart (among other meanings) can with the assistance of a linking converb occupy the immediate postverbal position. The next position is filled by converb suffixes in connection with the auxiliary. Suffixes occupying this position express grammatical aspect; e.g. progressive and resultative. 
 - Unmarked phrase order is subject–object–predicate. While the predicate generally has to remain in clause-final position, the other phrases are free to change order or to wholly disappear. The topic tends to be placed clause-initially, new information rather at the end of the clause. Topic can be overtly marked with bol, which can also mark contrastive focus, overt additive focus ('even, also') can be marked with the clitic ch, and overt restrictive focus with the clitic l ('only'). The inventory of voices in Si Wong consists of passive, causative, reciprocal, plurative, and cooperative. In a passive sentence, the verb takes the suffix -gd- and the agent takes either dative or instrumental case, the first of which is more common. In the causative, the verb takes the suffix -uul-, the causee (the person caused to do something) in a transitive action (e.g. 'raise') takes dative or instrumental case, and the causee in an intransitive action (e.g. 'rise') takes accusative case. Causative morphology is also used in some passive contexts. The semantic attribute of animacy is syntactically important: thus the sentence, 'the bread was eaten by me', which is acceptable in the Common Tongue, would not be acceptable in Si Wong. The reciprocal voice is marked by -ld-, the plurative by -cgaa-, and the cooperative by -lc-. Si Wong allows for adjectival depictives that relate to either the subject or the direct object, e.g. Liena nücgen untdag 'Lena sleeps naked', while adjectival resultatives are marginal. 
@@ -2401,12 +2632,12 @@ Person | Singular | | Plural | |
 #### Phonology
 - Finera features a compact phoneme inventory paired with strict phonotactic constraints and a lexical pitch-accent system.
 - **Consonants**: /m/, /n/, /ɴ/, /p/, /b/, /t/, /d/, /k/, /ɡ/, /t͡s/, /d͡z/, /t͡ɕ/, /d͡ʑ/, /ɸ/, /s/, /z/, /ɕ/, /ʑ/, /ç/, /h/, /ɾ/, /j/, /w/
-  - **Allophony**: The glottal fricative /h/ is realized as a voiceless bilabial fricative [ɸ] before /u/ (*fu*) and as a voiceless palatal fricative [ç] before /i/ and /j/ (*hi*, *hy-*). The voiced velar stop /ɡ/ is frequently realized as a velar nasal [ŋ] intervocalically in conservative Caldera City speech. The alveolar tap /ɾ/ varies freely with a lateral flap [ɺ] word-initially.
-  - **Moraic Consonants**: Finera permits two non-initial moraic consonants in syllable codas: the **moraic nasal** /N/ (written ん/ン), which assimilates in place of articulation to a following consonant ([m] before bilabials, [n] before alveolars, [ɲ] before palatals, [ŋ] before velars) or surfaces as a uvular/nasalized vowel [ɴ] utterance-finally; and the **moraic obstruent** /Q/ (*sokuon*, written っ/ッ), which surfaces as gemination of a following voiceless obstruent (/pː, tː, kː, sː, ɕː, t͡sː, t͡ɕː/).
+   - **Allophony**: The glottal fricative /h/ is realized as a voiceless bilabial fricative [ɸ] before /u/ (*fu*) and as a voiceless palatal fricative [ç] before /i/ and /j/ (*hi*, *hy-*). The voiced velar stop /ɡ/ is frequently realized as a velar nasal [ŋ] intervocalically in conservative Caldera City speech. The alveolar tap /ɾ/ varies freely with a lateral flap [ɺ] word-initially.
+   - **Moraic Consonants**: Finera permits two non-initial moraic consonants in syllable codas: the **moraic nasal** /N/ (written ん/ン), which assimilates in place of articulation to a following consonant ([m] before bilabials, [n] before alveolars, [ɲ] before palatals, [ŋ] before velars) or surfaces as a uvular/nasalized vowel [ɴ] utterance-finally; and the **moraic obstruent** /Q/ (*sokuon*, written っ/ッ), which surfaces as gemination of a following voiceless obstruent (/pː, tː, kː, sː, ɕː, t͡sː, t͡ɕː/).
 - **Vowels**: /a/, /i/, /u/, /e/, /o/, /aː/, /iː/, /uː/, /eː/, /oː/
-  - Phonetically, /a/ is central [ä], /e/ and /o/ are mid [e̞] and [o̞], and /u/ is a high back unrounded vowel with lip compression [ɯᵝ].
-  - **Vowel Length**: Vowel length is phonemic across all five vowel qualities (e.g., *obasan* "aunt" vs. *obāsan* "grandmother"; *tori* "bird" vs. *tōri* "street").
-  - **High-Vowel Devoicing**: In unaccented morae, the high vowels /i/ and /u/ regularly devoice ([i̥], [ɯ̥ᵝ]) between voiceless consonants or word-finally after a voiceless consonant (e.g., *hito* [çi̥to̞] "person", *desu* [de̞sɯ̥ᵝ] copula).
+   - Phonetically, /a/ is central [ä], /e/ and /o/ are mid [e̞] and [o̞], and /u/ is a high back unrounded vowel with lip compression [ɯᵝ].
+   - **Vowel Length**: Vowel length is phonemic across all five vowel qualities (e.g., *obasan* "aunt" vs. *obāsan* "grandmother"; *tori* "bird" vs. *tōri* "street").
+   - **High-Vowel Devoicing**: In unaccented morae, the high vowels /i/ and /u/ regularly devoice ([i̥], [ɯ̥ᵝ]) between voiceless consonants or word-finally after a voiceless consonant (e.g., *hito* [çi̥to̞] "person", *desu* [de̞sɯ̥ᵝ] copula).
 - **Syllable and Moraic Structure**: `(C)(j)V(V)(N/Q)`. Finera prosody is organized around the **mora** (*haku*) rather than the syllable. Every short open `(C)(j)V` sequence counts as one mora; a long vowel, diphthong, moraic nasal /N/, or geminate obstruent /Q/ adds a second mora.
 
 ##### Pitch Accent
@@ -2420,9 +2651,9 @@ Person | Singular | | Plural | |
 - **Hiragana**: A cursive moraic syllabary used for inflectional endings (*okurigana*), case and discourse particles (*joshi*), native function words, and words lacking standard kanji. Small hiragana (*furigana*) are also printed above or beside kanji to gloss rare or ambiguous readings.
 - **Katakana**: An angular moraic syllabary used for foreign loanwords (*gairaigo* borrowed from Common Tongue, Si Wong, Watanier, and Arimonda), onomatopoeia, technical or scientific vocabulary, and stylistic emphasis.
 - **Syllabary Conventions**:
-  - Diacritics modify voiceless obstruent kana into voiced obstruents (*dakuten* ゛: *k* → *g*, *s* → *z*, *t* → *d*, *h* → *b*) and voiceless bilabial stops (*handakuten* ゜: *h* → *p*).
-  - Palatalized onsets (*yōon*) are written by pairing an *-i* row kana with a reduced *ya*, *yu*, or *yo* (ゃ/ャ, ゅ/ュ, ょ/ョ).
-  - Long vowels are written with a following vowel kana in hiragana (e.g., おおきい *ōkii* "big") and with the lengthening bar ー (*chōonpu*) in katakana (e.g., ラーメン *rāmen*).
+   - Diacritics modify voiceless obstruent kana into voiced obstruents (*dakuten* ゛: *k* → *g*, *s* → *z*, *t* → *d*, *h* → *b*) and voiceless bilabial stops (*handakuten* ゜: *h* → *p*).
+   - Palatalized onsets (*yōon*) are written by pairing an *-i* row kana with a reduced *ya*, *yu*, or *yo* (ゃ/ャ, ゅ/ュ, ょ/ョ).
+   - Long vowels are written with a following vowel kana in hiragana (e.g., おおきい *ōkii* "big") and with the lengthening bar ー (*chōonpu*) in katakana (e.g., ラーメン *rāmen*).
 
 | Row | -a | -i | -u | -e | -o | Palatalized (*yōon*) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -2441,22 +2672,22 @@ Person | Singular | | Plural | |
 #### Grammar
 - **Typology & Word Order**: Finera is strictly head-final (**Subject–Object–Verb**, SOV) and left-branching. Adjectives, demonstratives, possessives, and participial relative clauses precede their head noun without relative pronouns, while postpositions, auxiliaries, and modal particles follow their heads. Alignment is nominative-accusative across all tenses, and discourse relies heavily on **topic-comment** structure and context-driven argument omission (pro-drop).
 - **Nouns, Particles & Classifiers**:
-  - Nouns lack grammatical gender, articles, and obligatory plural marking. Continuing Ancestral Tongue transnumerality, bare nouns denote general concepts regardless of number, while associative/collective suffixes (*-tachi* たち, *-ra* ら) attach optionally to human or animate referents.
-  - Grammatical roles and spatial relations are encoded by postpositional **particles** (*joshi*):
-    - **Topic**: は (*wa*)
-    - **Nominative (Subject)**: が (*ga*)
-    - **Accusative (Direct Object)**: を (*o* / *wo*)
-    - **Dative / Locative (Existence) / Goal**: に (*ni*)
-    - **Locative (Action) / Instrumental**: で (*de*)
-    - **Allative (Direction)**: へ (*e* / *he*)
-    - **Genitive / Attributive**: の (*no*)
-    - **Comitative / Quotative / Exhaustive "and"**: と (*to*)
-    - **Ablative / Causal**: から (*kara*)
-    - **Terminative ("until")**: まで (*made*)
-    - **Inclusive Focus ("also")**: も (*mo*)
-  - **Numeral Classifiers** (*josūshi*): Numerals require an intervening classifier conditioned by semantic category or shape before modifying a noun (e.g., *-nin* 人 for people, *-hiki* 匹 for small animals, *-hon* 本 for long cylindrical objects, *-mai* 枚 for flat objects, and the general native counter *-tsu* つ).
+   - Nouns lack grammatical gender, articles, and obligatory plural marking. Continuing Ancestral Tongue transnumerality, bare nouns denote general concepts regardless of number, while associative/collective suffixes (*-tachi* たち, *-ra* ら) attach optionally to human or animate referents.
+   - Grammatical roles and spatial relations are encoded by postpositional **particles** (*joshi*):
+     - **Topic**: は (*wa*)
+     - **Nominative (Subject)**: が (*ga*)
+     - **Accusative (Direct Object)**: を (*o* / *wo*)
+     - **Dative / Locative (Existence) / Goal**: に (*ni*)
+     - **Locative (Action) / Instrumental**: で (*de*)
+     - **Allative (Direction)**: へ (*e* / *he*)
+     - **Genitive / Attributive**: の (*no*)
+     - **Comitative / Quotative / Exhaustive "and"**: と (*to*)
+     - **Ablative / Causal**: から (*kara*)
+     - **Terminative ("until")**: まで (*made*)
+     - **Inclusive Focus ("also")**: も (*mo*)
+   - **Numeral Classifiers** (*josūshi*): Numerals require an intervening classifier conditioned by semantic category or shape before modifying a noun (e.g., *-nin* 人 for people, *-hiki* 匹 for small animals, *-hon* 本 for long cylindrical objects, *-mai* 枚 for flat objects, and the general native counter *-tsu* つ).
 - **Pronouns & Register**:
-  - Finera personal pronouns function grammatically as nouns and vary according to social hierarchy, intimacy, age, and speaker gender rather than purely grammatical person. In natural speech, pronouns are routinely omitted in favor of titles, kinship terms, or honorific verb forms.
+   - Finera personal pronouns function grammatically as nouns and vary according to social hierarchy, intimacy, age, and speaker gender rather than purely grammatical person. In natural speech, pronouns are routinely omitted in favor of titles, kinship terms, or honorific verb forms.
 
 | Person | Formal / Polite | Neutral / Plain | Familiar / Blunt | Plural |
 | :--- | :--- | :--- | :--- | :--- |
@@ -2465,12 +2696,12 @@ Person | Singular | | Plural | |
 | **3rd person** | あの方 (*ano kata*) | 彼 (*kare* — masc.), 彼女 (*kanojo* — fem.) | あいつ (*aitsu* — colloquial) | 彼ら (*karera*), 彼女たち (*kanojotachi*) |
 
 - **Adjectives**:
-  - Finera divides adjectives into two morphological classes:
+   - Finera divides adjectives into two morphological classes:
     1. **Verbal adjectives** (*i*-adjectives, ending in *-i* い): Inflect directly for tense and polarity without a copula (e.g., 高い *takai* "is high" → 高かった *takakatta* "was high", 高くない *takakunai* "is not high").
     2. **Nominal adjectives** (*na*-adjectives): Take the attributive particle *na* な before nouns (静かな海 *shizuka na umi* "quiet sea") and require the copula *da* / *desu* predicatively (静かだ *shizuka da* "is quiet").
 - **Verbs, Clause Chaining & Honorifics**:
-  - Finite verbs inflect agglutinatively for **non-past** (present/future) and **past** (perfective), **affirmative** vs. **negative**, **plain** vs. **polite** (*-masu*) register, and derived voice/mood suffixes (causative *-(s)aseru*, passive/potential *-(r)areru*, desiderative *-tai*, conditional *-eba / -tara*, imperative).
-  - Verbs belong to three inflectional classes: **consonant-stem** (*godan* 五段, whose stem-final consonant alternates across all five vowels), **vowel-stem** (*ichidan* 一段, with an invariant stem ending in *-i* or *-e*), and the two **irregular verbs** する (*suru* "to do") and 来る (*kuru* "to come").
+   - Finite verbs inflect agglutinatively for **non-past** (present/future) and **past** (perfective), **affirmative** vs. **negative**, **plain** vs. **polite** (*-masu*) register, and derived voice/mood suffixes (causative *-(s)aseru*, passive/potential *-(r)areru*, desiderative *-tai*, conditional *-eba / -tara*, imperative).
+   - Verbs belong to three inflectional classes: **consonant-stem** (*godan* 五段, whose stem-final consonant alternates across all five vowels), **vowel-stem** (*ichidan* 一段, with an invariant stem ending in *-i* or *-e*), and the two **irregular verbs** する (*suru* "to do") and 来る (*kuru* "to come").
 
 | Class | Lemma | Non-Past Plain | Non-Past Polite | Past Plain | Negative Plain | Converb (*-te*) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2479,8 +2710,8 @@ Person | Singular | | Plural | |
 | **Irregular** | する (*suru* "do") | する (*suru*) | します (*shimasu*) | した (*shita*) | しない (*shinai*) | して (*shite*) |
 | **Irregular** | 来る (*kuru* "come") | 来る (*kuru*) | 来ます (*kimasu*) | 来た (*kita*) | 来ない (*konai*) | 来て (*kite*) |
 
-  - **Converb Clause Chaining**: Continuing the Ancestral Tongue converb strategy, non-final predicates take the **-te** て converb ending to chain sequential events, manner, or cause before a sentence-final tensed verb, or combine with aspectual auxiliaries (*-te iru* progressive/resultative, *-te shimau* completive, *-te oku* preparatory).
-  - **Honorifics (*Keigo*)**: Finera grammaticalizes social deference across three distinct axes: **respectful language** (*sonkeigo*, elevating the actions or state of an honored subject), **humble language** (*kenjōgo*, lowering the speaker's own actions in relation to an honored recipient), and **polite language** (*teineigo*, marking addressee deference via *desu*/*masu* endings and *o-*/*go-* prefixes).
+   - **Converb Clause Chaining**: Continuing the Ancestral Tongue converb strategy, non-final predicates take the **-te** て converb ending to chain sequential events, manner, or cause before a sentence-final tensed verb, or combine with aspectual auxiliaries (*-te iru* progressive/resultative, *-te shimau* completive, *-te oku* preparatory).
+   - **Honorifics (*Keigo*)**: Finera grammaticalizes social deference across three distinct axes: **respectful language** (*sonkeigo*, elevating the actions or state of an honored subject), **humble language** (*kenjōgo*, lowering the speaker's own actions in relation to an honored recipient), and **polite language** (*teineigo*, marking addressee deference via *desu*/*masu* endings and *o-*/*go-* prefixes).
 
 ### Penquanese
 - **Penquanese** is a Northern Insular Fineric language (and closely related dialect continuum) spoken on Penquan Island, off the southern periphery of the Fire Nation. Having diverged early from the ancestral Fineric stock that produced Finera, Penquanese retains archaic Fineric grammatical structures while exhibiting substantial phonological innovations, making it mutually unintelligible with Standard Finera.
@@ -2494,28 +2725,28 @@ Person | Singular | | Plural | |
 #### Phonology
 - Penquanese displays a reduced vowel inventory paired with a richer set of glottalized and palatalized consonant contrasts than Finera.
 - **Vowels**: /a/, /i/, /u/, /aː/, /iː/, /uː/, (/e/, /o/, /eː/, /oː/)
-  - Penquanese underwent systematic **mid-vowel raising**, merging Proto-Fineric *e into /i/ (Finera *ame* "rain" vs. Penquanese *ami*; Finera *te* "hand" vs. Penquanese *tii*) and *o into /u/ (Finera *kumo* "cloud" vs. Penquanese *kumu*; Finera *kokoro* "heart" vs. Penquanese *kukuru*).
-  - Surface mid vowels /eː/ and /oː/ arise secondarily from the monophthongization of diphthongs (/ai, ae/ → /eː/; /au, ao/ → /oː/) or appear in recent Finera loanwords.
+   - Penquanese underwent systematic **mid-vowel raising**, merging Proto-Fineric *e into /i/ (Finera *ame* "rain" vs. Penquanese *ami*; Finera *te* "hand" vs. Penquanese *tii*) and *o into /u/ (Finera *kumo* "cloud" vs. Penquanese *kumu*; Finera *kokoro* "heart" vs. Penquanese *kukuru*).
+   - Surface mid vowels /eː/ and /oː/ arise secondarily from the monophthongization of diphthongs (/ai, ae/ → /eː/; /au, ao/ → /oː/) or appear in recent Finera loanwords.
 - **Consonants**: /m/, /n/, /ɴ/, /p/, /b/, /t/, /d/, /k/, /ɡ/, /ʔ/, /t͡s/, /d͡z/, /t͡ɕ/, /d͡ʑ/, /ɸ/, /s/, /z/, /ɕ/, /ʑ/, /ç/, /h/, /ɾ/, /j/, /w/
-  - **Glottalized Onsets**: Word-initial vowels are preceded by a phonemic glottal stop /ʔ/ (e.g., *ʔami* "rain", *ʔinu* "dog"), contrasting with glottalized sonorants and glides (/ʔw/, /ʔj/, /ʔm/, /ʔn/) formed through historical high-vowel syncope (e.g., Finera *ume* "plum" vs. Penquanese *ʔnmi*; Finera *uo* "fish" vs. Penquanese *ʔyu*).
-  - **Palatalization**: Proto-Fineric velars *k and *g palatalized to alveolo-palatal affricates /t͡ɕ/ and /d͡ʑ/ before high front *i (Finera *kimo* "liver" vs. Penquanese *chimu*; Finera *kiri* "fog" vs. Penquanese *chiri*; Finera *migi* "right" vs. Penquanese *nijiri*).
-  - **Labial Conservatism**: Conservative Penquanese varieties preserve bilabial /ɸ/ or /p/ in words where Finera shifted initial *p > /h/ (e.g., Finera *hi* "fire" vs. Penquanese *fii*; Finera *hige* "beard" vs. Penquanese *piji*).
+   - **Glottalized Onsets**: Word-initial vowels are preceded by a phonemic glottal stop /ʔ/ (e.g., *ʔami* "rain", *ʔinu* "dog"), contrasting with glottalized sonorants and glides (/ʔw/, /ʔj/, /ʔm/, /ʔn/) formed through historical high-vowel syncope (e.g., Finera *ume* "plum" vs. Penquanese *ʔnmi*; Finera *uo* "fish" vs. Penquanese *ʔyu*).
+   - **Palatalization**: Proto-Fineric velars *k and *g palatalized to alveolo-palatal affricates /t͡ɕ/ and /d͡ʑ/ before high front *i (Finera *kimo* "liver" vs. Penquanese *chimu*; Finera *kiri* "fog" vs. Penquanese *chiri*; Finera *migi* "right" vs. Penquanese *nijiri*).
+   - **Labial Conservatism**: Conservative Penquanese varieties preserve bilabial /ɸ/ or /p/ in words where Finera shifted initial *p > /h/ (e.g., Finera *hi* "fire" vs. Penquanese *fii*; Finera *hige* "beard" vs. Penquanese *piji*).
 - **Word-Tone System**: Unlike Finera's downstep pitch-accent system, Penquanese assigns a binary **word tone** (**Register A**: high-level/falling vs. **Register B**: low-rising) across the entire phonological word.
 
 #### Orthography
 - Penquanese is written using **kanji** combined with **hiragana** or **katakana**, supplemented by specialized kana digraphs to represent phonemes absent from Standard Finera:
-  - Glottalized onsets are marked with small *tsu* before a vowel or sonorant kana (e.g., っあ *ʔa*, っわ *ʔwa*, っや *ʔya*, っんみ *ʔnmi*).
-  - Labialized velars /kʷ/ and /ɡʷ/ are written くゎ (*kwa*) and ぐゎ (*gwa*).
-  - Non-palatalized alveolar stops and affricates before high vowels are written with small vowel kana: てぃ (*ti*), でぃ (*di*), とぅ (*tu*), どぅ (*du*), つぃ (*tsi*).
+   - Glottalized onsets are marked with small *tsu* before a vowel or sonorant kana (e.g., っあ *ʔa*, っわ *ʔwa*, っや *ʔya*, っんみ *ʔnmi*).
+   - Labialized velars /kʷ/ and /ɡʷ/ are written くゎ (*kwa*) and ぐゎ (*gwa*).
+   - Non-palatalized alveolar stops and affricates before high vowels are written with small vowel kana: てぃ (*ti*), でぃ (*di*), とぅ (*tu*), どぅ (*du*), つぃ (*tsi*).
 
 #### Grammar
 - **Syntax & Particles**: Penquanese shares Finera's head-final SOV syntax, topic-comment structure, and prenominal modifiers, but employs distinct postpositional particles:
-  - **Topic**: や (*-ya*, fusing with stem-final vowels into *-a*, *-e*, *-o*, or *-u*, corresponding to Finera *wa*)
-  - **Nominative / Genitive**: が (*-ga*) and ぬ (*-nu*, corresponding to Finera *no*)
-  - **Accusative**: usually unmarked (*-Ø*) or marked by ゆ (*-yu*, corresponding to Finera *o*)
-  - **Dative / Locative / Allative**: に (*-ni*) and んかい (*-nkai* "to, toward")
-  - **Instrumental / Locative of Action**: さあに (*-saani*) and うてぃ (*-wuti*)
-  - **Comitative / Quotative**: とぅ (*-tu*) and んでぃ (*-ndi*)
+   - **Topic**: や (*-ya*, fusing with stem-final vowels into *-a*, *-e*, *-o*, or *-u*, corresponding to Finera *wa*)
+   - **Nominative / Genitive**: が (*-ga*) and ぬ (*-nu*, corresponding to Finera *no*)
+   - **Accusative**: usually unmarked (*-Ø*) or marked by ゆ (*-yu*, corresponding to Finera *o*)
+   - **Dative / Locative / Allative**: に (*-ni*) and んかい (*-nkai* "to, toward")
+   - **Instrumental / Locative of Action**: さあに (*-saani*) and うてぃ (*-wuti*)
+   - **Comitative / Quotative**: とぅ (*-tu*) and んでぃ (*-ndi*)
 - **Pronouns**:
 
 | Person | Singular | Plural |
@@ -2525,708 +2756,708 @@ Person | Singular | | Plural | |
 | **3rd person** | あり (*ari* — distal), うり (*uri* — medial), くり (*kuri* — proximal) | あったあ (*attaa*), うったあ (*uttaa*), くったあ (*kuttaa*) |
 
 - **Verbal & Adjectival Morphology**:
-  - Penquanese preserves an archaic Fineric finite verb paradigm built by fusing verb stems with the existential auxiliary うん (*wun* / *un* "to be"), producing the characteristic conclusive suffix **-un** / **-in** rather than Finera's *-u / -ru*:
-    - *kachun* ("writes", Finera *kaku*)
-    - *kamun* ("eats", Finera *taberu* / archaic *kamu*)
-    - *nūjun* ("sees", Finera *miru*)
-    - *chūn* ("comes", Finera *kuru*)
-    - *sun* ("does", Finera *suru*)
-  - **Negation** is marked by *-an* / *-ran* (*kakan* "does not write", *kaman* "does not eat"), and **past tense** by *-tan* / *-chan* (*kachan* "wrote", *kadan* "ate").
-  - **Adjectives** inflect as verbal stems ending in **-san** (derived from the nominalizer *-sa* + *ari* "to be", e.g., *takasan* "is high/tall", *achisan* "is hot", *fīsan* "is cold").
+   - Penquanese preserves an archaic Fineric finite verb paradigm built by fusing verb stems with the existential auxiliary うん (*wun* / *un* "to be"), producing the characteristic conclusive suffix **-un** / **-in** rather than Finera's *-u / -ru*:
+     - *kachun* ("writes", Finera *kaku*)
+     - *kamun* ("eats", Finera *taberu* / archaic *kamu*)
+     - *nūjun* ("sees", Finera *miru*)
+     - *chūn* ("comes", Finera *kuru*)
+     - *sun* ("does", Finera *suru*)
+   - **Negation** is marked by *-an* / *-ran* (*kakan* "does not write", *kaman* "does not eat"), and **past tense** by *-tan* / *-chan* (*kachan* "wrote", *kadan* "ate").
+   - **Adjectives** inflect as verbal stems ending in **-san** (derived from the nominalizer *-sa* + *ari* "to be", e.g., *takasan* "is high/tall", *achisan* "is hot", *fīsan* "is cold").
 
 ---
 
 ### Vocabulary
 - これ — this
-  - Finera: これ (*kore*) /ko̞ɾe̞/
-  - Penquanese: くり (*kuri*) /kuɾi/
+   - Finera: これ (*kore*) /ko̞ɾe̞/
+   - Penquanese: くり (*kuri*) /kuɾi/
 - それ — that
-  - Finera: それ (*sore*) /so̞ɾe̞/
-  - Penquanese: うり (*uri*) /ʔuɾi/
+   - Finera: それ (*sore*) /so̞ɾe̞/
+   - Penquanese: うり (*uri*) /ʔuɾi/
 - ここ — here
-  - Finera: ここ (*koko*) /ko̞ko̞/
-  - Penquanese: くま (*kuma*) /kuma/
+   - Finera: ここ (*koko*) /ko̞ko̞/
+   - Penquanese: くま (*kuma*) /kuma/
 - そこ — there
-  - Finera: そこ (*soko*) /so̞ko̞/
-  - Penquanese: うま (*uma*) /ʔuma/
+   - Finera: そこ (*soko*) /so̞ko̞/
+   - Penquanese: うま (*uma*) /ʔuma/
 - 誰 — who
-  - Finera: 誰 (*dare*) /däɾe̞/
-  - Penquanese: たあ (*taa*) /taː/
+   - Finera: 誰 (*dare*) /däɾe̞/
+   - Penquanese: たあ (*taa*) /taː/
 - 何 — what
-  - Finera: 何 (*nani*) /näni/
-  - Penquanese: ぬう (*nū*) /nuː/
+   - Finera: 何 (*nani*) /näni/
+   - Penquanese: ぬう (*nū*) /nuː/
 - どこ — where
-  - Finera: どこ (*doko*) /do̞ko̞/
-  - Penquanese: まあ (*maa*) /maː/
+   - Finera: どこ (*doko*) /do̞ko̞/
+   - Penquanese: まあ (*maa*) /maː/
 - いつ — when
-  - Finera: いつ (*itsu*) /it͡sɯᵝ/
-  - Penquanese: いち (*ichi*) /ʔit͡ɕi/
+   - Finera: いつ (*itsu*) /it͡sɯᵝ/
+   - Penquanese: いち (*ichi*) /ʔit͡ɕi/
 - どう — how
-  - Finera: どう (*dō*) /do̞ː/
-  - Penquanese: ちゃあ (*chaa*) /t͡ɕaː/
+   - Finera: どう (*dō*) /do̞ː/
+   - Penquanese: ちゃあ (*chaa*) /t͡ɕaː/
 - ない — not
-  - Finera: ない (*nai*) /näi/
-  - Penquanese: ねえん (*nēn*) /neːɴ/
+   - Finera: ない (*nai*) /näi/
+   - Penquanese: ねえん (*nēn*) /neːɴ/
 - 全て — all
-  - Finera: 全て (*subete*) /sɯᵝbe̞te̞/
-  - Penquanese: むる (*muru*) /muɾu/
+   - Finera: 全て (*subete*) /sɯᵝbe̞te̞/
+   - Penquanese: むる (*muru*) /muɾu/
 - 多い — many
-  - Finera: 多い (*ōi*) /o̞ːi/
-  - Penquanese: うふさん (*ufusan*) /ʔuɸusaɴ/
+   - Finera: 多い (*ōi*) /o̞ːi/
+   - Penquanese: うふさん (*ufusan*) /ʔuɸusaɴ/
 - いくつか — some
-  - Finera: いくつか (*ikutsuka*) /ikɯᵝt͡sɯᵝkä/
-  - Penquanese: いくちか (*ikuchika*) /ʔikut͡ɕika/
+   - Finera: いくつか (*ikutsuka*) /ikɯᵝt͡sɯᵝkä/
+   - Penquanese: いくちか (*ikuchika*) /ʔikut͡ɕika/
 - 少ない — few
-  - Finera: 少ない (*sukunai*) /sɯᵝkɯᵝnäi/
-  - Penquanese: いきらさん (*ikirasan*) /ʔikiɾasaɴ/
+   - Finera: 少ない (*sukunai*) /sɯᵝkɯᵝnäi/
+   - Penquanese: いきらさん (*ikirasan*) /ʔikiɾasaɴ/
 - 他の — other
-  - Finera: 他の (*hoka no*) /ho̞kä no̞/
-  - Penquanese: ふかぬ (*fuka nu*) /ɸuka nu/
+   - Finera: 他の (*hoka no*) /ho̞kä no̞/
+   - Penquanese: ふかぬ (*fuka nu*) /ɸuka nu/
 - 一 — one
-  - Finera: 一 (*ichi*) /it͡ɕi/; 一つ (*hitotsu*) /çi̥to̞t͡sɯᵝ/
-  - Penquanese: ひとつぃ (*hitotsi*) /çi̥tot͡si/; てぃいち (*tīchi*) /tiːt͡ɕi/
+   - Finera: 一 (*ichi*) /it͡ɕi/; 一つ (*hitotsu*) /çi̥to̞t͡sɯᵝ/
+   - Penquanese: ひとつぃ (*hitotsi*) /çi̥tot͡si/; てぃいち (*tīchi*) /tiːt͡ɕi/
 - 二 — two
-  - Finera: 二 (*ni*) /ni/; 二つ (*futatsu*) /ɸɯᵝtät͡sɯᵝ/
-  - Penquanese: ふたつぃ (*futatsi*) /ɸutat͡si/; たあち (*taachi*) /taːt͡ɕi/
+   - Finera: 二 (*ni*) /ni/; 二つ (*futatsu*) /ɸɯᵝtät͡sɯᵝ/
+   - Penquanese: ふたつぃ (*futatsi*) /ɸutat͡si/; たあち (*taachi*) /taːt͡ɕi/
 - 三 — three
-  - Finera: 三 (*san*) /säɴ/; 三つ (*mittsu*) /mit̚t͡sɯᵝ/
-  - Penquanese: みっつぃ (*mittsi*) /mitt͡si/; みいち (*mīchi*) /miːt͡ɕi/
+   - Finera: 三 (*san*) /säɴ/; 三つ (*mittsu*) /mit̚t͡sɯᵝ/
+   - Penquanese: みっつぃ (*mittsi*) /mitt͡si/; みいち (*mīchi*) /miːt͡ɕi/
 - 四 — four
-  - Finera: 四 (*yon* / *shi*) /jo̞ɴ/ ~ /ɕi/; 四つ (*yottsu*) /jo̞t̚t͡sɯᵝ/
-  - Penquanese: ゆっつぃ (*yuttsi*) /jutt͡si/; ゆうち (*yūchi*) /juːt͡ɕi/
+   - Finera: 四 (*yon* / *shi*) /jo̞ɴ/ ~ /ɕi/; 四つ (*yottsu*) /jo̞t̚t͡sɯᵝ/
+   - Penquanese: ゆっつぃ (*yuttsi*) /jutt͡si/; ゆうち (*yūchi*) /juːt͡ɕi/
 - 五 — five
-  - Finera: 五 (*go*) /ɡo̞/; 五つ (*itsutsu*) /it͡sɯᵝt͡sɯᵝ/
-  - Penquanese: いつぃつぃ (*itsitsi*) /ʔit͡sit͡si/; いちち (*ichichi*) /ʔit͡ɕit͡ɕi/
+   - Finera: 五 (*go*) /ɡo̞/; 五つ (*itsutsu*) /it͡sɯᵝt͡sɯᵝ/
+   - Penquanese: いつぃつぃ (*itsitsi*) /ʔit͡sit͡si/; いちち (*ichichi*) /ʔit͡ɕit͡ɕi/
 - 大きい — big
-  - Finera: 大きい (*ōkii*) /o̞ːkiː/
-  - Penquanese: うふさん (*ufusan*) /ʔuɸusaɴ/
+   - Finera: 大きい (*ōkii*) /o̞ːkiː/
+   - Penquanese: うふさん (*ufusan*) /ʔuɸusaɴ/
 - 長い — long
-  - Finera: 長い (*nagai*) /näɡäi/
-  - Penquanese: ながさん (*nagasan*) /naɡasaɴ/
+   - Finera: 長い (*nagai*) /näɡäi/
+   - Penquanese: ながさん (*nagasan*) /naɡasaɴ/
 - 広い — wide
-  - Finera: 広い (*hiroi*) /çiɾo̞i/
-  - Penquanese: ふぃるさん (*firusan*) /ɸiɾusaɴ/
+   - Finera: 広い (*hiroi*) /çiɾo̞i/
+   - Penquanese: ふぃるさん (*firusan*) /ɸiɾusaɴ/
 - 厚い — thick
-  - Finera: 厚い (*atsui*) /ät͡sɯᵝi/
-  - Penquanese: あちさん (*achisan*) /ʔat͡ɕisaɴ/
+   - Finera: 厚い (*atsui*) /ät͡sɯᵝi/
+   - Penquanese: あちさん (*achisan*) /ʔat͡ɕisaɴ/
 - 重い — heavy
-  - Finera: 重い (*omoi*) /o̞mo̞i/
-  - Penquanese: んぶさん (*nbusan*) /ʔmbusaɴ/
+   - Finera: 重い (*omoi*) /o̞mo̞i/
+   - Penquanese: んぶさん (*nbusan*) /ʔmbusaɴ/
 - 小さい — small
-  - Finera: 小さい (*chiisai*) /t͡ɕiːsäi/
-  - Penquanese: いなさん (*inasan*) /ʔinasaɴ/
+   - Finera: 小さい (*chiisai*) /t͡ɕiːsäi/
+   - Penquanese: いなさん (*inasan*) /ʔinasaɴ/
 - 短い — short
-  - Finera: 短い (*mijikai*) /mid͡ʑikäi/
-  - Penquanese: いんちゃさん (*inchasan*) /ʔint͡ɕasaɴ/
+   - Finera: 短い (*mijikai*) /mid͡ʑikäi/
+   - Penquanese: いんちゃさん (*inchasan*) /ʔint͡ɕasaɴ/
 - 狭い — narrow
-  - Finera: 狭い (*semai*) /se̞mäi/
-  - Penquanese: いばさん (*ibasan*) /ʔibasaɴ/
+   - Finera: 狭い (*semai*) /se̞mäi/
+   - Penquanese: いばさん (*ibasan*) /ʔibasaɴ/
 - 薄い — thin
-  - Finera: 薄い (*usui*) /ɯᵝsɯᵝi/
-  - Penquanese: うっさん (*ussan*) /ʔussaɴ/
+   - Finera: 薄い (*usui*) /ɯᵝsɯᵝi/
+   - Penquanese: うっさん (*ussan*) /ʔussaɴ/
 - 女 — woman
-  - Finera: 女 (*onna*) /o̞ɴnä/
-  - Penquanese: いなぐ (*inagu*) /ʔinaɡu/
+   - Finera: 女 (*onna*) /o̞ɴnä/
+   - Penquanese: いなぐ (*inagu*) /ʔinaɡu/
 - 男 — man (adult male)
-  - Finera: 男 (*otoko*) /o̞to̞ko̞/
-  - Penquanese: いきが (*ikiga*) /ʔikiɡa/
+   - Finera: 男 (*otoko*) /o̞to̞ko̞/
+   - Penquanese: いきが (*ikiga*) /ʔikiɡa/
 - 人 — man (human being)
-  - Finera: 人 (*hito*) /çi̥to̞/
-  - Penquanese: っちゅ (*tchu*) /tt͡ɕu/
+   - Finera: 人 (*hito*) /çi̥to̞/
+   - Penquanese: っちゅ (*tchu*) /tt͡ɕu/
 - 子供 — child
-  - Finera: 子供 (*kodomo*) /ko̞do̞mo̞/
-  - Penquanese: わらび (*warabi*) /waɾabi/
+   - Finera: 子供 (*kodomo*) /ko̞do̞mo̞/
+   - Penquanese: わらび (*warabi*) /waɾabi/
 - 妻 — wife
-  - Finera: 妻 (*tsuma*) /t͡sɯᵝmä/
-  - Penquanese: とぅじ (*tuji*) /tud͡ʑi/
+   - Finera: 妻 (*tsuma*) /t͡sɯᵝmä/
+   - Penquanese: とぅじ (*tuji*) /tud͡ʑi/
 - 夫 — husband
-  - Finera: 夫 (*otto*) /o̞t̚to̞/
-  - Penquanese: うとぅ (*utu*) /ʔutu/
+   - Finera: 夫 (*otto*) /o̞t̚to̞/
+   - Penquanese: うとぅ (*utu*) /ʔutu/
 - 母 — mother
-  - Finera: 母 (*haha*) /häha/
-  - Penquanese: あんまあ (*anmaa*) /ʔammaː/
+   - Finera: 母 (*haha*) /häha/
+   - Penquanese: あんまあ (*anmaa*) /ʔammaː/
 - 父 — father
-  - Finera: 父 (*chichi*) /t͡ɕit͡ɕi/
-  - Penquanese: たありい (*taarii*) /taːɾiː/
+   - Finera: 父 (*chichi*) /t͡ɕit͡ɕi/
+   - Penquanese: たありい (*taarii*) /taːɾiː/
 - 動物 — animal
-  - Finera: 動物 (*dōbutsu*) /do̞ːbɯᵝt͡sɯᵝ/
-  - Penquanese: いちむし (*ichimushi*) /ʔit͡ɕimuɕi/
+   - Finera: 動物 (*dōbutsu*) /do̞ːbɯᵝt͡sɯᵝ/
+   - Penquanese: いちむし (*ichimushi*) /ʔit͡ɕimuɕi/
 - 魚 — fish
-  - Finera: 魚 (*sakana*) /säkänä/
-  - Penquanese: いゆ (*iyu*) /ʔiju/
+   - Finera: 魚 (*sakana*) /säkänä/
+   - Penquanese: いゆ (*iyu*) /ʔiju/
 - 鳥 — bird
-  - Finera: 鳥 (*tori*) /to̞ɾi/
-  - Penquanese: とぅい (*tui*) /tui/
+   - Finera: 鳥 (*tori*) /to̞ɾi/
+   - Penquanese: とぅい (*tui*) /tui/
 - 犬 — dog
-  - Finera: 犬 (*inu*) /inɯᵝ/
-  - Penquanese: いん (*in*) /ʔiɴ/
+   - Finera: 犬 (*inu*) /inɯᵝ/
+   - Penquanese: いん (*in*) /ʔiɴ/
 - 虱 — louse
-  - Finera: 虱 (*shirami*) /ɕiɾämi/
-  - Penquanese: っさん (*ssan*) /ssaɴ/
+   - Finera: 虱 (*shirami*) /ɕiɾämi/
+   - Penquanese: っさん (*ssan*) /ssaɴ/
 - 蛇 — snake
-  - Finera: 蛇 (*hebi*) /he̞bi/
-  - Penquanese: ぱぶ (*pabu*) /pabu/
+   - Finera: 蛇 (*hebi*) /he̞bi/
+   - Penquanese: ぱぶ (*pabu*) /pabu/
 - 虫 — worm
-  - Finera: 虫 (*mushi*) /mɯᵝɕi/
-  - Penquanese: むし (*mushi*) /muɕi/
+   - Finera: 虫 (*mushi*) /mɯᵝɕi/
+   - Penquanese: むし (*mushi*) /muɕi/
 - 木 — tree
-  - Finera: 木 (*ki*) /ki/
-  - Penquanese: きい (*kii*) /kiː/
+   - Finera: 木 (*ki*) /ki/
+   - Penquanese: きい (*kii*) /kiː/
 - 森 — forest
-  - Finera: 森 (*mori*) /mo̞ɾi/
-  - Penquanese: むい (*mui*) /mui/
+   - Finera: 森 (*mori*) /mo̞ɾi/
+   - Penquanese: むい (*mui*) /mui/
 - 棒 — stick
-  - Finera: 棒 (*bō*) /bo̞ː/
-  - Penquanese: ぼう (*bō*) /boː/
+   - Finera: 棒 (*bō*) /bo̞ː/
+   - Penquanese: ぼう (*bō*) /boː/
 - 果物 — fruit
-  - Finera: 果物 (*kudamono*) /kɯᵝdämo̞no̞/
-  - Penquanese: くだむん (*kudamun*) /kudamuɴ/
+   - Finera: 果物 (*kudamono*) /kɯᵝdämo̞no̞/
+   - Penquanese: くだむん (*kudamun*) /kudamuɴ/
 - 種 — seed
-  - Finera: 種 (*tane*) /täne̞/
-  - Penquanese: たに (*tani*) /tani/
+   - Finera: 種 (*tane*) /täne̞/
+   - Penquanese: たに (*tani*) /tani/
 - 葉 — leaf
-  - Finera: 葉 (*ha*) /hä/
-  - Penquanese: ふぁあ (*faa*) /ɸaː/
+   - Finera: 葉 (*ha*) /hä/
+   - Penquanese: ふぁあ (*faa*) /ɸaː/
 - 根 — root
-  - Finera: 根 (*ne*) /ne̞/
-  - Penquanese: にい (*nii*) /niː/
+   - Finera: 根 (*ne*) /ne̞/
+   - Penquanese: にい (*nii*) /niː/
 - 樹皮 — bark (of a tree)
-  - Finera: 樹皮 (*juhi*) /d͡ʑɯᵝçi/
-  - Penquanese: きいぬかあ (*kii nu kaa*) /kiː nu kaː/
+   - Finera: 樹皮 (*juhi*) /d͡ʑɯᵝçi/
+   - Penquanese: きいぬかあ (*kii nu kaa*) /kiː nu kaː/
 - 花 — flower
-  - Finera: 花 (*hana*) /hänä/
-  - Penquanese: はな (*hana*) /hana/
+   - Finera: 花 (*hana*) /hänä/
+   - Penquanese: はな (*hana*) /hana/
 - 草 — grass
-  - Finera: 草 (*kusa*) /kɯᵝsä/
-  - Penquanese: くさ (*kusa*) /kusa/
+   - Finera: 草 (*kusa*) /kɯᵝsä/
+   - Penquanese: くさ (*kusa*) /kusa/
 - 縄 — rope
-  - Finera: 縄 (*nawa*) /näwä/
-  - Penquanese: ちな (*china*) /t͡ɕina/
+   - Finera: 縄 (*nawa*) /näwä/
+   - Penquanese: ちな (*china*) /t͡ɕina/
 - 皮膚 — skin
-  - Finera: 皮膚 (*hifu*) /çiɸɯᵝ/
-  - Penquanese: かあ (*kaa*) /kaː/
+   - Finera: 皮膚 (*hifu*) /çiɸɯᵝ/
+   - Penquanese: かあ (*kaa*) /kaː/
 - 肉 — meat
-  - Finera: 肉 (*niku*) /nikɯᵝ/
-  - Penquanese: しし (*shishi*) /ɕiɕi/
+   - Finera: 肉 (*niku*) /nikɯᵝ/
+   - Penquanese: しし (*shishi*) /ɕiɕi/
 - 血 — blood
-  - Finera: 血 (*chi*) /t͡ɕi/
-  - Penquanese: ちい (*chii*) /t͡ɕiː/
+   - Finera: 血 (*chi*) /t͡ɕi/
+   - Penquanese: ちい (*chii*) /t͡ɕiː/
 - 骨 — bone
-  - Finera: 骨 (*hone*) /ho̞ne̞/
-  - Penquanese: ふに (*funi*) /ɸuni/
+   - Finera: 骨 (*hone*) /ho̞ne̞/
+   - Penquanese: ふに (*funi*) /ɸuni/
 - 脂肪 — fat (noun)
-  - Finera: 脂肪 (*shibō*) /ɕibo̞ː/
-  - Penquanese: あんだ (*anda*) /ʔanda/
+   - Finera: 脂肪 (*shibō*) /ɕibo̞ː/
+   - Penquanese: あんだ (*anda*) /ʔanda/
 - 卵 — egg
-  - Finera: 卵 (*tamago*) /tämäɡo̞/
-  - Penquanese: くうが (*kūga*) /kuːɡa/
+   - Finera: 卵 (*tamago*) /tämäɡo̞/
+   - Penquanese: くうが (*kūga*) /kuːɡa/
 - 角 — horn
-  - Finera: 角 (*tsuno*) /t͡sɯᵝno̞/
-  - Penquanese: ちぬ (*chinu*) /t͡ɕinu/
+   - Finera: 角 (*tsuno*) /t͡sɯᵝno̞/
+   - Penquanese: ちぬ (*chinu*) /t͡ɕinu/
 - 尾 — tail
-  - Finera: 尾 (*o*) /o̞/; 尻尾 (*shippo*) /ɕip̚po̞/
-  - Penquanese: じゅう (*jū*) /d͡ʑuː/
+   - Finera: 尾 (*o*) /o̞/; 尻尾 (*shippo*) /ɕip̚po̞/
+   - Penquanese: じゅう (*jū*) /d͡ʑuː/
 - 羽 — feather
-  - Finera: 羽 (*hane*) /häne̞/
-  - Penquanese: はに (*hani*) /hani/
+   - Finera: 羽 (*hane*) /häne̞/
+   - Penquanese: はに (*hani*) /hani/
 - 髪 — hair
-  - Finera: 髪 (*kami*) /kämi/
-  - Penquanese: からじ (*karaji*) /kaɾad͡ʑi/
+   - Finera: 髪 (*kami*) /kämi/
+   - Penquanese: からじ (*karaji*) /kaɾad͡ʑi/
 - 頭 — head
-  - Finera: 頭 (*atama*) /ätämä/
-  - Penquanese: ちぶる (*chiburu*) /t͡ɕibuɾu/
+   - Finera: 頭 (*atama*) /ätämä/
+   - Penquanese: ちぶる (*chiburu*) /t͡ɕibuɾu/
 - 耳 — ear
-  - Finera: 耳 (*mimi*) /mimi/
-  - Penquanese: みみ (*mimi*) /mimi/
+   - Finera: 耳 (*mimi*) /mimi/
+   - Penquanese: みみ (*mimi*) /mimi/
 - 目 — eye
-  - Finera: 目 (*me*) /me̞/
-  - Penquanese: みい (*mii*) /miː/
+   - Finera: 目 (*me*) /me̞/
+   - Penquanese: みい (*mii*) /miː/
 - 鼻 — nose
-  - Finera: 鼻 (*hana*) /hänä/
-  - Penquanese: はな (*hana*) /hana/
+   - Finera: 鼻 (*hana*) /hänä/
+   - Penquanese: はな (*hana*) /hana/
 - 口 — mouth
-  - Finera: 口 (*kuchi*) /kɯᵝt͡ɕi/
-  - Penquanese: くち (*kuchi*) /kut͡ɕi/
+   - Finera: 口 (*kuchi*) /kɯᵝt͡ɕi/
+   - Penquanese: くち (*kuchi*) /kut͡ɕi/
 - 歯 — tooth
-  - Finera: 歯 (*ha*) /hä/
-  - Penquanese: はあ (*haa*) /haː/
+   - Finera: 歯 (*ha*) /hä/
+   - Penquanese: はあ (*haa*) /haː/
 - 舌 — tongue (organ)
-  - Finera: 舌 (*shita*) /ɕi̥tä/
-  - Penquanese: しば (*shiba*) /ɕiba/
+   - Finera: 舌 (*shita*) /ɕi̥tä/
+   - Penquanese: しば (*shiba*) /ɕiba/
 - 爪 — fingernail
-  - Finera: 爪 (*tsume*) /t͡sɯᵝme̞/
-  - Penquanese: ちみ (*chimi*) /t͡ɕimi/
+   - Finera: 爪 (*tsume*) /t͡sɯᵝme̞/
+   - Penquanese: ちみ (*chimi*) /t͡ɕimi/
 - 足 — foot
-  - Finera: 足 (*ashi*) /äɕi/
-  - Penquanese: ふぃさ (*fisa*) /ɸisa/
+   - Finera: 足 (*ashi*) /äɕi/
+   - Penquanese: ふぃさ (*fisa*) /ɸisa/
 - 脚 — leg
-  - Finera: 脚 (*ashi*) /äɕi/
-  - Penquanese: ふぃさ (*fisa*) /ɸisa/
+   - Finera: 脚 (*ashi*) /äɕi/
+   - Penquanese: ふぃさ (*fisa*) /ɸisa/
 - 膝 — knee
-  - Finera: 膝 (*hiza*) /çizä/
-  - Penquanese: ちんし (*chinshi*) /t͡ɕiɴɕi/
+   - Finera: 膝 (*hiza*) /çizä/
+   - Penquanese: ちんし (*chinshi*) /t͡ɕiɴɕi/
 - 手 — hand
-  - Finera: 手 (*te*) /te̞/
-  - Penquanese: てぃい (*tii*) /tiː/
+   - Finera: 手 (*te*) /te̞/
+   - Penquanese: てぃい (*tii*) /tiː/
 - 翼 — wing
-  - Finera: 翼 (*tsubasa*) /t͡sɯᵝbäsä/
-  - Penquanese: はに (*hani*) /hani/
+   - Finera: 翼 (*tsubasa*) /t͡sɯᵝbäsä/
+   - Penquanese: はに (*hani*) /hani/
 - 腹 — belly
-  - Finera: 腹 (*hara*) /häɾä/
-  - Penquanese: わた (*wata*) /wata/
+   - Finera: 腹 (*hara*) /häɾä/
+   - Penquanese: わた (*wata*) /wata/
 - 腸 — guts
-  - Finera: 腸 (*chō*) /t͡ɕo̞ː/; はらわた (*harawata*) /häɾäwätä/
-  - Penquanese: わた (*wata*) /wata/
+   - Finera: 腸 (*chō*) /t͡ɕo̞ː/; はらわた (*harawata*) /häɾäwätä/
+   - Penquanese: わた (*wata*) /wata/
 - 首 — neck
-  - Finera: 首 (*kubi*) /kɯᵝbi/
-  - Penquanese: くび (*kubi*) /kubi/
+   - Finera: 首 (*kubi*) /kɯᵝbi/
+   - Penquanese: くび (*kubi*) /kubi/
 - 背中 — back
-  - Finera: 背中 (*senaka*) /se̞näkä/
-  - Penquanese: ながい (*nagai*) /naɡai/
+   - Finera: 背中 (*senaka*) /se̞näkä/
+   - Penquanese: ながい (*nagai*) /naɡai/
 - 胸 — breast
-  - Finera: 胸 (*mune*) /mɯᵝne̞/
-  - Penquanese: むに (*muni*) /muni/
+   - Finera: 胸 (*mune*) /mɯᵝne̞/
+   - Penquanese: むに (*muni*) /muni/
 - 心臓 — heart
-  - Finera: 心臓 (*shinzō*) /ɕiɴzo̞ː/
-  - Penquanese: くくる (*kukuru*) /kukuɾu/
+   - Finera: 心臓 (*shinzō*) /ɕiɴzo̞ː/
+   - Penquanese: くくる (*kukuru*) /kukuɾu/
 - 肝臓 — liver
-  - Finera: 肝臓 (*kanzō*) /käɴzo̞ː/; 肝 (*kimo*) /kimo̞/
-  - Penquanese: ちむ (*chimu*) /t͡ɕimu/
+   - Finera: 肝臓 (*kanzō*) /käɴzo̞ː/; 肝 (*kimo*) /kimo̞/
+   - Penquanese: ちむ (*chimu*) /t͡ɕimu/
 - 弟子 — disciple
-  - Finera: 弟子 (*deshi*) /de̞ɕi/
-  - Penquanese: でぃし (*dishi*) /diɕi/
+   - Finera: 弟子 (*deshi*) /de̞ɕi/
+   - Penquanese: でぃし (*dishi*) /diɕi/
 - 母 — mother
-  - Finera: 母 (*haha*) /häha/
-  - Penquanese: あんまあ (*anmaa*) /ʔammaː/
-  - お母さん — mother (polite; honorific)
-    - Finera: お母さん (*okāsan*) /o̞kaːsäɴ/
-    - Penquanese: あやあ (*ayaa*) /ʔajaː/
+   - Finera: 母 (*haha*) /häha/
+   - Penquanese: あんまあ (*anmaa*) /ʔammaː/
+   - お母さん — mother (polite; honorific)
+     - Finera: お母さん (*okāsan*) /o̞kaːsäɴ/
+     - Penquanese: あやあ (*ayaa*) /ʔajaː/
 - 父 — father
-  - Finera: 父 (*chichi*) /t͡ɕit͡ɕi/
-  - Penquanese: たありい (*taarii*) /taːɾiː/
-  - お父さん — father (polite; honorific)
-    - Finera: お父さん (*otōsan*) /o̞to̞ːsäɴ/
-    - Penquanese: すう (*sū*) /suː/
+   - Finera: 父 (*chichi*) /t͡ɕit͡ɕi/
+   - Penquanese: たありい (*taarii*) /taːɾiː/
+   - お父さん — father (polite; honorific)
+     - Finera: お父さん (*otōsan*) /o̞to̞ːsäɴ/
+     - Penquanese: すう (*sū*) /suː/
 - 風 — air, wind
-  - Finera: 風 (*kaze*) /käze̞/
-  - Penquanese: かじ (*kaji*) /kad͡ʑi/
+   - Finera: 風 (*kaze*) /käze̞/
+   - Penquanese: かじ (*kaji*) /kad͡ʑi/
 - 水 — water
-  - Finera: 水 (*mizu*) /mizɯᵝ/
-  - Penquanese: みじ (*miji*) /mid͡ʑi/
+   - Finera: 水 (*mizu*) /mizɯᵝ/
+   - Penquanese: みじ (*miji*) /mid͡ʑi/
 - 大地 — land, earth
-  - Finera: 大地 (*daichi*) /däit͡ɕi/; 土 (*tsuchi*) /t͡sɯᵝt͡ɕi/
-  - Penquanese: じい (*jii*) /d͡ʑiː/; んちゃ (*ncha*) /ʔnt͡ɕa/
+   - Finera: 大地 (*daichi*) /däit͡ɕi/; 土 (*tsuchi*) /t͡sɯᵝt͡ɕi/
+   - Penquanese: じい (*jii*) /d͡ʑiː/; んちゃ (*ncha*) /ʔnt͡ɕa/
 - 火 — fire
-  - Finera: 火 (*hi*) /çi/
-  - Penquanese: ふぃい (*fii*) /ɸiː/
+   - Finera: 火 (*hi*) /çi/
+   - Penquanese: ふぃい (*fii*) /ɸiː/
 - 遊牧民 — nomad
-  - Finera: 遊牧民 (*yūbokumin*) /jɯᵝːbo̞kɯᵝmiɴ/
-  - Penquanese: 遊牧民 (*yūbukumin*) /juːbukumiɴ/
-  - 女遊牧民 — female nomad
-    - Finera: 女遊牧民 (*onna yūbokumin*) /o̞ɴnä jɯᵝːbo̞kɯᵝmiɴ/
-    - Penquanese: いなぐ遊牧民 (*inagu yūbukumin*) /ʔinaɡu juːbukumiɴ/
+   - Finera: 遊牧民 (*yūbokumin*) /jɯᵝːbo̞kɯᵝmiɴ/
+   - Penquanese: 遊牧民 (*yūbukumin*) /juːbukumiɴ/
+   - 女遊牧民 — female nomad
+     - Finera: 女遊牧民 (*onna yūbokumin*) /o̞ɴnä jɯᵝːbo̞kɯᵝmiɴ/
+     - Penquanese: いなぐ遊牧民 (*inagu yūbukumin*) /ʔinaɡu juːbukumiɴ/
 - 侍者 — acolyte
-  - Finera: 侍者 (*jisha*) /d͡ʑiɕä/; 沙弥 (*shami*) /ɕämi/
-  - Penquanese: 沙弥 (*shami*) /ɕami/
+   - Finera: 侍者 (*jisha*) /d͡ʑiɕä/; 沙弥 (*shami*) /ɕämi/
+   - Penquanese: 沙弥 (*shami*) /ɕami/
 - 部族 — tribe
-  - Finera: 部族 (*buzoku*) /bɯᵝzo̞kɯᵝ/
-  - Penquanese: 部族 (*buzuku*) /bud͡zuku/
+   - Finera: 部族 (*buzoku*) /bɯᵝzo̞kɯᵝ/
+   - Penquanese: 部族 (*buzuku*) /bud͡zuku/
 - 王国 — kingdom, empire
-  - Finera: 王国 (*ōkoku*) /o̞ːko̞kɯᵝ/
-  - Penquanese: 王国 (*ōkuku*) /ʔoːkuku/
+   - Finera: 王国 (*ōkoku*) /o̞ːko̞kɯᵝ/
+   - Penquanese: 王国 (*ōkuku*) /ʔoːkuku/
 - 国 — country, nation
-  - Finera: 国 (*kuni*) /kɯᵝni/
-  - Penquanese: くに (*kuni*) /kuni/
+   - Finera: 国 (*kuni*) /kɯᵝni/
+   - Penquanese: くに (*kuni*) /kuni/
 - 導師 — lama, guru
-  - Finera: 導師 (*dōshi*) /do̞ːɕi/
-  - Penquanese: 導師 (*dūshi*) /duːɕi/
+   - Finera: 導師 (*dōshi*) /do̞ːɕi/
+   - Penquanese: 導師 (*dūshi*) /duːɕi/
 - 僧侶 — monk
-  - Finera: 僧侶 (*sōryo*) /so̞ːɾʲo̞/
-  - Penquanese: ぼうじ (*bōji*) /boːd͡ʑi/
-  - 尼 — female monk; nun; aunt
-    - Finera: 尼 (*ama*) /ämä/; 尼僧 (*nisō*) /niso̞ː/
-    - Penquanese: あま (*ama*) /ʔama/
+   - Finera: 僧侶 (*sōryo*) /so̞ːɾʲo̞/
+   - Penquanese: ぼうじ (*bōji*) /boːd͡ʑi/
+   - 尼 — female monk; nun; aunt
+     - Finera: 尼 (*ama*) /ämä/; 尼僧 (*nisō*) /niso̞ː/
+     - Penquanese: あま (*ama*) /ʔama/
 - 年長 — old; older; elder
-  - Finera: 年長 (*nenchō*) /ne̞ɴt͡ɕo̞ː/; 長老 (*chōrō*) /t͡ɕo̞ːɾo̞ː/
-  - Penquanese: うふっちゅ (*ufutchu*) /ʔuɸutt͡ɕu/
+   - Finera: 年長 (*nenchō*) /ne̞ɴt͡ɕo̞ː/; 長老 (*chōrō*) /t͡ɕo̞ːɾo̞ː/
+   - Penquanese: うふっちゅ (*ufutchu*) /ʔuɸutt͡ɕu/
 - 妙音 — female given name; singer; goddess of learning
-  - Finera: 妙音 (*Myōon*) /mʲo̞ːo̞ɴ/
-  - Penquanese: 妙音 (*Myōun*) /mjoːʔuɴ/
+   - Finera: 妙音 (*Myōon*) /mʲo̞ːo̞ɴ/
+   - Penquanese: 妙音 (*Myōun*) /mjoːʔuɴ/
 - 音韻 — melodiousness; voice; melody; tone; vowel
-  - Finera: 音韻 (*on'in*) /o̞ɴiɴ/; 声 (*koe*) /ko̞e̞/
-  - Penquanese: くい (*kui*) /kui/
+   - Finera: 音韻 (*on'in*) /o̞ɴiɴ/; 声 (*koe*) /ko̞e̞/
+   - Penquanese: くい (*kui*) /kui/
 - 具有 — possessing; having; subject to
-  - Finera: 具有 (*guyū*) /ɡɯᵝjɯᵝː/; ～持ち (*-mochi*) /-mo̞t͡ɕi/
-  - Penquanese: むち (*muchi*) /mut͡ɕi/
+   - Finera: 具有 (*guyū*) /ɡɯᵝjɯᵝː/; ～持ち (*-mochi*) /-mo̞t͡ɕi/
+   - Penquanese: むち (*muchi*) /mut͡ɕi/
 - 威力 — power; force; might
-  - Finera: 威力 (*iryoku*) /iɾʲo̞kɯᵝ/; 力 (*chikara*) /t͡ɕikäɾä/
-  - Penquanese: ちから (*chikara*) /t͡ɕikaɾa/
+   - Finera: 威力 (*iryoku*) /iɾʲo̞kɯᵝ/; 力 (*chikara*) /t͡ɕikäɾä/
+   - Penquanese: ちから (*chikara*) /t͡ɕikaɾa/
 - 偉大 — great; big; large
-  - Finera: 偉大 (*idai*) /idäi/; 大 (*dai*) /däi/
-  - Penquanese: うふ (*ufu*) /ʔuɸu/
+   - Finera: 偉大 (*idai*) /idäi/; 大 (*dai*) /däi/
+   - Penquanese: うふ (*ufu*) /ʔuɸu/
 - 大威 — male given name; great power
-  - Finera: 大威 (*Daii*) /däii/
-  - Penquanese: 大威 (*Daii*) /daiʔi/
+   - Finera: 大威 (*Daii*) /däii/
+   - Penquanese: 大威 (*Daii*) /daiʔi/
 - 同盟 — alliance; league; union
-  - Finera: 同盟 (*dōmei*) /do̞ːme̞ː/; 連合 (*rengō*) /ɾe̞ɴɡo̞ː/
-  - Penquanese: 同盟 (*dūmī*) /duːmiː/
+   - Finera: 同盟 (*dōmei*) /do̞ːme̞ː/; 連合 (*rengō*) /ɾe̞ɴɡo̞ː/
+   - Penquanese: 同盟 (*dūmī*) /duːmiː/
 - 主権 — sovereignity
-  - Finera: 主権 (*shuken*) /ɕɯᵝke̞ɴ/
-  - Penquanese: 主権 (*shukin*) /ɕukiɴ/
+   - Finera: 主権 (*shuken*) /ɕɯᵝke̞ɴ/
+   - Penquanese: 主権 (*shukin*) /ɕukiɴ/
 - 独立 — freedom; independence
-  - Finera: 独立 (*dokuritsu*) /do̞kɯᵝɾit͡sɯᵝ/; 自由 (*jiyū*) /d͡ʑijɯᵝː/
-  - Penquanese: 自由 (*jiyū*) /d͡ʑijuː/
+   - Finera: 独立 (*dokuritsu*) /do̞kɯᵝɾit͡sɯᵝ/; 自由 (*jiyū*) /d͡ʑijɯᵝː/
+   - Penquanese: 自由 (*jiyū*) /d͡ʑijuː/
 - 大会 — general council; assembly
-  - Finera: 大会 (*taikai*) /täikäi/; 評議会 (*hyōgikai*) /ço̞ːɡikäi/
-  - Penquanese: 大会 (*taikwai*) /taikwai/
+   - Finera: 大会 (*taikai*) /täikäi/; 評議会 (*hyōgikai*) /ço̞ːɡikäi/
+   - Penquanese: 大会 (*taikwai*) /taikwai/
 - 委員会 — council; ministry
-  - Finera: 委員会 (*iinkai*) /iiɴkäi/; 省 (*shō*) /ɕo̞ː/
-  - Penquanese: 委員会 (*iinkwai*) /ʔiːŋkwai/
+   - Finera: 委員会 (*iinkai*) /iiɴkäi/; 省 (*shō*) /ɕo̞ː/
+   - Penquanese: 委員会 (*iinkwai*) /ʔiːŋkwai/
 - 内閣 — cabinet
-  - Finera: 内閣 (*naikaku*) /näikäkɯᵝ/
-  - Penquanese: 内閣 (*naikaku*) /naikaku/
+   - Finera: 内閣 (*naikaku*) /näikäkɯᵝ/
+   - Penquanese: 内閣 (*naikaku*) /naikaku/
 - 法会 — religious council
-  - Finera: 法会 (*hōe*) /ho̞ːe̞/; 聖職者会議 (*seishokusha kaigi*) /se̞ːɕo̞kɯᵝɕä käiɡi/
-  - Penquanese: 法会 (*hūi*) /ɸuːi/
+   - Finera: 法会 (*hōe*) /ho̞ːe̞/; 聖職者会議 (*seishokusha kaigi*) /se̞ːɕo̞kɯᵝɕä käiɡi/
+   - Penquanese: 法会 (*hūi*) /ɸuːi/
 - 先生 — teacher
-  - Finera: 先生 (*sensei*) /se̞ɴse̞ː/
-  - Penquanese: しんしい (*shinshii*) /ɕiɴɕiː/
+   - Finera: 先生 (*sensei*) /se̞ɴse̞ː/
+   - Penquanese: しんしい (*shinshii*) /ɕiɴɕiː/
 - 師範 — shifu, martial arts instructor
-  - Finera: 師範 (*shihan*) /ɕihäɴ/; 師父 (*shifu*) /ɕiɸɯᵝ/
-  - Penquanese: しふぁん (*shifan*) /ɕiɸaɴ/
+   - Finera: 師範 (*shihan*) /ɕihäɴ/; 師父 (*shifu*) /ɕiɸɯᵝ/
+   - Penquanese: しふぁん (*shifan*) /ɕiɸaɴ/
 - 太陽 — sun
-  - Finera: 太陽 (*taiyō*) /täijo̞ː/
-  - Penquanese: てぃいだ (*tīda*) /tiːda/
+   - Finera: 太陽 (*taiyō*) /täijo̞ː/
+   - Penquanese: てぃいだ (*tīda*) /tiːda/
 - 月 — moon
-  - Finera: 月 (*tsuki*) /t͡sɯᵝki/
-  - Penquanese: ちち (*chichi*) /t͡ɕit͡ɕi/
+   - Finera: 月 (*tsuki*) /t͡sɯᵝki/
+   - Penquanese: ちち (*chichi*) /t͡ɕit͡ɕi/
 - 星 — star
-  - Finera: 星 (*hoshi*) /ho̞ɕi/
-  - Penquanese: ふし (*fushi*) /ɸuɕi/
+   - Finera: 星 (*hoshi*) /ho̞ɕi/
+   - Penquanese: ふし (*fushi*) /ɸuɕi/
 - 雨 — rain
-  - Finera: 雨 (*ame*) /äme̞/
-  - Penquanese: あみ (*ami*) /ʔami/
+   - Finera: 雨 (*ame*) /äme̞/
+   - Penquanese: あみ (*ami*) /ʔami/
 - 川 — river
-  - Finera: 川 (*kawa*) /käwä/
-  - Penquanese: かあら (*kaara*) /kaːɾa/
+   - Finera: 川 (*kawa*) /käwä/
+   - Penquanese: かあら (*kaara*) /kaːɾa/
 - 湖 — lake
-  - Finera: 湖 (*mizuumi*) /mizɯᵝːmi/
-  - Penquanese: くむい (*kumui*) /kumui/
+   - Finera: 湖 (*mizuumi*) /mizɯᵝːmi/
+   - Penquanese: くむい (*kumui*) /kumui/
 - 海 — sea
-  - Finera: 海 (*umi*) /ɯᵝmi/
-  - Penquanese: うみ (*umi*) /ʔumi/
+   - Finera: 海 (*umi*) /ɯᵝmi/
+   - Penquanese: うみ (*umi*) /ʔumi/
 - 塩 — salt
-  - Finera: 塩 (*shio*) /ɕio̞/
-  - Penquanese: まあす (*maasu*) /maːsu/
+   - Finera: 塩 (*shio*) /ɕio̞/
+   - Penquanese: まあす (*maasu*) /maːsu/
 - 石 — stone
-  - Finera: 石 (*ishi*) /iɕi/
-  - Penquanese: いし (*ishi*) /ʔiɕi/
+   - Finera: 石 (*ishi*) /iɕi/
+   - Penquanese: いし (*ishi*) /ʔiɕi/
 - 砂 — sand
-  - Finera: 砂 (*suna*) /sɯᵝnä/
-  - Penquanese: しな (*shina*) /ɕina/
+   - Finera: 砂 (*suna*) /sɯᵝnä/
+   - Penquanese: しな (*shina*) /ɕina/
 - 埃 — dust
-  - Finera: 埃 (*hokori*) /ho̞ko̞ɾi/
-  - Penquanese: ふくい (*fukui*) /ɸukui/
+   - Finera: 埃 (*hokori*) /ho̞ko̞ɾi/
+   - Penquanese: ふくい (*fukui*) /ɸukui/
 - 雲 — cloud
-  - Finera: 雲 (*kumo*) /kɯᵝmo̞/
-  - Penquanese: くむ (*kumu*) /kumu/
+   - Finera: 雲 (*kumo*) /kɯᵝmo̞/
+   - Penquanese: くむ (*kumu*) /kumu/
 - 霧 — fog
-  - Finera: 霧 (*kiri*) /kiɾi/
-  - Penquanese: ちり (*chiri*) /t͡ɕiɾi/
+   - Finera: 霧 (*kiri*) /kiɾi/
+   - Penquanese: ちり (*chiri*) /t͡ɕiɾi/
 - 空 — sky
-  - Finera: 空 (*sora*) /so̞ɾä/
-  - Penquanese: すら (*sura*) /suɾa/
+   - Finera: 空 (*sora*) /so̞ɾä/
+   - Penquanese: すら (*sura*) /suɾa/
 - 雪 — snow
-  - Finera: 雪 (*yuki*) /jɯᵝki/
-  - Penquanese: ゆち (*yuchi*) /jut͡ɕi/
+   - Finera: 雪 (*yuki*) /jɯᵝki/
+   - Penquanese: ゆち (*yuchi*) /jut͡ɕi/
 - 氷 — ice
-  - Finera: 氷 (*kōri*) /ko̞ːɾi/
-  - Penquanese: くうり (*kūri*) /kuːɾi/
+   - Finera: 氷 (*kōri*) /ko̞ːɾi/
+   - Penquanese: くうり (*kūri*) /kuːɾi/
 - 煙 — smoke
-  - Finera: 煙 (*kemuri*) /ke̞mɯᵝɾi/
-  - Penquanese: きぶし (*kibushi*) /kibuɕi/
+   - Finera: 煙 (*kemuri*) /ke̞mɯᵝɾi/
+   - Penquanese: きぶし (*kibushi*) /kibuɕi/
 - 灰 — ash
-  - Finera: 灰 (*hai*) /häi/
-  - Penquanese: ふぇえ (*fē*) /ɸeː/
+   - Finera: 灰 (*hai*) /häi/
+   - Penquanese: ふぇえ (*fē*) /ɸeː/
 - 燃える — to burn
-  - Finera: 燃える (*moeru*) /mo̞e̞ɾɯᵝ/
-  - Penquanese: むいゆん (*muiyun*) /muijuɴ/
+   - Finera: 燃える (*moeru*) /mo̞e̞ɾɯᵝ/
+   - Penquanese: むいゆん (*muiyun*) /muijuɴ/
 - 道 — road
-  - Finera: 道 (*michi*) /mit͡ɕi/
-  - Penquanese: みち (*michi*) /mit͡ɕi/
+   - Finera: 道 (*michi*) /mit͡ɕi/
+   - Penquanese: みち (*michi*) /mit͡ɕi/
 - 山 — mountain
-  - Finera: 山 (*yama*) /jämä/
-  - Penquanese: やま (*yama*) /jama/
+   - Finera: 山 (*yama*) /jämä/
+   - Penquanese: やま (*yama*) /jama/
 - 赤い — red
-  - Finera: 赤い (*akai*) /äkäi/
-  - Penquanese: あかさん (*akasan*) /ʔakasaɴ/
+   - Finera: 赤い (*akai*) /äkäi/
+   - Penquanese: あかさん (*akasan*) /ʔakasaɴ/
 - 緑 — green
-  - Finera: 緑 (*midori*) /mido̞ɾi/
-  - Penquanese: おおるう (*ōrū*) /ʔoːɾuː/
+   - Finera: 緑 (*midori*) /mido̞ɾi/
+   - Penquanese: おおるう (*ōrū*) /ʔoːɾuː/
 - 黄色い — yellow
-  - Finera: 黄色い (*kiiroi*) /kiːɾo̞i/
-  - Penquanese: ちいるさん (*chīrusan*) /t͡ɕiːɾusaɴ/
+   - Finera: 黄色い (*kiiroi*) /kiːɾo̞i/
+   - Penquanese: ちいるさん (*chīrusan*) /t͡ɕiːɾusaɴ/
 - 白い — white
-  - Finera: 白い (*shiroi*) /ɕiɾo̞i/
-  - Penquanese: しるさん (*shirusan*) /ɕiɾusaɴ/
+   - Finera: 白い (*shiroi*) /ɕiɾo̞i/
+   - Penquanese: しるさん (*shirusan*) /ɕiɾusaɴ/
 - 黒い — black
-  - Finera: 黒い (*kuroi*) /kɯᵝɾo̞i/
-  - Penquanese: くるさん (*kurusan*) /kuɾusaɴ/
+   - Finera: 黒い (*kuroi*) /kɯᵝɾo̞i/
+   - Penquanese: くるさん (*kurusan*) /kuɾusaɴ/
 - 夜 — night
-  - Finera: 夜 (*yoru*) /jo̞ɾɯᵝ/
-  - Penquanese: ゆる (*yuru*) /juɾu/
+   - Finera: 夜 (*yoru*) /jo̞ɾɯᵝ/
+   - Penquanese: ゆる (*yuru*) /juɾu/
 - 昼 — day
-  - Finera: 昼 (*hiru*) /çiɾɯᵝ/; 日 (*hi*) /çi/
-  - Penquanese: ふぃる (*firu*) /ɸiɾu/
+   - Finera: 昼 (*hiru*) /çiɾɯᵝ/; 日 (*hi*) /çi/
+   - Penquanese: ふぃる (*firu*) /ɸiɾu/
 - 年 — year
-  - Finera: 年 (*toshi*) /to̞ɕi/
-  - Penquanese: とぅし (*tushi*) /tuɕi/
+   - Finera: 年 (*toshi*) /to̞ɕi/
+   - Penquanese: とぅし (*tushi*) /tuɕi/
 - 暖かい — warm
-  - Finera: 暖かい (*atatakai*) /ätätäkäi/
-  - Penquanese: ぬくさん (*nukusan*) /nukusaɴ/
+   - Finera: 暖かい (*atatakai*) /ätätäkäi/
+   - Penquanese: ぬくさん (*nukusan*) /nukusaɴ/
 - 寒い — cold
-  - Finera: 寒い (*samui*) /sämɯᵝi/; 冷たい (*tsumetai*) /t͡sɯᵝme̞täi/
-  - Penquanese: ふぃいさん (*fīsan*) /ɸiːsaɴ/
+   - Finera: 寒い (*samui*) /sämɯᵝi/; 冷たい (*tsumetai*) /t͡sɯᵝme̞täi/
+   - Penquanese: ふぃいさん (*fīsan*) /ɸiːsaɴ/
 - いっぱい — full
-  - Finera: いっぱい (*ippai*) /ip̚päi/; 満ちた (*michita*) /mit͡ɕi̥tä/
-  - Penquanese: みちゅん (*michun*) /mit͡ɕuɴ/
+   - Finera: いっぱい (*ippai*) /ip̚päi/; 満ちた (*michita*) /mit͡ɕi̥tä/
+   - Penquanese: みちゅん (*michun*) /mit͡ɕuɴ/
 - 新しい — new
-  - Finera: 新しい (*atarashii*) /ätäɾäɕiː/
-  - Penquanese: みいさん (*mīsan*) /miːsaɴ/
+   - Finera: 新しい (*atarashii*) /ätäɾäɕiː/
+   - Penquanese: みいさん (*mīsan*) /miːsaɴ/
 - 古い — old
-  - Finera: 古い (*furui*) /ɸɯᵝɾɯᵝi/
-  - Penquanese: ふるさん (*furusan*) /ɸuɾusaɴ/
+   - Finera: 古い (*furui*) /ɸɯᵝɾɯᵝi/
+   - Penquanese: ふるさん (*furusan*) /ɸuɾusaɴ/
 - 良い — good
-  - Finera: 良い (*yoi* / *ii*) /jo̞i/ ~ /iː/
-  - Penquanese: ゆたさん (*yutasan*) /jutasaɴ/
+   - Finera: 良い (*yoi* / *ii*) /jo̞i/ ~ /iː/
+   - Penquanese: ゆたさん (*yutasan*) /jutasaɴ/
 - 悪い — bad
-  - Finera: 悪い (*warui*) /wäɾɯᵝi/
-  - Penquanese: わっさん (*wassan*) /wassaɴ/
+   - Finera: 悪い (*warui*) /wäɾɯᵝi/
+   - Penquanese: わっさん (*wassan*) /wassaɴ/
 - 腐った — rotten
-  - Finera: 腐った (*kusatta*) /kɯᵝsät̚tä/
-  - Penquanese: くさてぃん (*kusatin*) /kusatiɴ/
+   - Finera: 腐った (*kusatta*) /kɯᵝsät̚tä/
+   - Penquanese: くさてぃん (*kusatin*) /kusatiɴ/
 - 汚い — dirty
-  - Finera: 汚い (*kitanai*) /ki̥tänäi/
-  - Penquanese: っぴるさん (*ppirusan*) /ppiɾusaɴ/
+   - Finera: 汚い (*kitanai*) /ki̥tänäi/
+   - Penquanese: っぴるさん (*ppirusan*) /ppiɾusaɴ/
 - まっすぐ — straight
-  - Finera: まっすぐ (*massugu*) /mäs̚sɯᵝɡɯᵝ/
-  - Penquanese: まっすぐ (*massugu*) /massuɡu/
+   - Finera: まっすぐ (*massugu*) /mäs̚sɯᵝɡɯᵝ/
+   - Penquanese: まっすぐ (*massugu*) /massuɡu/
 - 丸い — round
-  - Finera: 丸い (*marui*) /mäɾɯᵝi/
-  - Penquanese: まるさん (*marusan*) /maɾusaɴ/
+   - Finera: 丸い (*marui*) /mäɾɯᵝi/
+   - Penquanese: まるさん (*marusan*) /maɾusaɴ/
 - 鋭い — sharp (as a knife)
-  - Finera: 鋭い (*surudoi*) /sɯᵝɾɯᵝdo̞i/
-  - Penquanese: しるどぅさん (*shirudusan*) /ɕiɾudusaɴ/
+   - Finera: 鋭い (*surudoi*) /sɯᵝɾɯᵝdo̞i/
+   - Penquanese: しるどぅさん (*shirudusan*) /ɕiɾudusaɴ/
 - 鈍い — dull (as a knife)
-  - Finera: 鈍い (*nibui*) /nibɯᵝi/
-  - Penquanese: にぶさん (*nibusan*) /nibusaɴ/
+   - Finera: 鈍い (*nibui*) /nibɯᵝi/
+   - Penquanese: にぶさん (*nibusan*) /nibusaɴ/
 - 滑らか — smooth
-  - Finera: 滑らか (*nameraka*) /näme̞ɾäkä/
-  - Penquanese: なみらか (*namiraka*) /namiɾaka/
+   - Finera: 滑らか (*nameraka*) /näme̞ɾäkä/
+   - Penquanese: なみらか (*namiraka*) /namiɾaka/
 - 濡れた — wet
-  - Finera: 濡れた (*nureta*) /nɯᵝɾe̞tä/
-  - Penquanese: ぬりてぃん (*nuritin*) /nuɾitiɴ/
+   - Finera: 濡れた (*nureta*) /nɯᵝɾe̞tä/
+   - Penquanese: ぬりてぃん (*nuritin*) /nuɾitiɴ/
 - 乾いた — dry
-  - Finera: 乾いた (*kawaita*) /käwäitä/
-  - Penquanese: からきてぃん (*karakitin*) /kaɾakitiɴ/
+   - Finera: 乾いた (*kawaita*) /käwäitä/
+   - Penquanese: からきてぃん (*karakitin*) /kaɾakitiɴ/
 - 正しい — correct
-  - Finera: 正しい (*tadashii*) /tädäɕiː/
-  - Penquanese: ただしさん (*tadashisan*) /tadaɕisaɴ/
+   - Finera: 正しい (*tadashii*) /tädäɕiː/
+   - Penquanese: ただしさん (*tadashisan*) /tadaɕisaɴ/
 - 近い — near
-  - Finera: 近い (*chikai*) /t͡ɕi̥käi/
-  - Penquanese: ちかさん (*chikasan*) /t͡ɕikasaɴ/
+   - Finera: 近い (*chikai*) /t͡ɕi̥käi/
+   - Penquanese: ちかさん (*chikasan*) /t͡ɕikasaɴ/
 - 遠い — far
-  - Finera: 遠い (*tōi*) /to̞ːi/
-  - Penquanese: とぅうさん (*tūsan*) /tuːsaɴ/
+   - Finera: 遠い (*tōi*) /to̞ːi/
+   - Penquanese: とぅうさん (*tūsan*) /tuːsaɴ/
 - 右 — right
-  - Finera: 右 (*migi*) /miɡi/
-  - Penquanese: にじり (*nijiri*) /nid͡ʑiɾi/
+   - Finera: 右 (*migi*) /miɡi/
+   - Penquanese: にじり (*nijiri*) /nid͡ʑiɾi/
 - 左 — left
-  - Finera: 左 (*hidari*) /çidäɾi/
-  - Penquanese: ふぃじゃい (*fijai*) /ɸid͡ʑai/
+   - Finera: 左 (*hidari*) /çidäɾi/
+   - Penquanese: ふぃじゃい (*fijai*) /ɸid͡ʑai/
 - で / に — at
-  - Finera: で (*de*) /de̞/; に (*ni*) /ni/
-  - Penquanese: に (*ni*) /ni/; うてぃ (*wuti*) /wuti/
+   - Finera: で (*de*) /de̞/; に (*ni*) /ni/
+   - Penquanese: に (*ni*) /ni/; うてぃ (*wuti*) /wuti/
 - 中に — in
-  - Finera: 中に (*naka ni*) /näkä ni/
-  - Penquanese: なかに (*naka ni*) /naka ni/
+   - Finera: 中に (*naka ni*) /näkä ni/
+   - Penquanese: なかに (*naka ni*) /naka ni/
 - と — with
-  - Finera: と (*to*) /to̞/
-  - Penquanese: とぅ (*tu*) /tu/
+   - Finera: と (*to*) /to̞/
+   - Penquanese: とぅ (*tu*) /tu/
 - そして / と — and
-  - Finera: そして (*soshite*) /so̞ɕi̥te̞/; と (*to*) /to̞/
-  - Penquanese: とぅ (*tu*) /tu/; あんし (*anshi*) /ʔaɴɕi/
+   - Finera: そして (*soshite*) /so̞ɕi̥te̞/; と (*to*) /to̞/
+   - Penquanese: とぅ (*tu*) /tu/; あんし (*anshi*) /ʔaɴɕi/
 - もし — if
-  - Finera: もし (*moshi*) /mo̞ɕi/
-  - Penquanese: むし (*mushi*) /muɕi/
+   - Finera: もし (*moshi*) /mo̞ɕi/
+   - Penquanese: むし (*mushi*) /muɕi/
 - なぜなら — because
-  - Finera: なぜなら (*nazenara*) /näze̞näɾä/; から (*kara*) /käɾä/
-  - Penquanese: くとぅ (*kutu*) /kutu/
+   - Finera: なぜなら (*nazenara*) /näze̞näɾä/; から (*kara*) /käɾä/
+   - Penquanese: くとぅ (*kutu*) /kutu/
 - 名前 — name
-  - Finera: 名前 (*namae*) /nämäe̞/
-  - Penquanese: なあ (*naa*) /naː/
+   - Finera: 名前 (*namae*) /nämäe̞/
+   - Penquanese: なあ (*naa*) /naː/
 - 飲む — to drink
-  - Finera: 飲む (*nomu*) /no̞mɯᵝ/
-  - Penquanese: ぬむん (*numun*) /numuɴ/
+   - Finera: 飲む (*nomu*) /no̞mɯᵝ/
+   - Penquanese: ぬむん (*numun*) /numuɴ/
 - 食べる — to eat
-  - Finera: 食べる (*taberu*) /täbe̞ɾɯᵝ/
-  - Penquanese: かむん (*kamun*) /kamuɴ/
+   - Finera: 食べる (*taberu*) /täbe̞ɾɯᵝ/
+   - Penquanese: かむん (*kamun*) /kamuɴ/
 - 噛む — to bite
-  - Finera: 噛む (*kamu*) /kämɯᵝ/
-  - Penquanese: くうゆん (*kūyun*) /kuːjuɴ/
+   - Finera: 噛む (*kamu*) /kämɯᵝ/
+   - Penquanese: くうゆん (*kūyun*) /kuːjuɴ/
 - 吸う — to suck
-  - Finera: 吸う (*suu*) /sɯᵝː/
-  - Penquanese: すうゆん (*sūyun*) /suːjuɴ/
+   - Finera: 吸う (*suu*) /sɯᵝː/
+   - Penquanese: すうゆん (*sūyun*) /suːjuɴ/
 - 吐く — to spit
-  - Finera: 吐く (*haku*) /häkɯᵝ/
-  - Penquanese: ふぁくん (*fakun*) /ɸakuɴ/
+   - Finera: 吐く (*haku*) /häkɯᵝ/
+   - Penquanese: ふぁくん (*fakun*) /ɸakuɴ/
 - 嘔吐する — to vomit
-  - Finera: 嘔吐する (*ōto suru*) /o̞ːto̞ sɯᵝɾɯᵝ/; 吐く (*haku*) /häkɯᵝ/
-  - Penquanese: ふぁくん (*fakun*) /ɸakuɴ/
+   - Finera: 嘔吐する (*ōto suru*) /o̞ːto̞ sɯᵝɾɯᵝ/; 吐く (*haku*) /häkɯᵝ/
+   - Penquanese: ふぁくん (*fakun*) /ɸakuɴ/
 - 吹く — to blow
-  - Finera: 吹く (*fuku*) /ɸɯᵝkɯᵝ/
-  - Penquanese: ふくん (*fukun*) /ɸukuɴ/
+   - Finera: 吹く (*fuku*) /ɸɯᵝkɯᵝ/
+   - Penquanese: ふくん (*fukun*) /ɸukuɴ/
 - 呼吸する — to breathe
-  - Finera: 呼吸する (*kokyū suru*) /ko̞kʲɯᵝː sɯᵝɾɯᵝ/
-  - Penquanese: いいちゅん (*īchun*) /ʔiːt͡ɕuɴ/
+   - Finera: 呼吸する (*kokyū suru*) /ko̞kʲɯᵝː sɯᵝɾɯᵝ/
+   - Penquanese: いいちゅん (*īchun*) /ʔiːt͡ɕuɴ/
 - 笑う — to laugh
-  - Finera: 笑う (*warau*) /wäɾäɯᵝ/
-  - Penquanese: わらゆん (*warayun*) /waɾajuɴ/
+   - Finera: 笑う (*warau*) /wäɾäɯᵝ/
+   - Penquanese: わらゆん (*warayun*) /waɾajuɴ/
 - 見る — to see
-  - Finera: 見る (*miru*) /miɾɯᵝ/
-  - Penquanese: ぬうじゅん (*nūjun*) /nuːd͡ʑuɴ/
+   - Finera: 見る (*miru*) /miɾɯᵝ/
+   - Penquanese: ぬうじゅん (*nūjun*) /nuːd͡ʑuɴ/
 - 聞く — to hear
-  - Finera: 聞く (*kiku*) /kikɯᵝ/
-  - Penquanese: ちくん (*chikun*) /t͡ɕikuɴ/
+   - Finera: 聞く (*kiku*) /kikɯᵝ/
+   - Penquanese: ちくん (*chikun*) /t͡ɕikuɴ/
 - 知る — to know
-  - Finera: 知る (*shiru*) /ɕiɾɯᵝ/
-  - Penquanese: しゆん (*shiyun*) /ɕijuɴ/
+   - Finera: 知る (*shiru*) /ɕiɾɯᵝ/
+   - Penquanese: しゆん (*shiyun*) /ɕijuɴ/
 - 思う / 考える — to think
-  - Finera: 思う (*omou*) /o̞mo̞ɯᵝ/; 考える (*kangaeru*) /käɴɡäe̞ɾɯᵝ/
-  - Penquanese: うむゆん (*umuyun*) /ʔumujuɴ/
+   - Finera: 思う (*omou*) /o̞mo̞ɯᵝ/; 考える (*kangaeru*) /käɴɡäe̞ɾɯᵝ/
+   - Penquanese: うむゆん (*umuyun*) /ʔumujuɴ/
 - 嗅ぐ — to smell
-  - Finera: 嗅ぐ (*kagu*) /käɡɯᵝ/
-  - Penquanese: かばしゃすん (*kabashasun*) /kabaɕasuɴ/
+   - Finera: 嗅ぐ (*kagu*) /käɡɯᵝ/
+   - Penquanese: かばしゃすん (*kabashasun*) /kabaɕasuɴ/
 - 恐れる — to fear
-  - Finera: 恐れる (*osoreru*) /o̞so̞ɾe̞ɾɯᵝ/
-  - Penquanese: うとぅるしゃすん (*uturushasun*) /ʔutuɾuɕasuɴ/
+   - Finera: 恐れる (*osoreru*) /o̞so̞ɾe̞ɾɯᵝ/
+   - Penquanese: うとぅるしゃすん (*uturushasun*) /ʔutuɾuɕasuɴ/
 - 眠る — to sleep
-  - Finera: 眠る (*nemuru*) /ne̞mɯᵝɾɯᵝ/; 寝る (*neru*) /ne̞ɾɯᵝ/
-  - Penquanese: にんじゅん (*ninjun*) /niɴd͡ʑuɴ/
+   - Finera: 眠る (*nemuru*) /ne̞mɯᵝɾɯᵝ/; 寝る (*neru*) /ne̞ɾɯᵝ/
+   - Penquanese: にんじゅん (*ninjun*) /niɴd͡ʑuɴ/
 - 生きる — to live
-  - Finera: 生きる (*ikiru*) /ikiɾɯᵝ/
-  - Penquanese: いちゆん (*ichiyun*) /ʔit͡ɕijuɴ/
+   - Finera: 生きる (*ikiru*) /ikiɾɯᵝ/
+   - Penquanese: いちゆん (*ichiyun*) /ʔit͡ɕijuɴ/
 - 死ぬ — to die
-  - Finera: 死ぬ (*shinu*) /ɕinɯᵝ/
-  - Penquanese: しぬん (*shinun*) /ɕinuɴ/
+   - Finera: 死ぬ (*shinu*) /ɕinɯᵝ/
+   - Penquanese: しぬん (*shinun*) /ɕinuɴ/
 - 殺す — to kill
-  - Finera: 殺す (*korosu*) /ko̞ɾo̞sɯᵝ/
-  - Penquanese: くるすん (*kurusun*) /kuɾusuɴ/
+   - Finera: 殺す (*korosu*) /ko̞ɾo̞sɯᵝ/
+   - Penquanese: くるすん (*kurusun*) /kuɾusuɴ/
 - 戦う — to fight
-  - Finera: 戦う (*tatakau*) /tätäkäɯᵝ/
-  - Penquanese: たたかゆん (*tatakayun*) /tatakajuɴ/
+   - Finera: 戦う (*tatakau*) /tätäkäɯᵝ/
+   - Penquanese: たたかゆん (*tatakayun*) /tatakajuɴ/
 - 狩る — to hunt
-  - Finera: 狩る (*karu*) /käɾɯᵝ/
-  - Penquanese: かゆん (*kayun*) /kajuɴ/
+   - Finera: 狩る (*karu*) /käɾɯᵝ/
+   - Penquanese: かゆん (*kayun*) /kajuɴ/
 - 打つ — to hit
-  - Finera: 打つ (*utsu*) /ɯᵝt͡sɯᵝ/
-  - Penquanese: うちゅん (*uchun*) /ʔut͡ɕuɴ/
+   - Finera: 打つ (*utsu*) /ɯᵝt͡sɯᵝ/
+   - Penquanese: うちゅん (*uchun*) /ʔut͡ɕuɴ/
 - 切る — to cut
-  - Finera: 切る (*kiru*) /kiɾɯᵝ/
-  - Penquanese: ちゆん (*chiyun*) /t͡ɕijuɴ/
+   - Finera: 切る (*kiru*) /kiɾɯᵝ/
+   - Penquanese: ちゆん (*chiyun*) /t͡ɕijuɴ/
 - 割る — to split
-  - Finera: 割る (*waru*) /wäɾɯᵝ/
-  - Penquanese: わゆん (*wayun*) /wajuɴ/
+   - Finera: 割る (*waru*) /wäɾɯᵝ/
+   - Penquanese: わゆん (*wayun*) /wajuɴ/
 - 刺す — to stab
-  - Finera: 刺す (*sasu*) /säsɯᵝ/
-  - Penquanese: さすん (*sasun*) /sasuɴ/
+   - Finera: 刺す (*sasu*) /säsɯᵝ/
+   - Penquanese: さすん (*sasun*) /sasuɴ/
 - 掻く — to scratch
-  - Finera: 掻く (*kaku*) /käkɯᵝ/
-  - Penquanese: かちゅん (*kachun*) /kat͡ɕuɴ/
+   - Finera: 掻く (*kaku*) /käkɯᵝ/
+   - Penquanese: かちゅん (*kachun*) /kat͡ɕuɴ/
 - 掘る — to dig
-  - Finera: 掘る (*horu*) /ho̞ɾɯᵝ/
-  - Penquanese: ふゆん (*fuyun*) /ɸujuɴ/
+   - Finera: 掘る (*horu*) /ho̞ɾɯᵝ/
+   - Penquanese: ふゆん (*fuyun*) /ɸujuɴ/
 - 泳ぐ — to swim
-  - Finera: 泳ぐ (*oyogu*) /o̞jo̞ɡɯᵝ/
-  - Penquanese: ういじゅん (*uijun*) /ʔuid͡ʑuɴ/
+   - Finera: 泳ぐ (*oyogu*) /o̞jo̞ɡɯᵝ/
+   - Penquanese: ういじゅん (*uijun*) /ʔuid͡ʑuɴ/
 - 飛ぶ — to fly
-  - Finera: 飛ぶ (*tobu*) /to̞bɯᵝ/
-  - Penquanese: とぅぶん (*tubun*) /tubuɴ/
+   - Finera: 飛ぶ (*tobu*) /to̞bɯᵝ/
+   - Penquanese: とぅぶん (*tubun*) /tubuɴ/
 - 歩く — to walk
-  - Finera: 歩く (*aruku*) /äɾɯᵝkɯᵝ/
-  - Penquanese: あっちゅん (*atchun*) /ʔatt͡ɕuɴ/
+   - Finera: 歩く (*aruku*) /äɾɯᵝkɯᵝ/
+   - Penquanese: あっちゅん (*atchun*) /ʔatt͡ɕuɴ/
 - 来る — to come
-  - Finera: 来る (*kuru*) /kɯᵝɾɯᵝ/
-  - Penquanese: ちゅうん (*chūn*) /t͡ɕuːɴ/
+   - Finera: 来る (*kuru*) /kɯᵝɾɯᵝ/
+   - Penquanese: ちゅうん (*chūn*) /t͡ɕuːɴ/
 - 横たわる — to lie (as in a bed)
-  - Finera: 横たわる (*yokotawaru*) /jo̞ko̞täwäɾɯᵝ/; 寝る (*neru*) /ne̞ɾɯᵝ/
-  - Penquanese: ゆくなゆん (*yukunayun*) /jukunajuɴ/
+   - Finera: 横たわる (*yokotawaru*) /jo̞ko̞täwäɾɯᵝ/; 寝る (*neru*) /ne̞ɾɯᵝ/
+   - Penquanese: ゆくなゆん (*yukunayun*) /jukunajuɴ/
 - 座る — to sit
-  - Finera: 座る (*suwaru*) /sɯᵝwäɾɯᵝ/
-  - Penquanese: いゆん (*iyun*) /ʔijuɴ/
+   - Finera: 座る (*suwaru*) /sɯᵝwäɾɯᵝ/
+   - Penquanese: いゆん (*iyun*) /ʔijuɴ/
 - 立つ — to stand
-  - Finera: 立つ (*tatsu*) /tät͡sɯᵝ/
-  - Penquanese: たちゅん (*tachun*) /tat͡ɕuɴ/
+   - Finera: 立つ (*tatsu*) /tät͡sɯᵝ/
+   - Penquanese: たちゅん (*tachun*) /tat͡ɕuɴ/
 - 回る — to turn (intransitive)
-  - Finera: 回る (*mawaru*) /mäwäɾɯᵝ/
-  - Penquanese: まわゆん (*mawayun*) /mawajuɴ/
+   - Finera: 回る (*mawaru*) /mäwäɾɯᵝ/
+   - Penquanese: まわゆん (*mawayun*) /mawajuɴ/
 - 落ちる — to fall
-  - Finera: 落ちる (*ochiru*) /o̞t͡ɕiɾɯᵝ/
-  - Penquanese: うてぃゆん (*utiyun*) /ʔutijuɴ/
+   - Finera: 落ちる (*ochiru*) /o̞t͡ɕiɾɯᵝ/
+   - Penquanese: うてぃゆん (*utiyun*) /ʔutijuɴ/
 - 与える — to give
-  - Finera: 与える (*ataeru*) /ätäe̞ɾɯᵝ/; あげる (*ageru*) /äɡe̞ɾɯᵝ/
-  - Penquanese: くぃゆん (*kwiyun*) /kwijuɴ/
+   - Finera: 与える (*ataeru*) /ätäe̞ɾɯᵝ/; あげる (*ageru*) /äɡe̞ɾɯᵝ/
+   - Penquanese: くぃゆん (*kwiyun*) /kwijuɴ/
 - 持つ — to hold
-  - Finera: 持つ (*motsu*) /mo̞t͡sɯᵝ/
-  - Penquanese: むちゅん (*muchun*) /mut͡ɕuɴ/
+   - Finera: 持つ (*motsu*) /mo̞t͡sɯᵝ/
+   - Penquanese: むちゅん (*muchun*) /mut͡ɕuɴ/
 - 絞る — to squeeze
-  - Finera: 絞る (*shiboru*) /ɕibo̞ɾɯᵝ/
-  - Penquanese: しぶゆん (*shibuyun*) /ɕibujuɴ/
+   - Finera: 絞る (*shiboru*) /ɕibo̞ɾɯᵝ/
+   - Penquanese: しぶゆん (*shibuyun*) /ɕibujuɴ/
 - 擦る — to rub
-  - Finera: 擦る (*kosuru*) /ko̞sɯᵝɾɯᵝ/
-  - Penquanese: くすゆん (*kusuyun*) /kusujuɴ/
+   - Finera: 擦る (*kosuru*) /ko̞sɯᵝɾɯᵝ/
+   - Penquanese: くすゆん (*kusuyun*) /kusujuɴ/
 - 洗う — to wash
-  - Finera: 洗う (*arau*) /äɾäɯᵝ/
-  - Penquanese: あらゆん (*arayun*) /ʔaɾajuɴ/
+   - Finera: 洗う (*arau*) /äɾäɯᵝ/
+   - Penquanese: あらゆん (*arayun*) /ʔaɾajuɴ/
 - 拭く — to wipe
-  - Finera: 拭く (*fuku*) /ɸɯᵝkɯᵝ/
-  - Penquanese: ふくん (*fukun*) /ɸukuɴ/
+   - Finera: 拭く (*fuku*) /ɸɯᵝkɯᵝ/
+   - Penquanese: ふくん (*fukun*) /ɸukuɴ/
 - 引く — to pull
-  - Finera: 引く (*hiku*) /çikɯᵝ/
-  - Penquanese: ふぃくん (*fikun*) /ɸikuɴ/
+   - Finera: 引く (*hiku*) /çikɯᵝ/
+   - Penquanese: ふぃくん (*fikun*) /ɸikuɴ/
 - 押す — to push
-  - Finera: 押す (*osu*) /o̞sɯᵝ/
-  - Penquanese: うすん (*usun*) /ʔusuɴ/
+   - Finera: 押す (*osu*) /o̞sɯᵝ/
+   - Penquanese: うすん (*usun*) /ʔusuɴ/
 - 投げる — to throw
-  - Finera: 投げる (*nageru*) /näɡe̞ɾɯᵝ/
-  - Penquanese: なぎゆん (*nagiyun*) /naɡijuɴ/
+   - Finera: 投げる (*nageru*) /näɡe̞ɾɯᵝ/
+   - Penquanese: なぎゆん (*nagiyun*) /naɡijuɴ/
 - 結ぶ — to tie
-  - Finera: 結ぶ (*musubu*) /mɯᵝsɯᵝbɯᵝ/
-  - Penquanese: むすぶん (*musubun*) /musubuɴ/
+   - Finera: 結ぶ (*musubu*) /mɯᵝsɯᵝbɯᵝ/
+   - Penquanese: むすぶん (*musubun*) /musubuɴ/
 - 縫う — to sew
-  - Finera: 縫う (*nuu*) /nɯᵝː/
-  - Penquanese: ぬうゆん (*nūyun*) /nuːjuɴ/
+   - Finera: 縫う (*nuu*) /nɯᵝː/
+   - Penquanese: ぬうゆん (*nūyun*) /nuːjuɴ/
 - 数える — to count
-  - Finera: 数える (*kazoeru*) /käzo̞e̞ɾɯᵝ/
-  - Penquanese: ゆむん (*yumun*) /jumuɴ/
+   - Finera: 数える (*kazoeru*) /käzo̞e̞ɾɯᵝ/
+   - Penquanese: ゆむん (*yumun*) /jumuɴ/
 - 言う — to say
-  - Finera: 言う (*iu*) /iɯᵝ/
-  - Penquanese: いゆん (*iyun*) /ʔijuɴ/
+   - Finera: 言う (*iu*) /iɯᵝ/
+   - Penquanese: いゆん (*iyun*) /ʔijuɴ/
 - 歌う — to sing
-  - Finera: 歌う (*utau*) /ɯᵝtäɯᵝ/
-  - Penquanese: うたゆん (*utayun*) /ʔutajuɴ/
+   - Finera: 歌う (*utau*) /ɯᵝtäɯᵝ/
+   - Penquanese: うたゆん (*utayun*) /ʔutajuɴ/
 - 遊ぶ — to play
-  - Finera: 遊ぶ (*asobu*) /äso̞bɯᵝ/
-  - Penquanese: あしぶん (*ashibun*) /ʔaɕibuɴ/
+   - Finera: 遊ぶ (*asobu*) /äso̞bɯᵝ/
+   - Penquanese: あしぶん (*ashibun*) /ʔaɕibuɴ/
 - 浮く — to float
-  - Finera: 浮く (*uku*) /ɯᵝkɯᵝ/
-  - Penquanese: うくん (*ukun*) /ʔukuɴ/
+   - Finera: 浮く (*uku*) /ɯᵝkɯᵝ/
+   - Penquanese: うくん (*ukun*) /ʔukuɴ/
 - 流れる — to flow
-  - Finera: 流れる (*nagareru*) /näɡäɾe̞ɾɯᵝ/
-  - Penquanese: ながりゆん (*nagariyun*) /naɡaɾijuɴ/
+   - Finera: 流れる (*nagareru*) /näɡäɾe̞ɾɯᵝ/
+   - Penquanese: ながりゆん (*nagariyun*) /naɡaɾijuɴ/
 - 凍る — to freeze
-  - Finera: 凍る (*kōru*) /ko̞ːɾɯᵝ/
-  - Penquanese: くうゆん (*kūyun*) /kuːjuɴ/
+   - Finera: 凍る (*kōru*) /ko̞ːɾɯᵝ/
+   - Penquanese: くうゆん (*kūyun*) /kuːjuɴ/
 - 腫れる — to swell
-  - Finera: 腫れる (*hareru*) /häɾe̞ɾɯᵝ/
-  - Penquanese: ふぁりゆん (*fariyun*) /ɸaɾijuɴ/
+   - Finera: 腫れる (*hareru*) /häɾe̞ɾɯᵝ/
+   - Penquanese: ふぁりゆん (*fariyun*) /ɸaɾijuɴ/
