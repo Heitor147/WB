@@ -188,6 +188,8 @@
 ## Spirits
 -   Spirits can be broadly summarized into two categories: Great Spirits and common spirits. Great Spirits are the oldest and most powerful among all spirits, and nearly all of them are the personification of abstract concepts and/or forces and elements of nature. Common spirits hold far less power and are generally restricted in their nature, scope of influence, and so on.
 -   The Great Spirits include: 
+    - Sunya (सुन्य; nothingness), mostly known as Wuji (無極; limitless)
+    - Taiji (太極; absolute, yin-yang), mostly known as  Sandhya (संध्या; twilight)
     - Yin (陰; yin polarity), mostly known as Vaatu (वतु; silence)
     - Yang (陽; yang polarity), mostly known as Raava (रव; sound)
     - Yue (月; the Moon), mostly known as Tui (推; pull)
@@ -196,7 +198,7 @@
     - Di (地; earth), mostly known as Weichi (维持; maintain)
     - Kongqi (空气; air), mostly known as Chui (吹; blow)
     - Taiyang (太陽; the Sun)
-    - Zhishi (知識; knowledge, wisdom and memory), mostly known as Zhidao (知道)
+    - Zhishi (知識; knowledge, wisdom and memory), mostly known as Zhidao (知道; know)
     - Mother of Faces (identity and uniqueness)
     - Si (死; death, the dead, the afterlife, and reincarnation), mostly known as Guoshi (過世; passing away)
     - In _Musubi-Ṛta_, the Great Spirits are mostly known by their actions than their true names, which is why The Moon Spirit is called Tui (pull) instead of Yue (Moon). However, the Great Spirits answer by both names.
@@ -226,7 +228,7 @@
     -   **Transcendence of Mortality and Ancestral Retention**: Humans who attain profound detachment and spiritual realization bypass the Underworld to persist as self-sustaining **Resident Spirits** (see *Spirituality and Transcendence of Mortality*).
 
 ### Classification of Spirits
--   **Cosmological Primordials**: Brahman (the unmanifest Ultimate Reality), Sunya (*wuji*, the void), and Sandhya (*taiji*, the original equilibrium of yin and yang), predating and standing above the standard spiritual ecology.
+-   **Cosmological Primordials**: Brahman (the unmanifest Ultimate Reality), predating and standing above the standard spiritual ecology.
 -   **Great Spirits**: The ancient, primordial personifications of abstract cosmic principles, elemental pillars, and fundamental forces of nature.
 -   **Symbiotic Entities (Symbiotic Spirits)**: Cyclic hybrid entities formed by the lasting bond between a Great Spirit and a human soul, preserving all past incarnations within the Continuum and serving as structural anchors of *Musubi*.
 -   **Emanations**: Hundreds of lesser, sentient, and autonomous spirits generated directly by a Great Spirit as localized manifestations of its own essence and domain.
