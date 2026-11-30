@@ -757,7 +757,7 @@ Azula estava de joelhos, arfando sem ar, com os braços dormentes e as pernas pa
 
 Togashi desceu da sacada, assumiu o custódia da esposa e a conduziu com respeito para os aposentos privados e isolados que foram preparados para ela no interior da ilha, onde ela seria cuidada e vigiada sem acesso à política. 
 
-No mesmo dia, os portos de Penquan foram abertos, o comércio com a Nação do Fogo foi restabelecido e Takanori assumiu o trono como o novo Senhor de Penquan aos 18 anos, encerrando o ciclo de tirania com a frieza de quem dominou a própria alma.
+No mesmo dia, os portos de Penquan foram abertos, o comércio com a Nação do Fogo foi restabelecido e Takanori assumiu o trono como o novo Rei do Fogo aos 18 anos, encerrando o ciclo de tirania com a frieza de quem dominou a própria alma.
 
 ---
 
@@ -839,7 +839,7 @@ Takanori prova que não precisa da loucura de Ozai ou da paranoia de Azula para 
 
 ---
 
-💡 *Se quiser detalhar o primeiro encontro diplomático oficial entre Takanori (já como Senhor de Penquan) e Zuko em Caldera, ou como a academia de Penquan reagiu à introdução do bloqueio de chi, podemos seguir por aí.*
+💡 *Se quiser detalhar o primeiro encontro diplomático oficial entre Takanori (já como Rei do Fogo) e Zuko em Caldera, ou como a academia de Penquan reagiu à introdução do bloqueio de chi, podemos seguir por aí.*
 
 ---
 
@@ -880,7 +880,7 @@ Takanori não venceu a mãe por ser mais cruel que ela. Ele venceu porque se tor
 
 A partir dali, o nome de Takanori deixou de ser "o filho da Azula" para virar o padrão de uma nova era de dobradores em Penquan: homens e mulheres que não dependem apenas da chama, mas que entendem o corpo, a mente e o espaço como partes de uma única equação de combate.
 
- 🕊️ Se quiser, podemos explorar o primeiro decreto oficial do Takanori como Senhor de Penquan ao receber a comitiva diplomática do Zuko na ilha, ou como ficou o cotidiano do Togashi cuidando da Azula no retiro.
+ 🕊️ Se quiser, podemos explorar o primeiro decreto oficial do Takanori como Rei do Fogo ao receber a comitiva diplomática do Zuko na ilha, ou como ficou o cotidiano do Togashi cuidando da Azula no retiro.
 
 ---
 
@@ -938,7 +938,7 @@ Takanori deu um sorriso de canto — o primeiro em público desde que assumira o
 
 Zuko olhou para Togashi. Entre os dois homens sempre existiu uma desconfiança natural, afinal Togashi foi o consorte de Azula durante duas décadas. Togashi deu um passo à frente e falou sem floreios:
 
-— *Lorde Zuko, minha lealdade sempre foi com a estabilidade de Penquan. Enquanto a Azula foi a garantia dessa estabilidade, servi a ela. No momento em que ela virou um perigo para a própria ilha e para o meu filho, meu dever mudou. O Senhor de Penquan agora é Takanori.*
+— *Lorde Zuko, minha lealdade sempre foi com a estabilidade de Penquan. Enquanto a Azula foi a garantia dessa estabilidade, servi a ela. No momento em que ela virou um perigo para a própria ilha e para o meu filho, meu dever mudou. O Rei do Fogo agora é Takanori.*
 
 Zuko assentiu. Para um homem pragmático como Zuko, que passou a vida lidando com traições e loucura no palácio, a clareza seca de Togashi era muito mais confiável do que juramentos teatrais de fidelidade.
 
@@ -1065,7 +1065,7 @@ A Azula lida com isso do único jeito que uma narcisista desprovida de poder con
 
 **Sim, mas estritamente nos termos dele.** Não existe jantar em família ou tentativa ingênua de fingir que são mãe e filho normais.
 
-Takanori visita o retiro duas vezes por ano. Ele não vai lá buscar carinho e nem dar bronca; vai como o Senhor de Penquan fazendo uma inspeção de rotina no retiro e garantindo a estabilidade da prisioneira de Estado mais importante do reino.
+Takanori visita o retiro duas vezes por ano. Ele não vai lá buscar carinho e nem dar bronca; vai como o Rei do Fogo fazendo uma inspeção de rotina no retiro e garantindo a estabilidade da prisioneira de Estado mais importante do reino.
 
 * **O jogo mental das visitas**: Quando Takanori senta na varanda, Azula tenta usar todas as armas psicológicas antigas. Ela debocha da administração dele, diz que ele virou "fantoche de Caldera" e tenta encontrar qualquer brecha de hesitação no olhar do filho. 
 * **A blindagem de Takanori**: Depois da maturação e do tempo em Caldera, Takanori vira um muro de concreto. Ele escuta os venenos da mãe em silêncio, responde com fatos secos sobre o crescimento da ilha e não entrega uma única gota de reação emocional. Para Azula, que vive de sugar a reatividade dos outros, falar com Takanori é como jogar pedra em poço sem fundo.
@@ -1204,7 +1204,7 @@ Em poucos meses, a fofoca estatal virou um péssimo negócio. As pessoas percebe
 #### A Indiferença Demonstrativa
 A melhor arma contra a paranoia foi a apatia calculada de Takanori diante das críticas. 
 
-Ele passava caminhando pelas feiras sem comitiva secreta. Quando ouvia um feirante reclamando do preço da licença de pesca ou resmungando do governo, Takanori nem olhava para o sujeito. Não mandava prender, não dava bronca, não anotava o nome. Ver o próprio Senhor de Penquan ignorar a dissidência verbal com tédio desmontou a utilidade do pavor. O povo percebeu que falar mal da autoridade não gerava mais um raio no peito; gerava apenas nada.
+Ele passava caminhando pelas feiras sem comitiva secreta. Quando ouvia um feirante reclamando do preço da licença de pesca ou resmungando do governo, Takanori nem olhava para o sujeito. Não mandava prender, não dava bronca, não anotava o nome. Ver o próprio Rei do Fogo ignorar a dissidência verbal com tédio desmontou a utilidade do pavor. O povo percebeu que falar mal da autoridade não gerava mais um raio no peito; gerava apenas nada.
 
 #### O Expurgo da Função de Espião na Guarda
 Togashi fez o trabalho pesado nas forças armadas. Oficiais da guarda que tinham o hábito de espiar janelas, extorquir comerciantes ou patrulhar a vida privada dos moradores foram rebaixados ou transferidos para patrulhas navais pesadas de alto-mar. A Guarda foi reeducada para entender que a função deles era defender a ilha contra ameaças externas, não checar o que o cidadão fazia no próprio quarto.
@@ -1307,7 +1307,7 @@ Imagina que Takanori estava presente, junto de outros líderes mundiais (Zuko e 
 
 # notebooklm response
 
-A cena no anfiteatro de Republic City por si só já era um teste de paciência para Takanori. Aos 67 anos, o Senhor de Penquan teve que aturar o espetáculo constrangedor do Príncipe Wu dançando a "Dança dos Tatu-Mourões" e o Presidente Raiko sorrindo como um burocrata medíocre tentando fingir que tinha tudo sob controle. Takanori estava sentado na ala dos chefes de Estado, ao lado de Izumi e do tio Zuko, mantendo a postura ereta e o olhar de quem preferia estar tomando um tiro de canhão a ter que assistir àquilo.
+A cena no anfiteatro de Republic City por si só já era um teste de paciência para Takanori. Aos 67 anos, o Rei do Fogo teve que aturar o espetáculo constrangedor do Príncipe Wu dançando a "Dança dos Tatu-Mourões" e o Presidente Raiko sorrindo como um burocrata medíocre tentando fingir que tinha tudo sob controle. Takanori estava sentado na ala dos chefes de Estado, ao lado de Izumi e do tio Zuko, mantendo a postura ereta e o olhar de quem preferia estar tomando um tiro de canhão a ter que assistir àquilo.
 
 A cabeça dele já tinha feito o diagnóstico de Prince Wu nos primeiros três segundos: *essa criança não duraria vinte minutos governando um posto de patrulha em Hakizashi.*
 
@@ -1494,7 +1494,7 @@ A Murata nasce em 132 AG, quando o Takanori já tinha 25 anos e governava Penqua
 
 ### 2. Iroh II: O Sobrinho Militar no Continente
 
-Iroh II é primo em segundo grau de Takanori (filho de Izumi e neto de Zuko) [3]. A dinâmica entre o Senhor de Penquan e o jovem General das Forças Unidas é estritamente profissional e militar:
+Iroh II é primo em segundo grau de Takanori (filho de Izumi e neto de Zuko) [3]. A dinâmica entre o Rei do Fogo e o jovem General das Forças Unidas é estritamente profissional e militar:
 
 * **O Respeito de Berço**: Iroh II cresceu ouvindo Zuko e Izumi falarem da história da família e do modo como Takanori pacificou Penquan e desmantelou o totalitarismo da ilha [3]. Para o jovem Iroh, Takanori é uma lenda viva da estratégia.
 * **Profissionalismo sem Filtro**: Takanori despreza os políticos de Republic City, mas salva o Iroh II dessa conta. Ele enxerga no filho da Izumi um oficial sério, compenetrado e sem os tiques de grandeza da nobreza antiga.
@@ -1561,7 +1561,7 @@ Primeiro, **pelo toque e pelo controle térmico**. O cara é mestre em bloqueio 
 
 Segundo, **pela proteção invisível**. Takanori demonstra amor limpando o seu caminho nos bastidores. Se existe um burocrata enchendo seu saco, um oficial sendo inconveniente ou um problema logístico travando seus planos, a complicação simplesmente desaparece antes de te estressar. Ele não vai chegar cobrando crédito ou dizendo "olha o que eu fiz por você". Você só vai notar que o seu dia correu macio porque ele passou tirando as pedras da pista horas antes.
 
-Terceiro, **pela desativação total da guarda**. Esse é o maior presente que ele pode dar a alguém. Takanori viveu a vida inteira num estado de alerta militar permanente. Pro mundo exterior, ele é o Senhor de Penquan: ombros travados, olhar de concreto e a mente calculando ameaças em tempo real. Entre quatro paredes com você, essa carcaça de ferro simplesmente cai. Ele se joga na cama, encosta a cabeça em você, dorme pesado e deixa o silêncio fluir. Para quem cresceu com a Azula e aprendeu que baixar a guarda podia custar a vida, entregar o próprio descanso na sua mão é o compromisso mais alto que ele consegue assumir.
+Terceiro, **pela desativação total da guarda**. Esse é o maior presente que ele pode dar a alguém. Takanori viveu a vida inteira num estado de alerta militar permanente. Pro mundo exterior, ele é o Rei do Fogo: ombros travados, olhar de concreto e a mente calculando ameaças em tempo real. Entre quatro paredes com você, essa carcaça de ferro simplesmente cai. Ele se joga na cama, encosta a cabeça em você, dorme pesado e deixa o silêncio fluir. Para quem cresceu com a Azula e aprendeu que baixar a guarda podia custar a vida, entregar o próprio descanso na sua mão é o compromisso mais alto que ele consegue assumir.
 
 Na intimidade, não tem timidez, pudor bobo ou indecisão. Ele usa a leitura cirúrgica da sua respiração e o calor da dobra pra entregar uma experiência física intensa, direta e totalmente focada na sua satisfação. É o momento em que a intensidade dele deixa de ser uma ferramenta de comando e vira devoção pura.
 
@@ -1774,7 +1774,7 @@ Como seria a relação do Takanori com as simbioses além do Avatar?
 
 # notebooklm response
 
-Takanori enxerga as simbioses pelo mesmo filtro com que olha para o resto do planeta: **geopolítica, contenção de danos e utilidade prática**. Ele não é um devoto religioso impressionável e nem um místico fascinado. Para o Senhor de Penquan, um hospedeiro simbiótico é o equivalente vivo a um reator geotérmico ou a uma arma de destruição em massa: se a pessoa no comando for funcional e tiver cabeça, vira uma âncora de estabilidade mundial; se for uma otária ou uma doida, vira um perigo público.
+Takanori enxerga as simbioses pelo mesmo filtro com que olha para o resto do planeta: **geopolítica, contenção de danos e utilidade prática**. Ele não é um devoto religioso impressionável e nem um místico fascinado. Para o Rei do Fogo, um hospedeiro simbiótico é o equivalente vivo a um reator geotérmico ou a uma arma de destruição em massa: se a pessoa no comando for funcional e tiver cabeça, vira uma âncora de estabilidade mundial; se for uma otária ou uma doida, vira um perigo público.
 
 Como ele viveu no topo da geopolítica por décadas, a relação dele com cada uma das simbioses além do Avatar se desenhou de forma bem específica:
 
