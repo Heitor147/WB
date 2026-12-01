@@ -17,7 +17,7 @@
 - **Religions**: Fire Faith
 - **Ethnic Groups**: Fire Nationals, Bhanti
 - **Demonym**: Fire National
-- **Languages**: Firentine (official), Insular Fineric languages
+- **Languages**: Firentine (official), Insular Firean languages
 - **Government**: 
   - Autocratic absolute hereditary monarchy
   - Semi-constitutional hereditary monarchy (formerly)
@@ -386,7 +386,7 @@
 - **Largest City**: Jharana
 - **Ethnic Groups**: Air Nomads
 - **Religions**: Air Faith
-- **Languages**: Old Arimonda, Classical Arimonda (both official)
+- **Languages**: Old Aeriote, Classical Aeriote (both official)
 - **Government**: Unitary elective theocracy
 - **Head of State & Government**: The Gale Master & Air Avatars
 - **Legislature**: Council of Elders
@@ -410,7 +410,7 @@
 - **Ethnic Groups**: Air Nomads
 - **Religions**: Air Faith
 - **Demonym**: Air Nomad
-- **Languages**: Modern Standarad Arimonda (official)
+- **Languages**: Modern Standarad Aeriote (official)
 - **Government**: Confederate directional ecclesiocracy
 - **Head of State & Government**: Council of Elders, The Gale Master (formerly)
 - **Legislature**: Council of Elders
@@ -438,7 +438,7 @@
 - **Ethnic Groups**: Air Acolytes
 - **Religions**: Air Faith
 - **Government**: Unitary pseudo-ecclesiocratic
-- **Languages**: Modern Standard Arimonda (official)
+- **Languages**: Modern Standard Aeriote (official)
 - **Head of State & Government**: High Lama
 - **Legislature**: Council of Elders
 - **Military**: Air Army
