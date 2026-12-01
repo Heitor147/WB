@@ -22,6 +22,7 @@ Tradução oficial dos nomes e termos:
 * Third Eye Chakra = Chakra Frontal
 * Crown Chakra = Chakra Coronário
 * Firentine = Fogontino
+* Aeriote = Aeriota
 * Sunese = Solês
 * Waternite = Aguanita
 * Lithish = Litês
