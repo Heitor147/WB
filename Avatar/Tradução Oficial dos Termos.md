@@ -21,3 +21,8 @@ Tradução oficial dos nomes e termos:
 * Throat Chakra = Chakra Laríngeo
 * Third Eye Chakra = Chakra Frontal
 * Crown Chakra = Chakra Coronário
+* Firentine = Fogontino
+* Sunese = Solês
+* Waternite = Aguanita
+* Lithish = Litês
+* Gaiese = Gaiês
