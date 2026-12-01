@@ -17,7 +17,7 @@
 - **Religions**: Fire Faith
 - **Ethnic Groups**: Fire Nationals, Bhanti
 - **Demonym**: Fire National
-- **Languages**: Finera (official), Insular Fineric languages
+- **Languages**: Firentine (official), Insular Fineric languages
 - **Government**: 
   - Autocratic absolute hereditary monarchy
   - Semi-constitutional hereditary monarchy (formerly)
@@ -71,7 +71,7 @@
 - **Ethnic Groups**: Fire Nationals, Earth Kingdomers, Water Tribesmen (intented)
 - **Religions**: Phoenix Faith (intented)
 - **Demonym**: Phoenix Imperial
-- **Languages**: Finera (official)
+- **Languages**: Firentine (official)
 - **Government**: Hereditary totalitarian fascist military dictatorship
 - **Head of State & Government**: The Phoenix King/Queen 
 - **Military**: Fire Army, Domestic Forces (territorial defense, law enforcement, prison guard), Fire Navy, Fire Air Force.
@@ -102,7 +102,7 @@
 - **Largest City**: Bitol 
 - **Religions**: Sun Sages
 - **Ethnic Groups**: Sun Warriors
-- **Languages**: Sunera (official), Finera
+- **Languages**: Sunese (official), Firentine
 - **Government**: Tribal chiefdom
 - **Head of State**: Chief
 - **Head of Government**: Chief
@@ -126,7 +126,7 @@
 - **Largest City**: Hakizashi
 - **Ethnic Groups**: Fire Natioanls
 - **Demonym**: Penquanese
-- **Languages**: Penquanese and Finera (official)
+- **Languages**: Penquanese and Firentine (official)
 - **Government**: 
   - Autocratic absolute authoritarian hereditary monarchy
   - Autocratic absolute totalitarian authoritarian hereditary monarchy(during Azula's reign)
@@ -156,7 +156,7 @@
 - **Demonym**: 
   - Earth Kingdomer (de jure);
   - None, de facto; the Earth Kingdom is massive, most people identify themselves more specifically by their city and/or region.
-- **Languages**: Erahinta (official), Gaolinguese, Si Wong, Fasir, Acabri
+- **Languages**: Tellurean (official), Gaolinguese, Si Wong, Lithish, Gaiese
 - **Government**:
   - Confederate elective constitutional monarchy
   - Composite federal papyrocratic constitutional monarchy (formerly)
@@ -224,7 +224,7 @@
 - **Capital**: Ba Sing Se, Zaofu, Gaoling
 - **Largest City**: Ba Sing Se
 - **Ethnic Groups**: Earth Kingdomers, Si Wong
-- **Languages**: Erahinta (official), Gaolinguese, Si Wong, Fasir, Acabri
+- **Languages**: Tellurean (official), Gaolinguese, Si Wong, Lithish, Acabri
 - **Government**: Fascist military dictatorship
 - **Head of State**: General
 - **Head of Government**: General
@@ -302,7 +302,7 @@
 - **Ethnic Groups**: Yokoyan/Kyoshi Islander
 - **Denonym**: Kyoshi Islander
 - **Religions**: Earth Faith
-- **Languages**: Erahinta and Yokoyan (official), Finera and Watanier (recognized minority)
+- **Languages**: Tellurean and Yokoyan (official), Firentine and Waternite (recognized minority)
 - **Government**: Federal democratic republic
 - **Head of State & Government**: Governor
 - **Military**: Kyoshi Warriors
@@ -333,7 +333,7 @@
 - **Capital**: N/A (City-state)
 - **Largest City**: N/A (City-state) 
 - **Government**: Meritocractic unitary elective parliamentary directional republic
-- **Languages**: Jingyian (official), Erahinta
+- **Languages**: Jingyian (official), Tellurean
 - **Head of State & Government**: Sacred Council of Four
 - **Legislature**: Sacred Council of Four
 - **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG)
@@ -489,7 +489,7 @@
 - **Religions**: Tuism
 - **Ethnic Groups**: Northerner Tribesmen
 - **Denonym**: Northern Water Tribesman/Tribeswoman
-- **Languages**: Watanier (official)
+- **Languages**: Waternite (official)
 - **Government**: 
   - Unitary hereditary monarchic chiefdom
   - Confederate hereditary monarchic chiefdom (formerly)
@@ -547,7 +547,7 @@
 - **Religions**: Laism
 - **Ethnic Groups**: Southerner Tribesmen
 - **Denonym**: Southern Water Tribesman/Tribeswoman
-- **Languages**: Watanier (official)
+- **Languages**: Waternite (official)
 - **Government**: 
   - Federal parliamentary elective chiefdom
   - Confederate hereditary monarchic chiefdom (formerly)
@@ -608,7 +608,7 @@
 - **Religions**: Sagarism
 - **Ethnic Groups**: Central Tribesmen
 - **Denonym**: Central Water Tribesman/Tribeswoman
-- **Languages**: Watanier and Foggy Swamp Creole (official)
+- **Languages**: Waternite and Foggy Swamp Creole (official)
 - **Government**: Tribal cheifdom
 - **Head of State & Government**: Chief
 - **Historical Era**: Era of Kyoshi & Khando (312 BG — 82 BG), Era of Roku & Pikatti (82 BG — 12 BG), Era of Aang & Xiang (12 BG — 153 AG), Hundred Year War (0 AG — 100 AG), Era of Korra & Kiyoteru (153 AG — 200 AG), Water Tribe Civil War (171 AG)
