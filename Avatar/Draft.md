@@ -1,0 +1,23 @@
+## Takanori
+- **Full Name**: Sozin Takanori
+- **Role**: Prince of Penquan (107 AG - 125 AG), Crown Prince of Penquan (116 AG - 125 AG), Fire King (125 AG - 200 AG)
+- **Status**: Deceased 
+- **Born**: 107 AG, Hakizashi, Penquan
+- **Marriage**: 146 AG, to Ataciara
+- **Died**: 200 AG, Hakizashi, Penquan
+- **Temperament**: Decisive
+- **Contextual Sensitivity**: Dandelion
+- **Gender Identity**: Cisgender Man
+- **Orientation**: Bisexual Biromantic
+- **Ethnicity**: Fire National
+- **Nationality**: Fire Nation
+- **Language**: Penquanese, Firentine, Common Tongue
+- **Powers and Abilities**
+  - **Firebending**: Due to his Phoenix Blood heritage, Takanori is a prodigy in firebending, capable of generating and manipulating fire with exceptional skill at a young age. Like his mother, Takanori can turn his fire blue and bend large amounts of it. Takanori also mastered neutral jing, which allows him to read his opponents' movements and counter them effectively, knowing exactly when to switch between attack and defense, allowing him to be a formidable opponent against other high-tier firebenders, like his parents.
+    - **Lightningbending**: As a member of royalty, Takanori was allowed to study and learn the secret art of Lightningbending. Even before his formal training started, he already showed great innate skill in it.
+      - **Lightning Generation**: Like most lightningbenders, Takanori can generate lightning from his own body. Even as a nine-year-old boy, he was able to generate extremely powerful lightning bolts, capable of instantly killing anyone hit by it, as shown when he killed Tsunako while defending his mother and himself. After his formal training concluded, Takanori gained full mastery over it, being able to generate lightning bolts at will and even control their strength and power.
+      - **Lightning Redirection**: Takanori can redirect lightning, a skill he learned from his mother and perfected with his own training. He can redirect lightning with precision, even while in motion, making him a formidable opponent against other lightningbenders.
+- **Weaknesses and Limitations**
+  - **Psychological**
+    - **Ressentment Complex**: While his Dandelion neural framework gave Takanori a strong resistance against stress and Azula's toxicity, he still harbors a deep resentment towards his mother for her abusive and controlling behavior, specially the fact that all children in Penquan, even the noble ones, were allowed to have a normal childhood, while he was treated as an asset, a weapon, and an extension of Azula's ego.
+- **History and Arcs**
