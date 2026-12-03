@@ -187,13 +187,13 @@ Quem é o próximo da lista?
 
 message time: 2026-11-14 22:32:50
 
-Ataciara e Tamura, meninos, gêmeos idênticos, nascidos em 118 AG, dobradores de energia; Ataciara é Sociável e Tamura é Inseguro
+Ataciara e Nunataq, meninos, gêmeos idênticos, nascidos em 118 AG, dobradores de energia; Ataciara é Sociável e Nunataq é Inseguro
 
 ---
 
 # notebooklm response
 
-Se ter um filho sem dobra já dava trabalho e uma filha espiritual exigia paciência, o nascimento do **Ataciara** e do **Tamura** em 118 AG simplesmente explodiu o cérebro do Sokka. 
+Se ter um filho sem dobra já dava trabalho e uma filha espiritual exigia paciência, o nascimento do **Ataciara** e do **Nunataq** em 118 AG simplesmente explodiu o cérebro do Sokka. 
 
 Dois não-dobradores colocarem no mundo gêmeos idênticos **dobradores de energia** é o tipo de anomalia genética que fez o Sokka passar duas semanas sem dormir, desenhando árvores genealógicas na parede com giz e tentando culpar o Aang, o Leão-Tartaruga ou algum ancestral distante da Tribo da Água.
 
@@ -204,14 +204,14 @@ Dois não-dobradores colocarem no mundo gêmeos idênticos **dobradores de energ
 Gêmeos idênticos com a mesma habilidade rara, mas com mentes em polos opostos:
 
 * **Ataciara (Sociável):** É o garoto que já nasce querendo o centro das atenções. Ele usa a percepção de energia de forma puramente social: lê o ambiente em segundos, gruda nas pessoas e usa o charme natural pra conseguir o que quer. Se o chi das pessoas fosse uma festa, Ataciara seria o diplomata que puxa conversa com todo mundo sem a menor vergonha na cara.
-* **Tamura (Inseguro):** Sendo idêntico por fora, vive em crise existencial por dentro. Como dobrador de energia, ele capta o chi alheio como um alto-falante desregulado. A volatilidade do Kenta e a intensidade espiritual da Yue batem no Tamura como uma marreta, fazendo ele se encolher atrás do Ataciara. Ele morre de medo de errar, de perder o controle da própria energia ou de ser visto apenas como "o gêmeo quieto".
+* **Nunataq (Inseguro):** Sendo idêntico por fora, vive em crise existencial por dentro. Como dobrador de energia, ele capta o chi alheio como um alto-falante desregulado. A volatilidade do Kenta e a intensidade espiritual da Yue batem no Nunataq como uma marreta, fazendo ele se encolher atrás do Ataciara. Ele morre de medo de errar, de perder o controle da própria energia ou de ser visto apenas como "o gêmeo quieto".
 
 ---
 
 ### Reação de Sokka e Suki
 
 * **Sokka:** Entrou em surto teórico. Como a dobra de energia mexe direto com os caminhos de chi e a essência da vitalidade, Sokka vive tentando criar "manuais de segurança espiritual" e medidores artesanais de chi. O pesadelo dele é um dos moleques resolver "bloquear" ou alterar a energia da casa por acidente durante um espirro.
-* **Suki:** Não quer saber de física quântica do chi. Para Suki, energia desregulada se resolve com postura, respiração e pé no chão. Ela trata a dobra de energia dos dois como qualquer outra arte marcial: treino de ancoragem corporal diário para o Tamura criar casca fina e limites rígidos para o Ataciara não virar um manipuladorzinho de auras.
+* **Suki:** Não quer saber de física quântica do chi. Para Suki, energia desregulada se resolve com postura, respiração e pé no chão. Ela trata a dobra de energia dos dois como qualquer outra arte marcial: treino de ancoragem corporal diário para o Nunataq criar casca fina e limites rígidos para o Ataciara não virar um manipuladorzinho de auras.
 
 ---
 
@@ -220,8 +220,8 @@ Gêmeos idênticos com a mesma habilidade rara, mas com mentes em polos opostos:
 A casa agora tem cinco filhos, e a hierarquia virou um caos completo:
 
 * **Kenta (10 anos):** Ficou indignado. Ele passou a infância inteira se matando no dojo pra compensar a falta de dobra, e de repente aparecem dois bebês que mexem com a energia do universo sem nem saber amarrar o sapato. Kenta vira o "treinador de cascudo" dos dois, determinado a garantir que eles saibam dar um soco de verdade em vez de depender só de luzinha e chi.
-* **Yue (6 anos):** Virou o porto seguro do Tamura. Com a espiritualidade e a calma congelante dela, Yue ensina o irmão inseguro a filtrar o barulho energético dos outros. Já com o Ataciara, ela corta as meias-verdades dele na hora: como ela lê intenções e ele mexe com energia, nenhum dos dois consegue enganar o outro.
-* **Ilupiaq (2 anos):** Virou a parceira de bagunça do Ataciara. Os dois formam uma dupla de comédia ao vivo, enquanto o Tamura fica de escanteio só checando se a brincadeira não vai dar errado.
+* **Yue (6 anos):** Virou o porto seguro do Nunataq. Com a espiritualidade e a calma congelante dela, Yue ensina o irmão inseguro a filtrar o barulho energético dos outros. Já com o Ataciara, ela corta as meias-verdades dele na hora: como ela lê intenções e ele mexe com energia, nenhum dos dois consegue enganar o outro.
+* **Ilupiaq (2 anos):** Virou a parceira de bagunça do Ataciara. Os dois formam uma dupla de comédia ao vivo, enquanto o Nunataq fica de escanteio só checando se a brincadeira não vai dar errado.
 
 Quer mandar mais algum filho para essa tribo ou já fechamos a ninhada do Sokka e da Suki?
 
@@ -257,7 +257,7 @@ Com a Tanaka bebê/criança pequena, a casa do Sokka e da Suki atinge o ápice d
 * **Kenta (já com seus 13 anos):** O adolescente rabugento e soldado calejado da casa. Ele tenta manter a pose de durão, mas a Tanaka inferniza a vida dele usando as espadas de treino dele como cavalinho de pau. Por mais que ele resmungue, Kenta não deixa ninguém nem respirar perto da caçula.
 * **Yue (9 anos):** Ama a leveza da Tanaka. Como a Yue carrega uma maturidade espiritual pesada e analítica, a Tanaka é quem traz a Yue de volta para a infância. Tanaka não quer saber de mistérios espirituais, quer só puxar a mão da irmã pra correr atrás de borboletas, e a Yue cede na hora.
 * **Ilupiaq (5 anos):** Vira a parceira instantânea de bagunça. Se a Ilupiaq é o riso fácil e a calma, a Tanaka é a ideia maluca. As duas juntas são o pesadelo da organização da casa.
-* **Ataciara e Tamura (3 anos):** Os gêmeos dobradores de energia acham a Tanaka fascinante. O Ataciara tenta acompanhar o ritmo festivo dela, enquanto o Tamura ama ficar perto da Tanaka porque a energia (chi) dela é pura, limpa e sem nenhuma malícia, o que deixa o garoto inseguro super relaxado.
+* **Ataciara e Nunataq (3 anos):** Os gêmeos dobradores de energia acham a Tanaka fascinante. O Ataciara tenta acompanhar o ritmo festivo dela, enquanto o Nunataq ama ficar perto da Tanaka porque a energia (chi) dela é pura, limpa e sem nenhuma malícia, o que deixa o garoto inseguro super relaxado.
 
 ### O Retrato da Família
 Sokka e Suki criaram uma tribo perfeita: seis filhos, nenhum dobrador de elemento tradicional (com a exceção bizarra dos gêmeos de energia), mas todos equipados com habilidades de combate, inteligência tática e personalidades que se equilibram. É uma casa barulhenta, cheia de mapas riscados, leques Kyoshi pendurados na parede e risadas o dia inteiro.
@@ -278,8 +278,8 @@ Quem é mais próximo de quem e porque?
 
 Nas conexões, alianças e dinâmicas dessa casa, as duplas e trios se dividem assim:
 
-### 1. Yue e Tamura (O Filtro de Sanidade)
-É a conexão mais profunda da casa. Tamura capta a energia e o chi alheio como uma antena desregulada, vivendo sobrecarregado pelo barulho emocional dos irmãos. Yue, com seu temperamento Decisivo e espiritualidade afiada, funciona como a âncora dele. A presença fria e organizada da Yue cria um escudo onde o Tamura finalmente consegue respirar. Ele gruda nela pra não entrar em colapso.
+### 1. Yue e Nunataq (O Filtro de Sanidade)
+É a conexão mais profunda da casa. Nunataq capta a energia e o chi alheio como uma antena desregulada, vivendo sobrecarregado pelo barulho emocional dos irmãos. Yue, com seu temperamento Decisivo e espiritualidade afiada, funciona como a âncora dele. A presença fria e organizada da Yue cria um escudo onde o Nunataq finalmente consegue respirar. Ele gruda nela pra não entrar em colapso.
 
 ### 2. Sokka e Tanaka (O Pai Derretido)
 Sokka banca o estrategista rígido com quase todo mundo, mas a caçula desarma o homem sem esforço. Tanaka carrega aquela espontaneidade pura do Aang. Onde Kenta estressa o pai e Yue o deixa desconcertado com frases profundas, Tanaka pega o bumerangue dele pra brincar de cavalinho de pau e faz o velho derreter. Ilupiaq corre por fora aqui como a fã oficial das piadas dele, mas Tanaka é quem domina o Sokka no cansaço e no carisma.
@@ -287,8 +287,8 @@ Sokka banca o estrategista rígido com quase todo mundo, mas a caçula desarma o
 ### 3. Suki e Kenta (O Freio de Mão)
 Essa relação é pura física aplicada. Kenta é um vulcão de frustração e impulso. Suki sacou cedo que não adianta dar discurso moral para um garoto com controle executivo zero; o negócio é impor presença corporal, gastar a energia dele no dojo e ensinar limites na prática. Kenta respeita a mãe com uma mistura de pavor e devoção. Ela é a única autoridade que ele não peita, até porque sabe que toma uma rasteira limpa antes de terminar o berro.
 
-### 4. Ataciara e Tamura (A Coleira dos Gêmeos)
-A codependência dos gêmeos é inevitável. Ataciara é o falante que puxa a dupla pra frente e assume a linha de frente social. Tamura fica na sombra, usando o irmão como escudo humano. O irônico é que Ataciara precisa da hesitação do irmão pra se sentir o protetor esperto, enquanto Tamura precisa do carisma do Ataciara pra não virar um bicho do mato.
+### 4. Ataciara e Nunataq (A Coleira dos Gêmeos)
+A codependência dos gêmeos é inevitável. Ataciara é o falante que puxa a dupla pra frente e assume a linha de frente social. Nunataq fica na sombra, usando o irmão como escudo humano. O irônico é que Ataciara precisa da hesitação do irmão pra se sentir o protetor esperto, enquanto Nunataq precisa do carisma do Ataciara pra não virar um bicho do mato.
 
 ### 5. Kenta e Tanaka (O Mascarado e a Espoleta)
 Kenta se faz de adolescente ranzinza que odeia barulho e só pensa em treino. Tanaka inferniza a vida dele, pega as armas de madeira dele e canta no ouvido dele. Por baixo da carcaça de durão, Kenta morre de adoração pela caçula. Se qualquer um fora da família olhar torto pra Tanaka, Kenta esquece toda a disciplina da Suki e resolve na ignorância bruta. Tanaka é a única pessoa que arranca um sorriso sincero desse moleque.
@@ -318,7 +318,7 @@ O Time Avatar e o vovô Hakoda não são apenas visitas de fim de semana: eles f
 
 ### Tio Aang: O Comparsa e Mentor Energético
 * **Com a Tanaka (a caçula):** É amor imediato e caos puro. Aang encontra na Tanaka a mesma energia espoleta que ele tinha aos 12 anos. Os dois infernizam a casa, andam no Appa sem avisar e inventam brincadeiras idiotas. O Sokka pira vendo o Avatar da República encorajando a filha a se jogar de telhados.
-* **Com os gêmeos (Ataciara e Tamura):** Como o único ser vivo no planeta que domina a dobra de energia por experiência direta (graças ao Leão-Tartaruga), Aang vira o guia oficial dos dois. Ele acolhe a insegurança do Tamura, ensinando o garoto a respirar e não se assustar com o próprio poder, enquanto tenta dar um freio moral na vontade do Ataciara de usar o chi alheio como brinquedo social.
+* **Com os gêmeos (Ataciara e Nunataq):** Como o único ser vivo no planeta que domina a dobra de energia por experiência direta (graças ao Leão-Tartaruga), Aang vira o guia oficial dos dois. Ele acolhe a insegurança do Nunataq, ensinando o garoto a respirar e não se assustar com o próprio poder, enquanto tenta dar um freio moral na vontade do Ataciara de usar o chi alheio como brinquedo social.
 
 ---
 
@@ -330,7 +330,7 @@ O Time Avatar e o vovô Hakoda não são apenas visitas de fim de semana: eles f
 
 ### Tia Toph: A Treinadora de Truques Sujos
 * **Com o Kenta:** A parceria mais perigosa da família. Toph ama o temperamento explosivo do Kenta e adotou o moleque como seu protegido. Como ele é não-dobrador e quer compensar isso na porrada, Toph ensina a ele truques sujos de combate corporal, como usar a gravidade, dar rasteira cega e atacar pontos fracos sem piedade.
-* **Com o Tamura:** Toph é a salvação do gêmeo inseguro. Quando o chi do ambiente sobrecarrega a cabeça do Tamura, Toph pega o garoto pelo colarinho, joga ele na lama e manda ele "sentir a pedra bruta". Ela ensina o menino a se ancorar na terra pra filtrar o barulho espiritual dos outros.
+* **Com o Nunataq:** Toph é a salvação do gêmeo inseguro. Quando o chi do ambiente sobrecarrega a cabeça do Nunataq, Toph pega o garoto pelo colarinho, joga ele na lama e manda ele "sentir a pedra bruta". Ela ensina o menino a se ancorar na terra pra filtrar o barulho espiritual dos outros.
 
 ---
 
@@ -393,7 +393,7 @@ Se Kenta achou que virar um receptáculo espiritual ia livrar ele das tarefas de
 
 ### O Impacto na Irmandade
 
-* **Tamura (4 anos):** É quem mais sofre no início. Sendo um dobrador de energia inseguro e hiper-sensível ao chi alheio, a presença pesada de Weichi dentro do Kenta parece uma prensa hidráulica esmagando a cabeça do caçula. Tamura passa a evitar o irmão mais velho, grudando ainda mais na Yue para conseguir respirar.
+* **Nunataq (4 anos):** É quem mais sofre no início. Sendo um dobrador de energia inseguro e hiper-sensível ao chi alheio, a presença pesada de Weichi dentro do Kenta parece uma prensa hidráulica esmagando a cabeça do caçula. Nunataq passa a evitar o irmão mais velho, grudando ainda mais na Yue para conseguir respirar.
 * **Yue (10 anos):** Vira a verdadeira trava de segurança do Kenta. Como ela é hiperespiritualizada e tem o temperamento Decisivo, Yue não tem medo nenhum do novo poder do irmão. Quando Kenta começa a se achar divino, Yue solta comentários analíticos e tão secos sobre a imaturidade dele que murcha o ego do garoto em três segundos. Ela vira a consultora espiritual involuntária dele.
 * **Ataciara (4 anos):** Acha a coisa mais incrível da história. O gêmeo sociável tenta a todo custo bater papo com a energia de Weichi e pede pro Kenta levantar pedras gigantes só pra impressionar os outros.
 * **Ilupiaq (6 anos) e Tanaka (1 ano):** Ilupiaq continua achando a raiva do Kenta engraçada, mas agora ajuda a avisar a casa quando o chão começa a tremer. Tanaka usa o novo "status" do irmão pra pedir carona em plataformas de terra voadoras.
@@ -437,7 +437,7 @@ Nesses quatro anos de transição, a casa vira um campo de minado emocional e es
 * **Com Yue (a guia espiritual involuntária):** Yue vira a figura central nessa fase. Ela é a única que consegue guiar Kenta pelas meditações e pelo entendimento do chi sem que ele tente quebrar as coisas. Kenta engole o orgulho e passa a ouvir a irmã de 12/13 anos com um respeito absurdo. A calma analítica de Yue é o que impede Kenta de sucumbir às crises de frustração durante o alinhamento espiritual.
 * **Com Sokka (da paranoia ao orgulho de pai):** Kenta para de debochar dos mapas e esquemas táticos do pai quando percebe que a obsessão de Sokka por armaduras e rotinas não era controle, era medo de perder o filho para o peso do mundo. Nos treinos de estratégia, Kenta começa a escutar o pai, entendendo que força bruta de um espírito não vale nada sem inteligência geopolítica.
 * **Com Suki e Toph (a dupla de choque):** Se Suki cuida da disciplina de respiração e ancoragem, Toph cuida da dobra de terra sem filtro. Toph dá surras épicas em Kenta no começo para arrancar a marra dele na pancada. Aos poucos, Kenta passa de "aluno rebelde" a um lutador de elite que mistura artes marciais Kyoshi com a dobra tectônica.
-* **Com Tamura (a cura do ruído):** Conforme Kenta aprende a limpar seu fluxo de chi para estabilizar Weichi, aquela pressão espiritual insuportável que esmagava a cabeça do Tamura desaparece. O chi de Kenta deixa de parecer uma tempestade e passa a soar como uma rocha sólida. Tamura perde o medo do irmão e os dois finalmente constroem uma relação de irmãos de verdade.
+* **Com Nunataq (a cura do ruído):** Conforme Kenta aprende a limpar seu fluxo de chi para estabilizar Weichi, aquela pressão espiritual insuportável que esmagava a cabeça do Nunataq desaparece. O chi de Kenta deixa de parecer uma tempestade e passa a soar como uma rocha sólida. Nunataq perde o medo do irmão e os dois finalmente constroem uma relação de irmãos de verdade.
 
 ---
 
@@ -453,7 +453,7 @@ Realização espiritual não apaga a personalidade. Kenta continua sendo Kenta: 
 
 #### 3. O pilar inabalável da irmandade
 Para os menores, Kenta vira uma figura quase lendária dentro de casa, mas que continua sendo o irmão ranzinza de sempre:
-* Se os gêmeos Ataciara e Tamura (agora com 8 anos) começam a se desentender por causa de dobra de energia, Kenta só precisa dar um passo à frente. A simples presença ancorada de Weichi atrás dele faz a molecada calar a boca e sentar direito na hora.
+* Se os gêmeos Ataciara e Nunataq (agora com 8 anos) começam a se desentender por causa de dobra de energia, Kenta só precisa dar um passo à frente. A simples presença ancorada de Weichi atrás dele faz a molecada calar a boca e sentar direito na hora.
 * Tanaka (aos 5 anos) continua sendo a única pessoa no mundo que consegue fazer o Suserano da Terra baixar a guarda, escalar as costas dele e usá-lo como brinquedo, arrancando risadas do cara que o mundo inteiro teme.
 
 #### 4. A assinatura de combate
@@ -492,7 +492,7 @@ Na fase de imaturidade, o **Estado Telúrico** (o Estado Simbiótico de Weichi) 
 Após o alinhamento completo dos chakras [2, 10]:
 1. **Ativação Consciente:** Kenta passa a entrar e sair do Estado Telúrico por vontade própria, usando a força do espírito como co-piloto enquanto mantém o comando total da própria mente [10].
 2. **Transformação da Raiva:** A raiva deixa de ser um ruído desorganizado que afeta os caminhos de chi [12]. Quando desafiado, a resposta dele deixa de ser um escândalo e vira uma presença fria, focada e cirúrgica [2].
-3. **Estabilidade para a Casa:** A assinatura energética do Kenta deixa de parecer uma tempestade abrasiva que sobrecarregava a cabeça do Tamura (seu irmão sensível ao chi) [7, 12] e vira um ponto de ancoragem sólido, onde o chi flui sem sobressaltos [2].
+3. **Estabilidade para a Casa:** A assinatura energética do Kenta deixa de parecer uma tempestade abrasiva que sobrecarregava a cabeça do Nunataq (seu irmão sensível ao chi) [7, 12] e vira um ponto de ancoragem sólido, onde o chi flui sem sobressaltos [2].
 
 Kenta mantém o deboche e a firmeza de sempre, mas agora atua como um circuito vivo e equilibrado, combinando a inteligência tática do Sokka, a disciplina física da Suki e o poder tectônico de Weichi [2, 8, 13].
 
@@ -524,7 +524,7 @@ Antes ele era uma granada sem pino rolando pela sala. Agora é um míssil guiado
 
 message time: 2026-11-14 22:57:17
 
-Em 134, Ataciara e Tamura entram no ensino médio. Tamura começa a sofrer bullying verbal e psicológico. Como isso afeta a família? Especialmente quando a escola alterna entre não fazer porra nenhuma ou fazer algo que não resolve nada de verdade
+Em 134, Ataciara e Nunataq entram no ensino médio. Nunataq começa a sofrer bullying verbal e psicológico. Como isso afeta a família? Especialmente quando a escola alterna entre não fazer porra nenhuma ou fazer algo que não resolve nada de verdade
 
 ---
 
@@ -532,14 +532,14 @@ Em 134, Ataciara e Tamura entram no ensino médio. Tamura começa a sofrer bully
 
 A entrada dos gêmeos no ensino médio em 134 AG traz à tona o pior pesadelo de uma família de guerreiros e dobradores: um problema que não se resolve na porrada direta nem com mapas táticos, mas que corrói por dentro.
 
-Tamura, aos 16 anos, continua sendo o gêmeo **Inseguro**. Como dobrador de energia sensível ao chi dos outros, ele é uma svádivel esponja emocional. O bullying verbal e psicológico — fofocas maldosas, exclusão velada, risadinhas nos corredores e comentários sobre ele ser "o gêmeo fraco" ou "o estranho que fica encarando" — bate nele como agressão física direta. 
+Nunataq, aos 16 anos, continua sendo o gêmeo **Inseguro**. Como dobrador de energia sensível ao chi dos outros, ele é uma svádivel esponja emocional. O bullying verbal e psicológico — fofocas maldosas, exclusão velada, risadinhas nos corredores e comentários sobre ele ser "o gêmeo fraco" ou "o estranho que fica encarando" — bate nele como agressão física direta. 
 
-O chi do Tamura começa a desregular rapidamente: ele chega em casa com enxaquecas terríveis, insônia e o chakra do plexo solar completamente bloqueado.
+O chi do Nunataq começa a desregular rapidamente: ele chega em casa com enxaquecas terríveis, insônia e o chakra do plexo solar completamente bloqueado.
 
 ---
 
 ### 1. A Descoberta: O Radar da Família
-Tamura tenta esconder. Ele tem vergonha e não quer preocupar os pais, mas é impossível esconder algo nessa casa:
+Nunataq tenta esconder. Ele tem vergonha e não quer preocupar os pais, mas é impossível esconder algo nessa casa:
 
 * **Yue (22 anos):** Nota antes de todo mundo. Ela nem precisa ouvir o relato; só de olhar para o irmão, vê a aura dele murcha e o chi desestabilizado. Yue senta com ele, limpa a sobrecarga energética e arranca a verdade na base da conversa calma e inescapável.
 * **Ataciara (16 anos):** O gêmeo sociável entra em combustão. Ele percebe as piadinhas na sala de aula e tenta usar seu carisma para isolar os agressores ou defender o irmão. Quando nota que o bullying é velado e acontece pelas costas, Ataciara sente uma impotência brutal. A vontade dele é usar a dobra de energia para desregular o chi dos moleques e dar um ataque de pânico em cada um deles, mas sabe que seria expulso.
@@ -549,7 +549,7 @@ Tamura tenta esconder. Ele tem vergonha e não quer preocupar os pais, mas é im
 ### 2. A Incompetência da Escola vs. O Surto de Sokka
 Quando o assunto chega nos pais, Sokka tenta resolver da forma civilizada. Ele veste suas melhores roupas, pega uma pasta cheia de anotações sobre o impacto psicológico do assédio e vai até a diretoria.
 
-A resposta da escola é o clássico suco de burocracia inútil: *"Estamos cientes, vamos promover uma conversa sobre empatia no próximo mês", "Não presenciamos nada físico", "O Tamura precisa se esforçar para se integrar melhor"*.
+A resposta da escola é o clássico suco de burocracia inútil: *"Estamos cientes, vamos promover uma conversa sobre empatia no próximo mês", "Não presenciamos nada físico", "O Nunataq precisa se esforçar para se integrar melhor"*.
 
 A transição do Sokka de "pai diplomático" para "veterano de guerra insultado" é imediata:
 * Ele sai da sala gritando que a diretoria é uma corja de incompetentes covardes.
@@ -564,7 +564,7 @@ Ela não vai à reunião para discutir diretrizes pedagógicas. Suki pede uma au
 
 Para a diretora, ela solta a frase definitiva: *"Vocês têm vinte e quatro horas para resolver isso internamente. Se eu precisar voltar aqui para proteger meu filho, não vai ser com papéis."*
 
-Em casa, Suki pega o Tamura pelo ombro e muda a estratégia. Ela ensina linguagem corporal de domínio, treino de encarada e manda o recado direto: *"Se algum imbecil encostar em você ou passar do limite verbal, você quebra o nariz dele no meio do corredor. Se a escola te suspender, eu te levo pra tomar sorvete."*
+Em casa, Suki pega o Nunataq pelo ombro e muda a estratégia. Ela ensina linguagem corporal de domínio, treino de encarada e manda o recado direto: *"Se algum imbecil encostar em você ou passar do limite verbal, você quebra o nariz dele no meio do corredor. Se a escola te suspender, eu te levo pra tomar sorvete."*
 
 ---
 
@@ -573,26 +573,26 @@ Kenta, agora um adulto de 26 anos e Suserano da Terra plenamente realizado, reag
 
 Ao saber que a escola não fez nada, a primeira reação do Kenta é querer ir pessoalmente até o portão do colégio, fazer o chão tremer e dar um susto tectônico na molecada. Sokka e Suki têm que segurar o filho mais velho para ele não virar notícia no jornal internacional por aterrorizar menores de idade.
 
-Como não pode quebrar a escola, Kenta pega o Tamura no dojo e faz um treino intensivo de defesa pessoal e postura. Ele fala na cara do irmão: *"Resolução de conflito de escola é o caralho. Eles fazem isso com você porque acham que você é um alvo fácil e não vai reagir. Você é um dobrador de energia, Tamura. Para de agir como se pedisse desculpas por existir. Se você não bater no próximo que te encher o saco, quem vai te dar um cascudo sou eu."*
+Como não pode quebrar a escola, Kenta pega o Nunataq no dojo e faz um treino intensivo de defesa pessoal e postura. Ele fala na cara do irmão: *"Resolução de conflito de escola é o caralho. Eles fazem isso com você porque acham que você é um alvo fácil e não vai reagir. Você é um dobrador de energia, Nunataq. Para de agir como se pedisse desculpas por existir. Se você não bater no próximo que te encher o saco, quem vai te dar um cascudo sou eu."*
 
 ---
 
 ### 5. A Contra-Ofensiva dos Irmãos na Escola
 Com os mais velhos lidando com a administração, os irmãos que ainda estão no ambiente escolar resolvem a situação no chão de fábrica:
 
-* **Tanaka (13 anos):** A caçula espontânea não tem o menor filtro. Se ela ouve alguém debochando do Tamura no recreio, ela arma uma confusão generalizada. Tanaka joga comida na cara dos agressores, ridiculariza os moleques na frente de todo mundo e transforma os bullies em piada da escola. 
+* **Tanaka (13 anos):** A caçula espontânea não tem o menor filtro. Se ela ouve alguém debochando do Nunataq no recreio, ela arma uma confusão generalizada. Tanaka joga comida na cara dos agressores, ridiculariza os moleques na frente de todo mundo e transforma os bullies em piada da escola. 
 * **Ataciara (16 anos):** Para de tentar ser o diplomata simpático. Ele usa a popularidade dele para virar o jogo social contra os bullies, garantindo que ninguém se sente com eles no almoço e que eles fiquem completamente isolados.
 
 ---
 
-### O Desfecho para o Tamura
-A combinação da proteção feroz da família com a autorização da Suki e do Kenta para reagir muda a chave na cabeça do Tamura. 
+### O Desfecho para o Nunataq
+A combinação da proteção feroz da família com a autorização da Suki e do Kenta para reagir muda a chave na cabeça do Nunataq. 
 
-A virada de jogo acontece semanas depois. Quando o principal agressor tenta encurralar o Tamura no corredor soltando mais uma piada pesada, esperando o garoto encolher os ombros e abaixar a cabeça, Tamura não murcha. Ancorado pelo treino da Suki e pelas broncas do Kenta, ele dá um passo à frente, sustenta o olhar com o chi calibrado e solta uma resposta tão fria e cirúrgica (muito parecida com as da Yue) que o moleque trava. 
+A virada de jogo acontece semanas depois. Quando o principal agressor tenta encurralar o Nunataq no corredor soltando mais uma piada pesada, esperando o garoto encolher os ombros e abaixar a cabeça, Nunataq não murcha. Ancorado pelo treino da Suki e pelas broncas do Kenta, ele dá um passo à frente, sustenta o olhar com o chi calibrado e solta uma resposta tão fria e cirúrgica (muito parecida com as da Yue) que o moleque trava. 
 
-Quando o agressor tenta dar um empurrão por frustração, Tamura esquiva com a agilidade Kyoshi que aprendeu desde bebê, mete uma rasteira limpa e deixa o garoto estatelado no chão na frente da escola inteira.
+Quando o agressor tenta dar um empurrão por frustração, Nunataq esquiva com a agilidade Kyoshi que aprendeu desde bebê, mete uma rasteira limpa e deixa o garoto estatelado no chão na frente da escola inteira.
 
-A escola tenta suspender o Tamura por três dias. Sokka vai buscar o filho na diretoria sorrindo de orelha a orelha, e a família comemora o "castigo" com um banquete em casa.
+A escola tenta suspender o Nunataq por três dias. Sokka vai buscar o filho na diretoria sorrindo de orelha a orelha, e a família comemora o "castigo" com um banquete em casa.
 
 ---
 
@@ -600,13 +600,13 @@ A escola tenta suspender o Tamura por três dias. Sokka vai buscar o filho na di
 
 message time: 2026-11-14 23:06:19
 
-Imagina que o bullying diminui mas não para, isso ativa o estresse cumulativo. Alguns meses depois, durante uma apresentação pra escola toda, os valentões fazem uma pegadinha sombria: enquanto o Tamura tá no meio do palco, um maldito lá de cima vira um balde com sangue de porco que cai bem encima dele e enxarca ele completamente. A pegadinha desencadeia uma descompensação psíquica quente, externalizada, aloplástica, dissociativa, ideacional, paroxística, hipercompensatória, e ai ele começa a usar a dobra de energia pra destruir e atacar todo mundo com telecinese e outras habilidades
+Imagina que o bullying diminui mas não para, isso ativa o estresse cumulativo. Alguns meses depois, durante uma apresentação pra escola toda, os valentões fazem uma pegadinha sombria: enquanto o Nunataq tá no meio do palco, um maldito lá de cima vira um balde com sangue de porco que cai bem encima dele e enxarca ele completamente. A pegadinha desencadeia uma descompensação psíquica quente, externalizada, aloplástica, dissociativa, ideacional, paroxística, hipercompensatória, e ai ele começa a usar a dobra de energia pra destruir e atacar todo mundo com telecinese e outras habilidades
 
 ---
 
 # notebooklm response
 
-Essa pegadinha à la *Carrie, a Estranha* foi a gota d'água no processamento psíquico do Tamura. 
+Essa pegadinha à la *Carrie, a Estranha* foi a gota d'água no processamento psíquico do Nunataq. 
 
 Ele vinha estocando micro-traumas há meses [1, 2]. O temperamento dele (**Inseguro**: Surgência Baixa, Afetividade Negativa Alta, Controle Executivo Alto) [3] sustentava essa contenção na base do esgotamento da atenção executiva no córtex pré-frontal [4]. O freio funciona enquanto há glicose no cérebro; sob trauma súbito e humilhação pública, o freio simplesmente derrete [4, 5].
 
@@ -617,34 +617,34 @@ O sangue de porco caindo no palco disparou uma **descompensação psíquica paro
 ### O Estouro no Auditório
 A descarga foi totalmente **quente, externalizada e aloplástica** [8-10]. 
 
-O Tamura não chorou nem encolheu os ombros. A mente dele entrou em um estado **dissociativo ideacional** profundo [7, 10]: a visão dele virou um túnel de névoa, a percepção de realidade fragmentou e ele parou de enxergar pessoas, passando a ver apenas vetores de ameaça [10]. 
+O Nunataq não chorou nem encolheu os ombros. A mente dele entrou em um estado **dissociativo ideacional** profundo [7, 10]: a visão dele virou um túnel de névoa, a percepção de realidade fragmentou e ele parou de enxergar pessoas, passando a ver apenas vetores de ameaça [10]. 
 
 Como dobrador de energia, a fúria dele não se manifestou jogando pedras ou dobrando água, mas descarregando a própria matriz do chi [11, 12]:
 * **Ruptura Ergocinética:** Uma onda de pressão invisível explodiu a partir do palco [12, 13]. As lâmpadas do auditório estouraram em cadeia por sobrecarga elétrica [14].
 * **Ergo-Telecinese Descontrolada:** Poltronas arrancaram do chão, o cenário de madeira virou estilhaços voando em espiral e os moleques que estavam no mezanino foram arremessados contra a parede dos fundos pela simples força do chi projetado [12].
-* O pânico foi geral. A escola virou um cenário de guerra espiritual enquanto o Tamura flutuava a alguns centímetros do chão, coberto de sangue, com os olhos estáticos e emitindo um chi tão denso que sufocava o ar do recinto [12, 13].
+* O pânico foi geral. A escola virou um cenário de guerra espiritual enquanto o Nunataq flutuava a alguns centímetros do chão, coberto de sangue, com os olhos estáticos e emitindo um chi tão denso que sufocava o ar do recinto [12, 13].
 
 ---
 
 ### A Chegada da Família e a Contenção
-O Ataciara, que estava na plateia, tentou correr para o palco para socorrer o irmão, mas a pressão do chi do Tamura empurrou o gêmeo para trás como um muro invisível [12, 13]. 
+O Ataciara, que estava na plateia, tentou correr para o palco para socorrer o irmão, mas a pressão do chi do Nunataq empurrou o gêmeo para trás como um muro invisível [12, 13]. 
 
 Kenta (o Suserano da Terra) e Suki invadiram o auditório arrombando a parede lateral. Kenta sentiu a distorção tectônica e espiritual a quilômetros de distância. Quando viu a cena, sacou na hora que o irmão não estava "malvado", estava em surto dissociativo [10]:
 * **Kenta** travou o teto do auditório com pilares de pedra para evitar que a estrutura desabasse sobre os alunos que fugiam em pânico.
-* **Yue** foi quem avançou. Com sua espiritualidade calibrada, ela ignorou a tempestade energética, caminhou no meio dos estilhaços voando e cruzou o campo de força do Tamura. Yue não usou força; usou ancoragem. Ela segurou o rosto ensanguentado do irmão, chamou pelo nome dele e usou uma intervenção cirúrgica nos pontos de chi do pescoço para "desligar" o surto. 
+* **Yue** foi quem avançou. Com sua espiritualidade calibrada, ela ignorou a tempestade energética, caminhou no meio dos estilhaços voando e cruzou o campo de força do Nunataq. Yue não usou força; usou ancoragem. Ela segurou o rosto ensanguentado do irmão, chamou pelo nome dele e usou uma intervenção cirúrgica nos pontos de chi do pescoço para "desligar" o surto. 
 
-O Tamura apagou nos braços da irmã no meio do auditório destruído.
+O Nunataq apagou nos braços da irmã no meio do auditório destruído.
 
 ---
 
 ### A Cristalização Hipercompensatória ("Nunca Mais")
-A recuperação desse evento não trouxe o antigo Tamura de volta. O colapso ativou o eixo pós-crise **hipercompensatório** [15]. 
+A recuperação desse evento não trouxe o antigo Nunataq de volta. O colapso ativou o eixo pós-crise **hipercompensatório** [15]. 
 
 A psique do garoto registrou a vulnerabilidade passada como uma humilhação e uma aniquilação existencial intolerável [15]. Para garantir que jamais passasse por aquilo de novo, o sistema psíquico dele instalou uma sobre-armadura baseada na inversão polar do sintoma anterior: ele adotou a agressividade e a postura fria do próprio ambiente que o atacou [15].
 
-O Tamura pós-crise virou uma rocha:
+O Nunataq pós-crise virou uma rocha:
 * **Fim da Insegurança Passiva:** Ele parou de desviar o olhar ou pedir desculpas por existir [15]. 
-* **O Olhar de Ameaça:** Se algum aluno tentava se aproximar com segundas intenções ou em tom de deboche, o Tamura nem levantava a voz. Ele apenas sustentava o olhar, a temperatura do ar ao redor caía e as cadeiras próximas começavam a tremer levemente por reação do chi dele [12, 13]. As pessoas começaram a atravessar a rua para não cruzar com ele.
+* **O Olhar de Ameaça:** Se algum aluno tentava se aproximar com segundas intenções ou em tom de deboche, o Nunataq nem levantava a voz. Ele apenas sustentava o olhar, a temperatura do ar ao redor caía e as cadeiras próximas começavam a tremer levemente por reação do chi dele [12, 13]. As pessoas começaram a atravessar a rua para não cruzar com ele.
 
 ---
 
@@ -653,7 +653,7 @@ A escola tentou falar em expulsão e processo contra a família pelo estrago no 
 
 Sokka apareceu na reunião com um batalhão de advogados e o peso político da Tribo da Água do Sul e do Conselho da República, destruindo a administração da escola por negligência criminosa, cumplicidade com assédio e falha grave de segurança. Os pais dos garotos envolvidos na pegadinha tiveram que arcar com indenizações pesadas e os filhos foram banidos das instituições de ensino da cidade.
 
-Kenta encarou o Tamura dias depois no dojo caseiro. Olhando para o irmão mais novo — agora frio, calado e com a postura enrijecida pela sobre-armadura psíquica —, Kenta deu um tapa no ombro dele e disse baixo: *"Pelo menos agora você aprendeu a não deixar ninguém pisar em você. Só não esquece quem você é de verdade debaixo dessa carcaça."*
+Kenta encarou o Nunataq dias depois no dojo caseiro. Olhando para o irmão mais novo — agora frio, calado e com a postura enrijecida pela sobre-armadura psíquica —, Kenta deu um tapa no ombro dele e disse baixo: *"Pelo menos agora você aprendeu a não deixar ninguém pisar em você. Só não esquece quem você é de verdade debaixo dessa carcaça."*
 
 ---
 
@@ -674,7 +674,7 @@ O filho de Sokka e Suki, sobrinho do Avatar Aang e da dobradora Katara, surtou, 
 ---
 
 ### O Peso em Cidade República e a Imprensa
-A mídia da cidade caiu matando. Os jornais estampavam a foto do Tamura coberto de sangue sob manchetes sensacionalistas sobre "o perigo dos dobradores de energia descontrolados". 
+A mídia da cidade caiu matando. Os jornais estampavam a foto do Nunataq coberto de sangue sob manchetes sensacionalistas sobre "o perigo dos dobradores de energia descontrolados". 
 
 A família, que antes transitava com prestígio e respeito, passou a ser encarada com medo e desconfiança. As pessoas atravessavam a rua quando viam o Sokka, e a casa deles virou alvo de protestos na porta, com parentes das vítimas exigindo pena de morte ou prisão perpétua em vez de internação médica.
 
@@ -685,14 +685,14 @@ Sokka ruiu por dentro. O cara que sempre tinha uma solução tática para tudo s
 
 A culpa devorou o velho. Ele se culpava por ter tentado resolver o bullying na base da burocracia escolar, por não ter tirado o filho daquela escola antes e por ter falhado em proteger a própria cria. Sokka envelheceu dez anos em dois meses. 
 
-Ele usou o resto de influência política que tinha não para livrar o Tamura da sentença, mas para garantir que o garoto fosse para uma instituição psiquiátrica séria na República Unida, e não para um depósito de loucos onde o encheriam de sedativos pesados até ele virar um vegetal.
+Ele usou o resto de influência política que tinha não para livrar o Nunataq da sentença, mas para garantir que o garoto fosse para uma instituição psiquiátrica séria na República Unida, e não para um depósito de loucos onde o encheriam de sedativos pesados até ele virar um vegetal.
 
 ---
 
 ### Suki: A Leoa na Porta da Clínica
 Se o Sokka se afundou na dor burocrática, Suki virou uma muralha. Ela não chorou na frente dos juízes e não baixou a cabeça para os repórteres. 
 
-Suki virou a fiscal mais implacável da clínica psiquiátrica. Ela estava lá quase todos os dias. Encarava os médicos, exigia relatórios de medicação e checava os métodos de contenção. Na primeira vez em que viu um enfermeiro tratar o Tamura com brutalidade ou tentar dopar o garoto além do necessário, Suki quase colocou a equipe médica inteira no hospital. 
+Suki virou a fiscal mais implacável da clínica psiquiátrica. Ela estava lá quase todos os dias. Encarava os médicos, exigia relatórios de medicação e checava os métodos de contenção. Na primeira vez em que viu um enfermeiro tratar o Nunataq com brutalidade ou tentar dopar o garoto além do necessário, Suki quase colocou a equipe médica inteira no hospital. 
 
 Para ela, o filho não era um monstro frio nem um caso perdido: era um garoto traumatizado que teve a mente despedaçada.
 
@@ -701,34 +701,34 @@ Para ela, o filho não era um monstro frio nem um caso perdido: era um garoto tr
 ### Kenta: O Impulso de Destruir Tudo
 Para o Kenta (com seus 26 anos e a responsabilidade de Suserano da Terra), a prisão do irmão foi um soco no estômago. 
 
-A primeira reação dele foi a fúria cega. Ele queria ir até a clínica, derrubar os muros de pedra com a dobra e levar o Tamura embora para as montanhas. O que segurou o Kenta foi a maturidade dolorosa que ele conquistou com Weichi: ele sabia que arrancar o irmão de lá na marra transformaria o Tamura num fugitivo caçado pelo mundo inteiro para o resto da vida.
+A primeira reação dele foi a fúria cega. Ele queria ir até a clínica, derrubar os muros de pedra com a dobra e levar o Nunataq embora para as montanhas. O que segurou o Kenta foi a maturidade dolorosa que ele conquistou com Weichi: ele sabia que arrancar o irmão de lá na marra transformaria o Nunataq num fugitivo caçado pelo mundo inteiro para o resto da vida.
 
 A impotência de ter tanto poder tectônico nas mãos e não poder usar para salvar o irmão da própria mente quase fez o Kenta retroceder anos de controle emocional. Ele descarregava a frustração treinando até desmaiar no dojo ou sumindo por dias nas terras selvagens.
 
 ---
 
 ### Ataciara: O Gêmeo Mutilado
-Ataciara perdeu a metade da sua existência. Ter o mesmo rosto do Tamura significava que, toda vez que saía na rua, as pessoas olhavam para ele como se estivessem vendo o homicida do auditório. 
+Ataciara perdeu a metade da sua existência. Ter o mesmo rosto do Nunataq significava que, toda vez que saía na rua, as pessoas olhavam para ele como se estivessem vendo o homicida do auditório. 
 
 O gêmeo sociável perdeu a alegria de viver. Ele se fechou, parou de frequentar festas e desenvolveu uma culpa esmagadora por ter saído ileso física e mentalmente daquele dia. A conexão de energia entre os dois continuava lá, mas agora Ataciara só captava o chi frio, medicado e pesado do irmão através das paredes da clínica.
 
 ---
 
 ### Yue e a Medicina Espiritual
-Como a medicina tradicional da República Unida não entendia porra nenhuma de chi e dobra de energia, a equipe psiquiátrica estava piorando o estado do Tamura nos primeiros meses com drogas pesadas que bloqueavam os canais energéticos dele de forma errada.
+Como a medicina tradicional da República Unida não entendia porra nenhuma de chi e dobra de energia, a equipe psiquiátrica estava piorando o estado do Nunataq nos primeiros meses com drogas pesadas que bloqueavam os canais energéticos dele de forma errada.
 
-Yue (22 anos) foi a chave. Ela conseguiu autorização especial para entrar na clínica como terapeuta espiritual. Com a calma congelante e a espiritualidade afiada que tem, Yue começou a trabalhar o chi do Tamura por fora da medicação, limpando o lixo energético do trauma e impedindo que o irmão tivesse novos surtos de telecinese dentro da cela médica.
+Yue (22 anos) foi a chave. Ela conseguiu autorização especial para entrar na clínica como terapeuta espiritual. Com a calma congelante e a espiritualidade afiada que tem, Yue começou a trabalhar o chi do Nunataq por fora da medicação, limpando o lixo energético do trauma e impedindo que o irmão tivesse novos surtos de telecinese dentro da cela médica.
 
 ---
 
-### A Situação do Tamura na Clínica
-Dentro da ala de alta segurança da clínica psiquiátrica, o Tamura pós-surto virou uma casca fria. 
+### A Situação do Nunataq na Clínica
+Dentro da ala de alta segurança da clínica psiquiátrica, o Nunataq pós-surto virou uma casca fria. 
 
 Ele sabia que tinha tirado vidas. O remorso e a consciência do que fez se fundiram com a sobre-armadura psítica hipercompensatória que ele criou. Ele não chorava, não dava trabalho para os guardas e cumpria a rotina com uma obediência mecânica e assustadora. 
 
 Quando a família ia visitar, ele mal falava. Olhava para o Sokka e para a Suki com um olhar vazio, convencido de que o único lugar seguro para ele e para o mundo era atrás daquelas grades reforçadas.
 
-📊 Se quiser ver como a família se reorganiza ao longo dos anos de internação do Tamura ou como fica a visita do Tio Aang e da Tia Katara nesse cenário, é só mandar!
+📊 Se quiser ver como a família se reorganiza ao longo dos anos de internação do Nunataq ou como fica a visita do Tio Aang e da Tia Katara nesse cenário, é só mandar!
 
 ---
 
@@ -742,7 +742,7 @@ Como o Time Avatar e a família extendida lida com isso?
 
 # notebooklm response
 
-A tragédia do Tamura não destruiu apenas a casa do Sokka; ela abalou os alicerces do **Time Avatar** e criou uma crise política e moral sem precedentes em Cidade República.
+A tragédia do Nunataq não destruiu apenas a casa do Sokka; ela abalou os alicerces do **Time Avatar** e criou uma crise política e moral sem precedentes em Cidade República.
 
 ---
 
@@ -750,15 +750,15 @@ A tragédia do Tamura não destruiu apenas a casa do Sokka; ela abalou os alicer
 Para o Aang, a situação foi um pesadelo em três frentes:
 
 * **O Peso Político:** Como cofundador de Cidade República e Avatar, Aang enfrentou um linchamento público. A população e o Conselho exigiam punição exemplar ou a execução de um "dobrador de energia assassino". Aang bateu o pé para garantir o julgamento por insanidade e a internação psiquiátrica, gastando quase todo o seu capital político para impedir que o sobrinho fosse enviado para uma prisão comum ou executado.
-* **A Culpa do Mentor:** Aang se sentiu pessoalmente responsável. Foi ele quem incentivou a dobra de energia nos gêmeos e orientou os primeiros passos do Tamura. Ver o garoto usar essa mesma arte para massacrar civis em um surto fez Aang questionar a própria capacidade como mentor espiritual.
-* **A Frustração Espiritual:** Aang tentou visitar o Tamura para trabalhar o chi dele e restaurar o equilíbrio dos chakras. No entanto, o trauma do garoto somado à carga de sedativos psiquiátricos criou um bloqueio tão denso que nem o Avatar conseguiu acessar a mente dele.
+* **A Culpa do Mentor:** Aang se sentiu pessoalmente responsável. Foi ele quem incentivou a dobra de energia nos gêmeos e orientou os primeiros passos do Nunataq. Ver o garoto usar essa mesma arte para massacrar civis em um surto fez Aang questionar a própria capacidade como mentor espiritual.
+* **A Frustração Espiritual:** Aang tentou visitar o Nunataq para trabalhar o chi dele e restaurar o equilíbrio dos chakras. No entanto, o trauma do garoto somado à carga de sedativos psiquiátricos criou um bloqueio tão denso que nem o Avatar conseguiu acessar a mente dele.
 
 ---
 
 ### Katara: O Limite da Cura e a Sustentação da Família
 Katara correu para Cidade República no primeiro barco da Tribo da Água.
 
-* **A Impotência da Cura:** Ela tentou usar a dobra de água medicinal para restaurar os caminhos de chi e o sistema nervoso do Tamura. Foi um choque brutal para Katara encarar os limites da própria arte: a água cura feridas físicas e ajusta fluxos simples, mas não refaz um cérebro partido por descompensação psíquica grave.
+* **A Impotência da Cura:** Ela tentou usar a dobra de água medicinal para restaurar os caminhos de chi e o sistema nervoso do Nunataq. Foi um choque brutal para Katara encarar os limites da própria arte: a água cura feridas físicas e ajusta fluxos simples, mas não refaz um cérebro partido por descompensação psíquica grave.
 * **O Eixo Emocional:** Sem conseguir salvar a mente do sobrinho, Katara virou o suporte da casa. Ela impediu que o Sokka se afundasse no álcool ou no isolamento e segurou a barra da Suki quando a irmã de armas ameaçava desabar de exaustão.
 
 ---
@@ -766,7 +766,7 @@ Katara correu para Cidade República no primeiro barco da Tribo da Água.
 ### Toph: A Chefe de Polícia numa Saia-Justa Desgraçada
 Como Chefe de Polícia de Cidade República, Toph caiu no pior cenário possível. A força policial dela foi quem respondeu ao chamado, isolou o auditório ensanguentado e prendeu o próprio sobrinho.
 
-* **A Linha Dura Pública:** Toph manteve a postura fria e profissional perante a imprensa e a corporação. Ela não passou pano para o massacre, deixou claro que crimes com mortes exigem contenção severa e não deu privilégios ao Tamura na hora do processo.
+* **A Linha Dura Pública:** Toph manteve a postura fria e profissional perante a imprensa e a corporação. Ela não passou pano para o massacre, deixou claro que crimes com mortes exigem contenção severa e não deu privilégios ao Nunataq na hora do processo.
 * **A Proteção nos Bastidores:** Sem o conhecimento do público, Toph usou seu controle absoluto sobre a polícia e o sistema penitenciário para blindar a clínica. Ela garantiu que a guarda do local fosse feita por oficiais de sua extrema confiança, evitando que parentes das vítimas ou guardas corruptos tentassem vingança ou linchamento dentro da cela médica.
 
 ---
@@ -794,7 +794,7 @@ message time: 2026-11-14 23:17:52
 
 Ataciara não suporta ver a imagem do irmão difamada, então ele se reune com Kenta, reune todas as evidências possíveis da negligência da escola e todo o abuso que o irmão sofreu até o dia do massacre, monta um dossiê e publica.
 
-Ataciara não vê o irmão a um tempo desde a última visista alguns meses atrás, até que um dia ele recebe um chamado de socorro do Tamura telepaticamente, mas a única parte que chega pra ele é "La 140", então ele sai de casa convencido de que tem algo errado acontecendo.
+Ataciara não vê o irmão a um tempo desde a última visista alguns meses atrás, até que um dia ele recebe um chamado de socorro do Nunataq telepaticamente, mas a única parte que chega pra ele é "La 140", então ele sai de casa convencido de que tem algo errado acontecendo.
 
 ---
 
@@ -802,7 +802,7 @@ Ataciara não vê o irmão a um tempo desde a última visista alguns meses atrá
 
 A jogada do dossiê foi uma tacada de mestre. O Ataciara usou o único talento que sobrou dele — o carisma e a capacidade de mover pessoas — combinado com a brutalidade operacional do Kenta. 
 
-Os dois reviraram o lixo daquela escola: subornaram inspetores, vazaram conversas de professores que sabiam das humilhações e fingiam demência, conseguiram depoimentos de ex-alunos e desenterraram cada registro que a diretoria tentou apagar. Quando o dossiê caiu na imprensa e nas redes de Cidade República, a máscara da instituição caiu com estrondo. A opinião pública não absolveu o Tamura pelo massacre, mas a narrativa mudou: a cidade teve que encarar que o garoto foi empurrado ativamente para o abismo por um sistema podre e cruel.
+Os dois reviraram o lixo daquela escola: subornaram inspetores, vazaram conversas de professores que sabiam das humilhações e fingiam demência, conseguiram depoimentos de ex-alunos e desenterraram cada registro que a diretoria tentou apagar. Quando o dossiê caiu na imprensa e nas redes de Cidade República, a máscara da instituição caiu com estrondo. A opinião pública não absolveu o Nunataq pelo massacre, mas a narrativa mudou: a cidade teve que encarar que o garoto foi empurrado ativamente para o abismo por um sistema podre e cruel.
 
 Só que a vitória moral dura pouco quando a ligação de sangue dá o alarme.
 
@@ -814,7 +814,7 @@ A conexão de chi entre dois gêmeos idênticos dobradores de energia sempre exi
 
 Então vem a pancada. 
 
-Ataciara está em casa quando a cabeça dele quase racha ao meio. Não é um pensamento articulado ou uma conversa; é um sobressalto psíquico cru, gelado e impregnado de dor e pânico. A voz do Tamura ecoa dentro do crânio dele como um sopro desesperado, cortado e falhado:
+Ataciara está em casa quando a cabeça dele quase racha ao meio. Não é um pensamento articulado ou uma conversa; é um sobressalto psíquico cru, gelado e impregnado de dor e pânico. A voz do Nunataq ecoa dentro do crânio dele como um sopro desesperado, cortado e falhado:
 
 *"...La 140... Ataciara... La 140..."*
 
@@ -824,11 +824,11 @@ A transmissão corta no ato, deixando um zumbido seco nos ouvidos do Ataciara.
 
 ### A Paranoia Fundada
 
-O Tamura estava sob custódia do Estado, medicado e trancado em uma clínica psiquiátrica judiciária de alta segurança. "La 140" pode ser qualquer porcaria assustadora: a Ala 140 da contenção de crise, o código de um sedativo experimental que os médicos estão usando para desligar o chi dele na marra, ou o número do isolamento de segurança máxima onde estão deixando o garoto apodrecer no escuro.
+O Nunataq estava sob custódia do Estado, medicado e trancado em uma clínica psiquiátrica judiciária de alta segurança. "La 140" pode ser qualquer porcaria assustadora: a Ala 140 da contenção de crise, o código de um sedativo experimental que os médicos estão usando para desligar o chi dele na marra, ou o número do isolamento de segurança máxima onde estão deixando o garoto apodrecer no escuro.
 
 Ataciara não quer saber de lógica ou de ligar para o Sokka. Ele sabe como a burocracia funciona — se ele for pedir autorização judiciária para checar a denúncia, vai levar três semanas e o irmão já vai ter virado um vegetal ou aparecido "morto por complicações do tratamento".
 
-Ele junta as coisas em dois minutos, pega as lâminas Kyoshi de treino e sai de casa decidido a ir até a clínica. Ele não sabe se vai entrar disfarçado, se vai invadir pelo duto de ar ou se vai chamar o Kenta para passar com uma retroescavadeira de pedra por cima do portão da frente, mas uma coisa é certa: o Tamura está sendo torturado e a palhaçada acabou.
+Ele junta as coisas em dois minutos, pega as lâminas Kyoshi de treino e sai de casa decidido a ir até a clínica. Ele não sabe se vai entrar disfarçado, se vai invadir pelo duto de ar ou se vai chamar o Kenta para passar com uma retroescavadeira de pedra por cima do portão da frente, mas uma coisa é certa: o Nunataq está sendo torturado e a palhaçada acabou.
 
 📊 Como a gente desenvolve essa invasão à clínica? O Ataciara vai sozinho na impulsividade ou puxa o Kenta e a Yue para uma missão secreta de resgate?
 
@@ -851,12 +851,12 @@ O quarto dos gêmeos amanhece vazio, com as gavetas abertas e o suporte das lâm
 
 **Yue (22 anos)** é quem mata a charada em dois minutos. Ela entra no quarto, fecha os olhos e rastreia o chi residual no ambiente. A perturbação energética que o Ataciara deixou para trás antes de sair não era de fugitivo ou de rebeldia: era a marca de um pico de adrenalina pura e choque empático. 
 
-Yue olha para os pais e solta a bomba: *"O Tamura chamou por ele. O Ataciara recebeu o sinal e foi sozinho atrás da clínica."*
+Yue olha para os pais e solta a bomba: *"O Nunataq chamou por ele. O Ataciara recebeu o sinal e foi sozinho atrás da clínica."*
 
 ### 2. O Surto de Kenta (O Suserano Puto da Vida)
 Se tinha alguém capaz de estourar as paredes daquela clínica sem pedir licença, era o **Kenta (26 anos)**. Só que ver o irmão caçula tentar bancar o herói solo deixa o Suserano da Terra possessivo de raiva.
 
-A fúria do Kenta não é porque o Ataciara quer salvar o Tamura, mas porque o moleque foi **burro de ir sozinho**. *"Aquele imbecil acha que vai peitar uma instalação de contenção de segurança máxima com duas facinhas de treino e noções básicas de karatê? Se ele queria derrubar aquele prédio, era só ter me acordado!"* 
+A fúria do Kenta não é porque o Ataciara quer salvar o Nunataq, mas porque o moleque foi **burro de ir sozinho**. *"Aquele imbecil acha que vai peitar uma instalação de contenção de segurança máxima com duas facinhas de treino e noções básicas de karatê? Se ele queria derrubar aquele prédio, era só ter me acordado!"* 
 
 Kenta assume o comando da operação de interceptação. Ele sabe que se o Ataciara tentar invadir a clínica na raça, a guarda armada vai moer o moleque ou trancá-lo na cela ao lado da do irmão.
 
@@ -867,7 +867,7 @@ Kenta assume o comando da operação de interceptação. Ele sabe que se o Ataci
 ### 4. A Corrida Contra o Tempo
 A família inteira entra em modo de interceptação. **Ilupiaq (18 anos)** e **Tanaka (13 anos)** ficam responsáveis por monitorar os rádios da polícia de Cidade República e vigiar a porta de casa caso o Ataciara precise de rota de fuga.
 
-Kenta, Yue e Suki saem pela noite no rastro energético que a dobra de energia do Ataciara vai deixando pelo caminho devido ao estresse. Eles sabem que o tempo tá correndo: se o Ataciara chegar na tal "La 140" sozinho e descobrir o que quer que estejam fazendo com o Tamura, o segundo gêmeo vai surtar do mesmo jeito que o primeiro.
+Kenta, Yue e Suki saem pela noite no rastro energético que a dobra de energia do Ataciara vai deixando pelo caminho devido ao estresse. Eles sabem que o tempo tá correndo: se o Ataciara chegar na tal "La 140" sozinho e descobrir o que quer que estejam fazendo com o Nunataq, o segundo gêmeo vai surtar do mesmo jeito que o primeiro.
 
 📊 Quer ver o Ataciara tentando se infiltrar na clínica psiquiátrica antes da família alcançar ele, ou a gente já pula pra invasão e a descoberta do que diabos é a "La 140"?
 
@@ -877,9 +877,9 @@ Kenta, Yue e Suki saem pela noite no rastro energético que a dobra de energia d
 
 message time: 2026-11-14 23:29:26
 
-O Ataciara usa os poderes dele pra interrogar brutalmente qualquer pessoa que possa saber, mas ele se frustra porque ninguém sabe nada sobre La 140, no entanto, ele descobre que a clínica específica que Tamura está tem ligações com uma sociedade secreta chamada de Lótus Esmeralda. A família só consegue rastrear ele através dos rastros energéticos que a Yue consegue captar, e Ataciara desenvolve o poder de invadir e sequestrar a mente das pessoas, possuindo elas.
+O Ataciara usa os poderes dele pra interrogar brutalmente qualquer pessoa que possa saber, mas ele se frustra porque ninguém sabe nada sobre La 140, no entanto, ele descobre que a clínica específica que Nunataq está tem ligações com uma sociedade secreta chamada de Lótus Esmeralda. A família só consegue rastrear ele através dos rastros energéticos que a Yue consegue captar, e Ataciara desenvolve o poder de invadir e sequestrar a mente das pessoas, possuindo elas.
 
-Ele faz vários ataques a clínica, e acaba sendo preso lá mesmo, e por mais que ele escaneie o perimetro todo, ele não consegue sentir o irmão de forma alguma. Finalmente ele descobre que La 140 é na verdade Sala 140, uma sala oculta profunda onde a Lótus Esmeralda realiza experimentos antiéticos e ilegais em dobradores de energia na tentativa de replicar eles. Ele se dá conta de que a identificação da sala foi a última coisa que Tamura viu antes de morrer. Ele solta uma rajada de energia que conegala mentalmente todo mundo que está ali, e é só ai que a família dele finalmente acha eles; agora eles precisam dissuadir ele enquanto ele ameaça matar todos ali.
+Ele faz vários ataques a clínica, e acaba sendo preso lá mesmo, e por mais que ele escaneie o perimetro todo, ele não consegue sentir o irmão de forma alguma. Finalmente ele descobre que La 140 é na verdade Sala 140, uma sala oculta profunda onde a Lótus Esmeralda realiza experimentos antiéticos e ilegais em dobradores de energia na tentativa de replicar eles. Ele se dá conta de que a identificação da sala foi a última coisa que Nunataq viu antes de morrer. Ele solta uma rajada de energia que conegala mentalmente todo mundo que está ali, e é só ai que a família dele finalmente acha eles; agora eles precisam dissuadir ele enquanto ele ameaça matar todos ali.
 
 ---
 
@@ -897,11 +897,11 @@ Enquanto ele promovia esse rastro de caos psíquico, a família vinha logo atrá
 
 ### A Descoberta na Sala 140
 
-Mesmo capturado e preso numa cela de contenção energética, o Ataciara escaneou o perímetro inteiro com sua percepção. O silêncio energético do Tamura era absoluto. Não havia chi, não havia presença, não havia nada.
+Mesmo capturado e preso numa cela de contenção energética, o Ataciara escaneou o perímetro inteiro com sua percepção. O silêncio energético do Nunataq era absoluto. Não havia chi, não havia presença, não havia nada.
 
 Quando ele finalmente conseguiu romper os selos e descer ao subsolo que não constava em planta alguma da República, ele deu de cara com a porta de metal pesado com a placa desgastada: **SALA 140**.
 
-A ficha caiu como um soco no estômago. O chamado que ele recebeu semanas atrás não era um pedido de resgate em tempo real. Era um eco pós-morte. Tamura não estava mais vivo. A transmissão telepática foi a última imagem gravada na retina e na alma do irmão no segundo em que o coração dele parou naquela mesa de experimento da Lótus Esmeralda. 
+A ficha caiu como um soco no estômago. O chamado que ele recebeu semanas atrás não era um pedido de resgate em tempo real. Era um eco pós-morte. Nunataq não estava mais vivo. A transmissão telepática foi a última imagem gravada na retina e na alma do irmão no segundo em que o coração dele parou naquela mesa de experimento da Lótus Esmeralda. 
 
 O choque estraçalhou o restinho de sanidade que sobrava no Ataciara.
 
@@ -920,12 +920,12 @@ Em segundos, o chi de cada cientista, médico, guarda e membro da Lótus Esmeral
 É exatamente nesse segundo que o Kenta explode a parede de pedra do subsolo, abrindo caminho para a Suki, o Sokka e a Yue.
 
 O cenário que eles encontram é um pesadelo:
-O corpo frio do Tamura numa mesa de contenção no fundo do laboratório. Dezenas de funcionários congelados no ar, sangrando pelo nariz por causa da pressão psíquica. E o Ataciara no centro de tudo, flutuando levemente, com o rosto desfigurado pelo ódio e o chi brilhando numa frequência instável e mortal.
+O corpo frio do Nunataq numa mesa de contenção no fundo do laboratório. Dezenas de funcionários congelados no ar, sangrando pelo nariz por causa da pressão psíquica. E o Ataciara no centro de tudo, flutuando levemente, com o rosto desfigurado pelo ódio e o chi brilhando numa frequência instável e mortal.
 
 A família precisa intervir antes que o Ataciara cometa um massacre e destrua a própria mente no processo:
 
 #### 1. Sokka e Suki: O Luto Interrompido
-Ver o corpo do Tamura na mesa quebra o Sokka por dentro, mas ele precisa engolir a dor na hora. Suki, vendo a cena, entende o massacre que o filho está prestes a cometer.
+Ver o corpo do Nunataq na mesa quebra o Sokka por dentro, mas ele precisa engolir a dor na hora. Suki, vendo a cena, entende o massacre que o filho está prestes a cometer.
 * Suki avança sem armas, colocando o próprio corpo entre o Ataciara e os cientistas estáticos. Ela não grita. Com a voz embargada pela dor de ter perdido um filho, ela apela pro que sobrou de humanidade no outro: *"Se você matar todos eles agora, Ataciara, eles ganham. Eles destruíram o seu irmão e agora vão fazer você virar o monstro que eles disseram que ele era. Olha pra mim!"*
 
 #### 2. Kenta: A Rocha de Ancoragem
@@ -935,7 +935,7 @@ Kenta, como Suserano da Terra e irmão mais velho, sabe exatamente como é estar
 
 #### 3. Yue: O Resgate do Chi
 Yue é a única capaz de interferir na dobra de energia sem ser destruída pela pressão. Ela caminha no meio do campo de força congelante, ignorando a dor nos próprios canais de chi.
-* Yue alcança o Ataciara, segura as mãos dele e começa a drenar o excesso de energia descontrolada, forçando o fluxo do irmão a baixar. Ela sussurra perto do ouvido dele, trazendo a presença da alma do Tamura para a conversa: *"O Tamura não está mais nessa sala. O que sobrou dele não quer ver você se destruir por causa dessa gente."*
+* Yue alcança o Ataciara, segura as mãos dele e começa a drenar o excesso de energia descontrolada, forçando o fluxo do irmão a baixar. Ela sussurra perto do ouvido dele, trazendo a presença da alma do Nunataq para a conversa: *"O Nunataq não está mais nessa sala. O que sobrou dele não quer ver você se destruir por causa dessa gente."*
 
 ---
 
@@ -955,26 +955,26 @@ Ataciara acaba escutando a família, ele libera os cientistas e desaba no chão 
 
 A tensão no ar corta quando o Ataciara cede. A pressão sufocante do chi se dissolve de golpe, e os cientistas da Lótus Esmeralda desabam no chão da Sala 140 engasgando, puxando o ar em pânico e tossindo sangue.
 
-O Ataciara não se mantém de pé. Com a conexão psíquica interrompida, o peso da exaustão e do luto bruto bate de uma vez. Ele cai de joelhos e desaba no chão de concreto, entrando em uma **crise de hiperventilação e colapso psíquico**. O choro dele é visceral, quase sem som no começo, de alguém que teve a alma arrancada enquanto encarava a mesa onde o corpo frio do Tamura jazia.
+O Ataciara não se mantém de pé. Com a conexão psíquica interrompida, o peso da exaustão e do luto bruto bate de uma vez. Ele cai de joelhos e desaba no chão de concreto, entrando em uma **crise de hiperventilação e colapso psíquico**. O choro dele é visceral, quase sem som no começo, de alguém que teve a alma arrancada enquanto encarava a mesa onde o corpo frio do Nunataq jazia.
 
 ### A Reação da Família no Cativeiro
 
 * **Suki:** É a primeira a se jogar no chão ao lado dele. Ela envolve o Ataciara num abraço de contenção física, segurando a cabeça dele contra o peito enquanto ele se debate em espasmos de pânico. Sem farda de guerreira ou postura formal, Suki simplesmente vira a mãe segurando o filho que acabou de quebrar por dentro.
 * **Yue:** Ajoelha imediatamente do outro lado e apoia as mãos nos pontos de chi do pescoço e do peito do Ataciara. Com um fluxo suave e constante, ela começa a drenar o excesso de adrenalina e estabilizar os meridianos energéticos dele, impedindo que o cérebro do irmão passe por um curto-circuito definitivo.
-* **Sokka:** O homem simplesmente paralisa diante da mesa de dissecção. Ver o corpo do Tamura preso àqueles aparelhos de contenção experimental faz a espinha do Sokka derreter. Ele se aproxima devagar, com as mãos trêmulas, tira o próprio casaco da Tribo da Água e cobre o rosto e o peito do filho morto. O luto do Sokka ali deixa de ser desespero barulhento e vira uma fúria fria, calculada e perigosa.
+* **Sokka:** O homem simplesmente paralisa diante da mesa de dissecção. Ver o corpo do Nunataq preso àqueles aparelhos de contenção experimental faz a espinha do Sokka derreter. Ele se aproxima devagar, com as mãos trêmulas, tira o próprio casaco da Tribo da Água e cobre o rosto e o peito do filho morto. O luto do Sokka ali deixa de ser desespero barulhento e vira uma fúria fria, calculada e perigosa.
 * **Kenta:** Enquanto a mãe e os irmãos cuidam do Ataciara, Kenta se vira para os membros da Lótus Esmeralda que tentam se rastejar pelo chão. O Suserano da Terra não pisca. Com um gesto seco de pé, ele faz placas de rocha brotarem do solo, prendendo os pulsos e tornezelos de cada um dos cientistas e guardas contra as paredes. Ninguém sai dali andando.
 
 ### O Resgate e a Saída
 
-Kenta se aproxima da mesa, pega o corpo do Tamura nos braços com uma delicadeza que ninguém acharia que o gigante ranzinza tinha, e olha para o Sokka. 
+Kenta se aproxima da mesa, pega o corpo do Nunataq nos braços com uma delicadeza que ninguém acharia que o gigante ranzinza tinha, e olha para o Sokka. 
 
 Sokka se vira para o líder da equipe médica da Lótus Esmeralda preso na parede e fala com uma calmaria assustadora: *"A Chefe Toph tá vindo pra cá com a polícia da cidade. Se algum de vocês abrir a boca antes dela chegar, eu garanto que nem a prisão vai salvar vocês do Kenta."*
 
-Suki levanta o Ataciara, que mal consegue parar em pé, e a família abandona o porão da clínica carregando o corpo do Tamura e o irmão devastado.
+Suki levanta o Ataciara, que mal consegue parar em pé, e a família abandona o porão da clínica carregando o corpo do Nunataq e o irmão devastado.
 
 ---
 
-Como a família vai organizar os rituais de despedida do Tamura na Tribo da Água do Sul e qual vai ser o destino do Ataciara agora que ele carrega esse trauma (e essa habilidade perigosa de possessão) nas costas?
+Como a família vai organizar os rituais de despedida do Nunataq na Tribo da Água do Sul e qual vai ser o destino do Ataciara agora que ele carrega esse trauma (e essa habilidade perigosa de possessão) nas costas?
 
 ---
 
@@ -988,14 +988,14 @@ Como a família sai dessa situação?
 
 # notebooklm response
 
-Sair de uma tragédia dessas envolve encarar o prejuízo em três frentes: o funeral do Tamura, a reconstrução da psique do Ataciara e a limpeza de terreno na política de Cidade República.
+Sair de uma tragédia dessas envolve encarar o prejuízo em três frentes: o funeral do Nunataq, a reconstrução da psique do Ataciara e a limpeza de terreno na política de Cidade República.
 
 ---
 
-### 1. O Ritual do Tamura e a Paz Metafísica
-A família tira o corpo do Tamura daquele porão e viaja direto para a Tribo da Água do Sul. Ele é sepultado no gelo ancestral, com todas as honras da tribo e na presença do vovô Hakoda, da tia Katara e do tio Aang.
+### 1. O Ritual do Nunataq e a Paz Metafísica
+A família tira o corpo do Nunataq daquele porão e viaja direto para a Tribo da Água do Sul. Ele é sepultado no gelo ancestral, com todas as honras da tribo e na presença do vovô Hakoda, da tia Katara e do tio Aang.
 
-A **Yue** desempenha o papel mais importante para amenizar a dor da casa. Com o conhecimento espiritual afiado que possui, ela explica para o Sokka e para a Suki que a alma do Tamura finalmente saiu daquele transe medicado. No **Plano da Memória (Upper Underworld)**, o garoto já não sente o peso do sangue de porco, das drogas da clínica ou das agulhas da Lótus Esmeralda. Ele está processando os afetos da vida e descansando em paz antes de seguir a descida do karma. Saber disso tira uma tonelada das costas do Sokka.
+A **Yue** desempenha o papel mais importante para amenizar a dor da casa. Com o conhecimento espiritual afiado que possui, ela explica para o Sokka e para a Suki que a alma do Nunataq finalmente saiu daquele transe medicado. No **Plano da Memória (Upper Underworld)**, o garoto já não sente o peso do sangue de porco, das drogas da clínica ou das agulhas da Lótus Esmeralda. Ele está processando os afetos da vida e descansando em paz antes de seguir a descida do karma. Saber disso tira uma tonelada das costas do Sokka.
 
 ---
 
@@ -1011,7 +1011,7 @@ O Ataciara sai do episódio como um caco humano. Ele carrega a culpa de ter cheg
 Sokka e Toph usam o escândalo para promover um massacre burocrático e policial em Cidade República:
 
 * **O fim da Lótus Esmeralda:** Toph comanda a operação de varredura pessoalmente. A polícia prende até o último cientista, financiador e guarda envolvido no porão da Sala 140. A clínica psiquiátrica judiciária é interditada e a diretoria vai em cativeiro para a prisão de alta segurança da cidade.
-* **A limpeza da memória do Tamura:** Sokka solta o dossiê completo para a imprensa global. A história do massacre do auditório muda oficialmente nos livros de história: o estado admite a negligência com o bullying escolar, a falha grave da internação e o esquema de tortura ilegal. O Tamura deixa de ser retratado como um vilão louco e passa a ser reconhecido como uma vítima de falha sistêmica e experimentos criminosos.
+* **A limpeza da memória do Nunataq:** Sokka solta o dossiê completo para a imprensa global. A história do massacre do auditório muda oficialmente nos livros de história: o estado admite a negligência com o bullying escolar, a falha grave da internação e o esquema de tortura ilegal. O Nunataq deixa de ser retratado como um vilão louco e passa a ser reconhecido como uma vítima de falha sistêmica e experimentos criminosos.
 
 ---
 
@@ -1020,7 +1020,7 @@ A família não finge que nada aconteceu, mas aprende a pisar em solo firme de n
 
 **Kenta** assume a postura de patriarca operacional ao lado do Sokka, garantindo que ninguém na cidade ouse ameaçar ou chantagear o Ataciara pela invasão à clínica. **Ilupiaq** e **Tanaka** fazem o papel vital de manter a casa viva, arrancando risadas do Ataciara e não deixando a tristeza virar a única língua falada na mesa do jantar.
 
-Sokka e Suki terminam essa tempestade mais velhos e marcados, mas de cabeça erguida. Eles perderam o Tamura para a crueldade do mundo, mas salvaram o Ataciara do próprio abismo.
+Sokka e Suki terminam essa tempestade mais velhos e marcados, mas de cabeça erguida. Eles perderam o Nunataq para a crueldade do mundo, mas salvaram o Ataciara do próprio abismo.
 
 ---
 
@@ -1044,7 +1044,7 @@ Aos 66 anos, Sokka e Suki encaram a dor mais injusta de todas: enterrar o segund
 
 * **A dor da espera:** Eles sabem como a simbiose de Weichi funciona. O Suserano da Terra reencarnou no instante em que o Kenta parou de respirar, num bebê do Anel Superior de Ba Sing Se. O problema é que um receptáculo precisa de pelo menos 15 anos para começar a dar sinais claros ou ser localizado. Aos 66 anos, a ficha cai de forma brutal: Sokka e Suki sabem que a probabilidade de estarem vivos ou lúcidos quando o novo Suserano tiver 15 ou 16 anos é pequena. Eles não vão ter a chance de ver o filho de novo, nem de ouvir a voz dele.
 * **A ironia de Ba Sing Se:** Tem uma ironia quase cômica (se não fosse trágica) no local de nascimento. Kenta era um sujeito ranzinza, que odiava frescura, protocolo e etiqueta. E o espírito do Weichi vai reencarnar justamente num bebê da aristocracia do Anel Superior, cercado de nobres engomados e seda. A primeira crise de pirraça dessa criança vai demolir metade de uma mansão tradicional da capital.
-* **O peso nos irmãos sobreviventes:** Yue (38), Ilupiaq (34), Ataciara (32) e Tanaka (29) agora precisam virar a sustentação dos pais idosos. O Ataciara sente o baque de um jeito torto: ele já tinha perdido o Tamura na juventude, e agora vê o irmão mais velho — o cara que arrombou a clínica para salvá-lo anos atrás — partir definitivo.
+* **O peso nos irmãos sobreviventes:** Yue (38), Ilupiaq (34), Ataciara (32) e Tanaka (29) agora precisam virar a sustentação dos pais idosos. O Ataciara sente o baque de um jeito torto: ele já tinha perdido o Nunataq na juventude, e agora vê o irmão mais velho — o cara que arrombou a clínica para salvá-lo anos atrás — partir definitivo.
 
 Essa perda fecha o ciclo da infância deles de forma definitiva. Kenta cumpriu o papel dele como pilar da casa e Suserano, mas deixou um buraco enorme na Tribo da Água e na vida dos pais.
 
@@ -1056,7 +1056,7 @@ Essa perda fecha o ciclo da infância deles de forma definitiva. Kenta cumpriu o
 
 message time: 2026-11-14 23:42:09
 
-Como está a família agora? Kenta e Tamura partiram, Sokka e Suki estão envelhecendo
+Como está a família agora? Kenta e Nunataq partiram, Sokka e Suki estão envelhecendo
 
 ---
 
@@ -1065,12 +1065,12 @@ Como está a família agora? Kenta e Tamura partiram, Sokka e Suki estão envelh
 A casa que antes parecia um quartel da Tribo da Água misturado com um dojo de Guerreiras Kyoshi agora é um lugar estranhamente silencioso. Das seis crianças que destruíam a mobília no quintal, sobrou um quarteto de adultos calejados cuidando de dois idosos que carregam o peso de ter enterrado dois filhos.
 
 ### Sokka e Suki: A conta da vida
-Aos 66 anos, Sokka já não faz mais mapas táticos mirabolantes até as três da manhã. O corpo cobrou a conta de décadas de guerras, esforço físico e o estresse absurdo de ver o Tamura morrer naquele porão ilegal e o Kenta ter o cérebro frito no colapso da mina. Ele passa boa parte do tempo na varanda, quieto, girando o bumerangue velho nas mãos. 
+Aos 66 anos, Sokka já não faz mais mapas táticos mirabolantes até as três da manhã. O corpo cobrou a conta de décadas de guerras, esforço físico e o estresse absurdo de ver o Nunataq morrer naquele porão ilegal e o Kenta ter o cérebro frito no colapso da mina. Ele passa boa parte do tempo na varanda, quieto, girando o bumerangue velho nas mãos. 
 
 Suki perdeu a agilidade dos tempos de glória, mas a postura continua reta. A dor não encurvou as costas dela. O casal encara o envelhecimento com uma cumplicidade calejada: eles sabem que a chance de estarem vivos pra ver o novo Suserano da Terra atingir a adolescência em Ba Sing Se é quase nula, e aprenderam a conviver com essa certeza sem entrar em desespero.
 
 ### Ataciara: O herdeiro da bronca
-A morte do Kenta bateu no Ataciara como um soco no estômago. Sem o irmão mais velho pra resolver as coisas na ignorância e sem o Tamura pra dividir a alma, ele teve que virar o homem da casa na marra. 
+A morte do Kenta bateu no Ataciara como um soco no estômago. Sem o irmão mais velho pra resolver as coisas na ignorância e sem o Nunataq pra dividir a alma, ele teve que virar o homem da casa na marra. 
 
 Aos 32 anos, Ataciara assumiu a frente de tudo. É ele quem cuida da logística dos pais, resolve os problemas de rua e mantém a própria mente sob rédea curta, garantindo que nunca mais precise chegar perto daquela dobra de energia profana de possessão. Ele virou a rocha operacional da família, o cara que resolve o rojão antes que o Sokka precise se levantar da cadeira.
 
@@ -1126,7 +1126,7 @@ Como você acha que eles estão em 170 AG, quando os eventos de A Lenda de Korra
 
 # notebooklm response
 
-Em 170 AG, quando a Korra decide fugir da Tribo da Água do Sul e desembarca em Cidade República, a família do Sokka e da Suki virou uma verdadeira **instituição viva**. Sem os pais (falecidos há mais de uma década) e sem o Kenta e o Tamura, o quarteto sobrevivente alcançou a maturidade plena. Eles são respeitados tanto no Sul quanto na capital como a guarda de honra do legado do Time Avatar original.
+Em 170 AG, quando a Korra decide fugir da Tribo da Água do Sul e desembarca em Cidade República, a família do Sokka e da Suki virou uma verdadeira **instituição viva**. Sem os pais (falecidos há mais de uma década) e sem o Kenta e o Nunataq, o quarteto sobrevivente alcançou a maturidade plena. Eles são respeitados tanto no Sul quanto na capital como a guarda de honra do legado do Time Avatar original.
 
 ---
 
@@ -1180,7 +1180,7 @@ Como a única não-dobradora da casa (com a mesma energia espoleta do Aang), Tan
 ---
 
 ### Ataciara: O Detector de Farsa do Amon
-Ataciara carrega a bagagem de ter visto o gêmeo (Tamura) ter a mente destruída e de ter desenvolvido ele mesmo a habilidade profana de invasão de chi no passado.
+Ataciara carrega a bagagem de ter visto o gêmeo (Nunataq) ter a mente destruída e de ter desenvolvido ele mesmo a habilidade profana de invasão de chi no passado.
 * **O papel na trama:** Ele é a primeira pessoa em Cidade República a olhar pro Amon e dizer: "Esse cara não recebeu poder nenhum de espírito, isso é bloqueio cirúrgico de chi". Como mestre em energia, ele saca a mecânica por trás do truque do Amon antes de todo mundo.
 * **A contribuição prática:** Ataciara vira o escudo tático da Korra. Quando a Korra entra em pavor de ter a dobra retirada, Ataciara segura a onda dela porque entende a mecânica do medo e do estresse cumulativo. Na invasão da Ilha do Templo do Ar, ele luta no mano a mano contra o Tenente e os chi-blockers, usando a própria dobra de energia pra neutralizar o bloqueio dos caras na base da física pura.
 
@@ -1189,7 +1189,7 @@ Ataciara carrega a bagagem de ter visto o gêmeo (Tamura) ter a mente destruída
 ### Yue: O Anti-Tarrlok no Conselho
 Com quase 60 anos, sábia e respeitada, Yue é a autoridade espiritual que falta pro Tenzin, que é engessado e político demais.
 * **O papel na trama:** Tarrlok consegue manipular o Conselho e acuar o Tenzin porque ninguém ali tem colhões pra peitar o jogo político dele. Yue lê o chi e as intenções do Tarrlok em dois segundos. Ela desmascara a vaidade dele na frente da imprensa e impede que ele use a Korra como fantoche na Força-Tarefa.
-* **A contribuição prática:** Quando a Korra tem os pesadelos com o Amon e trava no treino de ar, Tenzin tenta resolver na base da doutrina tradicional e falha. Yue faz o trabalho de alinhamento emocional pesado, ensinando Korra a lidar com a ansiedade de performance. Quando Amon finalmente tira a dobra elemental da Korra no final, Yue é quem segura o transe dissociativo da garota pra impedir que ela tenha um colapso psíquico parecido com o do Tamura.
+* **A contribuição prática:** Quando a Korra tem os pesadelos com o Amon e trava no treino de ar, Tenzin tenta resolver na base da doutrina tradicional e falha. Yue faz o trabalho de alinhamento emocional pesado, ensinando Korra a lidar com a ansiedade de performance. Quando Amon finalmente tira a dobra elemental da Korra no final, Yue é quem segura o transe dissociativo da garota pra impedir que ela tenha um colapso psíquico parecido com o do Nunataq.
 
 ---
 
@@ -1216,7 +1216,7 @@ E nos demais livros? Descreva exatamente como a presença deles altera a trama.
 
 **Livro 2: Espíritos (171 AG)**
 
-Quando Unalaq começa a mover as peças no Polo Sul, **Yue e Ataciara** sacam a podridão espiritual dele de cara. Ataciara carrega o trauma da Lótus Esmeralda e da dissecação do Tamura; ele reconhece de longe quando um líder político tenta mascarar fanatismo psíquico com discurso religioso. Yue e Ataciara viram a espinha dorsal tática de Tonraq na resistência do Sul. Na Convergência Harmônica, Ataciara usa seu domínio de energia para blindar o chi dos aliados contra a corrupção dos espíritos sombrios, impedindo que a Equipe Avatar entre no mesmo estado de descompensação que destruiu seu gêmeo no passado.
+Quando Unalaq começa a mover as peças no Polo Sul, **Yue e Ataciara** sacam a podridão espiritual dele de cara. Ataciara carrega o trauma da Lótus Esmeralda e da dissecação do Nunataq; ele reconhece de longe quando um líder político tenta mascarar fanatismo psíquico com discurso religioso. Yue e Ataciara viram a espinha dorsal tática de Tonraq na resistência do Sul. Na Convergência Harmônica, Ataciara usa seu domínio de energia para blindar o chi dos aliados contra a corrupção dos espíritos sombrios, impedindo que a Equipe Avatar entre no mesmo estado de descompensação que destruiu seu gêmeo no passado.
 
 Enquanto a batalha contra UnaVaatu estoura nos portais, em Ba Sing Se a reencarnação do Kenta — o jovem nobre **Zayaat**, agora com 21 anos — começa a sentir os primeiros tremores involuntários de **Weichi** na espinha. Yue percebe a faísca do Suserano despertando do outro lado do mundo e estabelece uma ponte espiritual sutil para impedir que o garoto surte com a carga tectônica.
 
@@ -1395,15 +1395,15 @@ Yue funcionava como o centro de gravidade místico e emocional de toda a segunda
 
 ---
 
-### 3. Os Gêmeos: Tamura e Ataciara
+### 3. Os Gêmeos: Nunataq e Ataciara
 A história dos gêmeos com os primos é marcada pelo divisor de águas da tragédia na **Sala 140**:
 
-* **Tamura (antes da sua morte prematura):**
+* **Nunataq (antes da sua morte prematura):**
   * Por ser inseguro e sofrer com o chi desregulado, encontrava em **Bumi** um primo mais velho divertido e acolhedor que não o julgava por ser "estranho".
   * **Tenzin** o deixava desconfortável, pois a ansiedade do arbender afetava a percepção de energia do garoto.
 * **Ataciara:**
   * Na juventude, era o "social" do grupo, treinando pro-bending amador e andando com Bumi e Tenzin.
-  * **Após a morte do Tamura e a crise da dobra profana de possessão:** **Kya** e **Aang** trabalharam diretamente na contenção do chi do Ataciara. **Lin Beifong** foi quem respondeu à ocorrência na clínica e usou a força policial para varrer a Lótus Esmeralda de Cidade República, virando uma figura de proteção e respeito absoluto para o Ataciara na vida adulta.
+  * **Após a morte do Nunataq e a crise da dobra profana de possessão:** **Kya** e **Aang** trabalharam diretamente na contenção do chi do Ataciara. **Lin Beifong** foi quem respondeu à ocorrência na clínica e usou a força policial para varrer a Lótus Esmeralda de Cidade República, virando uma figura de proteção e respeito absoluto para o Ataciara na vida adulta.
 
 ---
 
@@ -1579,8 +1579,8 @@ Kenta seria o clássico pai casca-dura que resmunga enquanto troca fralda e recl
 ### Yue: A Mãe Porto Seguro
 Yue seria a maternidade mística em pessoa. Tranquila, acolhedora e assustadoramente intuitiva: ela saberia que o filho aprontou antes mesmo da criança abrir a boca, só lendo a oscilação do chi na casa. Nunca precisaria gritar pra impor autoridade; um olhar sereno e uma xícara de chá quente seriam suficientes pra fazer o moleque confessar até o que não fez. É o porto seguro pra desabafar sobre qualquer crise existencial, mas se algum engraçadinho tentar mexer com a saúde mental ou espiritual do filho dela, Yue liquida a ameaça sem perder a elegância.
 
-### Tamura: O Pai Hiperprotetor (Se Tivesse Vivido)
-Se o Tamura não tivesse sido tirado da família tão cedo, ele seria o pai mais ansioso e hiperprotetor do grupo. Por ter sido vítima de bullying cruel e ter passado pelo colapso psíquico, o pavor dele seria ver o filho passar por um pingo de rejeição ou dor. Criaria a criança envolvida numa bolha de afeto absoluto, checando os canais de chi do moleque de cinco em cinco minutos pra ter certeza de que não há nenhum trauma germinando ali.
+### Nunataq: O Pai Hiperprotetor (Se Tivesse Vivido)
+Se o Nunataq não tivesse sido tirado da família tão cedo, ele seria o pai mais ansioso e hiperprotetor do grupo. Por ter sido vítima de bullying cruel e ter passado pelo colapso psíquico, o pavor dele seria ver o filho passar por um pingo de rejeição ou dor. Criaria a criança envolvida numa bolha de afeto absoluto, checando os canais de chi do moleque de cinco em cinco minutos pra ter certeza de que não há nenhum trauma germinando ali.
 
 ### Ataciara: O Pai Parceiro e Calejado
 Ataciara seria o equilíbrio perfeito entre o cara legal e a autoridade respeitada. Por ter frequentado o próprio abismo na juventude e ter saído de lá consciente, ele não engole caô, mas tem uma empatia gigante. Seria aquele pai com quem o filho pode conversar sobre qualquer besteira pesada sem medo de ser linchado. Ensina responsabilidade emocional, ética com poderes e malandragem de rua, garantindo que o filho cresça safo, forte e de cabeça no lugar.
@@ -1625,8 +1625,8 @@ Here is a breakdown of what it's like to date each of them:
 
 ---
 
-### 3. Tamura (Se Tivesse Vivido): O Intenso e Dedicado
-* **O Pacote:** Por ter passado por rejeição e pelo trauma da juventude, Tamura seria o parceiro mais atencioso, doce e dedicado de todos. Ele prestaria atenção em cada detalhe do que você gosta, lembraria de todas as datas importantes e te colocaria num pedestal de afeto e cuidado absoluto.
+### 3. Nunataq (Se Tivesse Vivido): O Intenso e Dedicado
+* **O Pacote:** Por ter passado por rejeição e pelo trauma da juventude, Nunataq seria o parceiro mais atencioso, doce e dedicado de todos. Ele prestaria atenção em cada detalhe do que você gosta, lembraria de todas as datas importantes e te colocaria num pedestal de afeto e cuidado absoluto.
 * **O Lado Difícil:** A insegurança. A necessidade de validação constante e o pavor de abandono exigiriam uma paciência gigantesca. Qualquer afastamento temporário ou dia de mau humor seu poderia ser lido por ele como rejeição, exigindo conversas longas e reafirmação diária.
 * **Veredito:** Um amor profundo e romântico, mas que exige um manejo emocional delicado.
 
@@ -1685,10 +1685,10 @@ Usando a grade combinatória de 27 perfis da matriz de temperamento (**Surgênci
 
 ---
 
-### 3. Tamura (**Sensível** → Busca **Disciplinado** ou **Sereno**)
-* **O temperamento do Tamura:** **Sensível / Inseguro** (S Médio/Baixo, N Alto, E Médio/Baixo) [1]. Alarme de ameaça ligado direto, insegurança e hiper-reatividade emocional a rejeições.
+### 3. Nunataq (**Sensível** → Busca **Disciplinado** ou **Sereno**)
+* **O temperamento do Nunataq:** **Sensível / Inseguro** (S Médio/Baixo, N Alto, E Médio/Baixo) [1]. Alarme de ameaça ligado direto, insegurança e hiper-reatividade emocional a rejeições.
 * **O parceiro ideal:** **Disciplinado** (S Médio, N Médio, E Alto) ou **Sereno** (S Médio, N Baixo, E Médio) [1].
-* **A dinâmica:** Tamura precisa de previsão e chão firme. Um parceiro com **Controle Executivo (E) Alto** passa a sensação constante de que o teto não vai cair. A presença de alguém estável desarma a paranoia do Tamura. Não pode ser alguém ríspido ou julgador, mas sim alguém que segure a mão dele durante uma crise e mostre, com atitudes diárias e rotina clara, que ele tá seguro e não vai ser abandonado.
+* **A dinâmica:** Nunataq precisa de previsão e chão firme. Um parceiro com **Controle Executivo (E) Alto** passa a sensação constante de que o teto não vai cair. A presença de alguém estável desarma a paranoia do Nunataq. Não pode ser alguém ríspido ou julgador, mas sim alguém que segure a mão dele durante uma crise e mostre, com atitudes diárias e rotina clara, que ele tá seguro e não vai ser abandonado.
 
 ---
 
@@ -1745,7 +1745,7 @@ O parceiro ideal para ela é alguém **Decisivo** (S Alto, N Médio, E Alto) ou 
 * **A dinâmica:** Com N Baixo, a Tanaka vira o antídoto definitivo para a ansiedade ou o estresse do parceiro. Quando a pressão da vida ou o trabalho pesado pesam nas costas do outro, ela é a pessoa que desarma o surto com uma piada precisa, arranca o sujeito da paranoia e traz o chão firme da realidade. 
 * **O encaixe:** O parceiro entra com a visão de longo prazo e a estrutura pesada (E Alto), enquanto a Tanaka garante a flexibilidade, a alegria de viver e a energia para a relação não virar um contrato corporativo morno.
 
-Essa leitura faz total sentido com o papel dela na casa: ser a garantia de que o luto do Tamura e do Kenta não transformaria a família num cemitério emocional.
+Essa leitura faz total sentido com o papel dela na casa: ser a garantia de que o luto do Nunataq e do Kenta não transformaria a família num cemitério emocional.
 
 ---
 Powered by [AI Exporter](https://saveai.net)
